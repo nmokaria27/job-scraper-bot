@@ -1,86 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-b35441c5aed2",
-      "seen_at": "2026-10-29T21:01:24.498199+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-iberdrola-iberdrola-R-34933",
-      "seen_at": "2026-10-29T21:01:24.498699+00:00"
-    },
-    {
-      "id": "jobright-56570a758535",
-      "seen_at": "2026-10-29T21:01:24.499168+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae39e45d7424a2a828e1740",
-      "seen_at": "2026-10-29T21:01:24.499577+00:00"
-    },
-    {
-      "id": "jobright-eb58cbe70167",
-      "seen_at": "2026-10-29T21:01:24.500001+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae39afafb2cd420ace52770",
-      "seen_at": "2026-10-29T21:01:24.500397+00:00"
-    },
-    {
-      "id": "jobright-d90e74fba909",
-      "seen_at": "2026-10-29T21:01:24.500791+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae397b3eab1f967309757e0",
-      "seen_at": "2026-10-29T21:01:24.501184+00:00"
-    },
-    {
-      "id": "jobright-79e016c34199",
-      "seen_at": "2026-10-29T21:01:24.501571+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae38fd0eab1f9673097528c",
-      "seen_at": "2026-10-29T21:01:24.501983+00:00"
-    },
-    {
-      "id": "jobright-564ba933a17d",
-      "seen_at": "2026-10-29T21:01:24.502375+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abad945ee0b348be729be09",
-      "seen_at": "2026-10-29T21:01:24.502741+00:00"
-    },
-    {
-      "id": "jobright-92900aaa26e1",
-      "seen_at": "2026-10-29T21:01:24.503165+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ada980c3a69033df225ac43",
-      "seen_at": "2026-10-29T21:01:24.503550+00:00"
-    },
-    {
-      "id": "amazon-10593026",
-      "seen_at": "2026-10-29T21:01:24.503965+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10593026/applied-scientist-amazon-robotics",
-      "seen_at": "2026-10-29T21:01:24.504334+00:00"
-    },
-    {
-      "id": "jobright-7e23fec556ce",
-      "seen_at": "2026-10-29T21:01:24.504718+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae393df77c09cb3bd4a7310",
-      "seen_at": "2026-10-29T21:01:24.505116+00:00"
-    },
-    {
-      "id": "jobright-7e33bf2e7ab3",
-      "seen_at": "2026-10-29T21:01:24.505517+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae3994aeab1f967309758c1",
-      "seen_at": "2026-10-29T21:01:24.505908+00:00"
-    },
-    {
       "id": "jobright-ee930ce75f62",
       "seen_at": "2026-10-29T21:45:38.198531+00:00"
     },
@@ -23349,7 +23269,7 @@
       "seen_at": "2026-11-28T18:54:49.682150+00:00"
     }
   ],
-  "last_run": "2026-11-28T21:02:49.917103+00:00",
+  "last_run": "2026-11-28T21:32:52.239601+00:00",
   "total_notified": 13725,
   "channels": {
     "pm-jobs": [
@@ -24373,26 +24293,6 @@
       "url:https://jobright.ai/jobs/info/6af97c4f9501ee962015e9d6"
     ],
     "swe-ai-full-time": [
-      "zapply-b35441c5aed2",
-      "url:https://zapply.jobs/l/d/workday-iberdrola-iberdrola-R-34933",
-      "jobright-56570a758535",
-      "url:https://jobright.ai/jobs/info/6ae39e45d7424a2a828e1740",
-      "jobright-eb58cbe70167",
-      "url:https://jobright.ai/jobs/info/6ae39afafb2cd420ace52770",
-      "jobright-d90e74fba909",
-      "url:https://jobright.ai/jobs/info/6ae397b3eab1f967309757e0",
-      "jobright-79e016c34199",
-      "url:https://jobright.ai/jobs/info/6ae38fd0eab1f9673097528c",
-      "jobright-564ba933a17d",
-      "url:https://jobright.ai/jobs/info/6abad945ee0b348be729be09",
-      "jobright-92900aaa26e1",
-      "url:https://jobright.ai/jobs/info/6ada980c3a69033df225ac43",
-      "amazon-10593026",
-      "url:https://www.amazon.jobs/en/jobs/10593026/applied-scientist-amazon-robotics",
-      "jobright-7e23fec556ce",
-      "url:https://jobright.ai/jobs/info/6ae393df77c09cb3bd4a7310",
-      "jobright-7e33bf2e7ab3",
-      "url:https://jobright.ai/jobs/info/6ae3994aeab1f967309758c1",
       "jobright-ee930ce75f62",
       "url:https://jobright.ai/jobs/info/6ae3a171fb2cd420ace52b1d",
       "jobright-c38468e3015c",
