@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-optiverus-8925970002",
-      "seen_at": "2026-10-30T20:31:29.735580+00:00"
-    },
-    {
-      "id": "url:https://www.optiver.com/join-us/jobs/8925970002",
-      "seen_at": "2026-10-30T20:31:29.736192+00:00"
-    },
-    {
-      "id": "greenhouse-gitlab-8922013002",
-      "seen_at": "2026-10-30T20:31:29.736632+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
-      "seen_at": "2026-10-30T20:31:29.736982+00:00"
-    },
-    {
-      "id": "amazon-10593798",
-      "seen_at": "2026-10-30T20:31:29.737348+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10593798/research-scientist-scot-first-inbound",
-      "seen_at": "2026-10-30T20:31:29.737717+00:00"
-    },
-    {
       "id": "jobright-b57c99276fb9",
       "seen_at": "2026-10-30T21:01:26.884298+00:00"
     },
@@ -22411,10 +22387,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0c71d54f5bb7ef3fe1881e",
       "seen_at": "2026-11-29T20:03:01.897655+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR368439",
+      "seen_at": "2026-11-29T21:02:47.479670+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
+      "seen_at": "2026-11-29T21:02:47.480000+00:00"
     }
   ],
-  "last_run": "2026-11-29T20:32:48.649066+00:00",
-  "total_notified": 13745,
+  "last_run": "2026-11-29T21:02:49.083759+00:00",
+  "total_notified": 13746,
   "channels": {
     "pm-jobs": [
       "zapply-2cdb5eea0eb9",
@@ -23409,12 +23393,6 @@
       "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
     ],
     "swe-ai-full-time": [
-      "greenhouse-optiverus-8925970002",
-      "url:https://www.optiver.com/join-us/jobs/8925970002",
-      "greenhouse-gitlab-8922013002",
-      "url:https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
-      "amazon-10593798",
-      "url:https://www.amazon.jobs/en/jobs/10593798/research-scientist-scot-first-inbound",
       "jobright-b57c99276fb9",
       "url:https://jobright.ai/jobs/info/6ae4ee1477c09cb3bd4b0413",
       "jobright-9a3359413360",
@@ -27733,7 +27711,9 @@
       "jobright-c1fd7a7ab9e3",
       "url:https://jobright.ai/jobs/info/6a970608d13b4819f39de986",
       "jobright-72770e7173b8",
-      "url:https://jobright.ai/jobs/info/6b0c71d54f5bb7ef3fe1881e"
+      "url:https://jobright.ai/jobs/info/6b0c71d54f5bb7ef3fe1881e",
+      "workday-salesforce-JR368439",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
