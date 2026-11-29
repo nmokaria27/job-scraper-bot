@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-fireworks-82b41f4a-a945-4aee-a1fd-1ef9ab513e58",
-      "seen_at": "2026-10-30T19:01:26.944457+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/fireworks/82b41f4a-a945-4aee-a1fd-1ef9ab513e58",
-      "seen_at": "2026-10-30T19:01:26.945091+00:00"
-    },
-    {
-      "id": "jobright-881f7c1c9448",
-      "seen_at": "2026-10-30T19:01:26.945619+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae4cce7eab1f9673097ccd5",
-      "seen_at": "2026-10-30T19:01:26.946129+00:00"
-    },
-    {
-      "id": "jobright-657a33cae9e0",
-      "seen_at": "2026-10-30T19:01:26.946649+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a8f2f09a10ee661e24d6f6c",
-      "seen_at": "2026-10-30T19:01:26.947130+00:00"
-    },
-    {
-      "id": "jobright-71ba51d65c48",
-      "seen_at": "2026-10-30T19:01:26.947648+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a4ccec235e45603c4bb1d1a",
-      "seen_at": "2026-10-30T19:01:26.948122+00:00"
-    },
-    {
-      "id": "jobright-262cb7f058b9",
-      "seen_at": "2026-10-30T19:01:26.948609+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae4c824c3139b475b5b5b8a",
-      "seen_at": "2026-10-30T19:01:26.949092+00:00"
-    },
-    {
-      "id": "jobright-86325bf81278",
-      "seen_at": "2026-10-30T19:01:29.466842+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae4cca0d7424a2a828e8b13",
-      "seen_at": "2026-10-30T19:01:29.467388+00:00"
-    },
-    {
       "id": "jobright-71adedcea4aa",
       "seen_at": "2026-10-30T19:31:20.663469+00:00"
     },
@@ -22517,12 +22469,10 @@
       "seen_at": "2026-11-29T18:42:03.474601+00:00"
     }
   ],
-  "last_run": "2026-11-29T19:02:51.143769+00:00",
+  "last_run": "2026-11-29T19:32:42.355094+00:00",
   "total_notified": 13744,
   "channels": {
     "pm-jobs": [
-      "jobright-86325bf81278",
-      "url:https://jobright.ai/jobs/info/6ae4cca0d7424a2a828e8b13",
       "zapply-b5bf28bfca83",
       "url:https://zapply.jobs/l/d/workday-allstate-allstate-careers-R36530",
       "zapply-2cdb5eea0eb9",
@@ -23517,16 +23467,6 @@
       "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
     ],
     "swe-ai-full-time": [
-      "ashby-fireworks-82b41f4a-a945-4aee-a1fd-1ef9ab513e58",
-      "url:https://jobs.ashbyhq.com/fireworks/82b41f4a-a945-4aee-a1fd-1ef9ab513e58",
-      "jobright-881f7c1c9448",
-      "url:https://jobright.ai/jobs/info/6ae4cce7eab1f9673097ccd5",
-      "jobright-657a33cae9e0",
-      "url:https://jobright.ai/jobs/info/6a8f2f09a10ee661e24d6f6c",
-      "jobright-71ba51d65c48",
-      "url:https://jobright.ai/jobs/info/6a4ccec235e45603c4bb1d1a",
-      "jobright-262cb7f058b9",
-      "url:https://jobright.ai/jobs/info/6ae4c824c3139b475b5b5b8a",
       "jobright-71adedcea4aa",
       "url:https://jobright.ai/jobs/info/6abd416a064da25272dfc536",
       "ashby-harvey-30df72cf-ee68-4194-864e-47745ca8b6e0",
