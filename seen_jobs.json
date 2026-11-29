@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-9db92a3dd8dc",
-      "seen_at": "2026-10-30T00:31:15.725941+00:00"
-    },
-    {
-      "id": "url:https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682",
-      "seen_at": "2026-10-30T00:31:15.726296+00:00"
-    },
-    {
-      "id": "gradtracker-49e91ef1665b",
-      "seen_at": "2026-10-30T00:31:15.726570+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10593119/software-development-engineer-mobile-app-foundations-builderworks",
-      "seen_at": "2026-10-30T00:31:15.726819+00:00"
-    },
-    {
-      "id": "gradtracker-b5177ba4ccaa",
-      "seen_at": "2026-10-30T00:31:15.727069+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10593163/software-development-engineer-embedded-flight-computer-software",
-      "seen_at": "2026-10-30T00:31:15.727311+00:00"
-    },
-    {
-      "id": "gradtracker-adc8a2b20148",
-      "seen_at": "2026-10-30T00:31:15.727543+00:00"
-    },
-    {
-      "id": "url:https://paypal.eightfold.ai/careers/job/274923067600",
-      "seen_at": "2026-10-30T00:31:15.727766+00:00"
-    },
-    {
       "id": "jobright-ed4187083ec8",
       "seen_at": "2026-10-30T01:01:18.911081+00:00"
     },
@@ -22877,7 +22845,7 @@
       "seen_at": "2026-11-29T00:02:53.266121+00:00"
     }
   ],
-  "last_run": "2026-11-29T00:32:57.474070+00:00",
+  "last_run": "2026-11-29T01:02:52.368119+00:00",
   "total_notified": 13727,
   "channels": {
     "pm-jobs": [
@@ -23895,14 +23863,6 @@
       "url:https://zapply.jobs/l/d/successfactors-ametek-1415769300"
     ],
     "swe-ai-full-time": [
-      "gradtracker-9db92a3dd8dc",
-      "url:https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682",
-      "gradtracker-49e91ef1665b",
-      "url:https://www.amazon.jobs/en/jobs/10593119/software-development-engineer-mobile-app-foundations-builderworks",
-      "gradtracker-b5177ba4ccaa",
-      "url:https://www.amazon.jobs/en/jobs/10593163/software-development-engineer-embedded-flight-computer-software",
-      "gradtracker-adc8a2b20148",
-      "url:https://paypal.eightfold.ai/careers/job/274923067600",
       "jobright-ed4187083ec8",
       "url:https://jobright.ai/jobs/info/6ae3cff8eab1f9673097759b",
       "jobright-4cfa1837b480",
