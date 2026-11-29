@@ -22635,10 +22635,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a987e47af954907d6573a56",
       "seen_at": "2026-11-29T12:02:55.254308+00:00"
+    },
+    {
+      "id": "jobright-fe2f59db50e4",
+      "seen_at": "2026-11-29T13:02:50.704251+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193",
+      "seen_at": "2026-11-29T13:02:50.704585+00:00"
+    },
+    {
+      "id": "jobright-dd2c76fbf9b4",
+      "seen_at": "2026-11-29T13:02:51.782438+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad3b2eef04335fc70ed9f10",
+      "seen_at": "2026-11-29T13:02:51.782781+00:00"
+    },
+    {
+      "id": "jobright-40a018d7d676",
+      "seen_at": "2026-11-29T13:02:53.843376+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aedea07d20350c7a50761b6",
+      "seen_at": "2026-11-29T13:02:53.843653+00:00"
     }
   ],
-  "last_run": "2026-11-29T12:32:45.901405+00:00",
-  "total_notified": 13729,
+  "last_run": "2026-11-29T13:02:54.068879+00:00",
+  "total_notified": 13732,
   "channels": {
     "pm-jobs": [
       "zapply-99acc3da2f92",
@@ -23644,7 +23668,9 @@
       "jobright-04c2adeda9eb",
       "url:https://jobright.ai/jobs/info/6af97c4f9501ee962015e9d6",
       "zapply-462e75a78a2c",
-      "url:https://zapply.jobs/l/d/successfactors-ametek-1415769300"
+      "url:https://zapply.jobs/l/d/successfactors-ametek-1415769300",
+      "jobright-fe2f59db50e4",
+      "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
     ],
     "swe-ai-full-time": [
       "jobright-aa22decc5981",
@@ -28023,7 +28049,9 @@
       "jobright-58f9ae08009c",
       "url:https://jobright.ai/jobs/info/6ac7e73d0e573df8adc75084",
       "jobright-51975246f7fd",
-      "url:https://jobright.ai/jobs/info/6a987e47af954907d6573a56"
+      "url:https://jobright.ai/jobs/info/6a987e47af954907d6573a56",
+      "jobright-dd2c76fbf9b4",
+      "url:https://jobright.ai/jobs/info/6ad3b2eef04335fc70ed9f10"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28309,7 +28337,9 @@
       "jobright-ccf85be414fc",
       "url:https://jobright.ai/jobs/info/6aee3116d20350c7a507a373",
       "jobright-57da30e551df",
-      "url:https://jobright.ai/jobs/info/6a75577eb17cba5690359f95"
+      "url:https://jobright.ai/jobs/info/6a75577eb17cba5690359f95",
+      "jobright-40a018d7d676",
+      "url:https://jobright.ai/jobs/info/6aedea07d20350c7a50761b6"
     ]
   }
 }
