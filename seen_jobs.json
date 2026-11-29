@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-2cdb5eea0eb9",
-      "seen_at": "2026-10-30T21:31:10.286300+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231533",
-      "seen_at": "2026-10-30T21:31:10.286560+00:00"
-    },
-    {
       "id": "jobright-3752f2af5cd0",
       "seen_at": "2026-10-30T22:01:21.525313+00:00"
     },
@@ -22371,14 +22363,20 @@
     {
       "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
       "seen_at": "2026-11-29T21:02:47.480000+00:00"
+    },
+    {
+      "id": "jobright-bda5b2f49e83",
+      "seen_at": "2026-11-29T22:02:51.990804+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a7f795ce2030208f276e6d6",
+      "seen_at": "2026-11-29T22:02:51.991332+00:00"
     }
   ],
-  "last_run": "2026-11-29T21:32:47.012396+00:00",
-  "total_notified": 13746,
+  "last_run": "2026-11-29T22:02:53.912546+00:00",
+  "total_notified": 13747,
   "channels": {
     "pm-jobs": [
-      "zapply-2cdb5eea0eb9",
-      "url:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231533",
       "jobright-e8cc817adc67",
       "url:https://jobright.ai/jobs/info/6ae4fc07c3139b475b5b7cd7",
       "simplify-379c2dbc-a472-4d71-b0a8-d19e0355d1af",
@@ -27683,7 +27681,9 @@
       "jobright-72770e7173b8",
       "url:https://jobright.ai/jobs/info/6b0c71d54f5bb7ef3fe1881e",
       "workday-salesforce-JR368439",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439"
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
+      "jobright-bda5b2f49e83",
+      "url:https://jobright.ai/jobs/info/6a7f795ce2030208f276e6d6"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
