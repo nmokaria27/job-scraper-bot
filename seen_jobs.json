@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-anthropic-5467099008",
-      "seen_at": "2026-10-30T00:01:31.569352+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5467099008",
-      "seen_at": "2026-10-30T00:01:31.569926+00:00"
-    },
-    {
-      "id": "greenhouse-anthropic-5467092008",
-      "seen_at": "2026-10-30T00:01:31.570472+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5467092008",
-      "seen_at": "2026-10-30T00:01:31.570933+00:00"
-    },
-    {
-      "id": "jobright-62258a8efa7f",
-      "seen_at": "2026-10-30T00:01:33.412264+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae3c5a277c09cb3bd4a8ebe",
-      "seen_at": "2026-10-30T00:01:33.412742+00:00"
-    },
-    {
       "id": "gradtracker-9db92a3dd8dc",
       "seen_at": "2026-10-30T00:31:15.725941+00:00"
     },
@@ -22901,12 +22877,10 @@
       "seen_at": "2026-11-29T00:02:53.266121+00:00"
     }
   ],
-  "last_run": "2026-11-29T00:02:54.426765+00:00",
+  "last_run": "2026-11-29T00:32:57.474070+00:00",
   "total_notified": 13727,
   "channels": {
     "pm-jobs": [
-      "jobright-62258a8efa7f",
-      "url:https://jobright.ai/jobs/info/6ae3c5a277c09cb3bd4a8ebe",
       "jobright-5f21498790f4",
       "url:https://jobright.ai/jobs/info/6ae3c3b1d7424a2a828e2bbc",
       "jobright-ada438216d55",
@@ -23921,10 +23895,6 @@
       "url:https://zapply.jobs/l/d/successfactors-ametek-1415769300"
     ],
     "swe-ai-full-time": [
-      "greenhouse-anthropic-5467099008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5467099008",
-      "greenhouse-anthropic-5467092008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5467092008",
       "gradtracker-9db92a3dd8dc",
       "url:https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682",
       "gradtracker-49e91ef1665b",
