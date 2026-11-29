@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-fb7af12e126a",
-      "seen_at": "2026-10-30T14:01:25.210078+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae47c0bc3139b475b5b3a87",
-      "seen_at": "2026-10-30T14:01:25.210729+00:00"
-    },
-    {
-      "id": "jobright-1a9a8903bac4",
-      "seen_at": "2026-10-30T14:01:25.211284+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a58228a8f51964c0404702e",
-      "seen_at": "2026-10-30T14:01:25.211785+00:00"
-    },
-    {
-      "id": "jobright-804ade88c46e",
-      "seen_at": "2026-10-30T14:01:25.212285+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aae40202e757fcb5c8bb489",
-      "seen_at": "2026-10-30T14:01:25.212855+00:00"
-    },
-    {
-      "id": "zapply-cbb4bc75a66d",
-      "seen_at": "2026-10-30T14:01:27.056750+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/sr-ServiceNow-744000158742369",
-      "seen_at": "2026-10-30T14:01:27.057341+00:00"
-    },
-    {
       "id": "zapply-e232f8c30662",
       "seen_at": "2026-10-30T14:31:20.741854+00:00"
     },
@@ -22645,12 +22613,10 @@
       "seen_at": "2026-11-29T14:02:51.316721+00:00"
     }
   ],
-  "last_run": "2026-11-29T14:02:51.726865+00:00",
+  "last_run": "2026-11-29T14:32:51.819567+00:00",
   "total_notified": 13734,
   "channels": {
     "pm-jobs": [
-      "zapply-cbb4bc75a66d",
-      "url:https://zapply.jobs/l/d/sr-ServiceNow-744000158742369",
       "simplify-5c56c311-5f00-4ba4-bd70-407f32096c97",
       "url:https://jobs.smartrecruiters.com/Wise/744000158723445",
       "simplify-845412a1-1c75-4a84-831d-5c07eeca5b6d",
@@ -23655,12 +23621,6 @@
       "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
     ],
     "swe-ai-full-time": [
-      "jobright-fb7af12e126a",
-      "url:https://jobright.ai/jobs/info/6ae47c0bc3139b475b5b3a87",
-      "jobright-1a9a8903bac4",
-      "url:https://jobright.ai/jobs/info/6a58228a8f51964c0404702e",
-      "jobright-804ade88c46e",
-      "url:https://jobright.ai/jobs/info/6aae40202e757fcb5c8bb489",
       "zapply-e232f8c30662",
       "url:https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103835",
       "jobright-7c4a8a376dc7",
