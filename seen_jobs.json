@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-7c4a8a376dc7",
-      "seen_at": "2026-10-30T15:01:44.028019+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae49bb4d7424a2a828e6f5e",
-      "seen_at": "2026-10-30T15:01:44.028519+00:00"
-    },
-    {
-      "id": "jobright-3e0316dcd9f7",
-      "seen_at": "2026-10-30T15:01:44.028996+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae494b3eab1f9673097af27",
-      "seen_at": "2026-10-30T15:01:44.029413+00:00"
-    },
-    {
-      "id": "jobright-118098c9357b",
-      "seen_at": "2026-10-30T15:01:44.029900+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a3aedb4649fdf162930671e",
-      "seen_at": "2026-10-30T15:01:44.030290+00:00"
-    },
-    {
-      "id": "jobright-2be27c3e7d5a",
-      "seen_at": "2026-10-30T15:01:44.030704+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae47c00c3139b475b5b3a84",
-      "seen_at": "2026-10-30T15:01:44.031078+00:00"
-    },
-    {
-      "id": "jobright-771d5b6d3bda",
-      "seen_at": "2026-10-30T15:01:44.031477+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae47c0ad7424a2a828e661c",
-      "seen_at": "2026-10-30T15:01:44.031869+00:00"
-    },
-    {
-      "id": "simplify-5c56c311-5f00-4ba4-bd70-407f32096c97",
-      "seen_at": "2026-10-30T15:01:46.092962+00:00"
-    },
-    {
-      "id": "url:https://jobs.smartrecruiters.com/Wise/744000158723445",
-      "seen_at": "2026-10-30T15:01:46.093437+00:00"
-    },
-    {
-      "id": "simplify-845412a1-1c75-4a84-831d-5c07eeca5b6d",
-      "seen_at": "2026-10-30T15:01:46.093864+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/10u",
-      "seen_at": "2026-10-30T15:01:46.094224+00:00"
-    },
-    {
       "id": "simplify-f7888bad-462c-451b-a9e7-6c7506eea223",
       "seen_at": "2026-10-30T15:31:29.642821+00:00"
     },
@@ -22637,14 +22581,10 @@
       "seen_at": "2026-11-29T15:02:54.422668+00:00"
     }
   ],
-  "last_run": "2026-11-29T15:02:54.935122+00:00",
+  "last_run": "2026-11-29T15:32:47.101524+00:00",
   "total_notified": 13738,
   "channels": {
     "pm-jobs": [
-      "simplify-5c56c311-5f00-4ba4-bd70-407f32096c97",
-      "url:https://jobs.smartrecruiters.com/Wise/744000158723445",
-      "simplify-845412a1-1c75-4a84-831d-5c07eeca5b6d",
-      "url:https://go.vansh.nyc/10u",
       "zapply-1d2b0d355307",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3161657",
       "jobright-0b220fac4c26",
@@ -23645,16 +23585,6 @@
       "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
     ],
     "swe-ai-full-time": [
-      "jobright-7c4a8a376dc7",
-      "url:https://jobright.ai/jobs/info/6ae49bb4d7424a2a828e6f5e",
-      "jobright-3e0316dcd9f7",
-      "url:https://jobright.ai/jobs/info/6ae494b3eab1f9673097af27",
-      "jobright-118098c9357b",
-      "url:https://jobright.ai/jobs/info/6a3aedb4649fdf162930671e",
-      "jobright-2be27c3e7d5a",
-      "url:https://jobright.ai/jobs/info/6ae47c00c3139b475b5b3a84",
-      "jobright-771d5b6d3bda",
-      "url:https://jobright.ai/jobs/info/6ae47c0ad7424a2a828e661c",
       "simplify-f7888bad-462c-451b-a9e7-6c7506eea223",
       "url:https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer",
       "gradtracker-b6a714555ba3",
