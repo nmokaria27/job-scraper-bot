@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-4e797fe96d0e",
-      "seen_at": "2026-10-30T16:31:27.495562+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210802815",
-      "seen_at": "2026-10-30T16:31:27.495899+00:00"
-    },
-    {
-      "id": "jobright-b58907cb8362",
-      "seen_at": "2026-10-30T16:41:06.713369+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae4b0b3eab1f9673097bbcc",
-      "seen_at": "2026-10-30T16:41:06.714001+00:00"
-    },
-    {
       "id": "greenhouse-roblox-8304210",
       "seen_at": "2026-10-30T18:01:32.935626+00:00"
     },
@@ -22547,10 +22531,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a9a44f590a313642c654e87",
       "seen_at": "2026-11-29T16:02:51.215173+00:00"
+    },
+    {
+      "id": "jobright-b2cf71e43ec4",
+      "seen_at": "2026-11-29T17:02:53.541722+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a7f6a48927c79391ad08c3d",
+      "seen_at": "2026-11-29T17:02:53.542290+00:00"
+    },
+    {
+      "id": "jobright-c1fd7a7ab9e3",
+      "seen_at": "2026-11-29T17:02:53.542768+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a970608d13b4819f39de986",
+      "seen_at": "2026-11-29T17:02:53.543210+00:00"
+    },
+    {
+      "id": "jobright-e586929811fc",
+      "seen_at": "2026-11-29T17:02:55.870804+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab705c081e327c4bf2023d2",
+      "seen_at": "2026-11-29T17:02:55.871313+00:00"
     }
   ],
-  "last_run": "2026-11-29T16:32:45.128094+00:00",
-  "total_notified": 13740,
+  "last_run": "2026-11-29T17:02:56.108658+00:00",
+  "total_notified": 13743,
   "channels": {
     "pm-jobs": [
       "jobright-86325bf81278",
@@ -23549,10 +23557,6 @@
       "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
     ],
     "swe-ai-full-time": [
-      "zapply-4e797fe96d0e",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210802815",
-      "jobright-b58907cb8362",
-      "url:https://jobright.ai/jobs/info/6ae4b0b3eab1f9673097bbcc",
       "greenhouse-roblox-8304210",
       "url:https://careers.roblox.com/jobs/8304210",
       "jobright-8fdc197c074a",
@@ -27907,7 +27911,11 @@
       "jobright-e971727cc3f0",
       "url:https://jobright.ai/jobs/info/6b0c340a2baa9fb07ea4c31d",
       "jobright-ead3d5e54776",
-      "url:https://jobright.ai/jobs/info/6a9a44f590a313642c654e87"
+      "url:https://jobright.ai/jobs/info/6a9a44f590a313642c654e87",
+      "jobright-b2cf71e43ec4",
+      "url:https://jobright.ai/jobs/info/6a7f6a48927c79391ad08c3d",
+      "jobright-c1fd7a7ab9e3",
+      "url:https://jobright.ai/jobs/info/6a970608d13b4819f39de986"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28199,7 +28207,9 @@
       "jobright-75f0f9d78750",
       "url:https://jobright.ai/jobs/info/6a6221b3c28982326de94cd9",
       "jobright-eccbf56b4140",
-      "url:https://jobright.ai/jobs/info/6ad2a9fef04335fc70ed6e22"
+      "url:https://jobright.ai/jobs/info/6ad2a9fef04335fc70ed6e22",
+      "jobright-e586929811fc",
+      "url:https://jobright.ai/jobs/info/6ab705c081e327c4bf2023d2"
     ]
   }
 }
