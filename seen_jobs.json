@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-b3ddf09c2901",
-      "seen_at": "2026-10-31T03:31:19.616873+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/eightfold-johndeere-137484153629",
-      "seen_at": "2026-10-31T03:31:19.617405+00:00"
-    },
-    {
       "id": "zapply-e7a50ead02db",
       "seen_at": "2026-10-31T10:01:13.495814+00:00"
     },
@@ -21971,14 +21963,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0cc69fde8d0a95e27db0da",
       "seen_at": "2026-11-30T02:02:51.736005+00:00"
+    },
+    {
+      "id": "jobright-b429637627cd",
+      "seen_at": "2026-11-30T04:02:54.601236+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b08882d0bb3d71a6231b43c",
+      "seen_at": "2026-11-30T04:02:54.601521+00:00"
     }
   ],
-  "last_run": "2026-11-30T03:32:46.136365+00:00",
-  "total_notified": 13751,
+  "last_run": "2026-11-30T04:02:55.745422+00:00",
+  "total_notified": 13752,
   "channels": {
     "pm-jobs": [
-      "zapply-b3ddf09c2901",
-      "url:https://zapply.jobs/l/d/eightfold-johndeere-137484153629",
       "ashby-supabase-c20228c2-45ff-4b77-ab77-906f39a06ca3",
       "url:https://jobs.ashbyhq.com/supabase/c20228c2-45ff-4b77-ab77-906f39a06ca3",
       "zapply-235890ebd77f",
@@ -22944,7 +22942,9 @@
       "zapply-462e75a78a2c",
       "url:https://zapply.jobs/l/d/successfactors-ametek-1415769300",
       "jobright-fe2f59db50e4",
-      "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193"
+      "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193",
+      "jobright-b429637627cd",
+      "url:https://jobright.ai/jobs/info/6b08882d0bb3d71a6231b43c"
     ],
     "swe-ai-full-time": [
       "zapply-e7a50ead02db",
