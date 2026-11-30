@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-f90cff846f8c",
-      "seen_at": "2026-10-31T19:31:08.952898+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abe96900e027c0f3b399b32",
-      "seen_at": "2026-10-31T19:31:08.953292+00:00"
-    },
-    {
-      "id": "jobright-f3c50d5926a5",
-      "seen_at": "2026-10-31T19:55:55.225152+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae63264fb2cd420ace602f4",
-      "seen_at": "2026-10-31T19:55:55.225579+00:00"
-    },
-    {
-      "id": "jobright-87ff319ded11",
-      "seen_at": "2026-10-31T19:55:55.225955+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a7aaa8fa26ccc369f83f178",
-      "seen_at": "2026-10-31T19:55:55.226271+00:00"
-    },
-    {
       "id": "jobright-fbbb36e94fb5",
       "seen_at": "2026-10-31T21:01:16.757652+00:00"
     },
@@ -22163,10 +22139,74 @@
     {
       "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Product-Manager--Recruiting-Technology_JR366171",
       "seen_at": "2026-11-30T19:33:09.882087+00:00"
+    },
+    {
+      "id": "jobright-586dc567a01e",
+      "seen_at": "2026-11-30T20:03:16.156133+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0dc4aa4ecd54c2a7ecaa16",
+      "seen_at": "2026-11-30T20:03:16.156412+00:00"
+    },
+    {
+      "id": "jobright-c5fce67081f4",
+      "seen_at": "2026-11-30T20:03:16.156656+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a2a24310c4972328e7e70ef",
+      "seen_at": "2026-11-30T20:03:16.156876+00:00"
+    },
+    {
+      "id": "amazon-10617055",
+      "seen_at": "2026-11-30T20:03:16.157092+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai",
+      "seen_at": "2026-11-30T20:03:16.157278+00:00"
+    },
+    {
+      "id": "jobright-4d06f10adf7b",
+      "seen_at": "2026-11-30T20:03:16.157454+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0dc3a8621caf01dbd9e402",
+      "seen_at": "2026-11-30T20:03:16.157630+00:00"
+    },
+    {
+      "id": "jobright-8c7dd7974695",
+      "seen_at": "2026-11-30T20:03:16.157809+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0dc00e2899ca3847389c88",
+      "seen_at": "2026-11-30T20:03:16.157993+00:00"
+    },
+    {
+      "id": "jobright-e1b37af85039",
+      "seen_at": "2026-11-30T20:03:19.135809+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0dc3f54ecd54c2a7eca9c0",
+      "seen_at": "2026-11-30T20:03:19.136065+00:00"
+    },
+    {
+      "id": "jobright-e165f2f84d76",
+      "seen_at": "2026-11-30T20:03:19.136282+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0db735c5b0bc482623ddd4",
+      "seen_at": "2026-11-30T20:03:19.136477+00:00"
+    },
+    {
+      "id": "jobright-558212567bcd",
+      "seen_at": "2026-11-30T20:03:19.136658+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0dbc7c39539c788e6db7a7",
+      "seen_at": "2026-11-30T20:03:19.136825+00:00"
     }
   ],
-  "last_run": "2026-11-30T19:33:12.199892+00:00",
-  "total_notified": 13804,
+  "last_run": "2026-11-30T20:03:19.476489+00:00",
+  "total_notified": 13812,
   "channels": {
     "pm-jobs": [
       "jobright-f13f6bf64a10",
@@ -23167,12 +23207,6 @@
       "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Product-Manager--Recruiting-Technology_JR366171"
     ],
     "swe-ai-full-time": [
-      "jobright-f90cff846f8c",
-      "url:https://jobright.ai/jobs/info/6abe96900e027c0f3b399b32",
-      "jobright-f3c50d5926a5",
-      "url:https://jobright.ai/jobs/info/6ae63264fb2cd420ace602f4",
-      "jobright-87ff319ded11",
-      "url:https://jobright.ai/jobs/info/6a7aaa8fa26ccc369f83f178",
       "jobright-fbbb36e94fb5",
       "url:https://jobright.ai/jobs/info/6a568ac253b3962b910b0f01",
       "jobright-c79210e670ce",
@@ -27417,7 +27451,17 @@
       "workday-intel-JR0289621",
       "url:https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Development-Tools-Software-Engineer_JR0289621",
       "jobright-8012f99f4881",
-      "url:https://jobright.ai/jobs/info/6b0dafb6621caf01dbd9d624"
+      "url:https://jobright.ai/jobs/info/6b0dafb6621caf01dbd9d624",
+      "jobright-586dc567a01e",
+      "url:https://jobright.ai/jobs/info/6b0dc4aa4ecd54c2a7ecaa16",
+      "jobright-c5fce67081f4",
+      "url:https://jobright.ai/jobs/info/6a2a24310c4972328e7e70ef",
+      "amazon-10617055",
+      "url:https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai",
+      "jobright-4d06f10adf7b",
+      "url:https://jobright.ai/jobs/info/6b0dc3a8621caf01dbd9e402",
+      "jobright-8c7dd7974695",
+      "url:https://jobright.ai/jobs/info/6b0dc00e2899ca3847389c88"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27719,7 +27763,13 @@
       "jobright-776a96d126e9",
       "url:https://jobright.ai/jobs/info/6a99bafd8a8b765bc55f5153",
       "jobright-e59f97fbfad6",
-      "url:https://jobright.ai/jobs/info/6abea8a1064da25272e01fa9"
+      "url:https://jobright.ai/jobs/info/6abea8a1064da25272e01fa9",
+      "jobright-e1b37af85039",
+      "url:https://jobright.ai/jobs/info/6b0dc3f54ecd54c2a7eca9c0",
+      "jobright-e165f2f84d76",
+      "url:https://jobright.ai/jobs/info/6b0db735c5b0bc482623ddd4",
+      "jobright-558212567bcd",
+      "url:https://jobright.ai/jobs/info/6b0dbc7c39539c788e6db7a7"
     ]
   }
 }
