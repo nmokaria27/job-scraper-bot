@@ -22203,10 +22203,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0dbc7c39539c788e6db7a7",
       "seen_at": "2026-11-30T20:03:19.136825+00:00"
+    },
+    {
+      "id": "amazon-10617136",
+      "seen_at": "2026-11-30T20:33:29.852770+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617136/software-development-engineer-leo-intelligence-technologies",
+      "seen_at": "2026-11-30T20:33:29.853248+00:00"
+    },
+    {
+      "id": "amazon-10617104",
+      "seen_at": "2026-11-30T20:33:29.853584+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617104/applied-scientist-amazon-robotics",
+      "seen_at": "2026-11-30T20:33:29.853889+00:00"
+    },
+    {
+      "id": "amazon-10617048",
+      "seen_at": "2026-11-30T20:33:29.854215+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617048/amazon-dedicated-cloud-engineer-ai-ml",
+      "seen_at": "2026-11-30T20:33:29.854520+00:00"
+    },
+    {
+      "id": "amazon-10617137",
+      "seen_at": "2026-11-30T20:33:29.854822+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617137/machine-learning-engineer-leo-intelligence-technologies",
+      "seen_at": "2026-11-30T20:33:29.855140+00:00"
     }
   ],
-  "last_run": "2026-11-30T20:03:19.476489+00:00",
-  "total_notified": 13812,
+  "last_run": "2026-11-30T20:33:31.971662+00:00",
+  "total_notified": 13816,
   "channels": {
     "pm-jobs": [
       "jobright-f13f6bf64a10",
@@ -27461,7 +27493,15 @@
       "jobright-4d06f10adf7b",
       "url:https://jobright.ai/jobs/info/6b0dc3a8621caf01dbd9e402",
       "jobright-8c7dd7974695",
-      "url:https://jobright.ai/jobs/info/6b0dc00e2899ca3847389c88"
+      "url:https://jobright.ai/jobs/info/6b0dc00e2899ca3847389c88",
+      "amazon-10617136",
+      "url:https://www.amazon.jobs/en/jobs/10617136/software-development-engineer-leo-intelligence-technologies",
+      "amazon-10617104",
+      "url:https://www.amazon.jobs/en/jobs/10617104/applied-scientist-amazon-robotics",
+      "amazon-10617048",
+      "url:https://www.amazon.jobs/en/jobs/10617048/amazon-dedicated-cloud-engineer-ai-ml",
+      "amazon-10617137",
+      "url:https://www.amazon.jobs/en/jobs/10617137/machine-learning-engineer-leo-intelligence-technologies"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
