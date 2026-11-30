@@ -1,94 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-e7a50ead02db",
-      "seen_at": "2026-10-31T10:01:13.495814+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608005",
-      "seen_at": "2026-10-31T10:01:13.496397+00:00"
-    },
-    {
-      "id": "ashby-supabase-fb0b563a-e541-43fd-8555-9eb6473aaa11",
-      "seen_at": "2026-10-31T10:01:13.496874+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
-      "seen_at": "2026-10-31T10:01:13.497320+00:00"
-    },
-    {
-      "id": "jobright-d7f1c803f50f",
-      "seen_at": "2026-10-31T10:01:13.497760+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae5a7bb77c09cb3bd4b4062",
-      "seen_at": "2026-10-31T10:01:13.498198+00:00"
-    },
-    {
-      "id": "jobright-7cac065a0a21",
-      "seen_at": "2026-10-31T10:01:13.498662+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae59035fb2cd420ace5ec4d",
-      "seen_at": "2026-10-31T10:01:13.499105+00:00"
-    },
-    {
-      "id": "jobright-57278cfa17ca",
-      "seen_at": "2026-10-31T10:01:13.499589+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae58b78eab1f96730981b23",
-      "seen_at": "2026-10-31T10:01:13.500023+00:00"
-    },
-    {
-      "id": "jobright-b991f4e187e4",
-      "seen_at": "2026-10-31T10:01:13.500501+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae4e80bfb2cd420ace5b0db",
-      "seen_at": "2026-10-31T10:01:13.500958+00:00"
-    },
-    {
-      "id": "jobright-f38e929311bc",
-      "seen_at": "2026-10-31T10:01:13.501430+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab65940c6fe0dec811a49bb",
-      "seen_at": "2026-10-31T10:01:13.501863+00:00"
-    },
-    {
-      "id": "jobright-d42841a200ec",
-      "seen_at": "2026-10-31T10:01:13.502319+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae56868d45dc30fb7d369ee",
-      "seen_at": "2026-10-31T10:01:13.502752+00:00"
-    },
-    {
-      "id": "amazon-10593778",
-      "seen_at": "2026-10-31T10:01:13.503193+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10593778/software-development-engineer-pxt-central-science",
-      "seen_at": "2026-10-31T10:01:13.503631+00:00"
-    },
-    {
-      "id": "ashby-supabase-c20228c2-45ff-4b77-ab77-906f39a06ca3",
-      "seen_at": "2026-10-31T10:31:18.557668+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/supabase/c20228c2-45ff-4b77-ab77-906f39a06ca3",
-      "seen_at": "2026-10-31T10:31:18.558154+00:00"
-    },
-    {
-      "id": "zapply-235890ebd77f",
-      "seen_at": "2026-10-31T10:31:18.558657+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/amd-93541",
-      "seen_at": "2026-10-31T10:31:18.559061+00:00"
-    },
-    {
       "id": "jobright-3617a1e8f967",
       "seen_at": "2026-10-31T11:01:12.098711+00:00"
     },
@@ -21971,16 +21883,116 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b08882d0bb3d71a6231b43c",
       "seen_at": "2026-11-30T04:02:54.601521+00:00"
+    },
+    {
+      "id": "workday-adobe-R173650",
+      "seen_at": "2026-11-30T11:03:10.108706+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Product-Manager--Channel-Partners_R173650-1",
+      "seen_at": "2026-11-30T11:03:10.109000+00:00"
+    },
+    {
+      "id": "zapply-259991e63374",
+      "seen_at": "2026-11-30T11:03:11.940922+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-swa-external-R-2026-74943",
+      "seen_at": "2026-11-30T11:03:11.941283+00:00"
+    },
+    {
+      "id": "ashby-perplexity-ec527647-fa98-4a40-bd7b-531daceab188",
+      "seen_at": "2026-11-30T11:03:11.941577+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188",
+      "seen_at": "2026-11-30T11:03:11.941839+00:00"
+    },
+    {
+      "id": "ashby-perplexity-db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "seen_at": "2026-11-30T11:03:11.942083+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "seen_at": "2026-11-30T11:03:11.942335+00:00"
+    },
+    {
+      "id": "ashby-perplexity-27fd5ab3-472e-42c8-b7b0-2526d42507a5",
+      "seen_at": "2026-11-30T11:03:11.942568+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5",
+      "seen_at": "2026-11-30T11:03:11.942790+00:00"
+    },
+    {
+      "id": "ashby-perplexity-a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "seen_at": "2026-11-30T11:03:11.943014+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "seen_at": "2026-11-30T11:03:11.943253+00:00"
+    },
+    {
+      "id": "simplify-e6cacc81-542e-4bda-8cb8-94e57cda058b",
+      "seen_at": "2026-11-30T11:03:11.943479+00:00"
+    },
+    {
+      "id": "url:https://globalcareers-msci.icims.com/jobs/6079/job",
+      "seen_at": "2026-11-30T11:03:11.943700+00:00"
+    },
+    {
+      "id": "simplify-5a82b32e-ad48-4cee-9768-d32b98646db0",
+      "seen_at": "2026-11-30T11:03:11.943946+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application",
+      "seen_at": "2026-11-30T11:03:11.944198+00:00"
+    },
+    {
+      "id": "simplify-2e69bd9b-3758-468c-a759-ed1a47b34e66",
+      "seen_at": "2026-11-30T11:03:11.944434+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1Md",
+      "seen_at": "2026-11-30T11:03:11.944658+00:00"
+    },
+    {
+      "id": "amazon-10610531",
+      "seen_at": "2026-11-30T11:03:11.944914+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
+      "seen_at": "2026-11-30T11:03:11.945139+00:00"
+    },
+    {
+      "id": "jobright-2d66f43f5072",
+      "seen_at": "2026-11-30T11:03:11.945386+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0d083f73801517ffcc3b03",
+      "seen_at": "2026-11-30T11:03:11.945608+00:00"
+    },
+    {
+      "id": "jobright-10ecac76b8a2",
+      "seen_at": "2026-11-30T11:03:11.945834+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0d123d4ecd54c2a7ec7524",
+      "seen_at": "2026-11-30T11:03:11.946053+00:00"
+    },
+    {
+      "id": "jobright-39d568809737",
+      "seen_at": "2026-11-30T11:03:13.808480+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0d112e621caf01dbd9af9e",
+      "seen_at": "2026-11-30T11:03:13.808763+00:00"
     }
   ],
-  "last_run": "2026-11-30T04:32:50.536629+00:00",
-  "total_notified": 13752,
+  "last_run": "2026-11-30T11:03:14.222630+00:00",
+  "total_notified": 13765,
   "channels": {
     "pm-jobs": [
-      "ashby-supabase-c20228c2-45ff-4b77-ab77-906f39a06ca3",
-      "url:https://jobs.ashbyhq.com/supabase/c20228c2-45ff-4b77-ab77-906f39a06ca3",
-      "zapply-235890ebd77f",
-      "url:https://zapply.jobs/l/d/amd-93541",
       "ashby-supabase-85f4d148-4602-4139-802a-962705133892",
       "url:https://jobs.ashbyhq.com/supabase/85f4d148-4602-4139-802a-962705133892",
       "jobright-29c379288093",
@@ -22944,27 +22956,11 @@
       "jobright-fe2f59db50e4",
       "url:https://jobright.ai/jobs/info/6a63c8b8979290281c704193",
       "jobright-b429637627cd",
-      "url:https://jobright.ai/jobs/info/6b08882d0bb3d71a6231b43c"
+      "url:https://jobright.ai/jobs/info/6b08882d0bb3d71a6231b43c",
+      "workday-adobe-R173650",
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Product-Manager--Channel-Partners_R173650-1"
     ],
     "swe-ai-full-time": [
-      "zapply-e7a50ead02db",
-      "url:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608005",
-      "ashby-supabase-fb0b563a-e541-43fd-8555-9eb6473aaa11",
-      "url:https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
-      "jobright-d7f1c803f50f",
-      "url:https://jobright.ai/jobs/info/6ae5a7bb77c09cb3bd4b4062",
-      "jobright-7cac065a0a21",
-      "url:https://jobright.ai/jobs/info/6ae59035fb2cd420ace5ec4d",
-      "jobright-57278cfa17ca",
-      "url:https://jobright.ai/jobs/info/6ae58b78eab1f96730981b23",
-      "jobright-b991f4e187e4",
-      "url:https://jobright.ai/jobs/info/6ae4e80bfb2cd420ace5b0db",
-      "jobright-f38e929311bc",
-      "url:https://jobright.ai/jobs/info/6ab65940c6fe0dec811a49bb",
-      "jobright-d42841a200ec",
-      "url:https://jobright.ai/jobs/info/6ae56868d45dc30fb7d369ee",
-      "amazon-10593778",
-      "url:https://www.amazon.jobs/en/jobs/10593778/software-development-engineer-pxt-central-science",
       "jobright-3617a1e8f967",
       "url:https://jobright.ai/jobs/info/6ae5adceeab1f96730981ebd",
       "jobright-7c0a7056d51c",
@@ -27183,7 +27179,29 @@
       "jobright-918567318130",
       "url:https://jobright.ai/jobs/info/6b0cc6a8ab74e9fc7aef1de5",
       "jobright-47e4c23066e4",
-      "url:https://jobright.ai/jobs/info/6b0cc69fde8d0a95e27db0da"
+      "url:https://jobright.ai/jobs/info/6b0cc69fde8d0a95e27db0da",
+      "zapply-259991e63374",
+      "url:https://zapply.jobs/l/d/workday-swa-external-R-2026-74943",
+      "ashby-perplexity-ec527647-fa98-4a40-bd7b-531daceab188",
+      "url:https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188",
+      "ashby-perplexity-db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "url:https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+      "ashby-perplexity-27fd5ab3-472e-42c8-b7b0-2526d42507a5",
+      "url:https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5",
+      "ashby-perplexity-a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "url:https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
+      "simplify-e6cacc81-542e-4bda-8cb8-94e57cda058b",
+      "url:https://globalcareers-msci.icims.com/jobs/6079/job",
+      "simplify-5a82b32e-ad48-4cee-9768-d32b98646db0",
+      "url:https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application",
+      "simplify-2e69bd9b-3758-468c-a759-ed1a47b34e66",
+      "url:https://go.vansh.nyc/1Md",
+      "amazon-10610531",
+      "url:https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
+      "jobright-2d66f43f5072",
+      "url:https://jobright.ai/jobs/info/6b0d083f73801517ffcc3b03",
+      "jobright-10ecac76b8a2",
+      "url:https://jobright.ai/jobs/info/6b0d123d4ecd54c2a7ec7524"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27479,7 +27497,9 @@
       "jobright-e586929811fc",
       "url:https://jobright.ai/jobs/info/6ab705c081e327c4bf2023d2",
       "jobright-b88772bb66da",
-      "url:https://jobright.ai/jobs/info/6af85f0334e2d29dcb7547d9"
+      "url:https://jobright.ai/jobs/info/6af85f0334e2d29dcb7547d9",
+      "jobright-39d568809737",
+      "url:https://jobright.ai/jobs/info/6b0d112e621caf01dbd9af9e"
     ]
   }
 }
