@@ -22347,10 +22347,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0de9554ecd54c2a7ecc285",
       "seen_at": "2026-11-30T23:03:29.953161+00:00"
+    },
+    {
+      "id": "simplify-13c18aad-cb5f-4813-afbc-9c31ac3ab811",
+      "seen_at": "2026-11-30T23:41:31.636782+00:00"
+    },
+    {
+      "id": "url:https://amazon.jobs/en/jobs/10616800/software-dev-engineer",
+      "seen_at": "2026-11-30T23:41:31.637271+00:00"
+    },
+    {
+      "id": "simplify-59c033d4-ce1b-4c9c-9820-26837a20e160",
+      "seen_at": "2026-11-30T23:41:31.637616+00:00"
+    },
+    {
+      "id": "url:https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516",
+      "seen_at": "2026-11-30T23:41:31.637921+00:00"
+    },
+    {
+      "id": "simplify-8031cb65-408a-4978-abf9-b86f85d503d9",
+      "seen_at": "2026-11-30T23:41:31.638260+00:00"
+    },
+    {
+      "id": "url:https://eb-eidebailly.icims.com/jobs/10092/job",
+      "seen_at": "2026-11-30T23:41:31.638572+00:00"
+    },
+    {
+      "id": "jobright-dc9fdc6fd0f2",
+      "seen_at": "2026-11-30T23:41:31.638889+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0df620c5b0bc4826240463",
+      "seen_at": "2026-11-30T23:41:31.639229+00:00"
+    },
+    {
+      "id": "jobright-ffa6eafaaa06",
+      "seen_at": "2026-11-30T23:41:31.639553+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0df86839539c788e6dddc9",
+      "seen_at": "2026-11-30T23:41:31.639858+00:00"
     }
   ],
-  "last_run": "2026-11-30T23:33:04.089277+00:00",
-  "total_notified": 13835,
+  "last_run": "2026-11-30T23:41:33.246634+00:00",
+  "total_notified": 13840,
   "channels": {
     "pm-jobs": [
       "jobright-b0ae62c0b81a",
@@ -27633,7 +27673,17 @@
       "jobright-2bfbebf63945",
       "url:https://jobright.ai/jobs/info/6b0de5ff621caf01dbd9faf8",
       "jobright-e6fa432a3829",
-      "url:https://jobright.ai/jobs/info/6b0de2bc2899ca384738b417"
+      "url:https://jobright.ai/jobs/info/6b0de2bc2899ca384738b417",
+      "simplify-13c18aad-cb5f-4813-afbc-9c31ac3ab811",
+      "url:https://amazon.jobs/en/jobs/10616800/software-dev-engineer",
+      "simplify-59c033d4-ce1b-4c9c-9820-26837a20e160",
+      "url:https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516",
+      "simplify-8031cb65-408a-4978-abf9-b86f85d503d9",
+      "url:https://eb-eidebailly.icims.com/jobs/10092/job",
+      "jobright-dc9fdc6fd0f2",
+      "url:https://jobright.ai/jobs/info/6b0df620c5b0bc4826240463",
+      "jobright-ffa6eafaaa06",
+      "url:https://jobright.ai/jobs/info/6b0df86839539c788e6dddc9"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
