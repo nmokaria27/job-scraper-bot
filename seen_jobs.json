@@ -22271,10 +22271,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0f2f111878ab7c82033534",
       "seen_at": "2026-12-01T23:03:10.831390+00:00"
+    },
+    {
+      "id": "zapply-c9e6707501ec",
+      "seen_at": "2026-12-01T23:35:15.843750+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-broadcom-external-career-R027733",
+      "seen_at": "2026-12-01T23:35:15.844080+00:00"
+    },
+    {
+      "id": "greenhouse-assemblyai-4759840005",
+      "seen_at": "2026-12-01T23:35:17.628506+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/assemblyai/jobs/4759840005",
+      "seen_at": "2026-12-01T23:35:17.628873+00:00"
     }
   ],
-  "last_run": "2026-12-01T23:03:11.063853+00:00",
-  "total_notified": 13980,
+  "last_run": "2026-12-01T23:35:20.077871+00:00",
+  "total_notified": 13982,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -23304,7 +23320,9 @@
       "zapply-9e38b97ce5ff",
       "url:https://zapply.jobs/l/d/workday-generac-external-JR18376",
       "greenhouse-anthropic-5497327008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5497327008"
+      "url:https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
+      "zapply-c9e6707501ec",
+      "url:https://zapply.jobs/l/d/workday-broadcom-external-career-R027733"
     ],
     "swe-ai-full-time": [
       "amazon-10594100",
@@ -27479,7 +27497,9 @@
       "jobright-4b46ce5dccc2",
       "url:https://jobright.ai/jobs/info/6b0f3847f9455b0083ac00f9",
       "jobright-de1c74218c77",
-      "url:https://jobright.ai/jobs/info/6b0f3115f9455b0083abfa49"
+      "url:https://jobright.ai/jobs/info/6b0f3115f9455b0083abfa49",
+      "greenhouse-assemblyai-4759840005",
+      "url:https://job-boards.greenhouse.io/assemblyai/jobs/4759840005"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
