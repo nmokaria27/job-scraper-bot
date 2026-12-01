@@ -21611,10 +21611,58 @@
     {
       "id": "url:https://go.vansh.nyc/1Nz",
       "seen_at": "2026-12-01T15:33:54.203682+00:00"
+    },
+    {
+      "id": "simplify-65d86bd7-e770-49a6-87dc-1cb755367f1f",
+      "seen_at": "2026-12-01T15:57:41.118358+00:00"
+    },
+    {
+      "id": "url:https://apply.workable.com/coldquanta/j/F1497F18F3/apply",
+      "seen_at": "2026-12-01T15:57:41.118794+00:00"
+    },
+    {
+      "id": "jobright-6df68434a438",
+      "seen_at": "2026-12-01T15:57:41.119212+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500",
+      "seen_at": "2026-12-01T15:57:41.119591+00:00"
+    },
+    {
+      "id": "jobright-6b6cf75c1fd0",
+      "seen_at": "2026-12-01T15:57:41.119965+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0497647fd2e33bde095498",
+      "seen_at": "2026-12-01T15:57:41.120327+00:00"
+    },
+    {
+      "id": "amazon-10617773",
+      "seen_at": "2026-12-01T15:57:41.120690+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government",
+      "seen_at": "2026-12-01T15:57:41.121040+00:00"
+    },
+    {
+      "id": "jobright-1288c2a4212d",
+      "seen_at": "2026-12-01T15:57:41.121376+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a9b91af1388387060598581",
+      "seen_at": "2026-12-01T15:57:41.121691+00:00"
+    },
+    {
+      "id": "jobright-1664fd2d7be3",
+      "seen_at": "2026-12-01T15:57:44.371539+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ed4bdb92357529f91e34f",
+      "seen_at": "2026-12-01T15:57:44.371895+00:00"
     }
   ],
-  "last_run": "2026-12-01T15:33:56.551699+00:00",
-  "total_notified": 13889,
+  "last_run": "2026-12-01T15:57:44.668057+00:00",
+  "total_notified": 13895,
   "channels": {
     "pm-jobs": [
       "jobright-b0ae62c0b81a",
@@ -26701,7 +26749,17 @@
       "jobright-bba9ff77403c",
       "url:https://jobright.ai/jobs/info/6b0e36b9fdad843b97fdc1e3",
       "simplify-02aea57e-2c6b-46df-a40e-55fd4e43e154",
-      "url:https://go.vansh.nyc/1Nz"
+      "url:https://go.vansh.nyc/1Nz",
+      "simplify-65d86bd7-e770-49a6-87dc-1cb755367f1f",
+      "url:https://apply.workable.com/coldquanta/j/F1497F18F3/apply",
+      "jobright-6df68434a438",
+      "url:https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500",
+      "jobright-6b6cf75c1fd0",
+      "url:https://jobright.ai/jobs/info/6b0497647fd2e33bde095498",
+      "amazon-10617773",
+      "url:https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government",
+      "jobright-1288c2a4212d",
+      "url:https://jobright.ai/jobs/info/6a9b91af1388387060598581"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27031,7 +27089,9 @@
       "workday-heinz-R-108945",
       "url:https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Chicago-IL/Financial-Analyst--CAPEX_R-108945",
       "jobright-a578cb3a9e86",
-      "url:https://jobright.ai/jobs/info/6a626314f805ef6ff4232945"
+      "url:https://jobright.ai/jobs/info/6a626314f805ef6ff4232945",
+      "jobright-1664fd2d7be3",
+      "url:https://jobright.ai/jobs/info/6b0ed4bdb92357529f91e34f"
     ]
   }
 }
