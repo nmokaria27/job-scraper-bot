@@ -22523,10 +22523,34 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-vsp-vspvisioncareers-R-10236",
       "seen_at": "2026-12-01T02:32:58.038275+00:00"
+    },
+    {
+      "id": "simplify-ef97a765-1fbc-480b-ba36-77cd4ce26007",
+      "seen_at": "2026-12-01T03:03:01.121407+00:00"
+    },
+    {
+      "id": "url:https://careers-itcfederal.icims.com/jobs/1773/job",
+      "seen_at": "2026-12-01T03:03:01.121887+00:00"
+    },
+    {
+      "id": "jobright-57b4a50fe861",
+      "seen_at": "2026-12-01T03:03:01.122268+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0e1d70aef74e7327648270",
+      "seen_at": "2026-12-01T03:03:01.122603+00:00"
+    },
+    {
+      "id": "jobright-8806dcb6c500",
+      "seen_at": "2026-12-01T03:03:01.122948+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0e1824c5b0bc48262413b8",
+      "seen_at": "2026-12-01T03:03:01.123302+00:00"
     }
   ],
-  "last_run": "2026-12-01T02:32:58.419392+00:00",
-  "total_notified": 13859,
+  "last_run": "2026-12-01T03:03:02.796693+00:00",
+  "total_notified": 13862,
   "channels": {
     "pm-jobs": [
       "jobright-b0ae62c0b81a",
@@ -27847,7 +27871,13 @@
       "jobright-f38e929311bc",
       "url:https://jobright.ai/jobs/info/6ab65940c6fe0dec811a49bb",
       "amazon-10617407",
-      "url:https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs"
+      "url:https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
+      "simplify-ef97a765-1fbc-480b-ba36-77cd4ce26007",
+      "url:https://careers-itcfederal.icims.com/jobs/1773/job",
+      "jobright-57b4a50fe861",
+      "url:https://jobright.ai/jobs/info/6b0e1d70aef74e7327648270",
+      "jobright-8806dcb6c500",
+      "url:https://jobright.ai/jobs/info/6b0e1824c5b0bc48262413b8"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
