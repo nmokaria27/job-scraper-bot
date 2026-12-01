@@ -21675,10 +21675,90 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team",
       "seen_at": "2026-12-01T17:33:36.604612+00:00"
+    },
+    {
+      "id": "zapply-5bbae41dd975",
+      "seen_at": "2026-12-01T18:03:25.759435+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/sr-NBCUniversal3-744000164618429",
+      "seen_at": "2026-12-01T18:03:25.759876+00:00"
+    },
+    {
+      "id": "jobright-4b503d943457",
+      "seen_at": "2026-12-01T18:03:27.327078+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ef6cdee8438c63c01709a",
+      "seen_at": "2026-12-01T18:03:27.327527+00:00"
+    },
+    {
+      "id": "jobright-439126394493",
+      "seen_at": "2026-12-01T18:03:27.327869+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a0f453b619335383fb2a762",
+      "seen_at": "2026-12-01T18:03:27.328175+00:00"
+    },
+    {
+      "id": "jobright-d0a53d1142bd",
+      "seen_at": "2026-12-01T18:03:27.328481+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a0f44fd80bf0430c76322b7",
+      "seen_at": "2026-12-01T18:03:27.328786+00:00"
+    },
+    {
+      "id": "amazon-10617923",
+      "seen_at": "2026-12-01T18:03:27.329086+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617923/applied-scientist-shopping-convo-foundations-pre-purchases-science-shopping-convo-foundations-pre-purchases-science",
+      "seen_at": "2026-12-01T18:03:27.329360+00:00"
+    },
+    {
+      "id": "jobright-70b36f159bd2",
+      "seen_at": "2026-12-01T18:03:27.329638+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
+      "seen_at": "2026-12-01T18:03:27.329933+00:00"
+    },
+    {
+      "id": "jobright-1187d0ce26d1",
+      "seen_at": "2026-12-01T18:03:27.330222+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ef7c58da39f9dd1b94885",
+      "seen_at": "2026-12-01T18:03:27.330496+00:00"
+    },
+    {
+      "id": "jobright-83ea4a9e9b8e",
+      "seen_at": "2026-12-01T18:03:31.578836+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ef1de9494bbeafd9aec8b",
+      "seen_at": "2026-12-01T18:03:31.579236+00:00"
+    },
+    {
+      "id": "jobright-1d732a57d5a7",
+      "seen_at": "2026-12-01T18:03:31.579523+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aea71001ba298c777772e35",
+      "seen_at": "2026-12-01T18:03:31.579803+00:00"
+    },
+    {
+      "id": "jobright-9c80344d65c6",
+      "seen_at": "2026-12-01T18:03:31.580071+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af23100905985ccaa40a6fb",
+      "seen_at": "2026-12-01T18:03:31.580318+00:00"
     }
   ],
-  "last_run": "2026-12-01T17:33:39.034609+00:00",
-  "total_notified": 13904,
+  "last_run": "2026-12-01T18:03:31.803331+00:00",
+  "total_notified": 13914,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -22692,7 +22772,9 @@
       "zapply-26abe3f80aca",
       "url:https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-558765",
       "zapply-b5f958f09202",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801678"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801678",
+      "zapply-5bbae41dd975",
+      "url:https://zapply.jobs/l/d/sr-NBCUniversal3-744000164618429"
     ],
     "swe-ai-full-time": [
       "jobright-40bc2d97f4be",
@@ -26777,7 +26859,19 @@
       "zapply-217e581a0eb4",
       "url:https://zapply.jobs/l/d/workday-visa-visa-REF090648W",
       "amazon-10617882",
-      "url:https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team"
+      "url:https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team",
+      "jobright-4b503d943457",
+      "url:https://jobright.ai/jobs/info/6b0ef6cdee8438c63c01709a",
+      "jobright-439126394493",
+      "url:https://jobright.ai/jobs/info/6a0f453b619335383fb2a762",
+      "jobright-d0a53d1142bd",
+      "url:https://jobright.ai/jobs/info/6a0f44fd80bf0430c76322b7",
+      "amazon-10617923",
+      "url:https://www.amazon.jobs/en/jobs/10617923/applied-scientist-shopping-convo-foundations-pre-purchases-science-shopping-convo-foundations-pre-purchases-science",
+      "jobright-70b36f159bd2",
+      "url:https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
+      "jobright-1187d0ce26d1",
+      "url:https://jobright.ai/jobs/info/6b0ef7c58da39f9dd1b94885"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27111,7 +27205,13 @@
       "jobright-1664fd2d7be3",
       "url:https://jobright.ai/jobs/info/6b0ed4bdb92357529f91e34f",
       "jobright-54450c9a1f04",
-      "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b"
+      "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b",
+      "jobright-83ea4a9e9b8e",
+      "url:https://jobright.ai/jobs/info/6b0ef1de9494bbeafd9aec8b",
+      "jobright-1d732a57d5a7",
+      "url:https://jobright.ai/jobs/info/6aea71001ba298c777772e35",
+      "jobright-9c80344d65c6",
+      "url:https://jobright.ai/jobs/info/6af23100905985ccaa40a6fb"
     ]
   }
 }
