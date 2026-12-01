@@ -21659,10 +21659,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b",
       "seen_at": "2026-12-01T17:03:28.539414+00:00"
+    },
+    {
+      "id": "zapply-217e581a0eb4",
+      "seen_at": "2026-12-01T17:33:36.602966+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-visa-visa-REF090648W",
+      "seen_at": "2026-12-01T17:33:36.603614+00:00"
+    },
+    {
+      "id": "amazon-10617882",
+      "seen_at": "2026-12-01T17:33:36.604138+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team",
+      "seen_at": "2026-12-01T17:33:36.604612+00:00"
     }
   ],
-  "last_run": "2026-12-01T17:03:28.972503+00:00",
-  "total_notified": 13902,
+  "last_run": "2026-12-01T17:33:39.034609+00:00",
+  "total_notified": 13904,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -26757,7 +26773,11 @@
       "simplify-b370f508-a401-4ddd-ad34-c60b6bbdd46d",
       "url:https://go.vansh.nyc/1ND",
       "workday-salesforce-JR355528",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528"
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
+      "zapply-217e581a0eb4",
+      "url:https://zapply.jobs/l/d/workday-visa-visa-REF090648W",
+      "amazon-10617882",
+      "url:https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
