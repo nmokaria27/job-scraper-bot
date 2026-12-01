@@ -21579,10 +21579,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
       "seen_at": "2026-12-01T12:03:24.706332+00:00"
+    },
+    {
+      "id": "jobright-a578cb3a9e86",
+      "seen_at": "2026-12-01T13:03:27.368358+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a626314f805ef6ff4232945",
+      "seen_at": "2026-12-01T13:03:27.368734+00:00"
     }
   ],
-  "last_run": "2026-12-01T12:33:08.189381+00:00",
-  "total_notified": 13881,
+  "last_run": "2026-12-01T13:03:27.667171+00:00",
+  "total_notified": 13882,
   "channels": {
     "pm-jobs": [
       "jobright-b0ae62c0b81a",
@@ -26991,7 +26999,9 @@
       "jobright-4b134aa35d62",
       "url:https://jobright.ai/jobs/info/6a6210d0f805ef6ff4230be2",
       "workday-heinz-R-108945",
-      "url:https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Chicago-IL/Financial-Analyst--CAPEX_R-108945"
+      "url:https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Chicago-IL/Financial-Analyst--CAPEX_R-108945",
+      "jobright-a578cb3a9e86",
+      "url:https://jobright.ai/jobs/info/6a626314f805ef6ff4232945"
     ]
   }
 }
