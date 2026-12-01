@@ -22059,10 +22059,90 @@
     {
       "id": "url:https://ast-science.com/company/careers",
       "seen_at": "2026-12-01T20:33:11.618809+00:00"
+    },
+    {
+      "id": "zapply-9e38b97ce5ff",
+      "seen_at": "2026-12-01T21:03:29.998556+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-generac-external-JR18376",
+      "seen_at": "2026-12-01T21:03:29.998795+00:00"
+    },
+    {
+      "id": "zapply-27bb8cd476c4",
+      "seen_at": "2026-12-01T21:03:31.493186+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-toast-8396511",
+      "seen_at": "2026-12-01T21:03:31.493459+00:00"
+    },
+    {
+      "id": "zapply-5c3facb383fc",
+      "seen_at": "2026-12-01T21:03:31.493687+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807735",
+      "seen_at": "2026-12-01T21:03:31.493905+00:00"
+    },
+    {
+      "id": "jobright-3c2378acc94c",
+      "seen_at": "2026-12-01T21:03:31.494100+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f1af2bfbd3c7230fb66a0",
+      "seen_at": "2026-12-01T21:03:31.494290+00:00"
+    },
+    {
+      "id": "jobright-e3bf27ae75ed",
+      "seen_at": "2026-12-01T21:03:31.494472+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad6946d54bbabbab06f9c18",
+      "seen_at": "2026-12-01T21:03:31.494646+00:00"
+    },
+    {
+      "id": "amazon-10618351",
+      "seen_at": "2026-12-01T21:03:31.494830+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10618351/software-dev-engineer-aws-resilience-hub",
+      "seen_at": "2026-12-01T21:03:31.494996+00:00"
+    },
+    {
+      "id": "amazon-10618311",
+      "seen_at": "2026-12-01T21:03:31.495161+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
+      "seen_at": "2026-12-01T21:03:31.495326+00:00"
+    },
+    {
+      "id": "jobright-2892cac71ecc",
+      "seen_at": "2026-12-01T21:03:31.495489+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f1e4db92357529f9210fb",
+      "seen_at": "2026-12-01T21:03:31.495659+00:00"
+    },
+    {
+      "id": "zapply-c943978bcb02",
+      "seen_at": "2026-12-01T21:03:35.986528+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2139129",
+      "seen_at": "2026-12-01T21:03:35.986760+00:00"
+    },
+    {
+      "id": "jobright-31380e1f69cc",
+      "seen_at": "2026-12-01T21:03:35.986993+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f182d9494bbeafd9b06e8",
+      "seen_at": "2026-12-01T21:03:35.987185+00:00"
     }
   ],
-  "last_run": "2026-12-01T20:33:13.802985+00:00",
-  "total_notified": 13952,
+  "last_run": "2026-12-01T21:03:36.221650+00:00",
+  "total_notified": 13962,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -23088,7 +23168,9 @@
       "jobright-0b220fac4c26",
       "url:https://jobright.ai/jobs/info/6ace543c680c80c8753bbfc5",
       "jobright-b1c4c58b827c",
-      "url:https://jobright.ai/jobs/info/6ad68c893dc655658d8e7626"
+      "url:https://jobright.ai/jobs/info/6ad68c893dc655658d8e7626",
+      "zapply-9e38b97ce5ff",
+      "url:https://zapply.jobs/l/d/workday-generac-external-JR18376"
     ],
     "swe-ai-full-time": [
       "jobright-40bc2d97f4be",
@@ -27227,7 +27309,21 @@
       "greenhouse-toast-8396511",
       "url:https://careers.toasttab.com/jobs",
       "applyguy-918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
-      "url:https://ast-science.com/company/careers"
+      "url:https://ast-science.com/company/careers",
+      "zapply-27bb8cd476c4",
+      "url:https://zapply.jobs/l/d/greenhouse-toast-8396511",
+      "zapply-5c3facb383fc",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807735",
+      "jobright-3c2378acc94c",
+      "url:https://jobright.ai/jobs/info/6b0f1af2bfbd3c7230fb66a0",
+      "jobright-e3bf27ae75ed",
+      "url:https://jobright.ai/jobs/info/6ad6946d54bbabbab06f9c18",
+      "amazon-10618351",
+      "url:https://www.amazon.jobs/en/jobs/10618351/software-dev-engineer-aws-resilience-hub",
+      "amazon-10618311",
+      "url:https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
+      "jobright-2892cac71ecc",
+      "url:https://jobright.ai/jobs/info/6b0f1e4db92357529f9210fb"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27591,7 +27687,11 @@
       "jobright-998ca11576b3",
       "url:https://jobright.ai/jobs/info/6b0f0cd1bfbd3c7230fb5b76",
       "jobright-b5edf7e643d1",
-      "url:https://jobright.ai/jobs/info/6b0f08e4b92357529f9202c2"
+      "url:https://jobright.ai/jobs/info/6b0f08e4b92357529f9202c2",
+      "zapply-c943978bcb02",
+      "url:https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2139129",
+      "jobright-31380e1f69cc",
+      "url:https://jobright.ai/jobs/info/6b0f182d9494bbeafd9b06e8"
     ]
   }
 }
