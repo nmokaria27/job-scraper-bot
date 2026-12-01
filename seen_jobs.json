@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-776ff92058e9",
-      "seen_at": "2026-11-01T16:47:08.507872+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abb294cee0b348be729dede",
-      "seen_at": "2026-11-01T16:47:08.508408+00:00"
-    },
-    {
-      "id": "jobright-59bd87c5b8cb",
-      "seen_at": "2026-11-01T16:47:08.508920+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae753a9bad9293a40a420e5",
-      "seen_at": "2026-11-01T16:47:08.509358+00:00"
-    },
-    {
-      "id": "jobright-f4a79e39f8f1",
-      "seen_at": "2026-11-01T16:47:10.039667+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a69694b2a5c103624db494d",
-      "seen_at": "2026-11-01T16:47:10.040119+00:00"
-    },
-    {
-      "id": "jobright-d635d5a961aa",
-      "seen_at": "2026-11-01T16:47:10.040585+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a6ab634394f9d64d8be6ada",
-      "seen_at": "2026-11-01T16:47:10.040997+00:00"
-    },
-    {
       "id": "jobright-40bc2d97f4be",
       "seen_at": "2026-11-01T22:01:11.059678+00:00"
     },
@@ -21675,16 +21643,28 @@
     {
       "id": "url:https://go.vansh.nyc/1ND",
       "seen_at": "2026-12-01T16:33:22.593930+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR355528",
+      "seen_at": "2026-12-01T17:03:25.856021+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
+      "seen_at": "2026-12-01T17:03:25.856303+00:00"
+    },
+    {
+      "id": "jobright-54450c9a1f04",
+      "seen_at": "2026-12-01T17:03:28.539178+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b",
+      "seen_at": "2026-12-01T17:03:28.539414+00:00"
     }
   ],
-  "last_run": "2026-12-01T16:33:25.145009+00:00",
-  "total_notified": 13900,
+  "last_run": "2026-12-01T17:03:28.972503+00:00",
+  "total_notified": 13902,
   "channels": {
     "pm-jobs": [
-      "jobright-f4a79e39f8f1",
-      "url:https://jobright.ai/jobs/info/6a69694b2a5c103624db494d",
-      "jobright-d635d5a961aa",
-      "url:https://jobright.ai/jobs/info/6a6ab634394f9d64d8be6ada",
       "jobright-f9835182e7a8",
       "url:https://jobright.ai/jobs/info/6ae852bf6c51033758f3f9eb",
       "zapply-3ca134d2e6e5",
@@ -22699,10 +22679,6 @@
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801678"
     ],
     "swe-ai-full-time": [
-      "jobright-776ff92058e9",
-      "url:https://jobright.ai/jobs/info/6abb294cee0b348be729dede",
-      "jobright-59bd87c5b8cb",
-      "url:https://jobright.ai/jobs/info/6ae753a9bad9293a40a420e5",
       "jobright-40bc2d97f4be",
       "url:https://jobright.ai/jobs/info/6ada752c4c3adc437cecd196",
       "amazon-10594100",
@@ -26779,7 +26755,9 @@
       "simplify-1bf9b594-7fb8-4d6c-8201-b81f412c08e0",
       "url:https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application",
       "simplify-b370f508-a401-4ddd-ad34-c60b6bbdd46d",
-      "url:https://go.vansh.nyc/1ND"
+      "url:https://go.vansh.nyc/1ND",
+      "workday-salesforce-JR355528",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27111,7 +27089,9 @@
       "jobright-a578cb3a9e86",
       "url:https://jobright.ai/jobs/info/6a626314f805ef6ff4232945",
       "jobright-1664fd2d7be3",
-      "url:https://jobright.ai/jobs/info/6b0ed4bdb92357529f91e34f"
+      "url:https://jobright.ai/jobs/info/6b0ed4bdb92357529f91e34f",
+      "jobright-54450c9a1f04",
+      "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b"
     ]
   }
 }
