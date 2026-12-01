@@ -22539,10 +22539,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0e1824c5b0bc48262413b8",
       "seen_at": "2026-12-01T03:03:01.123302+00:00"
+    },
+    {
+      "id": "jobright-0762a76091a7",
+      "seen_at": "2026-12-01T04:03:03.151157+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0e2c55ec821a4c6c715091",
+      "seen_at": "2026-12-01T04:03:03.151519+00:00"
+    },
+    {
+      "id": "jobright-986590d30447",
+      "seen_at": "2026-12-01T04:03:03.151831+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afa51dd48f3528e5a730df3",
+      "seen_at": "2026-12-01T04:03:03.152107+00:00"
+    },
+    {
+      "id": "jobright-e7b13d57bf3d",
+      "seen_at": "2026-12-01T04:03:03.152376+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0e2f39720d56dc147faefb",
+      "seen_at": "2026-12-01T04:03:03.152679+00:00"
+    },
+    {
+      "id": "jobright-4b134aa35d62",
+      "seen_at": "2026-12-01T04:03:07.640558+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a6210d0f805ef6ff4230be2",
+      "seen_at": "2026-12-01T04:03:07.640852+00:00"
     }
   ],
-  "last_run": "2026-12-01T03:33:00.179790+00:00",
-  "total_notified": 13862,
+  "last_run": "2026-12-01T04:03:08.091510+00:00",
+  "total_notified": 13866,
   "channels": {
     "pm-jobs": [
       "jobright-b0ae62c0b81a",
@@ -27867,7 +27899,13 @@
       "jobright-57b4a50fe861",
       "url:https://jobright.ai/jobs/info/6b0e1d70aef74e7327648270",
       "jobright-8806dcb6c500",
-      "url:https://jobright.ai/jobs/info/6b0e1824c5b0bc48262413b8"
+      "url:https://jobright.ai/jobs/info/6b0e1824c5b0bc48262413b8",
+      "jobright-0762a76091a7",
+      "url:https://jobright.ai/jobs/info/6b0e2c55ec821a4c6c715091",
+      "jobright-986590d30447",
+      "url:https://jobright.ai/jobs/info/6afa51dd48f3528e5a730df3",
+      "jobright-e7b13d57bf3d",
+      "url:https://jobright.ai/jobs/info/6b0e2f39720d56dc147faefb"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28191,7 +28229,9 @@
       "jobright-4942b1a0e958",
       "url:https://jobright.ai/jobs/info/6b0e081339539c788e6de69d",
       "zapply-e5e14101edab",
-      "url:https://zapply.jobs/l/d/workday-vsp-vspvisioncareers-R-10236"
+      "url:https://zapply.jobs/l/d/workday-vsp-vspvisioncareers-R-10236",
+      "jobright-4b134aa35d62",
+      "url:https://jobright.ai/jobs/info/6a6210d0f805ef6ff4230be2"
     ]
   }
 }
