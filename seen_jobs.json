@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-db84e22c48dd",
-      "seen_at": "2026-11-01T03:01:14.076310+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae68f5ec3139b475b5bcde3",
-      "seen_at": "2026-11-01T03:01:14.077041+00:00"
-    },
-    {
       "id": "simplify-ab851e0a-c1c8-412d-9992-54ac658c3686",
       "seen_at": "2026-11-01T11:01:16.373592+00:00"
     },
@@ -22549,7 +22541,7 @@
       "seen_at": "2026-12-01T03:03:01.123302+00:00"
     }
   ],
-  "last_run": "2026-12-01T03:03:02.796693+00:00",
+  "last_run": "2026-12-01T03:33:00.179790+00:00",
   "total_notified": 13862,
   "channels": {
     "pm-jobs": [
@@ -23565,8 +23557,6 @@
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030032"
     ],
     "swe-ai-full-time": [
-      "jobright-db84e22c48dd",
-      "url:https://jobright.ai/jobs/info/6ae68f5ec3139b475b5bcde3",
       "simplify-ab851e0a-c1c8-412d-9992-54ac658c3686",
       "url:https://go.vansh.nyc/15K",
       "simplify-622b4862-36b8-43a4-bb04-67b6aa5efe4d",
