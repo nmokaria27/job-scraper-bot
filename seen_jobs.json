@@ -22155,10 +22155,50 @@
     {
       "id": "url:https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8435162",
       "seen_at": "2026-12-01T21:33:04.163302+00:00"
+    },
+    {
+      "id": "greenhouse-imc-5039502101",
+      "seen_at": "2026-12-01T22:03:21.666542+00:00"
+    },
+    {
+      "id": "url:https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+      "seen_at": "2026-12-01T22:03:21.666875+00:00"
+    },
+    {
+      "id": "ashby-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "seen_at": "2026-12-01T22:03:21.667197+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "seen_at": "2026-12-01T22:03:21.667460+00:00"
+    },
+    {
+      "id": "jobright-353a00361360",
+      "seen_at": "2026-12-01T22:03:21.667706+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f234df9455b0083abeb09",
+      "seen_at": "2026-12-01T22:03:21.667963+00:00"
+    },
+    {
+      "id": "jobright-d3255a97ac51",
+      "seen_at": "2026-12-01T22:03:21.668205+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b090e814a2300cd85fbd151",
+      "seen_at": "2026-12-01T22:03:21.668436+00:00"
+    },
+    {
+      "id": "jobright-58f3e7d57306",
+      "seen_at": "2026-12-01T22:03:25.269983+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f273431395938f8c3e110",
+      "seen_at": "2026-12-01T22:03:25.270276+00:00"
     }
   ],
-  "last_run": "2026-12-01T21:33:06.990695+00:00",
-  "total_notified": 13964,
+  "last_run": "2026-12-01T22:03:25.610770+00:00",
+  "total_notified": 13969,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -27343,7 +27383,15 @@
       "greenhouse-rubrik-8403144",
       "url:https://www.rubrik.com/company/careers/departments/job.8403144",
       "zapply-786c45f049cc",
-      "url:https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8435162"
+      "url:https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8435162",
+      "greenhouse-imc-5039502101",
+      "url:https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+      "ashby-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "url:https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "jobright-353a00361360",
+      "url:https://jobright.ai/jobs/info/6b0f234df9455b0083abeb09",
+      "jobright-d3255a97ac51",
+      "url:https://jobright.ai/jobs/info/6b090e814a2300cd85fbd151"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27711,7 +27759,9 @@
       "zapply-c943978bcb02",
       "url:https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2139129",
       "jobright-31380e1f69cc",
-      "url:https://jobright.ai/jobs/info/6b0f182d9494bbeafd9b06e8"
+      "url:https://jobright.ai/jobs/info/6b0f182d9494bbeafd9b06e8",
+      "jobright-58f3e7d57306",
+      "url:https://jobright.ai/jobs/info/6b0f273431395938f8c3e110"
     ]
   }
 }
