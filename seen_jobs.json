@@ -22139,10 +22139,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0f182d9494bbeafd9b06e8",
       "seen_at": "2026-12-01T21:03:35.987185+00:00"
+    },
+    {
+      "id": "greenhouse-rubrik-8403144",
+      "seen_at": "2026-12-01T21:33:04.162348+00:00"
+    },
+    {
+      "id": "url:https://www.rubrik.com/company/careers/departments/job.8403144",
+      "seen_at": "2026-12-01T21:33:04.162742+00:00"
+    },
+    {
+      "id": "zapply-786c45f049cc",
+      "seen_at": "2026-12-01T21:33:04.163039+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8435162",
+      "seen_at": "2026-12-01T21:33:04.163302+00:00"
     }
   ],
-  "last_run": "2026-12-01T21:03:36.221650+00:00",
-  "total_notified": 13962,
+  "last_run": "2026-12-01T21:33:06.990695+00:00",
+  "total_notified": 13964,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -27323,7 +27339,11 @@
       "amazon-10618311",
       "url:https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
       "jobright-2892cac71ecc",
-      "url:https://jobright.ai/jobs/info/6b0f1e4db92357529f9210fb"
+      "url:https://jobright.ai/jobs/info/6b0f1e4db92357529f9210fb",
+      "greenhouse-rubrik-8403144",
+      "url:https://www.rubrik.com/company/careers/departments/job.8403144",
+      "zapply-786c45f049cc",
+      "url:https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8435162"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
