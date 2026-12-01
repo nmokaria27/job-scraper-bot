@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-40bc2d97f4be",
-      "seen_at": "2026-11-01T22:01:11.059678+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ada752c4c3adc437cecd196",
-      "seen_at": "2026-11-01T22:01:11.060106+00:00"
-    },
-    {
       "id": "amazon-10594100",
       "seen_at": "2026-11-02T00:01:22.147424+00:00"
     },
@@ -22195,10 +22187,22 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0f273431395938f8c3e110",
       "seen_at": "2026-12-01T22:03:25.270276+00:00"
+    },
+    {
+      "id": "zapply-e2b6d1a67151",
+      "seen_at": "2026-12-01T22:33:09.976164+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4968708",
+      "seen_at": "2026-12-01T22:33:09.976642+00:00"
+    },
+    {
+      "id": "greenhouse-waymo-8435392",
+      "seen_at": "2026-12-01T22:33:09.976974+00:00"
     }
   ],
-  "last_run": "2026-12-01T22:03:25.610770+00:00",
-  "total_notified": 13969,
+  "last_run": "2026-12-01T22:33:13.253865+00:00",
+  "total_notified": 13971,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -23229,8 +23233,6 @@
       "url:https://zapply.jobs/l/d/workday-generac-external-JR18376"
     ],
     "swe-ai-full-time": [
-      "jobright-40bc2d97f4be",
-      "url:https://jobright.ai/jobs/info/6ada752c4c3adc437cecd196",
       "amazon-10594100",
       "url:https://www.amazon.jobs/en/jobs/10594100/software-development-engineer-ads-ai-core-infra-aci",
       "jobright-e5eec2f6a89b",
@@ -27391,7 +27393,11 @@
       "jobright-353a00361360",
       "url:https://jobright.ai/jobs/info/6b0f234df9455b0083abeb09",
       "jobright-d3255a97ac51",
-      "url:https://jobright.ai/jobs/info/6b090e814a2300cd85fbd151"
+      "url:https://jobright.ai/jobs/info/6b090e814a2300cd85fbd151",
+      "zapply-e2b6d1a67151",
+      "url:https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4968708",
+      "greenhouse-waymo-8435392",
+      "url:https://careers.withwaymo.com/jobs"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
