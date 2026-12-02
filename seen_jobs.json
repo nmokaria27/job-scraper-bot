@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-2adc7396fc05",
-      "seen_at": "2026-11-02T22:01:28.996080+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0056062",
-      "seen_at": "2026-11-02T22:01:28.996659+00:00"
-    },
-    {
-      "id": "jobright-169c369b2bf4",
-      "seen_at": "2026-11-02T22:01:28.997183+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8ec29777c336eb6d679de",
-      "seen_at": "2026-11-02T22:01:28.997625+00:00"
-    },
-    {
-      "id": "applyguy-0fc1f2d7-96d4-4eca-b4ef-f7060c152f94",
-      "seen_at": "2026-11-02T22:01:28.998108+00:00"
-    },
-    {
-      "id": "url:https://www.qualtrics.com/careers/us/en/job/8334245",
-      "seen_at": "2026-11-02T22:01:28.998541+00:00"
-    },
-    {
-      "id": "applyguy-99ec9f91-8f2b-4e88-846b-398f2e09f9e1",
-      "seen_at": "2026-11-02T22:01:28.998968+00:00"
-    },
-    {
-      "id": "url:https://www.qualtrics.com/careers/us/en/job/8325652",
-      "seen_at": "2026-11-02T22:01:28.999401+00:00"
-    },
-    {
-      "id": "applyguy-00b0fcb0-c058-4958-a0e5-cef1794061ea",
-      "seen_at": "2026-11-02T22:01:28.999827+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
-      "seen_at": "2026-11-02T22:01:29.000322+00:00"
-    },
-    {
       "id": "lever-palantir-ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
       "seen_at": "2026-11-02T22:31:17.155570+00:00"
     },
@@ -22463,10 +22423,58 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173575",
       "seen_at": "2026-12-02T22:05:50.965901+00:00"
+    },
+    {
+      "id": "zapply-0cbfaf1be613",
+      "seen_at": "2026-12-02T22:33:11.678205+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-cummins-2443464",
+      "seen_at": "2026-12-02T22:33:11.678763+00:00"
+    },
+    {
+      "id": "simplify-62b6b873-068e-44b6-921e-9dd33d5125e1",
+      "seen_at": "2026-12-02T22:33:13.833664+00:00"
+    },
+    {
+      "id": "url:https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply",
+      "seen_at": "2026-12-02T22:33:13.834248+00:00"
+    },
+    {
+      "id": "simplify-d4fc479d-429a-43f5-9b4f-368648f3dcf8",
+      "seen_at": "2026-12-02T22:33:13.834735+00:00"
+    },
+    {
+      "id": "url:https://apply.workable.com/dsn/j/3DCC791FCE/apply",
+      "seen_at": "2026-12-02T22:33:13.835192+00:00"
+    },
+    {
+      "id": "applyguy-44edf739-10a6-42bb-be8b-a464b6b0116f",
+      "seen_at": "2026-12-02T22:33:13.835544+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006",
+      "seen_at": "2026-12-02T22:33:13.835899+00:00"
+    },
+    {
+      "id": "amazon-10619546",
+      "seen_at": "2026-12-02T22:33:13.836242+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10619546/applied-scientist-reinforcement-learning-agi",
+      "seen_at": "2026-12-02T22:33:13.836583+00:00"
+    },
+    {
+      "id": "workday-adobe-R173589",
+      "seen_at": "2026-12-02T22:33:13.836933+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+      "seen_at": "2026-12-02T22:33:13.837278+00:00"
     }
   ],
-  "last_run": "2026-12-02T22:05:54.960128+00:00",
-  "total_notified": 14090,
+  "last_run": "2026-12-02T22:33:17.738141+00:00",
+  "total_notified": 14096,
   "channels": {
     "pm-jobs": [
       "zapply-8062aee1e0fc",
@@ -23493,19 +23501,11 @@
       "zapply-871a75fab617",
       "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047659",
       "zapply-9b4727295fe0",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210802075"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210802075",
+      "zapply-0cbfaf1be613",
+      "url:https://zapply.jobs/l/d/oracle-cummins-2443464"
     ],
     "swe-ai-full-time": [
-      "zapply-2adc7396fc05",
-      "url:https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0056062",
-      "jobright-169c369b2bf4",
-      "url:https://jobright.ai/jobs/info/6ae8ec29777c336eb6d679de",
-      "applyguy-0fc1f2d7-96d4-4eca-b4ef-f7060c152f94",
-      "url:https://www.qualtrics.com/careers/us/en/job/8334245",
-      "applyguy-99ec9f91-8f2b-4e88-846b-398f2e09f9e1",
-      "url:https://www.qualtrics.com/careers/us/en/job/8325652",
-      "applyguy-00b0fcb0-c058-4958-a0e5-cef1794061ea",
-      "url:https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
       "lever-palantir-ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
       "url:https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
       "lever-palantir-6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
@@ -27690,7 +27690,17 @@
       "zapply-500be1d6b8eb",
       "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173600",
       "zapply-6befa86610ef",
-      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173575"
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173575",
+      "simplify-62b6b873-068e-44b6-921e-9dd33d5125e1",
+      "url:https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply",
+      "simplify-d4fc479d-429a-43f5-9b4f-368648f3dcf8",
+      "url:https://apply.workable.com/dsn/j/3DCC791FCE/apply",
+      "applyguy-44edf739-10a6-42bb-be8b-a464b6b0116f",
+      "url:https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006",
+      "amazon-10619546",
+      "url:https://www.amazon.jobs/en/jobs/10619546/applied-scientist-reinforcement-learning-agi",
+      "workday-adobe-R173589",
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
