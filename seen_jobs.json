@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-vercel-6240736004",
-      "seen_at": "2026-11-02T17:31:26.605450+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/vercel/jobs/6240736004",
-      "seen_at": "2026-11-02T17:31:26.605863+00:00"
-    },
-    {
-      "id": "zapply-548df4b3bfaa",
-      "seen_at": "2026-11-02T17:31:28.151943+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2027580",
-      "seen_at": "2026-11-02T17:31:28.152278+00:00"
-    },
-    {
       "id": "jobright-a09a4c8a078a",
       "seen_at": "2026-11-02T18:01:46.330886+00:00"
     },
@@ -22359,14 +22343,68 @@
     {
       "id": "url:https://news.ycombinator.com/item",
       "seen_at": "2026-12-02T17:34:34.441086+00:00"
+    },
+    {
+      "id": "ashby-openai-e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "seen_at": "2026-12-02T18:03:22.875621+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "seen_at": "2026-12-02T18:03:22.876267+00:00"
+    },
+    {
+      "id": "jobright-977182ecc82b",
+      "seen_at": "2026-12-02T18:03:22.876807+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1042f84594df9bdec1b5dd",
+      "seen_at": "2026-12-02T18:03:22.877313+00:00"
+    },
+    {
+      "id": "jobright-80e0cefac63d",
+      "seen_at": "2026-12-02T18:03:22.877743+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b103fa90e58d1ef57a402ae",
+      "seen_at": "2026-12-02T18:03:22.878160+00:00"
+    },
+    {
+      "id": "jobright-d21c5c83758e",
+      "seen_at": "2026-12-02T18:03:22.878577+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6973f7fc206da320f49e014a",
+      "seen_at": "2026-12-02T18:03:22.878969+00:00"
+    },
+    {
+      "id": "amazon-10619114",
+      "seen_at": "2026-12-02T18:03:22.879374+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10619114/software-development-engineer-vendor-funding-applications-vendor-funding",
+      "seen_at": "2026-12-02T18:03:22.879732+00:00"
+    },
+    {
+      "id": "jobright-ce1fa78b94ca",
+      "seen_at": "2026-12-02T18:03:22.880080+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1046ed2359c0f0a54e997d",
+      "seen_at": "2026-12-02T18:03:22.880461+00:00"
+    },
+    {
+      "id": "jobright-4092b169a77e",
+      "seen_at": "2026-12-02T18:03:34.033187+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1042234594df9bdec1b57d",
+      "seen_at": "2026-12-02T18:03:34.033777+00:00"
     }
   ],
-  "last_run": "2026-12-02T17:34:37.536847+00:00",
-  "total_notified": 14034,
+  "last_run": "2026-12-02T18:03:34.216162+00:00",
+  "total_notified": 14041,
   "channels": {
     "pm-jobs": [
-      "zapply-548df4b3bfaa",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2027580",
       "zapply-1fec89f3fbc4",
       "url:https://zapply.jobs/l/d/ashby-method-5343c88c-388c-4188-bcac-3e550c02c04e",
       "jobright-66895fb08137",
@@ -23399,8 +23437,6 @@
       "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26111116"
     ],
     "swe-ai-full-time": [
-      "greenhouse-vercel-6240736004",
-      "url:https://job-boards.greenhouse.io/vercel/jobs/6240736004",
       "jobright-a09a4c8a078a",
       "url:https://jobright.ai/jobs/info/6ae8b3aa03f4a1104b255465",
       "amazon-10594578",
@@ -27575,7 +27611,19 @@
       "jobright-5d83604cfd82",
       "url:https://jobright.ai/jobs/info/6ad9328d39284cd52428545d",
       "hn-50729452",
-      "url:https://news.ycombinator.com/item"
+      "url:https://news.ycombinator.com/item",
+      "ashby-openai-e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "url:https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "jobright-977182ecc82b",
+      "url:https://jobright.ai/jobs/info/6b1042f84594df9bdec1b5dd",
+      "jobright-80e0cefac63d",
+      "url:https://jobright.ai/jobs/info/6b103fa90e58d1ef57a402ae",
+      "jobright-d21c5c83758e",
+      "url:https://jobright.ai/jobs/info/6973f7fc206da320f49e014a",
+      "amazon-10619114",
+      "url:https://www.amazon.jobs/en/jobs/10619114/software-development-engineer-vendor-funding-applications-vendor-funding",
+      "jobright-ce1fa78b94ca",
+      "url:https://jobright.ai/jobs/info/6b1046ed2359c0f0a54e997d"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27967,7 +28015,9 @@
       "jobright-e8647c1a145d",
       "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed",
       "jobright-fe2ccc19feee",
-      "url:https://jobright.ai/jobs/info/6a69b4508693c23e7fb7713f"
+      "url:https://jobright.ai/jobs/info/6a69b4508693c23e7fb7713f",
+      "jobright-4092b169a77e",
+      "url:https://jobright.ai/jobs/info/6b1042234594df9bdec1b57d"
     ]
   }
 }
