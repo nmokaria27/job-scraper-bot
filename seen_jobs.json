@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-anthropic-5468947008",
-      "seen_at": "2026-11-02T04:31:15.649934+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
-      "seen_at": "2026-11-02T04:31:15.650258+00:00"
-    },
-    {
       "id": "ashby-plaid-9d8a139c-8f99-4049-b7bd-8de693820d7b",
       "seen_at": "2026-11-02T11:01:26.510932+00:00"
     },
@@ -22423,10 +22415,90 @@
     {
       "id": "url:https://go.vansh.nyc/1OP",
       "seen_at": "2026-12-02T04:33:20.905390+00:00"
+    },
+    {
+      "id": "simplify-f84d4e14-04b7-442a-b4be-f95cca38027a",
+      "seen_at": "2026-12-02T11:03:20.587460+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1P8",
+      "seen_at": "2026-12-02T11:03:20.588032+00:00"
+    },
+    {
+      "id": "gradtracker-a47fc84c6fe1",
+      "seen_at": "2026-12-02T11:03:20.588439+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10617512/software-development-engineer-digital-acceleration",
+      "seen_at": "2026-12-02T11:03:20.588835+00:00"
+    },
+    {
+      "id": "jobright-9c1f44915433",
+      "seen_at": "2026-12-02T11:03:20.589251+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f18b68da39f9dd1b95fb3",
+      "seen_at": "2026-12-02T11:03:20.589625+00:00"
+    },
+    {
+      "id": "gradtracker-6b249da87f73",
+      "seen_at": "2026-12-02T11:03:20.590027+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10608838/software-development-engineer-leo-commerce",
+      "seen_at": "2026-12-02T11:03:20.590383+00:00"
+    },
+    {
+      "id": "gradtracker-4bf61954b6ad",
+      "seen_at": "2026-12-02T11:03:20.590758+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10618441/software-development-engineer-store-metrics",
+      "seen_at": "2026-12-02T11:03:20.591108+00:00"
+    },
+    {
+      "id": "gradtracker-a041b30bc824",
+      "seen_at": "2026-12-02T11:03:20.591464+00:00"
+    },
+    {
+      "id": "url:https://paypal.eightfold.ai/careers/job/274923665651",
+      "seen_at": "2026-12-02T11:03:20.591839+00:00"
+    },
+    {
+      "id": "gradtracker-4d96b948e099",
+      "seen_at": "2026-12-02T11:03:20.592192+00:00"
+    },
+    {
+      "id": "url:https://paypal.eightfold.ai/careers/job/274923559039",
+      "seen_at": "2026-12-02T11:03:20.592539+00:00"
+    },
+    {
+      "id": "gradtracker-cd749fb2d198",
+      "seen_at": "2026-12-02T11:03:20.592908+00:00"
+    },
+    {
+      "id": "url:https://careers.qualcomm.com/careers/job/446722449905",
+      "seen_at": "2026-12-02T11:03:20.593255+00:00"
+    },
+    {
+      "id": "jobright-386fcbc30457",
+      "seen_at": "2026-12-02T11:03:25.809640+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0fb3784b9d4901f11d6120",
+      "seen_at": "2026-12-02T11:03:25.810087+00:00"
+    },
+    {
+      "id": "jobright-3f304bbaf429",
+      "seen_at": "2026-12-02T11:03:25.810429+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f682eadb1c9c7ace6cf28",
+      "seen_at": "2026-12-02T11:03:25.810783+00:00"
     }
   ],
-  "last_run": "2026-12-02T04:33:22.984509+00:00",
-  "total_notified": 14005,
+  "last_run": "2026-12-02T11:03:25.928386+00:00",
+  "total_notified": 14015,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -23467,8 +23539,6 @@
       "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9"
     ],
     "swe-ai-full-time": [
-      "greenhouse-anthropic-5468947008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
       "ashby-plaid-9d8a139c-8f99-4049-b7bd-8de693820d7b",
       "url:https://jobs.ashbyhq.com/plaid/9d8a139c-8f99-4049-b7bd-8de693820d7b",
       "ashby-plaid-8d8378cf-edf2-4c86-afcc-49df91ece2e4",
@@ -27665,7 +27735,23 @@
       "jobright-68317651ec84",
       "url:https://jobright.ai/jobs/info/6b0f783f4b9d4901f11d4a4d",
       "simplify-94513058-0cac-4b4a-8822-8401fc8fb519",
-      "url:https://go.vansh.nyc/1OP"
+      "url:https://go.vansh.nyc/1OP",
+      "simplify-f84d4e14-04b7-442a-b4be-f95cca38027a",
+      "url:https://go.vansh.nyc/1P8",
+      "gradtracker-a47fc84c6fe1",
+      "url:https://www.amazon.jobs/en/jobs/10617512/software-development-engineer-digital-acceleration",
+      "jobright-9c1f44915433",
+      "url:https://jobright.ai/jobs/info/6b0f18b68da39f9dd1b95fb3",
+      "gradtracker-6b249da87f73",
+      "url:https://www.amazon.jobs/en/jobs/10608838/software-development-engineer-leo-commerce",
+      "gradtracker-4bf61954b6ad",
+      "url:https://www.amazon.jobs/en/jobs/10618441/software-development-engineer-store-metrics",
+      "gradtracker-a041b30bc824",
+      "url:https://paypal.eightfold.ai/careers/job/274923665651",
+      "gradtracker-4d96b948e099",
+      "url:https://paypal.eightfold.ai/careers/job/274923559039",
+      "gradtracker-cd749fb2d198",
+      "url:https://careers.qualcomm.com/careers/job/446722449905"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28047,7 +28133,11 @@
       "jobright-9103c06ef14b",
       "url:https://jobright.ai/jobs/info/6b0f3e1badb1c9c7ace6b706",
       "jobright-6f0605a54c22",
-      "url:https://jobright.ai/jobs/info/6b0f35e6f9455b0083abfedd"
+      "url:https://jobright.ai/jobs/info/6b0f35e6f9455b0083abfedd",
+      "jobright-386fcbc30457",
+      "url:https://jobright.ai/jobs/info/6b0fb3784b9d4901f11d6120",
+      "jobright-3f304bbaf429",
+      "url:https://jobright.ai/jobs/info/6b0f682eadb1c9c7ace6cf28"
     ]
   }
 }
