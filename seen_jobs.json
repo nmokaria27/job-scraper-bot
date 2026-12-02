@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-drweng-8328365",
-      "seen_at": "2026-11-02T20:01:52.192307+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/drweng/jobs/8328365",
-      "seen_at": "2026-11-02T20:01:52.193049+00:00"
-    },
-    {
-      "id": "simplify-9ab6e3ea-0469-42ae-9bb6-f2f55696880d",
-      "seen_at": "2026-11-02T20:01:52.193698+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/19H",
-      "seen_at": "2026-11-02T20:01:52.194286+00:00"
-    },
-    {
-      "id": "jobright-8c10b166320a",
-      "seen_at": "2026-11-02T20:01:52.194903+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8d71303f4a1104b256e4f",
-      "seen_at": "2026-11-02T20:01:52.195499+00:00"
-    },
-    {
-      "id": "jobright-88ea69eb18c8",
-      "seen_at": "2026-11-02T20:01:52.196121+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8d617777c336eb6d66b7b",
-      "seen_at": "2026-11-02T20:01:52.196732+00:00"
-    },
-    {
-      "id": "jobright-3332c1b1deca",
-      "seen_at": "2026-11-02T20:01:52.197340+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8d09103f4a1104b2569a9",
-      "seen_at": "2026-11-02T20:01:52.197880+00:00"
-    },
-    {
-      "id": "jobright-8c90e326096c",
-      "seen_at": "2026-11-02T20:01:52.198360+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8cf8a6c51033758f43086",
-      "seen_at": "2026-11-02T20:01:52.198833+00:00"
-    },
-    {
-      "id": "jobright-5ba4bc8f5459",
-      "seen_at": "2026-11-02T20:01:52.199304+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8cb52fb2cd420ace68cf2",
-      "seen_at": "2026-11-02T20:01:52.199775+00:00"
-    },
-    {
-      "id": "jobright-5185c1cc9bce",
-      "seen_at": "2026-11-02T20:01:54.004667+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8d985a2a252e21942a188",
-      "seen_at": "2026-11-02T20:01:54.005266+00:00"
-    },
-    {
       "id": "zapply-32346d1e0208",
       "seen_at": "2026-11-02T21:01:33.747126+00:00"
     },
@@ -22471,14 +22407,44 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af3619e80020ca3a8974f22",
       "seen_at": "2026-12-02T20:03:43.195117+00:00"
+    },
+    {
+      "id": "zapply-642e24ce7415",
+      "seen_at": "2026-12-02T20:33:54.682619+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-comcast-comcast-careers-R444436",
+      "seen_at": "2026-12-02T20:33:54.683091+00:00"
+    },
+    {
+      "id": "jobright-8c90e326096c",
+      "seen_at": "2026-12-02T20:33:54.683488+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae8cf8a6c51033758f43086",
+      "seen_at": "2026-12-02T20:33:54.683881+00:00"
+    },
+    {
+      "id": "jobright-5ba4bc8f5459",
+      "seen_at": "2026-12-02T20:33:54.684323+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae8cb52fb2cd420ace68cf2",
+      "seen_at": "2026-12-02T20:33:54.684688+00:00"
+    },
+    {
+      "id": "workday-pg-R000163289",
+      "seen_at": "2026-12-02T20:33:58.827171+00:00"
+    },
+    {
+      "id": "url:https://pg.wd5.myworkdayjobs.com/1000/job/BOSTON-GO--TECH-CENTER/Financial-Analyst---Forecasting--Reporting---Digital-Transformation_R000163289",
+      "seen_at": "2026-12-02T20:33:58.827677+00:00"
     }
   ],
-  "last_run": "2026-12-02T20:03:43.407526+00:00",
-  "total_notified": 14072,
+  "last_run": "2026-12-02T20:33:59.104249+00:00",
+  "total_notified": 14076,
   "channels": {
     "pm-jobs": [
-      "jobright-5185c1cc9bce",
-      "url:https://jobright.ai/jobs/info/6ae8d985a2a252e21942a188",
       "greenhouse-figma-6134770004",
       "url:https://boards.greenhouse.io/figma/jobs/6134770004",
       "zapply-4b6b2d88ceec",
@@ -23509,20 +23475,6 @@
       "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Product-Manager---Capital-One-Travel_R247093-1"
     ],
     "swe-ai-full-time": [
-      "greenhouse-drweng-8328365",
-      "url:https://job-boards.greenhouse.io/drweng/jobs/8328365",
-      "simplify-9ab6e3ea-0469-42ae-9bb6-f2f55696880d",
-      "url:https://go.vansh.nyc/19H",
-      "jobright-8c10b166320a",
-      "url:https://jobright.ai/jobs/info/6ae8d71303f4a1104b256e4f",
-      "jobright-88ea69eb18c8",
-      "url:https://jobright.ai/jobs/info/6ae8d617777c336eb6d66b7b",
-      "jobright-3332c1b1deca",
-      "url:https://jobright.ai/jobs/info/6ae8d09103f4a1104b2569a9",
-      "jobright-8c90e326096c",
-      "url:https://jobright.ai/jobs/info/6ae8cf8a6c51033758f43086",
-      "jobright-5ba4bc8f5459",
-      "url:https://jobright.ai/jobs/info/6ae8cb52fb2cd420ace68cf2",
       "zapply-32346d1e0208",
       "url:https://zapply.jobs/l/d/workday-freddiemac-external-JR17779",
       "zapply-0c331f2fa4fc",
@@ -27705,7 +27657,13 @@
       "workday-salesforce-JR369199",
       "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Agentic-Change---Communications-Coordinator_JR369199-1",
       "workday-adobe-R173600",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600"
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
+      "zapply-642e24ce7415",
+      "url:https://zapply.jobs/l/d/workday-comcast-comcast-careers-R444436",
+      "jobright-8c90e326096c",
+      "url:https://jobright.ai/jobs/info/6ae8cf8a6c51033758f43086",
+      "jobright-5ba4bc8f5459",
+      "url:https://jobright.ai/jobs/info/6ae8cb52fb2cd420ace68cf2"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28107,7 +28065,9 @@
       "jobright-4e6009c4cb2e",
       "url:https://jobright.ai/jobs/info/6b1058d64594df9bdec1cbac",
       "jobright-1e32b449bd47",
-      "url:https://jobright.ai/jobs/info/6af3619e80020ca3a8974f22"
+      "url:https://jobright.ai/jobs/info/6af3619e80020ca3a8974f22",
+      "workday-pg-R000163289",
+      "url:https://pg.wd5.myworkdayjobs.com/1000/job/BOSTON-GO--TECH-CENTER/Financial-Analyst---Forecasting--Reporting---Digital-Transformation_R000163289"
     ]
   }
 }
