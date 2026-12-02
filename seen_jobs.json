@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-a09a4c8a078a",
-      "seen_at": "2026-11-02T18:01:46.330886+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8b3aa03f4a1104b255465",
-      "seen_at": "2026-11-02T18:01:46.331279+00:00"
-    },
-    {
-      "id": "amazon-10594578",
-      "seen_at": "2026-11-02T18:01:46.331597+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10594578/software-development-engineer-checkout-applications-team",
-      "seen_at": "2026-11-02T18:01:46.331848+00:00"
-    },
-    {
-      "id": "zapply-1fec89f3fbc4",
-      "seen_at": "2026-11-02T18:01:47.954715+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/ashby-method-5343c88c-388c-4188-bcac-3e550c02c04e",
-      "seen_at": "2026-11-02T18:01:47.955004+00:00"
-    },
-    {
-      "id": "jobright-66895fb08137",
-      "seen_at": "2026-11-02T18:01:47.955255+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8b87a777c336eb6d655d8",
-      "seen_at": "2026-11-02T18:01:47.955498+00:00"
-    },
-    {
-      "id": "jobright-7f1d24d280a3",
-      "seen_at": "2026-11-02T18:01:47.955724+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8b86e03f4a1104b2557cf",
-      "seen_at": "2026-11-02T18:01:47.955932+00:00"
-    },
-    {
       "id": "amazon-10594618",
       "seen_at": "2026-11-02T18:31:42.256453+00:00"
     },
@@ -22399,18 +22359,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1042234594df9bdec1b57d",
       "seen_at": "2026-12-02T18:03:34.033777+00:00"
+    },
+    {
+      "id": "zapply-4b79e4a7f891",
+      "seen_at": "2026-12-02T18:33:23.497886+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-ncr-ext-us-R0158846",
+      "seen_at": "2026-12-02T18:33:23.498230+00:00"
     }
   ],
-  "last_run": "2026-12-02T18:03:34.216162+00:00",
-  "total_notified": 14041,
+  "last_run": "2026-12-02T18:33:29.598871+00:00",
+  "total_notified": 14042,
   "channels": {
     "pm-jobs": [
-      "zapply-1fec89f3fbc4",
-      "url:https://zapply.jobs/l/d/ashby-method-5343c88c-388c-4188-bcac-3e550c02c04e",
-      "jobright-66895fb08137",
-      "url:https://jobright.ai/jobs/info/6ae8b87a777c336eb6d655d8",
-      "jobright-7f1d24d280a3",
-      "url:https://jobright.ai/jobs/info/6ae8b86e03f4a1104b2557cf",
       "amazon-10594610",
       "url:https://www.amazon.jobs/en/jobs/10594610/product-manager-high-consideration-basket-building",
       "zapply-5057daa21e11",
@@ -23434,13 +23396,11 @@
       "jobright-bf166a2c5d3e",
       "url:https://jobright.ai/jobs/info/6b103ce49889c8801051751e",
       "zapply-7215ad71f771",
-      "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26111116"
+      "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26111116",
+      "zapply-4b79e4a7f891",
+      "url:https://zapply.jobs/l/d/workday-ncr-ext-us-R0158846"
     ],
     "swe-ai-full-time": [
-      "jobright-a09a4c8a078a",
-      "url:https://jobright.ai/jobs/info/6ae8b3aa03f4a1104b255465",
-      "amazon-10594578",
-      "url:https://www.amazon.jobs/en/jobs/10594578/software-development-engineer-checkout-applications-team",
       "amazon-10594618",
       "url:https://www.amazon.jobs/en/jobs/10594618/software-development-engineer-alexa-sensitive-content-intelligence-asci",
       "greenhouse-verkada-5280545007",
