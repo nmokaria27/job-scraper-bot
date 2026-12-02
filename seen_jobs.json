@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-099000e2a43f",
-      "seen_at": "2026-11-02T02:01:14.718683+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae7d7406c51033758f3db12",
-      "seen_at": "2026-11-02T02:01:14.719062+00:00"
-    },
-    {
-      "id": "jobright-0fd708ffa4ec",
-      "seen_at": "2026-11-02T02:01:14.719398+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae7d67877c09cb3bd4b8f1d",
-      "seen_at": "2026-11-02T02:01:14.719690+00:00"
-    },
-    {
       "id": "amazon-10594131",
       "seen_at": "2026-11-02T03:01:28.852598+00:00"
     },
@@ -22401,7 +22385,7 @@
       "seen_at": "2026-12-02T02:03:04.482565+00:00"
     }
   ],
-  "last_run": "2026-12-02T02:03:04.821157+00:00",
+  "last_run": "2026-12-02T02:33:42.598409+00:00",
   "total_notified": 13998,
   "channels": {
     "pm-jobs": [
@@ -23443,10 +23427,6 @@
       "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9"
     ],
     "swe-ai-full-time": [
-      "jobright-099000e2a43f",
-      "url:https://jobright.ai/jobs/info/6ae7d7406c51033758f3db12",
-      "jobright-0fd708ffa4ec",
-      "url:https://jobright.ai/jobs/info/6ae7d67877c09cb3bd4b8f1d",
       "amazon-10594131",
       "url:https://www.amazon.jobs/en/jobs/10594131/applied-scientist-pxt-central-science",
       "jobright-59877b5d9a5a",
