@@ -22327,10 +22327,34 @@
     {
       "id": "url:https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
       "seen_at": "2026-12-02T00:33:09.116064+00:00"
+    },
+    {
+      "id": "simplify-cff3ff4e-4715-480b-b754-520ffd3968d5",
+      "seen_at": "2026-12-02T01:04:03.456018+00:00"
+    },
+    {
+      "id": "url:https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+      "seen_at": "2026-12-02T01:04:03.456464+00:00"
+    },
+    {
+      "id": "simplify-c5e70d7d-27e5-4a31-8461-7071143a1fad",
+      "seen_at": "2026-12-02T01:04:03.456844+00:00"
+    },
+    {
+      "id": "url:https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer",
+      "seen_at": "2026-12-02T01:04:03.457187+00:00"
+    },
+    {
+      "id": "simplify-30d421c1-f252-4d69-9998-3be162101161",
+      "seen_at": "2026-12-02T01:04:03.457516+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
+      "seen_at": "2026-12-02T01:04:03.457827+00:00"
     }
   ],
-  "last_run": "2026-12-02T00:33:11.235667+00:00",
-  "total_notified": 13988,
+  "last_run": "2026-12-02T01:04:05.813997+00:00",
+  "total_notified": 13991,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -27549,7 +27573,13 @@
       "amazon-10618478",
       "url:https://www.amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
       "applyguy-16198577-79af-4cb8-a935-1ccb1fb50011",
-      "url:https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e"
+      "url:https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+      "simplify-cff3ff4e-4715-480b-b754-520ffd3968d5",
+      "url:https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+      "simplify-c5e70d7d-27e5-4a31-8461-7071143a1fad",
+      "url:https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer",
+      "simplify-30d421c1-f252-4d69-9998-3be162101161",
+      "url:https://job-boards.greenhouse.io/newsbreak/jobs/4728809006"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
