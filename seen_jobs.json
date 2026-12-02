@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-capitalone-R1004484",
-      "seen_at": "2026-11-02T11:31:37.569199+00:00"
-    },
-    {
-      "id": "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Software-Engineer---Stack--AWS--Java--JavaScript--TypeScript-_R1004484-1",
-      "seen_at": "2026-11-02T11:31:37.569774+00:00"
-    },
-    {
       "id": "jobright-7fcc8cfc44f8",
       "seen_at": "2026-11-02T13:01:26.353059+00:00"
     },
@@ -22417,7 +22409,7 @@
       "seen_at": "2026-12-02T11:03:25.810783+00:00"
     }
   ],
-  "last_run": "2026-12-02T11:33:20.443601+00:00",
+  "last_run": "2026-12-02T12:04:23.993324+00:00",
   "total_notified": 14015,
   "channels": {
     "pm-jobs": [
@@ -23457,8 +23449,6 @@
       "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9"
     ],
     "swe-ai-full-time": [
-      "workday-capitalone-R1004484",
-      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Software-Engineer---Stack--AWS--Java--JavaScript--TypeScript-_R1004484-1",
       "jobright-7fcc8cfc44f8",
       "url:https://jobright.ai/jobs/info/6a74b2f4bb6ca93ae560b521",
       "jobright-78cd776fc0c9",
