@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-10be1db7-3520-4bf0-bf9b-642f5e2f703b",
-      "seen_at": "2026-11-02T16:01:25.272893+00:00"
-    },
-    {
-      "id": "url:https://jobs.lever.co/elementsolutions/88f248fb-459a-4d4e-8f6a-80e1671bf86e/apply",
-      "seen_at": "2026-11-02T16:01:25.273635+00:00"
-    },
-    {
-      "id": "simplify-1ffcff00-a92b-4393-850a-1accadb25edc",
-      "seen_at": "2026-11-02T16:01:25.274225+00:00"
-    },
-    {
-      "id": "url:https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2",
-      "seen_at": "2026-11-02T16:01:25.274737+00:00"
-    },
-    {
-      "id": "simplify-b2cd045f-1f2b-4cef-8692-5f27dad834bb",
-      "seen_at": "2026-11-02T16:01:25.275179+00:00"
-    },
-    {
-      "id": "url:https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Associate-Data---AI-Engineer---Medical-Imaging--Bedford--MA-_594180",
-      "seen_at": "2026-11-02T16:01:25.275626+00:00"
-    },
-    {
-      "id": "jobright-c3cc44959d2e",
-      "seen_at": "2026-11-02T16:01:25.276052+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a9e9e0c68f82b403673adc0",
-      "seen_at": "2026-11-02T16:01:25.276480+00:00"
-    },
-    {
-      "id": "jobright-2d675303dcfb",
-      "seen_at": "2026-11-02T16:01:25.276943+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8985f061d6d7ff3d7b217",
-      "seen_at": "2026-11-02T16:01:25.277366+00:00"
-    },
-    {
-      "id": "jobright-2a172d55d27d",
-      "seen_at": "2026-11-02T16:01:25.277822+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae89c28061d6d7ff3d7b369",
-      "seen_at": "2026-11-02T16:01:25.278244+00:00"
-    },
-    {
-      "id": "zapply-0147ad911a90",
-      "seen_at": "2026-11-02T16:01:27.065692+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10401127",
-      "seen_at": "2026-11-02T16:01:27.066298+00:00"
-    },
-    {
       "id": "simplify-dede37bf-07c6-40e1-9c50-541b1cb5d7d1",
       "seen_at": "2026-11-02T16:31:31.002785+00:00"
     },
@@ -22423,14 +22367,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed",
       "seen_at": "2026-12-02T16:03:39.881758+00:00"
+    },
+    {
+      "id": "zapply-2921b696b47b",
+      "seen_at": "2026-12-02T16:33:26.619411+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624518",
+      "seen_at": "2026-12-02T16:33:26.619915+00:00"
     }
   ],
-  "last_run": "2026-12-02T16:03:40.047627+00:00",
-  "total_notified": 14029,
+  "last_run": "2026-12-02T16:33:43.574701+00:00",
+  "total_notified": 14030,
   "channels": {
     "pm-jobs": [
-      "zapply-0147ad911a90",
-      "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10401127",
       "zapply-e80cd5a3233d",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026341",
       "zapply-548df4b3bfaa",
@@ -23458,21 +23408,11 @@
       "zapply-27097a34c76e",
       "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71076",
       "zapply-553ce6e53f6c",
-      "url:https://zapply.jobs/l/d/google-132375755362312902"
+      "url:https://zapply.jobs/l/d/google-132375755362312902",
+      "zapply-2921b696b47b",
+      "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624518"
     ],
     "swe-ai-full-time": [
-      "simplify-10be1db7-3520-4bf0-bf9b-642f5e2f703b",
-      "url:https://jobs.lever.co/elementsolutions/88f248fb-459a-4d4e-8f6a-80e1671bf86e/apply",
-      "simplify-1ffcff00-a92b-4393-850a-1accadb25edc",
-      "url:https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2",
-      "simplify-b2cd045f-1f2b-4cef-8692-5f27dad834bb",
-      "url:https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Associate-Data---AI-Engineer---Medical-Imaging--Bedford--MA-_594180",
-      "jobright-c3cc44959d2e",
-      "url:https://jobright.ai/jobs/info/6a9e9e0c68f82b403673adc0",
-      "jobright-2d675303dcfb",
-      "url:https://jobright.ai/jobs/info/6ae8985f061d6d7ff3d7b217",
-      "jobright-2a172d55d27d",
-      "url:https://jobright.ai/jobs/info/6ae89c28061d6d7ff3d7b369",
       "simplify-dede37bf-07c6-40e1-9c50-541b1cb5d7d1",
       "url:https://i3-corps.jibeapply.com/jobs/5417",
       "hn-50339511",
