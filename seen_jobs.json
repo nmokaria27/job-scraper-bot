@@ -22343,10 +22343,66 @@
     {
       "id": "url:https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
       "seen_at": "2026-12-02T01:04:03.457827+00:00"
+    },
+    {
+      "id": "zapply-8ef64a1af24d",
+      "seen_at": "2026-12-02T02:02:57.349255+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9",
+      "seen_at": "2026-12-02T02:02:57.349559+00:00"
+    },
+    {
+      "id": "greenhouse-affirm-8221921003",
+      "seen_at": "2026-12-02T02:02:59.110401+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "seen_at": "2026-12-02T02:02:59.110742+00:00"
+    },
+    {
+      "id": "jobright-203d7cfc5df6",
+      "seen_at": "2026-12-02T02:02:59.111053+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afcc00c94232f5ac42d173f",
+      "seen_at": "2026-12-02T02:02:59.111353+00:00"
+    },
+    {
+      "id": "jobright-322b0de3e5db",
+      "seen_at": "2026-12-02T02:02:59.111618+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0ef1ca9494bbeafd9aec7d",
+      "seen_at": "2026-12-02T02:02:59.111865+00:00"
+    },
+    {
+      "id": "jobright-9548febeac28",
+      "seen_at": "2026-12-02T02:02:59.112138+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f615eadb1c9c7ace6cb31",
+      "seen_at": "2026-12-02T02:02:59.112389+00:00"
+    },
+    {
+      "id": "jobright-a70381f5c099",
+      "seen_at": "2026-12-02T02:02:59.112637+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f33b33537ca63765f53e3",
+      "seen_at": "2026-12-02T02:02:59.112881+00:00"
+    },
+    {
+      "id": "jobright-9103c06ef14b",
+      "seen_at": "2026-12-02T02:03:04.482260+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0f3e1badb1c9c7ace6b706",
+      "seen_at": "2026-12-02T02:03:04.482565+00:00"
     }
   ],
-  "last_run": "2026-12-02T01:33:35.951937+00:00",
-  "total_notified": 13991,
+  "last_run": "2026-12-02T02:03:04.821157+00:00",
+  "total_notified": 13998,
   "channels": {
     "pm-jobs": [
       "jobright-f9835182e7a8",
@@ -23382,7 +23438,9 @@
       "zapply-180ce862c2dd",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813348",
       "jobright-9496c2ea299e",
-      "url:https://jobright.ai/jobs/info/6b0f4900f9455b0083ac0ab5"
+      "url:https://jobright.ai/jobs/info/6b0f4900f9455b0083ac0ab5",
+      "zapply-8ef64a1af24d",
+      "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9"
     ],
     "swe-ai-full-time": [
       "jobright-099000e2a43f",
@@ -27569,7 +27627,17 @@
       "simplify-c5e70d7d-27e5-4a31-8461-7071143a1fad",
       "url:https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer",
       "simplify-30d421c1-f252-4d69-9998-3be162101161",
-      "url:https://job-boards.greenhouse.io/newsbreak/jobs/4728809006"
+      "url:https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
+      "greenhouse-affirm-8221921003",
+      "url:https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "jobright-203d7cfc5df6",
+      "url:https://jobright.ai/jobs/info/6afcc00c94232f5ac42d173f",
+      "jobright-322b0de3e5db",
+      "url:https://jobright.ai/jobs/info/6b0ef1ca9494bbeafd9aec7d",
+      "jobright-9548febeac28",
+      "url:https://jobright.ai/jobs/info/6b0f615eadb1c9c7ace6cb31",
+      "jobright-a70381f5c099",
+      "url:https://jobright.ai/jobs/info/6b0f33b33537ca63765f53e3"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27947,7 +28015,9 @@
       "jobright-302121945fd3",
       "url:https://jobright.ai/jobs/info/6b0f33841878ab7c8203397b",
       "jobright-969642dabd7c",
-      "url:https://jobright.ai/jobs/info/6b0f2f111878ab7c82033534"
+      "url:https://jobright.ai/jobs/info/6b0f2f111878ab7c82033534",
+      "jobright-9103c06ef14b",
+      "url:https://jobright.ai/jobs/info/6b0f3e1badb1c9c7ace6b706"
     ]
   }
 }
