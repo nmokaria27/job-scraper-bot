@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-dede37bf-07c6-40e1-9c50-541b1cb5d7d1",
-      "seen_at": "2026-11-02T16:31:31.002785+00:00"
-    },
-    {
-      "id": "url:https://i3-corps.jibeapply.com/jobs/5417",
-      "seen_at": "2026-11-02T16:31:31.003337+00:00"
-    },
-    {
-      "id": "zapply-e80cd5a3233d",
-      "seen_at": "2026-11-02T16:31:32.591762+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026341",
-      "seen_at": "2026-11-02T16:31:32.592260+00:00"
-    },
-    {
       "id": "hn-50339511",
       "seen_at": "2026-11-02T17:01:43.327285+00:00"
     },
@@ -22375,14 +22359,28 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624518",
       "seen_at": "2026-12-02T16:33:26.619915+00:00"
+    },
+    {
+      "id": "jobright-bf166a2c5d3e",
+      "seen_at": "2026-12-02T17:05:04.553902+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b103ce49889c8801051751e",
+      "seen_at": "2026-12-02T17:05:04.554171+00:00"
+    },
+    {
+      "id": "jobright-fe2ccc19feee",
+      "seen_at": "2026-12-02T17:05:11.453412+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a69b4508693c23e7fb7713f",
+      "seen_at": "2026-12-02T17:05:11.453691+00:00"
     }
   ],
-  "last_run": "2026-12-02T16:33:43.574701+00:00",
-  "total_notified": 14030,
+  "last_run": "2026-12-02T17:05:11.680972+00:00",
+  "total_notified": 14032,
   "channels": {
     "pm-jobs": [
-      "zapply-e80cd5a3233d",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026341",
       "zapply-548df4b3bfaa",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2027580",
       "zapply-1fec89f3fbc4",
@@ -23410,11 +23408,11 @@
       "zapply-553ce6e53f6c",
       "url:https://zapply.jobs/l/d/google-132375755362312902",
       "zapply-2921b696b47b",
-      "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624518"
+      "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624518",
+      "jobright-bf166a2c5d3e",
+      "url:https://jobright.ai/jobs/info/6b103ce49889c8801051751e"
     ],
     "swe-ai-full-time": [
-      "simplify-dede37bf-07c6-40e1-9c50-541b1cb5d7d1",
-      "url:https://i3-corps.jibeapply.com/jobs/5417",
       "hn-50339511",
       "url:https://news.ycombinator.com/item",
       "jobright-177280532f91",
@@ -27987,7 +27985,9 @@
       "jobright-dcc8749e3624",
       "url:https://jobright.ai/jobs/info/6b0f3597e67c242f7793f9bb",
       "jobright-e8647c1a145d",
-      "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed"
+      "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed",
+      "jobright-fe2ccc19feee",
+      "url:https://jobright.ai/jobs/info/6a69b4508693c23e7fb7713f"
     ]
   }
 }
