@@ -1,86 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-plaid-9d8a139c-8f99-4049-b7bd-8de693820d7b",
-      "seen_at": "2026-11-02T11:01:26.510932+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/plaid/9d8a139c-8f99-4049-b7bd-8de693820d7b",
-      "seen_at": "2026-11-02T11:01:26.511469+00:00"
-    },
-    {
-      "id": "ashby-plaid-8d8378cf-edf2-4c86-afcc-49df91ece2e4",
-      "seen_at": "2026-11-02T11:01:26.511937+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/plaid/8d8378cf-edf2-4c86-afcc-49df91ece2e4",
-      "seen_at": "2026-11-02T11:01:26.512373+00:00"
-    },
-    {
-      "id": "jobright-234237b7f7fd",
-      "seen_at": "2026-11-02T11:01:26.512805+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae84d266c51033758f3f822",
-      "seen_at": "2026-11-02T11:01:26.513240+00:00"
-    },
-    {
-      "id": "jobright-37eb177b32ab",
-      "seen_at": "2026-11-02T11:01:26.513690+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae84a77a2a252e21942628f",
-      "seen_at": "2026-11-02T11:01:26.514109+00:00"
-    },
-    {
-      "id": "jobright-86753bba14d6",
-      "seen_at": "2026-11-02T11:01:26.514551+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae846096c51033758f3f685",
-      "seen_at": "2026-11-02T11:01:26.514969+00:00"
-    },
-    {
-      "id": "jobright-f80fb185adcb",
-      "seen_at": "2026-11-02T11:01:26.515426+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae845cb77c09cb3bd4baa61",
-      "seen_at": "2026-11-02T11:01:26.515844+00:00"
-    },
-    {
-      "id": "jobright-05f956cc0645",
-      "seen_at": "2026-11-02T11:01:26.516354+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae82940bad9293a40a44346",
-      "seen_at": "2026-11-02T11:01:26.516776+00:00"
-    },
-    {
-      "id": "jobright-8bb4bc773578",
-      "seen_at": "2026-11-02T11:01:26.517207+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae824ed77c09cb3bd4b9f53",
-      "seen_at": "2026-11-02T11:01:26.517646+00:00"
-    },
-    {
-      "id": "jobright-d7b996ea3c42",
-      "seen_at": "2026-11-02T11:01:26.518074+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae81aec03f4a1104b252306",
-      "seen_at": "2026-11-02T11:01:26.518507+00:00"
-    },
-    {
-      "id": "jobright-f9835182e7a8",
-      "seen_at": "2026-11-02T11:01:27.713937+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae852bf6c51033758f3f9eb",
-      "seen_at": "2026-11-02T11:01:27.714425+00:00"
-    },
-    {
       "id": "workday-capitalone-R1004484",
       "seen_at": "2026-11-02T11:31:37.569199+00:00"
     },
@@ -22497,12 +22417,10 @@
       "seen_at": "2026-12-02T11:03:25.810783+00:00"
     }
   ],
-  "last_run": "2026-12-02T11:03:25.928386+00:00",
+  "last_run": "2026-12-02T11:33:20.443601+00:00",
   "total_notified": 14015,
   "channels": {
     "pm-jobs": [
-      "jobright-f9835182e7a8",
-      "url:https://jobright.ai/jobs/info/6ae852bf6c51033758f3f9eb",
       "zapply-3ca134d2e6e5",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2029139",
       "jobright-0680b3d392ff",
@@ -23539,24 +23457,6 @@
       "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9"
     ],
     "swe-ai-full-time": [
-      "ashby-plaid-9d8a139c-8f99-4049-b7bd-8de693820d7b",
-      "url:https://jobs.ashbyhq.com/plaid/9d8a139c-8f99-4049-b7bd-8de693820d7b",
-      "ashby-plaid-8d8378cf-edf2-4c86-afcc-49df91ece2e4",
-      "url:https://jobs.ashbyhq.com/plaid/8d8378cf-edf2-4c86-afcc-49df91ece2e4",
-      "jobright-234237b7f7fd",
-      "url:https://jobright.ai/jobs/info/6ae84d266c51033758f3f822",
-      "jobright-37eb177b32ab",
-      "url:https://jobright.ai/jobs/info/6ae84a77a2a252e21942628f",
-      "jobright-86753bba14d6",
-      "url:https://jobright.ai/jobs/info/6ae846096c51033758f3f685",
-      "jobright-f80fb185adcb",
-      "url:https://jobright.ai/jobs/info/6ae845cb77c09cb3bd4baa61",
-      "jobright-05f956cc0645",
-      "url:https://jobright.ai/jobs/info/6ae82940bad9293a40a44346",
-      "jobright-8bb4bc773578",
-      "url:https://jobright.ai/jobs/info/6ae824ed77c09cb3bd4b9f53",
-      "jobright-d7b996ea3c42",
-      "url:https://jobright.ai/jobs/info/6ae81aec03f4a1104b252306",
       "workday-capitalone-R1004484",
       "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Software-Engineer---Stack--AWS--Java--JavaScript--TypeScript-_R1004484-1",
       "jobright-7fcc8cfc44f8",
