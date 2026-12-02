@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "lever-palantir-ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
-      "seen_at": "2026-11-02T22:31:17.155570+00:00"
-    },
-    {
-      "id": "url:https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
-      "seen_at": "2026-11-02T22:31:17.156190+00:00"
-    },
-    {
-      "id": "lever-palantir-6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
-      "seen_at": "2026-11-02T22:31:17.156732+00:00"
-    },
-    {
-      "id": "url:https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
-      "seen_at": "2026-11-02T22:31:17.157244+00:00"
-    },
-    {
-      "id": "greenhouse-snorkelai-6240913004",
-      "seen_at": "2026-11-02T22:31:17.157765+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/snorkelai/jobs/6240913004",
-      "seen_at": "2026-11-02T22:31:17.158196+00:00"
-    },
-    {
-      "id": "zapply-8062aee1e0fc",
-      "seen_at": "2026-11-02T22:31:19.351433+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047422",
-      "seen_at": "2026-11-02T22:31:19.352000+00:00"
-    },
-    {
       "id": "jobright-aff508fe1852",
       "seen_at": "2026-11-02T23:01:21.603618+00:00"
     },
@@ -22471,14 +22439,156 @@
     {
       "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
       "seen_at": "2026-12-02T22:33:13.837278+00:00"
+    },
+    {
+      "id": "zapply-40acbf13192a",
+      "seen_at": "2026-12-02T23:03:15.945248+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1324186",
+      "seen_at": "2026-12-02T23:03:15.945714+00:00"
+    },
+    {
+      "id": "jobright-dd52d5deb163",
+      "seen_at": "2026-12-02T23:03:15.946118+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad7ebfae4b94611ab84a572",
+      "seen_at": "2026-12-02T23:03:15.946523+00:00"
+    },
+    {
+      "id": "greenhouse-coreweave-4732095006",
+      "seen_at": "2026-12-02T23:03:19.218554+00:00"
+    },
+    {
+      "id": "url:https://coreweave.com/careers/job",
+      "seen_at": "2026-12-02T23:03:19.219004+00:00"
+    },
+    {
+      "id": "ashby-cerebras-aa63c764-2bca-479f-92eb-e2e2c942e383",
+      "seen_at": "2026-12-02T23:03:19.219458+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383",
+      "seen_at": "2026-12-02T23:03:19.219847+00:00"
+    },
+    {
+      "id": "zapply-9fe99d624716",
+      "seen_at": "2026-12-02T23:03:19.220204+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-esri-5312170007",
+      "seen_at": "2026-12-02T23:03:19.220578+00:00"
+    },
+    {
+      "id": "jobright-825f07705efc",
+      "seen_at": "2026-12-02T23:03:19.220956+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b107d884594df9bdec1e3ad",
+      "seen_at": "2026-12-02T23:03:19.221326+00:00"
+    },
+    {
+      "id": "jobright-1e54b99a4bb8",
+      "seen_at": "2026-12-02T23:03:19.221699+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b107d85311724ec505f9da4",
+      "seen_at": "2026-12-02T23:03:19.222054+00:00"
+    },
+    {
+      "id": "jobright-e8441c856604",
+      "seen_at": "2026-12-02T23:03:19.222441+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b107117311724ec505f97d9",
+      "seen_at": "2026-12-02T23:03:19.222793+00:00"
+    },
+    {
+      "id": "jobright-4435e7123579",
+      "seen_at": "2026-12-02T23:03:19.223157+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b106d63311724ec505f967b",
+      "seen_at": "2026-12-02T23:03:19.223531+00:00"
+    },
+    {
+      "id": "applyguy-5df9abb9-bcf0-42bc-b05b-9d14d2825e22",
+      "seen_at": "2026-12-02T23:03:19.223897+00:00"
+    },
+    {
+      "id": "url:https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Chicago-IL/Software-engineer-1---AI-ML-Engineer--Generative-AI-_2026-0027055",
+      "seen_at": "2026-12-02T23:03:19.224253+00:00"
+    },
+    {
+      "id": "workday-adobe-R173577",
+      "seen_at": "2026-12-02T23:03:19.224596+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577",
+      "seen_at": "2026-12-02T23:03:19.224945+00:00"
+    },
+    {
+      "id": "jobright-bd1fe4081299",
+      "seen_at": "2026-12-02T23:03:19.225302+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b107d689889c8801051a88f",
+      "seen_at": "2026-12-02T23:03:19.225656+00:00"
+    },
+    {
+      "id": "jobright-37431b542c8a",
+      "seen_at": "2026-12-02T23:03:19.226017+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1077e90e58d1ef57a42ff7",
+      "seen_at": "2026-12-02T23:03:19.226378+00:00"
+    },
+    {
+      "id": "jobright-bee1745e39cc",
+      "seen_at": "2026-12-02T23:03:26.279848+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b107d2e0e58d1ef57a43237",
+      "seen_at": "2026-12-02T23:03:26.280319+00:00"
+    },
+    {
+      "id": "jobright-1b77866d8c50",
+      "seen_at": "2026-12-02T23:03:26.280763+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b107be69889c8801051a7ca",
+      "seen_at": "2026-12-02T23:03:26.281194+00:00"
+    },
+    {
+      "id": "jobright-0b60f9025817",
+      "seen_at": "2026-12-02T23:03:26.281588+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10756e9889c8801051a4fe",
+      "seen_at": "2026-12-02T23:03:26.281914+00:00"
+    },
+    {
+      "id": "jobright-3e3e2ba97d65",
+      "seen_at": "2026-12-02T23:03:26.282249+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1069af311724ec505f94a8",
+      "seen_at": "2026-12-02T23:03:26.282564+00:00"
+    },
+    {
+      "id": "jobright-2defb64cadd1",
+      "seen_at": "2026-12-02T23:03:26.282884+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10692a9889c88010519f36",
+      "seen_at": "2026-12-02T23:03:26.283196+00:00"
     }
   ],
-  "last_run": "2026-12-02T22:33:17.738141+00:00",
-  "total_notified": 14096,
+  "last_run": "2026-12-02T23:03:26.586053+00:00",
+  "total_notified": 14114,
   "channels": {
     "pm-jobs": [
-      "zapply-8062aee1e0fc",
-      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047422",
       "zapply-e03a76e814c0",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2023411",
       "workday-nvidia-JR2023411",
@@ -23503,15 +23613,13 @@
       "zapply-9b4727295fe0",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210802075",
       "zapply-0cbfaf1be613",
-      "url:https://zapply.jobs/l/d/oracle-cummins-2443464"
+      "url:https://zapply.jobs/l/d/oracle-cummins-2443464",
+      "zapply-40acbf13192a",
+      "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1324186",
+      "jobright-dd52d5deb163",
+      "url:https://jobright.ai/jobs/info/6ad7ebfae4b94611ab84a572"
     ],
     "swe-ai-full-time": [
-      "lever-palantir-ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
-      "url:https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
-      "lever-palantir-6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
-      "url:https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
-      "greenhouse-snorkelai-6240913004",
-      "url:https://job-boards.greenhouse.io/snorkelai/jobs/6240913004",
       "jobright-aff508fe1852",
       "url:https://jobright.ai/jobs/info/6ae8fdc56c51033758f45237",
       "jobright-6724120186df",
@@ -27700,7 +27808,29 @@
       "amazon-10619546",
       "url:https://www.amazon.jobs/en/jobs/10619546/applied-scientist-reinforcement-learning-agi",
       "workday-adobe-R173589",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589"
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+      "greenhouse-coreweave-4732095006",
+      "url:https://coreweave.com/careers/job",
+      "ashby-cerebras-aa63c764-2bca-479f-92eb-e2e2c942e383",
+      "url:https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383",
+      "zapply-9fe99d624716",
+      "url:https://zapply.jobs/l/d/greenhouse-esri-5312170007",
+      "jobright-825f07705efc",
+      "url:https://jobright.ai/jobs/info/6b107d884594df9bdec1e3ad",
+      "jobright-1e54b99a4bb8",
+      "url:https://jobright.ai/jobs/info/6b107d85311724ec505f9da4",
+      "jobright-e8441c856604",
+      "url:https://jobright.ai/jobs/info/6b107117311724ec505f97d9",
+      "jobright-4435e7123579",
+      "url:https://jobright.ai/jobs/info/6b106d63311724ec505f967b",
+      "applyguy-5df9abb9-bcf0-42bc-b05b-9d14d2825e22",
+      "url:https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Chicago-IL/Software-engineer-1---AI-ML-Engineer--Generative-AI-_2026-0027055",
+      "workday-adobe-R173577",
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577",
+      "jobright-bd1fe4081299",
+      "url:https://jobright.ai/jobs/info/6b107d689889c8801051a88f",
+      "jobright-37431b542c8a",
+      "url:https://jobright.ai/jobs/info/6b1077e90e58d1ef57a42ff7"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28106,7 +28236,17 @@
       "workday-pg-R000163289",
       "url:https://pg.wd5.myworkdayjobs.com/1000/job/BOSTON-GO--TECH-CENTER/Financial-Analyst---Forecasting--Reporting---Digital-Transformation_R000163289",
       "jobright-64b2d6998aee",
-      "url:https://jobright.ai/jobs/info/6b10667a2359c0f0a54eb66e"
+      "url:https://jobright.ai/jobs/info/6b10667a2359c0f0a54eb66e",
+      "jobright-bee1745e39cc",
+      "url:https://jobright.ai/jobs/info/6b107d2e0e58d1ef57a43237",
+      "jobright-1b77866d8c50",
+      "url:https://jobright.ai/jobs/info/6b107be69889c8801051a7ca",
+      "jobright-0b60f9025817",
+      "url:https://jobright.ai/jobs/info/6b10756e9889c8801051a4fe",
+      "jobright-3e3e2ba97d65",
+      "url:https://jobright.ai/jobs/info/6b1069af311724ec505f94a8",
+      "jobright-2defb64cadd1",
+      "url:https://jobright.ai/jobs/info/6b10692a9889c88010519f36"
     ]
   }
 }
