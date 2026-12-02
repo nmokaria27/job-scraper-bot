@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-cd6f88026ae0",
-      "seen_at": "2026-11-02T15:31:25.375103+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4662",
-      "seen_at": "2026-11-02T15:31:25.375590+00:00"
-    },
-    {
-      "id": "zapply-6b4391d1be30",
-      "seen_at": "2026-11-02T15:31:25.376025+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-synechron-synechroncareers-JR1045819",
-      "seen_at": "2026-11-02T15:31:25.376441+00:00"
-    },
-    {
       "id": "simplify-10be1db7-3520-4bf0-bf9b-642f5e2f703b",
       "seen_at": "2026-11-02T16:01:25.272893+00:00"
     },
@@ -22399,16 +22383,52 @@
     {
       "id": "url:https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion",
       "seen_at": "2026-12-02T15:33:07.014816+00:00"
+    },
+    {
+      "id": "zapply-553ce6e53f6c",
+      "seen_at": "2026-12-02T16:03:32.497294+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/google-132375755362312902",
+      "seen_at": "2026-12-02T16:03:32.497755+00:00"
+    },
+    {
+      "id": "simplify-55c81698-7c96-4416-a407-d50dd5bc93fb",
+      "seen_at": "2026-12-02T16:03:34.702335+00:00"
+    },
+    {
+      "id": "url:https://careers-cotiviti.icims.com/jobs/20757/job",
+      "seen_at": "2026-12-02T16:03:34.702789+00:00"
+    },
+    {
+      "id": "jobright-1983ee98a8b9",
+      "seen_at": "2026-12-02T16:03:34.703176+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b102c459889c88010516ec1",
+      "seen_at": "2026-12-02T16:03:34.703570+00:00"
+    },
+    {
+      "id": "jobright-5d83604cfd82",
+      "seen_at": "2026-12-02T16:03:34.703979+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad9328d39284cd52428545d",
+      "seen_at": "2026-12-02T16:03:34.704349+00:00"
+    },
+    {
+      "id": "jobright-e8647c1a145d",
+      "seen_at": "2026-12-02T16:03:39.881200+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed",
+      "seen_at": "2026-12-02T16:03:39.881758+00:00"
     }
   ],
-  "last_run": "2026-12-02T15:33:09.578954+00:00",
-  "total_notified": 14024,
+  "last_run": "2026-12-02T16:03:40.047627+00:00",
+  "total_notified": 14029,
   "channels": {
     "pm-jobs": [
-      "zapply-cd6f88026ae0",
-      "url:https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4662",
-      "zapply-6b4391d1be30",
-      "url:https://zapply.jobs/l/d/workday-synechron-synechroncareers-JR1045819",
       "zapply-0147ad911a90",
       "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10401127",
       "zapply-e80cd5a3233d",
@@ -23436,7 +23456,9 @@
       "zapply-02b503becb1f",
       "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71078",
       "zapply-27097a34c76e",
-      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71076"
+      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71076",
+      "zapply-553ce6e53f6c",
+      "url:https://zapply.jobs/l/d/google-132375755362312902"
     ],
     "swe-ai-full-time": [
       "simplify-10be1db7-3520-4bf0-bf9b-642f5e2f703b",
@@ -27629,7 +27651,13 @@
       "applyguy-4600597b-ee57-4da6-b281-459b934f0f75",
       "url:https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
       "applyguy-8d559019-e732-4d5f-af02-a3f70a0f7f27",
-      "url:https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion"
+      "url:https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion",
+      "simplify-55c81698-7c96-4416-a407-d50dd5bc93fb",
+      "url:https://careers-cotiviti.icims.com/jobs/20757/job",
+      "jobright-1983ee98a8b9",
+      "url:https://jobright.ai/jobs/info/6b102c459889c88010516ec1",
+      "jobright-5d83604cfd82",
+      "url:https://jobright.ai/jobs/info/6ad9328d39284cd52428545d"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28017,7 +28045,9 @@
       "jobright-3f304bbaf429",
       "url:https://jobright.ai/jobs/info/6b0f682eadb1c9c7ace6cf28",
       "jobright-dcc8749e3624",
-      "url:https://jobright.ai/jobs/info/6b0f3597e67c242f7793f9bb"
+      "url:https://jobright.ai/jobs/info/6b0f3597e67c242f7793f9bb",
+      "jobright-e8647c1a145d",
+      "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed"
     ]
   }
 }
