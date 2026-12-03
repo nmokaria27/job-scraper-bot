@@ -22623,10 +22623,66 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10619921/applied-scientist-prime-video-ads-science",
       "seen_at": "2026-12-03T13:04:58.472443+00:00"
+    },
+    {
+      "id": "zapply-cb6254b5b8a8",
+      "seen_at": "2026-12-03T14:04:33.408754+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-regalrexnord-careers-R26_06414",
+      "seen_at": "2026-12-03T14:04:33.409195+00:00"
+    },
+    {
+      "id": "jobright-ccc4bb91e096",
+      "seen_at": "2026-12-03T14:04:33.409609+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1164fd2334ce8f253bdbd2",
+      "seen_at": "2026-12-03T14:04:33.409964+00:00"
+    },
+    {
+      "id": "jobright-07ad67eaae5f",
+      "seen_at": "2026-12-03T14:04:33.410312+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aa9d9466d0edc2d91b0bfb8",
+      "seen_at": "2026-12-03T14:04:33.410644+00:00"
+    },
+    {
+      "id": "jobright-6b7ac2ad464e",
+      "seen_at": "2026-12-03T14:04:33.410968+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a9b9322fe45b8490f608970",
+      "seen_at": "2026-12-03T14:04:33.411274+00:00"
+    },
+    {
+      "id": "jobright-5f53abb6b25f",
+      "seen_at": "2026-12-03T14:04:33.411591+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a8618704afae74a083436a4",
+      "seen_at": "2026-12-03T14:04:33.411924+00:00"
+    },
+    {
+      "id": "jobright-1e32aebcd8e3",
+      "seen_at": "2026-12-03T14:04:33.412256+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a8604262f4f0014cae278fd",
+      "seen_at": "2026-12-03T14:04:33.412602+00:00"
+    },
+    {
+      "id": "jobright-eb1fc3ffd2e3",
+      "seen_at": "2026-12-03T14:04:39.601089+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6abbe3eeb23c6fb2b81a36de",
+      "seen_at": "2026-12-03T14:04:39.601477+00:00"
     }
   ],
-  "last_run": "2026-12-03T13:34:36.865996+00:00",
-  "total_notified": 14188,
+  "last_run": "2026-12-03T14:04:39.897098+00:00",
+  "total_notified": 14195,
   "channels": {
     "pm-jobs": [
       "zapply-d863224125c5",
@@ -27866,7 +27922,19 @@
       "jobright-29ea960400a9",
       "url:https://jobright.ai/jobs/info/6a6ffdc1160eda5948e8d14b",
       "amazon-10619921",
-      "url:https://www.amazon.jobs/en/jobs/10619921/applied-scientist-prime-video-ads-science"
+      "url:https://www.amazon.jobs/en/jobs/10619921/applied-scientist-prime-video-ads-science",
+      "zapply-cb6254b5b8a8",
+      "url:https://zapply.jobs/l/d/workday-regalrexnord-careers-R26_06414",
+      "jobright-ccc4bb91e096",
+      "url:https://jobright.ai/jobs/info/6b1164fd2334ce8f253bdbd2",
+      "jobright-07ad67eaae5f",
+      "url:https://jobright.ai/jobs/info/6aa9d9466d0edc2d91b0bfb8",
+      "jobright-6b7ac2ad464e",
+      "url:https://jobright.ai/jobs/info/6a9b9322fe45b8490f608970",
+      "jobright-5f53abb6b25f",
+      "url:https://jobright.ai/jobs/info/6a8618704afae74a083436a4",
+      "jobright-1e32aebcd8e3",
+      "url:https://jobright.ai/jobs/info/6a8604262f4f0014cae278fd"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28296,7 +28364,9 @@
       "jobright-694ac9563fe1",
       "url:https://jobright.ai/jobs/info/6b10f87221c4a2a667e95288",
       "jobright-cc2c07b46c33",
-      "url:https://jobright.ai/jobs/info/6b113975a82eed946e8778f9"
+      "url:https://jobright.ai/jobs/info/6b113975a82eed946e8778f9",
+      "jobright-eb1fc3ffd2e3",
+      "url:https://jobright.ai/jobs/info/6abbe3eeb23c6fb2b81a36de"
     ]
   }
 }
