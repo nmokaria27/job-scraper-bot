@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10595504",
-      "seen_at": "2026-11-03T17:31:19.746323+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10595504/applied-scientist-agi",
-      "seen_at": "2026-11-03T17:31:19.747106+00:00"
-    },
-    {
-      "id": "zapply-c5a429ccc668",
-      "seen_at": "2026-11-03T17:31:21.675199+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-vertiv-20285125",
-      "seen_at": "2026-11-03T17:31:21.675904+00:00"
-    },
-    {
       "id": "jobright-bf124a5b9d40",
       "seen_at": "2026-11-03T18:01:53.775604+00:00"
     },
@@ -22743,14 +22727,68 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10620128/applied-scientist-amazon-robotics-vulcan-amazon-robotics-vulcan-stow",
       "seen_at": "2026-12-03T17:34:59.520201+00:00"
+    },
+    {
+      "id": "jobright-f5ac6a9e4477",
+      "seen_at": "2026-12-03T18:04:30.784938+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b116ef51ea92104b5f813aa",
+      "seen_at": "2026-12-03T18:04:30.785357+00:00"
+    },
+    {
+      "id": "jobright-7b3e92bc1829",
+      "seen_at": "2026-12-03T18:04:30.785710+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1192c52334ce8f253bf03c",
+      "seen_at": "2026-12-03T18:04:30.785993+00:00"
+    },
+    {
+      "id": "ashby-thumbtack-f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "seen_at": "2026-12-03T18:04:32.834269+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "seen_at": "2026-12-03T18:04:32.834761+00:00"
+    },
+    {
+      "id": "jobright-eb8b4e06e37e",
+      "seen_at": "2026-12-03T18:04:32.835122+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1193fd1ea92104b5f82568",
+      "seen_at": "2026-12-03T18:04:32.835468+00:00"
+    },
+    {
+      "id": "jobright-81a37501ebff",
+      "seen_at": "2026-12-03T18:04:32.835810+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad7ed2052aa6152bb6a10b1",
+      "seen_at": "2026-12-03T18:04:32.836117+00:00"
+    },
+    {
+      "id": "jobright-f205d40dc2fc",
+      "seen_at": "2026-12-03T18:04:32.836458+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a0f500d83d714428981e885",
+      "seen_at": "2026-12-03T18:04:32.836776+00:00"
+    },
+    {
+      "id": "jobright-53155a5c24b6",
+      "seen_at": "2026-12-03T18:04:39.048964+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1194a13e3468f6f3db7d55",
+      "seen_at": "2026-12-03T18:04:39.049368+00:00"
     }
   ],
-  "last_run": "2026-12-03T17:35:04.451246+00:00",
-  "total_notified": 14220,
+  "last_run": "2026-12-03T18:04:39.404836+00:00",
+  "total_notified": 14227,
   "channels": {
     "pm-jobs": [
-      "zapply-c5a429ccc668",
-      "url:https://zapply.jobs/l/d/oracle-vertiv-20285125",
       "zapply-318d1ef788d0",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2019819",
       "jobright-045f4fe208cd",
@@ -23777,11 +23815,13 @@
       "zapply-979b0510ef15",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812161",
       "greenhouse-roblox-8350310",
-      "url:https://careers.roblox.com/jobs/8350310"
+      "url:https://careers.roblox.com/jobs/8350310",
+      "jobright-f5ac6a9e4477",
+      "url:https://jobright.ai/jobs/info/6b116ef51ea92104b5f813aa",
+      "jobright-7b3e92bc1829",
+      "url:https://jobright.ai/jobs/info/6b1192c52334ce8f253bf03c"
     ],
     "swe-ai-full-time": [
-      "amazon-10595504",
-      "url:https://www.amazon.jobs/en/jobs/10595504/applied-scientist-agi",
       "jobright-bf124a5b9d40",
       "url:https://jobright.ai/jobs/info/6adbcbb45dc7953215a34c40",
       "jobright-fd3066fb77de",
@@ -28006,7 +28046,15 @@
       "ashby-perplexity-b36dddf5-83e6-465a-8009-01c32e284c44",
       "url:https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44",
       "amazon-10620128",
-      "url:https://www.amazon.jobs/en/jobs/10620128/applied-scientist-amazon-robotics-vulcan-amazon-robotics-vulcan-stow"
+      "url:https://www.amazon.jobs/en/jobs/10620128/applied-scientist-amazon-robotics-vulcan-amazon-robotics-vulcan-stow",
+      "ashby-thumbtack-f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "url:https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae",
+      "jobright-eb8b4e06e37e",
+      "url:https://jobright.ai/jobs/info/6b1193fd1ea92104b5f82568",
+      "jobright-81a37501ebff",
+      "url:https://jobright.ai/jobs/info/6ad7ed2052aa6152bb6a10b1",
+      "jobright-f205d40dc2fc",
+      "url:https://jobright.ai/jobs/info/6a0f500d83d714428981e885"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28446,7 +28494,9 @@
       "zapply-0b669f28a49c",
       "url:https://zapply.jobs/l/d/workday-crowe-external-careers-R-52592",
       "jobright-08f3c5aa1f5f",
-      "url:https://jobright.ai/jobs/info/6b1189f23a8d78505c9bbb4e"
+      "url:https://jobright.ai/jobs/info/6b1189f23a8d78505c9bbb4e",
+      "jobright-53155a5c24b6",
+      "url:https://jobright.ai/jobs/info/6b1194a13e3468f6f3db7d55"
     ]
   }
 }
