@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-e2f9f3fd1da3",
-      "seen_at": "2026-11-03T02:01:28.982820+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae9277803f4a1104b25a226",
-      "seen_at": "2026-11-03T02:01:28.983321+00:00"
-    },
-    {
-      "id": "jobright-64c017e7a64b",
-      "seen_at": "2026-11-03T02:01:28.983806+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae91f9ba2a252e21942cf5b",
-      "seen_at": "2026-11-03T02:01:28.984284+00:00"
-    },
-    {
       "id": "gradtracker-1a732e9ab8ce",
       "seen_at": "2026-11-03T02:38:16.588236+00:00"
     },
@@ -22505,7 +22489,7 @@
       "seen_at": "2026-12-03T02:04:10.335324+00:00"
     }
   ],
-  "last_run": "2026-12-03T02:04:14.810488+00:00",
+  "last_run": "2026-12-03T02:34:33.719675+00:00",
   "total_notified": 14141,
   "channels": {
     "pm-jobs": [
@@ -23536,10 +23520,6 @@
       "url:https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1509501"
     ],
     "swe-ai-full-time": [
-      "jobright-e2f9f3fd1da3",
-      "url:https://jobright.ai/jobs/info/6ae9277803f4a1104b25a226",
-      "jobright-64c017e7a64b",
-      "url:https://jobright.ai/jobs/info/6ae91f9ba2a252e21942cf5b",
       "gradtracker-1a732e9ab8ce",
       "url:https://www.amazon.jobs/en/jobs/10591621/software-development-engineer-aws-ec2-nitro-team",
       "jobright-e1c31fa611f7",
