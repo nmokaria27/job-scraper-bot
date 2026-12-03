@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-reddit-8337444",
-      "seen_at": "2026-11-02T23:31:11.617620+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/reddit/jobs/8337444",
-      "seen_at": "2026-11-02T23:31:11.618042+00:00"
-    },
-    {
-      "id": "zapply-786d0250a3d0",
-      "seen_at": "2026-11-02T23:31:11.618387+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-verkada-5280545007",
-      "seen_at": "2026-11-02T23:31:11.618711+00:00"
-    },
-    {
       "id": "ashby-applied-48bab48f-c708-40b6-ac2c-36bb704287b3",
       "seen_at": "2026-11-03T00:01:30.266103+00:00"
     },
@@ -22479,10 +22463,90 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173589",
       "seen_at": "2026-12-02T23:33:23.107976+00:00"
+    },
+    {
+      "id": "simplify-21f8170a-4827-455a-adc2-63d5abc8f4b1",
+      "seen_at": "2026-12-03T00:04:16.948544+00:00"
+    },
+    {
+      "id": "url:https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091",
+      "seen_at": "2026-12-03T00:04:16.949140+00:00"
+    },
+    {
+      "id": "jobright-962569a830aa",
+      "seen_at": "2026-12-03T00:04:16.949604+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1099eca32d5866a7ba8775",
+      "seen_at": "2026-12-03T00:04:16.950047+00:00"
+    },
+    {
+      "id": "jobright-c58653aac918",
+      "seen_at": "2026-12-03T00:04:16.950526+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1097c8ff5c11daedfe445c",
+      "seen_at": "2026-12-03T00:04:16.950895+00:00"
+    },
+    {
+      "id": "jobright-436b9ffd14de",
+      "seen_at": "2026-12-03T00:04:16.951281+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afe0da7758942b6422b6e30",
+      "seen_at": "2026-12-03T00:04:16.951663+00:00"
+    },
+    {
+      "id": "jobright-2c9607e197fd",
+      "seen_at": "2026-12-03T00:04:16.952036+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1086934594df9bdec1ed27",
+      "seen_at": "2026-12-03T00:04:16.952401+00:00"
+    },
+    {
+      "id": "jobright-ff171a1a6ef4",
+      "seen_at": "2026-12-03T00:04:16.952802+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10867c9889c8801051b1e5",
+      "seen_at": "2026-12-03T00:04:16.953156+00:00"
+    },
+    {
+      "id": "jobright-29180328677c",
+      "seen_at": "2026-12-03T00:04:16.953535+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/690e5b98221b890c2780d204",
+      "seen_at": "2026-12-03T00:04:16.953911+00:00"
+    },
+    {
+      "id": "amazon-10619623",
+      "seen_at": "2026-12-03T00:04:16.954276+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10619623/applied-scientist-mobile-manipulation-robotics-i-o",
+      "seen_at": "2026-12-03T00:04:16.954648+00:00"
+    },
+    {
+      "id": "jobright-c3e2d695d6fe",
+      "seen_at": "2026-12-03T00:04:23.544282+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b109072fb61782b6f9d0b41",
+      "seen_at": "2026-12-03T00:04:23.544842+00:00"
+    },
+    {
+      "id": "jobright-951cc11a0bff",
+      "seen_at": "2026-12-03T00:04:23.545318+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1064db0e58d1ef57a42571",
+      "seen_at": "2026-12-03T00:04:23.545797+00:00"
     }
   ],
-  "last_run": "2026-12-02T23:33:26.910362+00:00",
-  "total_notified": 14118,
+  "last_run": "2026-12-03T00:04:26.178489+00:00",
+  "total_notified": 14128,
   "channels": {
     "pm-jobs": [
       "lever-waabi-f7fb4fdb-b4df-4fbc-8f56-bdcfbf015c26",
@@ -23514,10 +23578,6 @@
       "url:https://zapply.jobs/l/d/workday-citi-2-261013429"
     ],
     "swe-ai-full-time": [
-      "greenhouse-reddit-8337444",
-      "url:https://job-boards.greenhouse.io/reddit/jobs/8337444",
-      "zapply-786d0250a3d0",
-      "url:https://zapply.jobs/l/d/greenhouse-verkada-5280545007",
       "ashby-applied-48bab48f-c708-40b6-ac2c-36bb704287b3",
       "url:https://jobs.ashbyhq.com/applied/48bab48f-c708-40b6-ac2c-36bb704287b3",
       "simplify-4d9ef4fb-994c-4b00-b432-639a505fc699",
@@ -27700,7 +27760,23 @@
       "zapply-45f7b9cea35f",
       "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577",
       "zapply-4e4a55ef86e7",
-      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173589"
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173589",
+      "simplify-21f8170a-4827-455a-adc2-63d5abc8f4b1",
+      "url:https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091",
+      "jobright-962569a830aa",
+      "url:https://jobright.ai/jobs/info/6b1099eca32d5866a7ba8775",
+      "jobright-c58653aac918",
+      "url:https://jobright.ai/jobs/info/6b1097c8ff5c11daedfe445c",
+      "jobright-436b9ffd14de",
+      "url:https://jobright.ai/jobs/info/6afe0da7758942b6422b6e30",
+      "jobright-2c9607e197fd",
+      "url:https://jobright.ai/jobs/info/6b1086934594df9bdec1ed27",
+      "jobright-ff171a1a6ef4",
+      "url:https://jobright.ai/jobs/info/6b10867c9889c8801051b1e5",
+      "jobright-29180328677c",
+      "url:https://jobright.ai/jobs/info/690e5b98221b890c2780d204",
+      "amazon-10619623",
+      "url:https://www.amazon.jobs/en/jobs/10619623/applied-scientist-mobile-manipulation-robotics-i-o"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28116,7 +28192,11 @@
       "jobright-3e3e2ba97d65",
       "url:https://jobright.ai/jobs/info/6b1069af311724ec505f94a8",
       "jobright-2defb64cadd1",
-      "url:https://jobright.ai/jobs/info/6b10692a9889c88010519f36"
+      "url:https://jobright.ai/jobs/info/6b10692a9889c88010519f36",
+      "jobright-c3e2d695d6fe",
+      "url:https://jobright.ai/jobs/info/6b109072fb61782b6f9d0b41",
+      "jobright-951cc11a0bff",
+      "url:https://jobright.ai/jobs/info/6b1064db0e58d1ef57a42571"
     ]
   }
 }
