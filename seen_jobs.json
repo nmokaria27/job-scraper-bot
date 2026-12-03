@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-janestreet-8922042002",
-      "seen_at": "2026-11-03T20:31:26.978369+00:00"
-    },
-    {
-      "id": "url:https://www.janestreet.com/join-jane-street/apply/8922042002",
-      "seen_at": "2026-11-03T20:31:26.978951+00:00"
-    },
-    {
-      "id": "simplify-e8764904-db74-45be-ae45-a194c869f494",
-      "seen_at": "2026-11-03T20:31:26.979479+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1ec",
-      "seen_at": "2026-11-03T20:31:26.979929+00:00"
-    },
-    {
-      "id": "amazon-10595865",
-      "seen_at": "2026-11-03T20:31:26.980369+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10595865/software-development-engineer-bottlerocket",
-      "seen_at": "2026-11-03T20:31:26.980835+00:00"
-    },
-    {
-      "id": "zapply-87ad5d91a9e7",
-      "seen_at": "2026-11-03T20:31:30.623220+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-blackrock-blackrock-professional-R266683",
-      "seen_at": "2026-11-03T20:31:30.623704+00:00"
-    },
-    {
       "id": "zapply-b02ab4744f0f",
       "seen_at": "2026-11-03T21:01:39.326071+00:00"
     },
@@ -22671,14 +22639,44 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aea278dfc85f3a394330d1c",
       "seen_at": "2026-12-03T20:34:02.845264+00:00"
+    },
+    {
+      "id": "jobright-876ce292a36d",
+      "seen_at": "2026-12-03T21:03:39.655224+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11baf62334ce8f253c1c98",
+      "seen_at": "2026-12-03T21:03:39.655575+00:00"
+    },
+    {
+      "id": "gradtracker-ada27d7daba3",
+      "seen_at": "2026-12-03T21:03:39.655877+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620164/software-development-engineer-adc2s",
+      "seen_at": "2026-12-03T21:03:39.656144+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR368681",
+      "seen_at": "2026-12-03T21:03:39.656415+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
+      "seen_at": "2026-12-03T21:03:39.656649+00:00"
+    },
+    {
+      "id": "jobright-640340f06c6f",
+      "seen_at": "2026-12-03T21:03:44.159318+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11c297a7230599b17dc0b0",
+      "seen_at": "2026-12-03T21:03:44.159583+00:00"
     }
   ],
-  "last_run": "2026-12-03T20:34:08.819906+00:00",
-  "total_notified": 14241,
+  "last_run": "2026-12-03T21:03:44.732623+00:00",
+  "total_notified": 14245,
   "channels": {
     "pm-jobs": [
-      "zapply-87ad5d91a9e7",
-      "url:https://zapply.jobs/l/d/workday-blackrock-blackrock-professional-R266683",
       "zapply-2625a0a54b81",
       "url:https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55248",
       "zapply-b655fd45a49e",
@@ -23700,12 +23698,6 @@
       "url:https://jobright.ai/jobs/info/6aa02a5ba2266b538d22e7ca"
     ],
     "swe-ai-full-time": [
-      "greenhouse-janestreet-8922042002",
-      "url:https://www.janestreet.com/join-jane-street/apply/8922042002",
-      "simplify-e8764904-db74-45be-ae45-a194c869f494",
-      "url:https://go.vansh.nyc/1ec",
-      "amazon-10595865",
-      "url:https://www.amazon.jobs/en/jobs/10595865/software-development-engineer-bottlerocket",
       "zapply-b02ab4744f0f",
       "url:https://zapply.jobs/l/d/amazon-5f03fd3d-d569-4493-90ea-31858026c3a8",
       "jobright-4b1fb40d5e33",
@@ -27908,7 +27900,13 @@
       "workday-nvidia-JR2027661",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
       "jobright-8a90bafd6535",
-      "url:https://jobright.ai/jobs/info/6aea278dfc85f3a394330d1c"
+      "url:https://jobright.ai/jobs/info/6aea278dfc85f3a394330d1c",
+      "jobright-876ce292a36d",
+      "url:https://jobright.ai/jobs/info/6b11baf62334ce8f253c1c98",
+      "gradtracker-ada27d7daba3",
+      "url:https://www.amazon.jobs/en/jobs/10620164/software-development-engineer-adc2s",
+      "workday-salesforce-JR368681",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28356,7 +28354,9 @@
       "jobright-61c7faa6992e",
       "url:https://jobright.ai/jobs/info/6b11ae182334ce8f253c11bb",
       "jobright-529d36bf332d",
-      "url:https://jobright.ai/jobs/info/6b1191292334ce8f253bef77"
+      "url:https://jobright.ai/jobs/info/6b1191292334ce8f253bef77",
+      "jobright-640340f06c6f",
+      "url:https://jobright.ai/jobs/info/6b11c297a7230599b17dc0b0"
     ]
   }
 }
