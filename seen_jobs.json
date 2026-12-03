@@ -22679,10 +22679,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6abbe3eeb23c6fb2b81a36de",
       "seen_at": "2026-12-03T14:04:39.601477+00:00"
+    },
+    {
+      "id": "zapply-fc24ac7c8399",
+      "seen_at": "2026-12-03T15:04:46.726926+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01373366",
+      "seen_at": "2026-12-03T15:04:46.727361+00:00"
+    },
+    {
+      "id": "jobright-010eca05059b",
+      "seen_at": "2026-12-03T15:04:46.727693+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10d5c854b2ba99e32cd4e3",
+      "seen_at": "2026-12-03T15:04:46.727987+00:00"
     }
   ],
-  "last_run": "2026-12-03T14:33:11.266836+00:00",
-  "total_notified": 14195,
+  "last_run": "2026-12-03T15:04:46.980974+00:00",
+  "total_notified": 14197,
   "channels": {
     "pm-jobs": [
       "zapply-d863224125c5",
@@ -28366,7 +28382,11 @@
       "jobright-cc2c07b46c33",
       "url:https://jobright.ai/jobs/info/6b113975a82eed946e8778f9",
       "jobright-eb1fc3ffd2e3",
-      "url:https://jobright.ai/jobs/info/6abbe3eeb23c6fb2b81a36de"
+      "url:https://jobright.ai/jobs/info/6abbe3eeb23c6fb2b81a36de",
+      "zapply-fc24ac7c8399",
+      "url:https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01373366",
+      "jobright-010eca05059b",
+      "url:https://jobright.ai/jobs/info/6b10d5c854b2ba99e32cd4e3"
     ]
   }
 }
