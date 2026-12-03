@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10595008",
-      "seen_at": "2026-11-03T01:31:09.097796+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10595008/software-development-engineer-promotions-calculations-lifecycle-pcl",
-      "seen_at": "2026-11-03T01:31:09.098116+00:00"
-    },
-    {
-      "id": "zapply-ca4f0086b906",
-      "seen_at": "2026-11-03T01:31:10.769982+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-rb-frs-R-0000033971",
-      "seen_at": "2026-11-03T01:31:10.770247+00:00"
-    },
-    {
       "id": "jobright-e2f9f3fd1da3",
       "seen_at": "2026-11-03T02:01:28.982820+00:00"
     },
@@ -22503,14 +22487,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b10aa86277b2b5c22f48c18",
       "seen_at": "2026-12-03T01:04:13.952733+00:00"
+    },
+    {
+      "id": "zapply-d282dd790454",
+      "seen_at": "2026-12-03T02:04:08.779969+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1509501",
+      "seen_at": "2026-12-03T02:04:08.780373+00:00"
+    },
+    {
+      "id": "zapply-1ec0806a5afd",
+      "seen_at": "2026-12-03T02:04:10.334842+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-analogdevices-external-R264914",
+      "seen_at": "2026-12-03T02:04:10.335324+00:00"
     }
   ],
-  "last_run": "2026-12-03T01:33:32.911460+00:00",
-  "total_notified": 14139,
+  "last_run": "2026-12-03T02:04:14.810488+00:00",
+  "total_notified": 14141,
   "channels": {
     "pm-jobs": [
-      "zapply-ca4f0086b906",
-      "url:https://zapply.jobs/l/d/workday-rb-frs-R-0000033971",
       "jobright-e519937ce3a9",
       "url:https://jobright.ai/jobs/info/6ae96642a291a1db4de23cbd",
       "zapply-41999b9205bf",
@@ -23533,11 +23531,11 @@
       "zapply-4c9ec7083019",
       "url:https://zapply.jobs/l/d/workday-citi-2-261013429",
       "zapply-9f10e3359055",
-      "url:https://zapply.jobs/l/d/workday-finra-finra-R-010470"
+      "url:https://zapply.jobs/l/d/workday-finra-finra-R-010470",
+      "zapply-d282dd790454",
+      "url:https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1509501"
     ],
     "swe-ai-full-time": [
-      "amazon-10595008",
-      "url:https://www.amazon.jobs/en/jobs/10595008/software-development-engineer-promotions-calculations-lifecycle-pcl",
       "jobright-e2f9f3fd1da3",
       "url:https://jobright.ai/jobs/info/6ae9277803f4a1104b25a226",
       "jobright-64c017e7a64b",
@@ -27722,7 +27720,9 @@
       "jobright-01fe35c207cd",
       "url:https://jobright.ai/jobs/info/6ad93503b0725dc268ddaf2b",
       "jobright-b90384ac246f",
-      "url:https://jobright.ai/jobs/info/6aa08c69a2266b538d23109f"
+      "url:https://jobright.ai/jobs/info/6aa08c69a2266b538d23109f",
+      "zapply-1ec0806a5afd",
+      "url:https://zapply.jobs/l/d/workday-analogdevices-external-R264914"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
