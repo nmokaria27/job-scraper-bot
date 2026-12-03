@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10594927",
-      "seen_at": "2026-11-03T00:31:14.732915+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10594927/embedded-software-engineer-leo-payload-radio",
-      "seen_at": "2026-11-03T00:31:14.733429+00:00"
-    },
-    {
-      "id": "amazon-10594926",
-      "seen_at": "2026-11-03T00:31:14.733939+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10594926/embedded-sde-payload-radio-gateway",
-      "seen_at": "2026-11-03T00:31:14.734375+00:00"
-    },
-    {
-      "id": "simplify-28dcb8c6-54eb-4643-b3a1-3e88e95fd009",
-      "seen_at": "2026-11-03T00:31:14.734832+00:00"
-    },
-    {
-      "id": "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24852",
-      "seen_at": "2026-11-03T00:31:14.735260+00:00"
-    },
-    {
       "id": "ashby-ramp-d8925f84-562f-470c-a5bd-4f6c20009361",
       "seen_at": "2026-11-03T01:01:31.769866+00:00"
     },
@@ -22519,10 +22495,58 @@
     {
       "id": "url:https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
       "seen_at": "2026-12-03T00:33:08.661740+00:00"
+    },
+    {
+      "id": "greenhouse-reddit-8415139",
+      "seen_at": "2026-12-03T01:04:08.051945+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "seen_at": "2026-12-03T01:04:08.052431+00:00"
+    },
+    {
+      "id": "lever-zoox-d6b1e528-9f98-4058-933c-5db49ccccb08",
+      "seen_at": "2026-12-03T01:04:08.052849+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+      "seen_at": "2026-12-03T01:04:08.053236+00:00"
+    },
+    {
+      "id": "jobright-01fe35c207cd",
+      "seen_at": "2026-12-03T01:04:08.053664+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad93503b0725dc268ddaf2b",
+      "seen_at": "2026-12-03T01:04:08.054038+00:00"
+    },
+    {
+      "id": "jobright-b90384ac246f",
+      "seen_at": "2026-12-03T01:04:08.054408+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aa08c69a2266b538d23109f",
+      "seen_at": "2026-12-03T01:04:08.054780+00:00"
+    },
+    {
+      "id": "jobright-c9a86c530cc0",
+      "seen_at": "2026-12-03T01:04:13.951598+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10a7cd3cc7346fb0b28ddb",
+      "seen_at": "2026-12-03T01:04:13.951993+00:00"
+    },
+    {
+      "id": "jobright-cf7d3dd37fdf",
+      "seen_at": "2026-12-03T01:04:13.952364+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10aa86277b2b5c22f48c18",
+      "seen_at": "2026-12-03T01:04:13.952733+00:00"
     }
   ],
-  "last_run": "2026-12-03T00:33:13.877595+00:00",
-  "total_notified": 14133,
+  "last_run": "2026-12-03T01:04:14.207260+00:00",
+  "total_notified": 14139,
   "channels": {
     "pm-jobs": [
       "zapply-ca4f0086b906",
@@ -23552,12 +23576,6 @@
       "url:https://zapply.jobs/l/d/workday-finra-finra-R-010470"
     ],
     "swe-ai-full-time": [
-      "amazon-10594927",
-      "url:https://www.amazon.jobs/en/jobs/10594927/embedded-software-engineer-leo-payload-radio",
-      "amazon-10594926",
-      "url:https://www.amazon.jobs/en/jobs/10594926/embedded-sde-payload-radio-gateway",
-      "simplify-28dcb8c6-54eb-4643-b3a1-3e88e95fd009",
-      "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24852",
       "ashby-ramp-d8925f84-562f-470c-a5bd-4f6c20009361",
       "url:https://jobs.ashbyhq.com/ramp/d8925f84-562f-470c-a5bd-4f6c20009361",
       "simplify-2c4db35f-a0ef-4e44-a2bf-52f39f2359c6",
@@ -27746,7 +27764,15 @@
       "simplify-5cf6a2cd-9809-4187-89d7-3fe3471e592d",
       "url:https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer",
       "simplify-76c51192-5d58-458b-aa27-361dfcad42c8",
-      "url:https://job-boards.greenhouse.io/kairospower/jobs/6240950004"
+      "url:https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
+      "greenhouse-reddit-8415139",
+      "url:https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "lever-zoox-d6b1e528-9f98-4058-933c-5db49ccccb08",
+      "url:https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+      "jobright-01fe35c207cd",
+      "url:https://jobright.ai/jobs/info/6ad93503b0725dc268ddaf2b",
+      "jobright-b90384ac246f",
+      "url:https://jobright.ai/jobs/info/6aa08c69a2266b538d23109f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28166,7 +28192,11 @@
       "jobright-c3e2d695d6fe",
       "url:https://jobright.ai/jobs/info/6b109072fb61782b6f9d0b41",
       "jobright-951cc11a0bff",
-      "url:https://jobright.ai/jobs/info/6b1064db0e58d1ef57a42571"
+      "url:https://jobright.ai/jobs/info/6b1064db0e58d1ef57a42571",
+      "jobright-c9a86c530cc0",
+      "url:https://jobright.ai/jobs/info/6b10a7cd3cc7346fb0b28ddb",
+      "jobright-cf7d3dd37fdf",
+      "url:https://jobright.ai/jobs/info/6b10aa86277b2b5c22f48c18"
     ]
   }
 }
