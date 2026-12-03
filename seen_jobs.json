@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-vercel-6242244004",
-      "seen_at": "2026-11-03T16:31:38.910194+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/vercel/jobs/6242244004",
-      "seen_at": "2026-11-03T16:31:38.910585+00:00"
-    },
-    {
-      "id": "amazon-10595461",
-      "seen_at": "2026-11-03T16:31:38.910861+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10595461/pmt-ring-software-engineering",
-      "seen_at": "2026-11-03T16:31:38.911109+00:00"
-    },
-    {
       "id": "greenhouse-gitlab-8922249002",
       "seen_at": "2026-11-03T17:01:52.780558+00:00"
     },
@@ -22767,10 +22751,50 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-crowe-external-careers-R-52592",
       "seen_at": "2026-12-03T16:32:15.648130+00:00"
+    },
+    {
+      "id": "simplify-2b426f1f-ae45-415d-a0f0-02dd42c1dc42",
+      "seen_at": "2026-12-03T17:03:39.990792+00:00"
+    },
+    {
+      "id": "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+      "seen_at": "2026-12-03T17:03:39.991169+00:00"
+    },
+    {
+      "id": "jobright-a3bfd72d3f06",
+      "seen_at": "2026-12-03T17:03:39.991495+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11825ba7230599b17d8819",
+      "seen_at": "2026-12-03T17:03:39.991803+00:00"
+    },
+    {
+      "id": "jobright-00ce4b28e6ee",
+      "seen_at": "2026-12-03T17:03:39.992088+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b117fb53a8d78505c9bb5a3",
+      "seen_at": "2026-12-03T17:03:39.992352+00:00"
+    },
+    {
+      "id": "gradtracker-8388f2ba92a4",
+      "seen_at": "2026-12-03T17:03:39.992615+00:00"
+    },
+    {
+      "id": "url:https://paypal.eightfold.ai/careers/job/274923791064",
+      "seen_at": "2026-12-03T17:03:39.992868+00:00"
+    },
+    {
+      "id": "jobright-08f3c5aa1f5f",
+      "seen_at": "2026-12-03T17:03:43.403233+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1189f23a8d78505c9bbb4e",
+      "seen_at": "2026-12-03T17:03:43.403531+00:00"
     }
   ],
-  "last_run": "2026-12-03T16:32:15.899303+00:00",
-  "total_notified": 14212,
+  "last_run": "2026-12-03T17:03:43.802598+00:00",
+  "total_notified": 14217,
   "channels": {
     "pm-jobs": [
       "zapply-d863224125c5",
@@ -23808,10 +23832,6 @@
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812161"
     ],
     "swe-ai-full-time": [
-      "greenhouse-vercel-6242244004",
-      "url:https://job-boards.greenhouse.io/vercel/jobs/6242244004",
-      "amazon-10595461",
-      "url:https://www.amazon.jobs/en/jobs/10595461/pmt-ring-software-engineering",
       "greenhouse-gitlab-8922249002",
       "url:https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
       "greenhouse-vercel-6242246004",
@@ -28038,7 +28058,15 @@
       "amazon-10618142",
       "url:https://www.amazon.jobs/en/jobs/10618142/software-development-engineer-amazon-software-builder-experience-asbx-agentspaces",
       "amazon-10620020",
-      "url:https://www.amazon.jobs/en/jobs/10620020/applied-scientist"
+      "url:https://www.amazon.jobs/en/jobs/10620020/applied-scientist",
+      "simplify-2b426f1f-ae45-415d-a0f0-02dd42c1dc42",
+      "url:https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+      "jobright-a3bfd72d3f06",
+      "url:https://jobright.ai/jobs/info/6b11825ba7230599b17d8819",
+      "jobright-00ce4b28e6ee",
+      "url:https://jobright.ai/jobs/info/6b117fb53a8d78505c9bb5a3",
+      "gradtracker-8388f2ba92a4",
+      "url:https://paypal.eightfold.ai/careers/job/274923791064"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28476,7 +28504,9 @@
       "jobright-010eca05059b",
       "url:https://jobright.ai/jobs/info/6b10d5c854b2ba99e32cd4e3",
       "zapply-0b669f28a49c",
-      "url:https://zapply.jobs/l/d/workday-crowe-external-careers-R-52592"
+      "url:https://zapply.jobs/l/d/workday-crowe-external-careers-R-52592",
+      "jobright-08f3c5aa1f5f",
+      "url:https://jobright.ai/jobs/info/6b1189f23a8d78505c9bbb4e"
     ]
   }
 }
