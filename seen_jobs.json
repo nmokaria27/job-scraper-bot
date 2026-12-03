@@ -22655,10 +22655,114 @@
     {
       "id": "url:https://zapply.jobs/l/d/google-79342323825025734",
       "seen_at": "2026-12-03T15:33:37.712846+00:00"
+    },
+    {
+      "id": "zapply-979b0510ef15",
+      "seen_at": "2026-12-03T16:04:07.597961+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812161",
+      "seen_at": "2026-12-03T16:04:07.598403+00:00"
+    },
+    {
+      "id": "simplify-01d6f284-838b-4e6b-9d48-1049f46ba65b",
+      "seen_at": "2026-12-03T16:04:10.507640+00:00"
+    },
+    {
+      "id": "url:https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+      "seen_at": "2026-12-03T16:04:10.508105+00:00"
+    },
+    {
+      "id": "jobright-a83e5ac0579c",
+      "seen_at": "2026-12-03T16:04:10.508502+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b117646ffcc4a68edc4e4cf",
+      "seen_at": "2026-12-03T16:04:10.508865+00:00"
+    },
+    {
+      "id": "jobright-deaef9492605",
+      "seen_at": "2026-12-03T16:04:10.509229+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1175ff1ea92104b5f8159f",
+      "seen_at": "2026-12-03T16:04:10.509556+00:00"
+    },
+    {
+      "id": "jobright-39516f34ff64",
+      "seen_at": "2026-12-03T16:04:10.509890+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1175f5ffcc4a68edc4e4b7",
+      "seen_at": "2026-12-03T16:04:10.510210+00:00"
+    },
+    {
+      "id": "jobright-2d7b8b9f3960",
+      "seen_at": "2026-12-03T16:04:10.510526+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1175f4a7230599b17d8168",
+      "seen_at": "2026-12-03T16:04:10.510858+00:00"
+    },
+    {
+      "id": "jobright-ac586792c032",
+      "seen_at": "2026-12-03T16:04:10.511195+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1173d82334ce8f253be10a",
+      "seen_at": "2026-12-03T16:04:10.511494+00:00"
+    },
+    {
+      "id": "jobright-ad370276a715",
+      "seen_at": "2026-12-03T16:04:10.511803+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/698d1b1b78b4502f12a3a119",
+      "seen_at": "2026-12-03T16:04:10.512123+00:00"
+    },
+    {
+      "id": "jobright-222a1f4c66af",
+      "seen_at": "2026-12-03T16:04:10.512428+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a564389e9b77f668bd621f3",
+      "seen_at": "2026-12-03T16:04:10.512720+00:00"
+    },
+    {
+      "id": "jobright-6a8241629131",
+      "seen_at": "2026-12-03T16:04:10.513019+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a846b9cd34f700f87fb8607",
+      "seen_at": "2026-12-03T16:04:10.513318+00:00"
+    },
+    {
+      "id": "jobright-dd4ac9a80fde",
+      "seen_at": "2026-12-03T16:04:10.513618+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b10a5c721c4a2a667e932aa",
+      "seen_at": "2026-12-03T16:04:10.513914+00:00"
+    },
+    {
+      "id": "amazon-10618142",
+      "seen_at": "2026-12-03T16:04:10.514219+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10618142/software-development-engineer-amazon-software-builder-experience-asbx-agentspaces",
+      "seen_at": "2026-12-03T16:04:10.514501+00:00"
+    },
+    {
+      "id": "amazon-10620020",
+      "seen_at": "2026-12-03T16:04:10.514781+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620020/applied-scientist",
+      "seen_at": "2026-12-03T16:04:10.515076+00:00"
     }
   ],
-  "last_run": "2026-12-03T15:33:43.613671+00:00",
-  "total_notified": 14198,
+  "last_run": "2026-12-03T16:04:15.963532+00:00",
+  "total_notified": 14211,
   "channels": {
     "pm-jobs": [
       "zapply-d863224125c5",
@@ -23691,7 +23795,9 @@
       "jobright-777743d08c8c",
       "url:https://jobright.ai/jobs/info/6a7e7e56e51a1e18a240e3b7",
       "zapply-7c3568e1055d",
-      "url:https://zapply.jobs/l/d/google-79342323825025734"
+      "url:https://zapply.jobs/l/d/google-79342323825025734",
+      "zapply-979b0510ef15",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812161"
     ],
     "swe-ai-full-time": [
       "greenhouse-vercel-6242244004",
@@ -27900,7 +28006,31 @@
       "jobright-5f53abb6b25f",
       "url:https://jobright.ai/jobs/info/6a8618704afae74a083436a4",
       "jobright-1e32aebcd8e3",
-      "url:https://jobright.ai/jobs/info/6a8604262f4f0014cae278fd"
+      "url:https://jobright.ai/jobs/info/6a8604262f4f0014cae278fd",
+      "simplify-01d6f284-838b-4e6b-9d48-1049f46ba65b",
+      "url:https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+      "jobright-a83e5ac0579c",
+      "url:https://jobright.ai/jobs/info/6b117646ffcc4a68edc4e4cf",
+      "jobright-deaef9492605",
+      "url:https://jobright.ai/jobs/info/6b1175ff1ea92104b5f8159f",
+      "jobright-39516f34ff64",
+      "url:https://jobright.ai/jobs/info/6b1175f5ffcc4a68edc4e4b7",
+      "jobright-2d7b8b9f3960",
+      "url:https://jobright.ai/jobs/info/6b1175f4a7230599b17d8168",
+      "jobright-ac586792c032",
+      "url:https://jobright.ai/jobs/info/6b1173d82334ce8f253be10a",
+      "jobright-ad370276a715",
+      "url:https://jobright.ai/jobs/info/698d1b1b78b4502f12a3a119",
+      "jobright-222a1f4c66af",
+      "url:https://jobright.ai/jobs/info/6a564389e9b77f668bd621f3",
+      "jobright-6a8241629131",
+      "url:https://jobright.ai/jobs/info/6a846b9cd34f700f87fb8607",
+      "jobright-dd4ac9a80fde",
+      "url:https://jobright.ai/jobs/info/6b10a5c721c4a2a667e932aa",
+      "amazon-10618142",
+      "url:https://www.amazon.jobs/en/jobs/10618142/software-development-engineer-amazon-software-builder-experience-asbx-agentspaces",
+      "amazon-10620020",
+      "url:https://www.amazon.jobs/en/jobs/10620020/applied-scientist"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
