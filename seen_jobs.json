@@ -22599,10 +22599,18 @@
     {
       "id": "url:https://zapply.jobs/l/d/google-102758004486480582",
       "seen_at": "2026-12-04T12:35:07.781321+00:00"
+    },
+    {
+      "id": "jobright-9e89c887a54d",
+      "seen_at": "2026-12-04T13:05:15.735208+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aa04826ea127c37946962a3",
+      "seen_at": "2026-12-04T13:05:15.735592+00:00"
     }
   ],
-  "last_run": "2026-12-04T12:35:12.267222+00:00",
-  "total_notified": 14335,
+  "last_run": "2026-12-04T13:05:15.904147+00:00",
+  "total_notified": 14336,
   "channels": {
     "pm-jobs": [
       "zapply-edeff8d6b7ba",
@@ -28264,7 +28272,9 @@
       "jobright-dafd93835188",
       "url:https://jobright.ai/jobs/info/6b12643559467c9f3c09acc0",
       "jobright-33729e61bc61",
-      "url:https://jobright.ai/jobs/info/6b122acacb4e76ecee63e791"
+      "url:https://jobright.ai/jobs/info/6b122acacb4e76ecee63e791",
+      "jobright-9e89c887a54d",
+      "url:https://jobright.ai/jobs/info/6aa04826ea127c37946962a3"
     ]
   }
 }
