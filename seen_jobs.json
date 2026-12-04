@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-19c70e1f9f9b",
-      "seen_at": "2026-11-04T04:31:09.485132+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210804286",
-      "seen_at": "2026-11-04T04:31:09.485478+00:00"
-    },
-    {
       "id": "simplify-7c16f1bd-bd39-4a42-a12c-2e49647c85cd",
       "seen_at": "2026-11-04T11:01:30.826369+00:00"
     },
@@ -22535,14 +22527,220 @@
     {
       "id": "url:https://go.vansh.nyc/1S7",
       "seen_at": "2026-12-04T04:33:06.925168+00:00"
+    },
+    {
+      "id": "zapply-14992aace332",
+      "seen_at": "2026-12-04T11:05:41.146183+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031417",
+      "seen_at": "2026-12-04T11:05:41.146684+00:00"
+    },
+    {
+      "id": "jobright-b1a8ca9a3efb",
+      "seen_at": "2026-12-04T11:05:41.147079+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a7e7e51b56bea5779c063ac",
+      "seen_at": "2026-12-04T11:05:41.147447+00:00"
+    },
+    {
+      "id": "jobright-0f908cdd25ad",
+      "seen_at": "2026-12-04T11:05:41.147799+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a7d10c9d77e8156a8e35ba8",
+      "seen_at": "2026-12-04T11:05:41.148143+00:00"
+    },
+    {
+      "id": "jobright-54f18fd5b6fa",
+      "seen_at": "2026-12-04T11:05:41.148487+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a9d5d7568f82b40367379af",
+      "seen_at": "2026-12-04T11:05:41.148812+00:00"
+    },
+    {
+      "id": "jobright-430370745c75",
+      "seen_at": "2026-12-04T11:05:41.149139+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a84f9b3c1a3fd7120f74105",
+      "seen_at": "2026-12-04T11:05:41.149467+00:00"
+    },
+    {
+      "id": "simplify-c33482de-7307-413f-99c7-f5f2aaa2dadd",
+      "seen_at": "2026-12-04T11:05:43.625265+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
+      "seen_at": "2026-12-04T11:05:43.625794+00:00"
+    },
+    {
+      "id": "simplify-0f2e35aa-7623-4bce-a1f9-7cfb67397735",
+      "seen_at": "2026-12-04T11:05:43.626287+00:00"
+    },
+    {
+      "id": "url:https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
+      "seen_at": "2026-12-04T11:05:43.626733+00:00"
+    },
+    {
+      "id": "jobright-f760c0fc7f14",
+      "seen_at": "2026-12-04T11:05:43.627104+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad00500fe7a9bd5a6b9b3bf",
+      "seen_at": "2026-12-04T11:05:43.627475+00:00"
+    },
+    {
+      "id": "amazon-10620733",
+      "seen_at": "2026-12-04T11:05:43.627870+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies",
+      "seen_at": "2026-12-04T11:05:43.628220+00:00"
+    },
+    {
+      "id": "jobright-3a290dfd28ca",
+      "seen_at": "2026-12-04T11:05:43.628588+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11e824cb4e76ecee63c25f",
+      "seen_at": "2026-12-04T11:05:43.628950+00:00"
+    },
+    {
+      "id": "jobright-edbcce84d824",
+      "seen_at": "2026-12-04T11:05:43.629312+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a714fe9e2b7476e7b20da6a",
+      "seen_at": "2026-12-04T11:05:43.629698+00:00"
+    },
+    {
+      "id": "jobright-3965b7ed84de",
+      "seen_at": "2026-12-04T11:05:43.630073+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb",
+      "seen_at": "2026-12-04T11:05:43.630463+00:00"
+    },
+    {
+      "id": "jobright-f0200f9859ea",
+      "seen_at": "2026-12-04T11:05:43.630863+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a701a4dcd3bac13d3709858",
+      "seen_at": "2026-12-04T11:05:43.631242+00:00"
+    },
+    {
+      "id": "jobright-2aa2653c07a7",
+      "seen_at": "2026-12-04T11:05:43.631644+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a714fe2ee751e0c79343362",
+      "seen_at": "2026-12-04T11:05:43.632001+00:00"
+    },
+    {
+      "id": "jobright-fd5ae5a19bca",
+      "seen_at": "2026-12-04T11:05:43.632370+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a71a42bee751e0c7934463e",
+      "seen_at": "2026-12-04T11:05:43.632736+00:00"
+    },
+    {
+      "id": "jobright-6e27e6a00ea3",
+      "seen_at": "2026-12-04T11:05:43.633097+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a714fdee2b7476e7b20da64",
+      "seen_at": "2026-12-04T11:05:43.633465+00:00"
+    },
+    {
+      "id": "jobright-1f1bc4008f25",
+      "seen_at": "2026-12-04T11:05:43.633828+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2",
+      "seen_at": "2026-12-04T11:05:43.634179+00:00"
+    },
+    {
+      "id": "jobright-561088573f42",
+      "seen_at": "2026-12-04T11:05:43.634585+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b",
+      "seen_at": "2026-12-04T11:05:43.634946+00:00"
+    },
+    {
+      "id": "jobright-acff950af7b5",
+      "seen_at": "2026-12-04T11:05:43.635341+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6acfcb2378d51ae69ce082be",
+      "seen_at": "2026-12-04T11:05:43.635722+00:00"
+    },
+    {
+      "id": "jobright-033f18d557ae",
+      "seen_at": "2026-12-04T11:05:43.636093+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a991733dd171c7285793b6e",
+      "seen_at": "2026-12-04T11:05:43.636469+00:00"
+    },
+    {
+      "id": "jobright-032f3a1558b9",
+      "seen_at": "2026-12-04T11:05:43.636825+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b126da716fb26a9adf310de",
+      "seen_at": "2026-12-04T11:05:43.637173+00:00"
+    },
+    {
+      "id": "jobright-ef77363bc697",
+      "seen_at": "2026-12-04T11:05:50.308217+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b120c69cb4e76ecee63db3c",
+      "seen_at": "2026-12-04T11:05:50.308748+00:00"
+    },
+    {
+      "id": "jobright-3034fdf04aa7",
+      "seen_at": "2026-12-04T11:05:50.309208+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12427059467c9f3c09a2ae",
+      "seen_at": "2026-12-04T11:05:50.309562+00:00"
+    },
+    {
+      "id": "jobright-29da19565a3e",
+      "seen_at": "2026-12-04T11:05:50.309894+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b122aa216fb26a9adf2fca4",
+      "seen_at": "2026-12-04T11:05:50.310214+00:00"
+    },
+    {
+      "id": "jobright-dafd93835188",
+      "seen_at": "2026-12-04T11:05:50.310542+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12643559467c9f3c09acc0",
+      "seen_at": "2026-12-04T11:05:50.310853+00:00"
+    },
+    {
+      "id": "jobright-33729e61bc61",
+      "seen_at": "2026-12-04T11:05:50.311168+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b122acacb4e76ecee63e791",
+      "seen_at": "2026-12-04T11:05:50.311494+00:00"
     }
   ],
-  "last_run": "2026-12-04T04:33:09.718427+00:00",
-  "total_notified": 14304,
+  "last_run": "2026-12-04T11:05:50.505416+00:00",
+  "total_notified": 14330,
   "channels": {
     "pm-jobs": [
-      "zapply-19c70e1f9f9b",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210804286",
       "zapply-edeff8d6b7ba",
       "url:https://zapply.jobs/l/d/google-84654170799252166",
       "jobright-8d10fbf951b3",
@@ -23549,7 +23747,17 @@
       "simplify-676966ec-6a83-4556-8d1d-192a150374cb",
       "url:https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c",
       "jobright-780e91fbaa24",
-      "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746"
+      "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746",
+      "zapply-14992aace332",
+      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031417",
+      "jobright-b1a8ca9a3efb",
+      "url:https://jobright.ai/jobs/info/6a7e7e51b56bea5779c063ac",
+      "jobright-0f908cdd25ad",
+      "url:https://jobright.ai/jobs/info/6a7d10c9d77e8156a8e35ba8",
+      "jobright-54f18fd5b6fa",
+      "url:https://jobright.ai/jobs/info/6a9d5d7568f82b40367379af",
+      "jobright-430370745c75",
+      "url:https://jobright.ai/jobs/info/6a84f9b3c1a3fd7120f74105"
     ],
     "swe-ai-full-time": [
       "simplify-7c16f1bd-bd39-4a42-a12c-2e49647c85cd",
@@ -27716,7 +27924,39 @@
       "jobright-df6c3e15da26",
       "url:https://jobright.ai/jobs/info/6b121830085aa0770a932676",
       "simplify-62e49970-36a4-44ab-93a6-4b26096900fd",
-      "url:https://go.vansh.nyc/1S7"
+      "url:https://go.vansh.nyc/1S7",
+      "simplify-c33482de-7307-413f-99c7-f5f2aaa2dadd",
+      "url:https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
+      "simplify-0f2e35aa-7623-4bce-a1f9-7cfb67397735",
+      "url:https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
+      "jobright-f760c0fc7f14",
+      "url:https://jobright.ai/jobs/info/6ad00500fe7a9bd5a6b9b3bf",
+      "amazon-10620733",
+      "url:https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies",
+      "jobright-3a290dfd28ca",
+      "url:https://jobright.ai/jobs/info/6b11e824cb4e76ecee63c25f",
+      "jobright-edbcce84d824",
+      "url:https://jobright.ai/jobs/info/6a714fe9e2b7476e7b20da6a",
+      "jobright-3965b7ed84de",
+      "url:https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb",
+      "jobright-f0200f9859ea",
+      "url:https://jobright.ai/jobs/info/6a701a4dcd3bac13d3709858",
+      "jobright-2aa2653c07a7",
+      "url:https://jobright.ai/jobs/info/6a714fe2ee751e0c79343362",
+      "jobright-fd5ae5a19bca",
+      "url:https://jobright.ai/jobs/info/6a71a42bee751e0c7934463e",
+      "jobright-6e27e6a00ea3",
+      "url:https://jobright.ai/jobs/info/6a714fdee2b7476e7b20da64",
+      "jobright-1f1bc4008f25",
+      "url:https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2",
+      "jobright-561088573f42",
+      "url:https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b",
+      "jobright-acff950af7b5",
+      "url:https://jobright.ai/jobs/info/6acfcb2378d51ae69ce082be",
+      "jobright-033f18d557ae",
+      "url:https://jobright.ai/jobs/info/6a991733dd171c7285793b6e",
+      "jobright-032f3a1558b9",
+      "url:https://jobright.ai/jobs/info/6b126da716fb26a9adf310de"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28184,7 +28424,17 @@
       "jobright-57865ca9ce4b",
       "url:https://jobright.ai/jobs/info/6b11c8ec2334ce8f253c23c3",
       "jobright-5540167c7d66",
-      "url:https://jobright.ai/jobs/info/6b121ccd085aa0770a9327f2"
+      "url:https://jobright.ai/jobs/info/6b121ccd085aa0770a9327f2",
+      "jobright-ef77363bc697",
+      "url:https://jobright.ai/jobs/info/6b120c69cb4e76ecee63db3c",
+      "jobright-3034fdf04aa7",
+      "url:https://jobright.ai/jobs/info/6b12427059467c9f3c09a2ae",
+      "jobright-29da19565a3e",
+      "url:https://jobright.ai/jobs/info/6b122aa216fb26a9adf2fca4",
+      "jobright-dafd93835188",
+      "url:https://jobright.ai/jobs/info/6b12643559467c9f3c09acc0",
+      "jobright-33729e61bc61",
+      "url:https://jobright.ai/jobs/info/6b122acacb4e76ecee63e791"
     ]
   }
 }
