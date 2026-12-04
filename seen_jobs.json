@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-nvidia-JR2023506",
-      "seen_at": "2026-11-04T18:02:06.170869+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Product-Manager---Open-Models_JR2023506",
-      "seen_at": "2026-11-04T18:02:06.171270+00:00"
-    },
-    {
       "id": "zapply-7ad57e101d75",
       "seen_at": "2026-11-04T18:31:21.820581+00:00"
     },
@@ -22711,14 +22703,44 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b12e9e67a4d7d5d6e91a5fc",
       "seen_at": "2026-12-04T18:03:55.164670+00:00"
+    },
+    {
+      "id": "greenhouse-gleanwork-4761010005",
+      "seen_at": "2026-12-04T18:33:02.875647+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+      "seen_at": "2026-12-04T18:33:02.875957+00:00"
+    },
+    {
+      "id": "greenhouse-point72-8968707002",
+      "seen_at": "2026-12-04T18:33:02.876252+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/point72/jobs/8968707002",
+      "seen_at": "2026-12-04T18:33:02.876522+00:00"
+    },
+    {
+      "id": "zapply-d1c7c02f2f1e",
+      "seen_at": "2026-12-04T18:33:02.876778+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-gleanwork-4760897005",
+      "seen_at": "2026-12-04T18:33:02.877024+00:00"
+    },
+    {
+      "id": "amazon-10621285",
+      "seen_at": "2026-12-04T18:33:04.824398+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10621285/software-development-engineer-flex-offer-journey",
+      "seen_at": "2026-12-04T18:33:04.824742+00:00"
     }
   ],
-  "last_run": "2026-12-04T18:03:55.331631+00:00",
-  "total_notified": 14366,
+  "last_run": "2026-12-04T18:33:08.686433+00:00",
+  "total_notified": 14370,
   "channels": {
     "pm-jobs": [
-      "workday-nvidia-JR2023506",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Product-Manager---Open-Models_JR2023506",
       "zapply-7ad57e101d75",
       "url:https://zapply.jobs/l/d/workday-santander-santandercareers-Req1628496",
       "ashby-openai-87ef8476-e930-47ed-abc2-a1bedcc074fb",
@@ -23749,7 +23771,13 @@
       "greenhouse-gleanwork-4760878005",
       "url:https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
       "zapply-ab0df1ba2921",
-      "url:https://zapply.jobs/l/d/eightfold-micron-45837273"
+      "url:https://zapply.jobs/l/d/eightfold-micron-45837273",
+      "greenhouse-gleanwork-4761010005",
+      "url:https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+      "greenhouse-point72-8968707002",
+      "url:https://boards.greenhouse.io/point72/jobs/8968707002",
+      "zapply-d1c7c02f2f1e",
+      "url:https://zapply.jobs/l/d/greenhouse-gleanwork-4760897005"
     ],
     "swe-ai-full-time": [
       "jobright-d347e98d3ac3",
@@ -27914,7 +27942,9 @@
       "jobright-236651599597",
       "url:https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
       "jobright-faa5a07187f8",
-      "url:https://jobright.ai/jobs/info/6ab1dde7d2a93d5a97ebd14b"
+      "url:https://jobright.ai/jobs/info/6ab1dde7d2a93d5a97ebd14b",
+      "amazon-10621285",
+      "url:https://www.amazon.jobs/en/jobs/10621285/software-development-engineer-flex-offer-journey"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
