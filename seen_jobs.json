@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-lightmatter-5467063008",
-      "seen_at": "2026-11-04T16:01:21.871151+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/lightmatter/jobs/5467063008",
-      "seen_at": "2026-11-04T16:01:21.871742+00:00"
-    },
-    {
-      "id": "jobright-97d4935f4203",
-      "seen_at": "2026-11-04T16:01:21.872225+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb3b20fbe13dfb53df1e98",
-      "seen_at": "2026-11-04T16:01:21.872732+00:00"
-    },
-    {
-      "id": "amazon-10596540",
-      "seen_at": "2026-11-04T16:01:21.873203+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10596540/software-development-engineer-aws-transform",
-      "seen_at": "2026-11-04T16:01:21.873676+00:00"
-    },
-    {
-      "id": "amazon-10596546",
-      "seen_at": "2026-11-04T16:01:21.874140+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10596546/embedded-software-development-engineer-applied-automation-controls-embedded-software",
-      "seen_at": "2026-11-04T16:01:21.874612+00:00"
-    },
-    {
       "id": "gradtracker-81d055b70a45",
       "seen_at": "2026-11-04T16:31:35.500079+00:00"
     },
@@ -22633,7 +22601,7 @@
       "seen_at": "2026-12-04T16:04:17.115138+00:00"
     }
   ],
-  "last_run": "2026-12-04T16:04:17.287082+00:00",
+  "last_run": "2026-12-04T16:34:17.108222+00:00",
   "total_notified": 14344,
   "channels": {
     "pm-jobs": [
@@ -23658,14 +23626,6 @@
       "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370421"
     ],
     "swe-ai-full-time": [
-      "greenhouse-lightmatter-5467063008",
-      "url:https://boards.greenhouse.io/lightmatter/jobs/5467063008",
-      "jobright-97d4935f4203",
-      "url:https://jobright.ai/jobs/info/6aeb3b20fbe13dfb53df1e98",
-      "amazon-10596540",
-      "url:https://www.amazon.jobs/en/jobs/10596540/software-development-engineer-aws-transform",
-      "amazon-10596546",
-      "url:https://www.amazon.jobs/en/jobs/10596546/embedded-software-development-engineer-applied-automation-controls-embedded-software",
       "gradtracker-81d055b70a45",
       "url:https://www.amazon.jobs/en/jobs/10595864/software-development-engineer-bottlerocket",
       "jobright-841b7332d4d0",
