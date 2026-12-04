@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-b9a6c4af-0de6-42ab-bf01-0698fa0f5bf1",
-      "seen_at": "2026-11-04T03:31:13.051947+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application",
-      "seen_at": "2026-11-04T03:31:13.052485+00:00"
-    },
-    {
-      "id": "simplify-af214ab6-d98e-4772-be80-9392a55c20fd",
-      "seen_at": "2026-11-04T03:31:13.053011+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1fT",
-      "seen_at": "2026-11-04T03:31:13.053469+00:00"
-    },
-    {
       "id": "zapply-19c70e1f9f9b",
       "seen_at": "2026-11-04T04:31:09.485132+00:00"
     },
@@ -22527,10 +22511,26 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search",
       "seen_at": "2026-12-04T03:33:09.025883+00:00"
+    },
+    {
+      "id": "jobright-df6c3e15da26",
+      "seen_at": "2026-12-04T04:04:32.524801+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b121830085aa0770a932676",
+      "seen_at": "2026-12-04T04:04:32.525266+00:00"
+    },
+    {
+      "id": "jobright-5540167c7d66",
+      "seen_at": "2026-12-04T04:04:37.472227+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b121ccd085aa0770a9327f2",
+      "seen_at": "2026-12-04T04:04:37.472664+00:00"
     }
   ],
-  "last_run": "2026-12-04T03:33:14.102471+00:00",
-  "total_notified": 14301,
+  "last_run": "2026-12-04T04:04:37.781067+00:00",
+  "total_notified": 14303,
   "channels": {
     "pm-jobs": [
       "zapply-19c70e1f9f9b",
@@ -23544,10 +23544,6 @@
       "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746"
     ],
     "swe-ai-full-time": [
-      "simplify-b9a6c4af-0de6-42ab-bf01-0698fa0f5bf1",
-      "url:https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application",
-      "simplify-af214ab6-d98e-4772-be80-9392a55c20fd",
-      "url:https://go.vansh.nyc/1fT",
       "simplify-7c16f1bd-bd39-4a42-a12c-2e49647c85cd",
       "url:https://ats.rippling.com/shadowdragon/jobs/69df1efd-5f05-4a79-9432-30925eb6db3c",
       "simplify-565009b6-1cb6-4fd4-89c7-b3e817341748",
@@ -27708,7 +27704,9 @@
       "zapply-8f00b96ec903",
       "url:https://zapply.jobs/l/d/sr-AbbVie-3743990017239256",
       "amazon-10620694",
-      "url:https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search"
+      "url:https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search",
+      "jobright-df6c3e15da26",
+      "url:https://jobright.ai/jobs/info/6b121830085aa0770a932676"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28174,7 +28172,9 @@
       "jobright-6e9fb02b5aec",
       "url:https://jobright.ai/jobs/info/6b12082c59467c9f3c098f3c",
       "jobright-57865ca9ce4b",
-      "url:https://jobright.ai/jobs/info/6b11c8ec2334ce8f253c23c3"
+      "url:https://jobright.ai/jobs/info/6b11c8ec2334ce8f253c23c3",
+      "jobright-5540167c7d66",
+      "url:https://jobright.ai/jobs/info/6b121ccd085aa0770a9327f2"
     ]
   }
 }
