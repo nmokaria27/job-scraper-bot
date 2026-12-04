@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-perplexity-3b523d3a-23bd-4887-8e3c-239d14d66b06",
-      "seen_at": "2026-11-04T01:31:09.471685+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/perplexity/3b523d3a-23bd-4887-8e3c-239d14d66b06",
-      "seen_at": "2026-11-04T01:31:09.471996+00:00"
-    },
-    {
-      "id": "zapply-6777bb52c45d",
-      "seen_at": "2026-11-04T01:31:09.472257+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/amd-96903",
-      "seen_at": "2026-11-04T01:31:09.472502+00:00"
-    },
-    {
-      "id": "applyguy-65b8499e-c905-407a-bdb0-8d92e49fc328",
-      "seen_at": "2026-11-04T01:31:09.472731+00:00"
-    },
-    {
-      "id": "url:https://www.precisely.com/careers-and-culture/us-jobs/job/4750854005",
-      "seen_at": "2026-11-04T01:31:09.472950+00:00"
-    },
-    {
       "id": "jobright-56decf3f019f",
       "seen_at": "2026-11-04T02:01:26.751317+00:00"
     },
@@ -22535,10 +22511,34 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10620661/applied-scientist-internal-audit",
       "seen_at": "2026-12-04T01:34:57.467076+00:00"
+    },
+    {
+      "id": "amazon-10620667",
+      "seen_at": "2026-12-04T02:05:42.754614+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620667/applied-scientist-fauna",
+      "seen_at": "2026-12-04T02:05:42.755075+00:00"
+    },
+    {
+      "id": "jobright-f4b905800b56",
+      "seen_at": "2026-12-04T02:05:42.755465+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11dfbed9699dd7c0d8fab6",
+      "seen_at": "2026-12-04T02:05:42.755795+00:00"
+    },
+    {
+      "id": "jobright-6e9fb02b5aec",
+      "seen_at": "2026-12-04T02:05:46.605494+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12082c59467c9f3c098f3c",
+      "seen_at": "2026-12-04T02:05:46.605901+00:00"
     }
   ],
-  "last_run": "2026-12-04T01:35:00.463714+00:00",
-  "total_notified": 14292,
+  "last_run": "2026-12-04T02:05:46.955780+00:00",
+  "total_notified": 14295,
   "channels": {
     "pm-jobs": [
       "zapply-19c70e1f9f9b",
@@ -23552,12 +23552,6 @@
       "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746"
     ],
     "swe-ai-full-time": [
-      "ashby-perplexity-3b523d3a-23bd-4887-8e3c-239d14d66b06",
-      "url:https://jobs.ashbyhq.com/perplexity/3b523d3a-23bd-4887-8e3c-239d14d66b06",
-      "zapply-6777bb52c45d",
-      "url:https://zapply.jobs/l/d/amd-96903",
-      "applyguy-65b8499e-c905-407a-bdb0-8d92e49fc328",
-      "url:https://www.precisely.com/careers-and-culture/us-jobs/job/4750854005",
       "jobright-56decf3f019f",
       "url:https://jobright.ai/jobs/info/6aea7c6c4f991d64376ce516",
       "jobright-915bdf784212",
@@ -27722,7 +27716,11 @@
       "jobright-f72d0d1f4103",
       "url:https://jobright.ai/jobs/info/6b11f6b1cb4e76ecee63d16a",
       "amazon-10620661",
-      "url:https://www.amazon.jobs/en/jobs/10620661/applied-scientist-internal-audit"
+      "url:https://www.amazon.jobs/en/jobs/10620661/applied-scientist-internal-audit",
+      "amazon-10620667",
+      "url:https://www.amazon.jobs/en/jobs/10620667/applied-scientist-fauna",
+      "jobright-f4b905800b56",
+      "url:https://jobright.ai/jobs/info/6b11dfbed9699dd7c0d8fab6"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28184,7 +28182,9 @@
       "jobright-55e56d1019cb",
       "url:https://jobright.ai/jobs/info/6b11f562ceef8eadd2d71f09",
       "jobright-71f3b38158bb",
-      "url:https://jobright.ai/jobs/info/6af7621341166cab7564aeef"
+      "url:https://jobright.ai/jobs/info/6af7621341166cab7564aeef",
+      "jobright-6e9fb02b5aec",
+      "url:https://jobright.ai/jobs/info/6b12082c59467c9f3c098f3c"
     ]
   }
 }
