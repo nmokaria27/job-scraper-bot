@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10596654",
-      "seen_at": "2026-11-04T17:31:17.104252+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10596654/software-development-engineer-aws-experience-analytics",
-      "seen_at": "2026-11-04T17:31:17.104903+00:00"
-    },
-    {
-      "id": "jobright-faa5a07187f8",
-      "seen_at": "2026-11-04T17:58:02.471152+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab1dde7d2a93d5a97ebd14b",
-      "seen_at": "2026-11-04T17:58:02.471738+00:00"
-    },
-    {
-      "id": "jobright-261174b273f1",
-      "seen_at": "2026-11-04T17:58:02.472265+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb5b43a0b134121d9999d3",
-      "seen_at": "2026-11-04T17:58:02.472721+00:00"
-    },
-    {
-      "id": "amazon-10596691",
-      "seen_at": "2026-11-04T17:58:02.473215+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10596691/software-development-engineer-leo-telemetry-platform",
-      "seen_at": "2026-11-04T17:58:02.473661+00:00"
-    },
-    {
       "id": "workday-nvidia-JR2023506",
       "seen_at": "2026-11-04T18:02:06.170869+00:00"
     },
@@ -22663,10 +22631,90 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software",
       "seen_at": "2026-12-04T17:33:10.547521+00:00"
+    },
+    {
+      "id": "greenhouse-gleanwork-4760897005",
+      "seen_at": "2026-12-04T18:03:46.638660+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/gleanwork/jobs/4760897005",
+      "seen_at": "2026-12-04T18:03:46.639120+00:00"
+    },
+    {
+      "id": "zapply-818a8742a502",
+      "seen_at": "2026-12-04T18:03:46.639538+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-gleanwork-4760878005",
+      "seen_at": "2026-12-04T18:03:46.639924+00:00"
+    },
+    {
+      "id": "greenhouse-gleanwork-4760878005",
+      "seen_at": "2026-12-04T18:03:46.640273+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
+      "seen_at": "2026-12-04T18:03:46.640603+00:00"
+    },
+    {
+      "id": "zapply-ab0df1ba2921",
+      "seen_at": "2026-12-04T18:03:46.640987+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/eightfold-micron-45837273",
+      "seen_at": "2026-12-04T18:03:46.641331+00:00"
+    },
+    {
+      "id": "jobright-b0167059e0cf",
+      "seen_at": "2026-12-04T18:03:48.777403+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12ed36593d8542eff52425",
+      "seen_at": "2026-12-04T18:03:48.777948+00:00"
+    },
+    {
+      "id": "jobright-efdc2fbf7761",
+      "seen_at": "2026-12-04T18:03:48.778424+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12eb6e64a918e3999f6463",
+      "seen_at": "2026-12-04T18:03:48.778853+00:00"
+    },
+    {
+      "id": "jobright-236651599597",
+      "seen_at": "2026-12-04T18:03:48.779268+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
+      "seen_at": "2026-12-04T18:03:48.779636+00:00"
+    },
+    {
+      "id": "jobright-faa5a07187f8",
+      "seen_at": "2026-12-04T18:03:48.780011+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab1dde7d2a93d5a97ebd14b",
+      "seen_at": "2026-12-04T18:03:48.780405+00:00"
+    },
+    {
+      "id": "jobright-506dd2f85f87",
+      "seen_at": "2026-12-04T18:03:55.163357+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12e28d64a918e3999f5e52",
+      "seen_at": "2026-12-04T18:03:55.163861+00:00"
+    },
+    {
+      "id": "jobright-df751103c5a3",
+      "seen_at": "2026-12-04T18:03:55.164282+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12e9e67a4d7d5d6e91a5fc",
+      "seen_at": "2026-12-04T18:03:55.164670+00:00"
     }
   ],
-  "last_run": "2026-12-04T17:33:14.952778+00:00",
-  "total_notified": 14356,
+  "last_run": "2026-12-04T18:03:55.331631+00:00",
+  "total_notified": 14366,
   "channels": {
     "pm-jobs": [
       "workday-nvidia-JR2023506",
@@ -23693,17 +23741,17 @@
       "zapply-97e411695e89",
       "url:https://zapply.jobs/l/d/workday-visa-visa-REF091174W",
       "workday-salesforce-JR370421",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Product-Owner--Employee-Success_JR370421"
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Product-Owner--Employee-Success_JR370421",
+      "greenhouse-gleanwork-4760897005",
+      "url:https://job-boards.greenhouse.io/gleanwork/jobs/4760897005",
+      "zapply-818a8742a502",
+      "url:https://zapply.jobs/l/d/greenhouse-gleanwork-4760878005",
+      "greenhouse-gleanwork-4760878005",
+      "url:https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
+      "zapply-ab0df1ba2921",
+      "url:https://zapply.jobs/l/d/eightfold-micron-45837273"
     ],
     "swe-ai-full-time": [
-      "amazon-10596654",
-      "url:https://www.amazon.jobs/en/jobs/10596654/software-development-engineer-aws-experience-analytics",
-      "jobright-faa5a07187f8",
-      "url:https://jobright.ai/jobs/info/6ab1dde7d2a93d5a97ebd14b",
-      "jobright-261174b273f1",
-      "url:https://jobright.ai/jobs/info/6aeb5b43a0b134121d9999d3",
-      "amazon-10596691",
-      "url:https://www.amazon.jobs/en/jobs/10596691/software-development-engineer-leo-telemetry-platform",
       "jobright-d347e98d3ac3",
       "url:https://jobright.ai/jobs/info/6aeb6bbefbe13dfb53df3d9b",
       "jobright-b13299dbf44f",
@@ -27858,7 +27906,15 @@
       "applyguy-75e83e81-69db-4c6e-9521-5ce3e6d99884",
       "url:https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162",
       "amazon-10621039",
-      "url:https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software"
+      "url:https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software",
+      "jobright-b0167059e0cf",
+      "url:https://jobright.ai/jobs/info/6b12ed36593d8542eff52425",
+      "jobright-efdc2fbf7761",
+      "url:https://jobright.ai/jobs/info/6b12eb6e64a918e3999f6463",
+      "jobright-236651599597",
+      "url:https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
+      "jobright-faa5a07187f8",
+      "url:https://jobright.ai/jobs/info/6ab1dde7d2a93d5a97ebd14b"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28344,7 +28400,11 @@
       "zapply-a4ddb5b6778b",
       "url:https://zapply.jobs/l/d/workday-drivetime-drivetime-R16696",
       "jobright-186cc38cd85a",
-      "url:https://jobright.ai/jobs/info/6b12d16bb7f88d2004a8a2f5"
+      "url:https://jobright.ai/jobs/info/6b12d16bb7f88d2004a8a2f5",
+      "jobright-506dd2f85f87",
+      "url:https://jobright.ai/jobs/info/6b12e28d64a918e3999f5e52",
+      "jobright-df751103c5a3",
+      "url:https://jobright.ai/jobs/info/6b12e9e67a4d7d5d6e91a5fc"
     ]
   }
 }
