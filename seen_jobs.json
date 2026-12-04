@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-vercel-6195153004",
-      "seen_at": "2026-11-04T22:01:28.961971+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/vercel/jobs/6195153004",
-      "seen_at": "2026-11-04T22:01:28.962396+00:00"
-    },
-    {
-      "id": "zapply-de1a19437a37",
-      "seen_at": "2026-11-04T22:01:28.962737+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173443",
-      "seen_at": "2026-11-04T22:01:28.963048+00:00"
-    },
-    {
-      "id": "jobright-de079e9bbfa4",
-      "seen_at": "2026-11-04T22:01:28.963368+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb92daa0b134121d99c097",
-      "seen_at": "2026-11-04T22:01:28.963665+00:00"
-    },
-    {
-      "id": "ashby-reflectionai-dea72756-5e23-4a04-813f-5af718605edb",
-      "seen_at": "2026-11-04T22:01:28.963969+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/reflectionai/dea72756-5e23-4a04-813f-5af718605edb",
-      "seen_at": "2026-11-04T22:01:28.964251+00:00"
-    },
-    {
-      "id": "ashby-reflectionai-8b97b583-3cc6-4834-ae2c-d5aecf22ed7d",
-      "seen_at": "2026-11-04T22:01:28.964529+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/reflectionai/8b97b583-3cc6-4834-ae2c-d5aecf22ed7d",
-      "seen_at": "2026-11-04T22:01:28.964792+00:00"
-    },
-    {
       "id": "zapply-e528e4e60951",
       "seen_at": "2026-11-04T22:31:14.964410+00:00"
     },
@@ -22839,10 +22799,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af6527ba4a5218a07e8565d",
       "seen_at": "2026-12-04T22:05:17.638211+00:00"
+    },
+    {
+      "id": "zapply-448bf897585e",
+      "seen_at": "2026-12-04T22:34:25.768953+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-visa-visa-REF087798W",
+      "seen_at": "2026-12-04T22:34:25.769440+00:00"
+    },
+    {
+      "id": "zapply-b4371d1ff24d",
+      "seen_at": "2026-12-04T22:34:25.769762+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43675",
+      "seen_at": "2026-12-04T22:34:25.770076+00:00"
+    },
+    {
+      "id": "zapply-53d11651dc2f",
+      "seen_at": "2026-12-04T22:34:25.770382+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000407494",
+      "seen_at": "2026-12-04T22:34:25.770671+00:00"
+    },
+    {
+      "id": "zapply-0f60255cc106",
+      "seen_at": "2026-12-04T22:34:25.770960+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-paypal-jobs-R0139163",
+      "seen_at": "2026-12-04T22:34:25.771263+00:00"
+    },
+    {
+      "id": "applyguy-74595c5a-2960-467b-98c5-f959c701fc80",
+      "seen_at": "2026-12-04T22:34:27.519865+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c",
+      "seen_at": "2026-12-04T22:34:27.520400+00:00"
     }
   ],
-  "last_run": "2026-12-04T22:05:17.904042+00:00",
-  "total_notified": 14417,
+  "last_run": "2026-12-04T22:34:30.210104+00:00",
+  "total_notified": 14422,
   "channels": {
     "pm-jobs": [
       "zapply-e528e4e60951",
@@ -23887,19 +23887,17 @@
       "jobright-e9e16e94fc35",
       "url:https://jobright.ai/jobs/info/6b131c3f8871bada0e27f817",
       "jobright-6cb61d52b0ae",
-      "url:https://jobright.ai/jobs/info/6b131c00593d8542eff54346"
+      "url:https://jobright.ai/jobs/info/6b131c00593d8542eff54346",
+      "zapply-448bf897585e",
+      "url:https://zapply.jobs/l/d/workday-visa-visa-REF087798W",
+      "zapply-b4371d1ff24d",
+      "url:https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43675",
+      "zapply-53d11651dc2f",
+      "url:https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000407494",
+      "zapply-0f60255cc106",
+      "url:https://zapply.jobs/l/d/workday-paypal-jobs-R0139163"
     ],
     "swe-ai-full-time": [
-      "greenhouse-vercel-6195153004",
-      "url:https://job-boards.greenhouse.io/vercel/jobs/6195153004",
-      "zapply-de1a19437a37",
-      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173443",
-      "jobright-de079e9bbfa4",
-      "url:https://jobright.ai/jobs/info/6aeb92daa0b134121d99c097",
-      "ashby-reflectionai-dea72756-5e23-4a04-813f-5af718605edb",
-      "url:https://jobs.ashbyhq.com/reflectionai/dea72756-5e23-4a04-813f-5af718605edb",
-      "ashby-reflectionai-8b97b583-3cc6-4834-ae2c-d5aecf22ed7d",
-      "url:https://jobs.ashbyhq.com/reflectionai/8b97b583-3cc6-4834-ae2c-d5aecf22ed7d",
       "amazon-10597211",
       "url:https://www.amazon.jobs/en/jobs/10597211/software-dev-engineer-antenna-calibration-amazon-leo",
       "amazon-10597214",
@@ -28060,7 +28058,9 @@
       "jobright-56cab3ee615c",
       "url:https://jobright.ai/jobs/info/6b1308ae593d8542eff53811",
       "jobright-a80be4e9ab2c",
-      "url:https://jobright.ai/jobs/info/6b131dbe27e95e21ac71718c"
+      "url:https://jobright.ai/jobs/info/6b131dbe27e95e21ac71718c",
+      "applyguy-74595c5a-2960-467b-98c5-f959c701fc80",
+      "url:https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
