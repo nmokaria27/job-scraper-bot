@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-e528e4e60951",
-      "seen_at": "2026-11-04T22:31:14.964410+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-rb-frs-R-0000033991",
-      "seen_at": "2026-11-04T22:31:14.964936+00:00"
-    },
-    {
       "id": "amazon-10597211",
       "seen_at": "2026-11-04T23:01:24.499268+00:00"
     },
@@ -22839,14 +22831,52 @@
     {
       "id": "url:https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c",
       "seen_at": "2026-12-04T22:34:27.520400+00:00"
+    },
+    {
+      "id": "jobright-09bc98802123",
+      "seen_at": "2026-12-04T23:03:56.767854+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1327be8871bada0e2801c9",
+      "seen_at": "2026-12-04T23:03:56.768319+00:00"
+    },
+    {
+      "id": "jobright-35de98d67a75",
+      "seen_at": "2026-12-04T23:03:56.768701+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1327b87a4d7d5d6e91d0fd",
+      "seen_at": "2026-12-04T23:03:56.769050+00:00"
+    },
+    {
+      "id": "ashby-openai-d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "seen_at": "2026-12-04T23:03:59.013088+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "seen_at": "2026-12-04T23:03:59.013644+00:00"
+    },
+    {
+      "id": "jobright-880dd8fbeb51",
+      "seen_at": "2026-12-04T23:03:59.014086+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b13330527e95e21ac71805a",
+      "seen_at": "2026-12-04T23:03:59.014510+00:00"
+    },
+    {
+      "id": "jobright-c69deb245e99",
+      "seen_at": "2026-12-04T23:03:59.014900+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b132964593d8542eff54ec0",
+      "seen_at": "2026-12-04T23:03:59.015283+00:00"
     }
   ],
-  "last_run": "2026-12-04T22:34:30.210104+00:00",
-  "total_notified": 14422,
+  "last_run": "2026-12-04T23:04:03.238128+00:00",
+  "total_notified": 14427,
   "channels": {
     "pm-jobs": [
-      "zapply-e528e4e60951",
-      "url:https://zapply.jobs/l/d/workday-rb-frs-R-0000033991",
       "jobright-982426f862d9",
       "url:https://jobright.ai/jobs/info/6aeb9df182f0ac077443b957",
       "jobright-1519b0452e4d",
@@ -23895,7 +23925,11 @@
       "zapply-53d11651dc2f",
       "url:https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000407494",
       "zapply-0f60255cc106",
-      "url:https://zapply.jobs/l/d/workday-paypal-jobs-R0139163"
+      "url:https://zapply.jobs/l/d/workday-paypal-jobs-R0139163",
+      "jobright-09bc98802123",
+      "url:https://jobright.ai/jobs/info/6b1327be8871bada0e2801c9",
+      "jobright-35de98d67a75",
+      "url:https://jobright.ai/jobs/info/6b1327b87a4d7d5d6e91d0fd"
     ],
     "swe-ai-full-time": [
       "amazon-10597211",
@@ -28060,7 +28094,13 @@
       "jobright-a80be4e9ab2c",
       "url:https://jobright.ai/jobs/info/6b131dbe27e95e21ac71718c",
       "applyguy-74595c5a-2960-467b-98c5-f959c701fc80",
-      "url:https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c"
+      "url:https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c",
+      "ashby-openai-d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "url:https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "jobright-880dd8fbeb51",
+      "url:https://jobright.ai/jobs/info/6b13330527e95e21ac71805a",
+      "jobright-c69deb245e99",
+      "url:https://jobright.ai/jobs/info/6b132964593d8542eff54ec0"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
