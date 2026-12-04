@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-35eb89756ae7",
-      "seen_at": "2026-11-04T03:01:17.832765+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aea8393913589212b1f7794",
-      "seen_at": "2026-11-04T03:01:17.833338+00:00"
-    },
-    {
-      "id": "jobright-e94d1daf8b44",
-      "seen_at": "2026-11-04T03:01:17.833876+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aea838a1ba298c77777370a",
-      "seen_at": "2026-11-04T03:01:17.834347+00:00"
-    },
-    {
-      "id": "jobright-bb60569416c0",
-      "seen_at": "2026-11-04T03:01:17.834836+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aea836e1ba298c7777736f9",
-      "seen_at": "2026-11-04T03:01:17.835305+00:00"
-    },
-    {
-      "id": "jobright-4122a94b1f72",
-      "seen_at": "2026-11-04T03:01:17.835773+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aea803e4f991d64376ce7e7",
-      "seen_at": "2026-11-04T03:01:17.836246+00:00"
-    },
-    {
       "id": "simplify-b9a6c4af-0de6-42ab-bf01-0698fa0f5bf1",
       "seen_at": "2026-11-04T03:31:13.051947+00:00"
     },
@@ -22543,10 +22511,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b11c8ec2334ce8f253c23c3",
       "seen_at": "2026-12-04T03:04:07.720773+00:00"
+    },
+    {
+      "id": "zapply-8f00b96ec903",
+      "seen_at": "2026-12-04T03:33:09.024940+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/sr-AbbVie-3743990017239256",
+      "seen_at": "2026-12-04T03:33:09.025286+00:00"
+    },
+    {
+      "id": "amazon-10620694",
+      "seen_at": "2026-12-04T03:33:09.025610+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search",
+      "seen_at": "2026-12-04T03:33:09.025883+00:00"
     }
   ],
-  "last_run": "2026-12-04T03:04:07.922798+00:00",
-  "total_notified": 14299,
+  "last_run": "2026-12-04T03:33:14.102471+00:00",
+  "total_notified": 14301,
   "channels": {
     "pm-jobs": [
       "zapply-19c70e1f9f9b",
@@ -23560,14 +23544,6 @@
       "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746"
     ],
     "swe-ai-full-time": [
-      "jobright-35eb89756ae7",
-      "url:https://jobright.ai/jobs/info/6aea8393913589212b1f7794",
-      "jobright-e94d1daf8b44",
-      "url:https://jobright.ai/jobs/info/6aea838a1ba298c77777370a",
-      "jobright-bb60569416c0",
-      "url:https://jobright.ai/jobs/info/6aea836e1ba298c7777736f9",
-      "jobright-4122a94b1f72",
-      "url:https://jobright.ai/jobs/info/6aea803e4f991d64376ce7e7",
       "simplify-b9a6c4af-0de6-42ab-bf01-0698fa0f5bf1",
       "url:https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application",
       "simplify-af214ab6-d98e-4772-be80-9392a55c20fd",
@@ -27728,7 +27704,11 @@
       "jobright-76cb7835117c",
       "url:https://jobright.ai/jobs/info/6b11f5edceef8eadd2d71f80",
       "applyguy-80e1066e-61a3-49b6-bcc0-c159b2c5c2aa",
-      "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Software-Engineer-I_202611-129668"
+      "url:https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Software-Engineer-I_202611-129668",
+      "zapply-8f00b96ec903",
+      "url:https://zapply.jobs/l/d/sr-AbbVie-3743990017239256",
+      "amazon-10620694",
+      "url:https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
