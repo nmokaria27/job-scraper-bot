@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-render-a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "seen_at": "2026-11-04T00:31:11.530231+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "seen_at": "2026-11-04T00:31:11.530825+00:00"
-    },
-    {
-      "id": "simplify-0cec02b3-ff62-4d80-a261-00b08bf13994",
-      "seen_at": "2026-11-04T00:31:11.531290+00:00"
-    },
-    {
-      "id": "url:https://jobs.bytedance.com/en/position/7704089625815468293/detail",
-      "seen_at": "2026-11-04T00:31:11.531720+00:00"
-    },
-    {
-      "id": "simplify-c9942f0a-e3da-4b00-9ee2-be611a85daca",
-      "seen_at": "2026-11-04T00:31:11.532152+00:00"
-    },
-    {
-      "id": "url:https://jobs.smartrecruiters.com/LinkedIn3/744000159509679",
-      "seen_at": "2026-11-04T00:31:11.532565+00:00"
-    },
-    {
       "id": "simplify-a5cf27fe-80ca-49c4-9a38-0471c67712ba",
       "seen_at": "2026-11-04T01:01:20.267912+00:00"
     },
@@ -22583,10 +22559,66 @@
     {
       "id": "url:https://boards.greenhouse.io/relativity/jobs/8969954002",
       "seen_at": "2026-12-04T00:34:13.859555+00:00"
+    },
+    {
+      "id": "jobright-780e91fbaa24",
+      "seen_at": "2026-12-04T01:05:14.329354+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746",
+      "seen_at": "2026-12-04T01:05:14.329739+00:00"
+    },
+    {
+      "id": "amazon-10620651",
+      "seen_at": "2026-12-04T01:05:16.190973+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads",
+      "seen_at": "2026-12-04T01:05:16.191403+00:00"
+    },
+    {
+      "id": "jobright-fc54b32a39ac",
+      "seen_at": "2026-12-04T01:05:16.191824+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11f8c8d9699dd7c0d90ff9",
+      "seen_at": "2026-12-04T01:05:16.192210+00:00"
+    },
+    {
+      "id": "jobright-b1b613256fa8",
+      "seen_at": "2026-12-04T01:05:16.192588+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11f77f59467c9f3c098871",
+      "seen_at": "2026-12-04T01:05:16.192981+00:00"
+    },
+    {
+      "id": "jobright-f72d0d1f4103",
+      "seen_at": "2026-12-04T01:05:16.193347+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11f6b1cb4e76ecee63d16a",
+      "seen_at": "2026-12-04T01:05:16.193713+00:00"
+    },
+    {
+      "id": "jobright-55e56d1019cb",
+      "seen_at": "2026-12-04T01:05:20.645176+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11f562ceef8eadd2d71f09",
+      "seen_at": "2026-12-04T01:05:20.645582+00:00"
+    },
+    {
+      "id": "jobright-71f3b38158bb",
+      "seen_at": "2026-12-04T01:05:20.645962+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af7621341166cab7564aeef",
+      "seen_at": "2026-12-04T01:05:20.646306+00:00"
     }
   ],
-  "last_run": "2026-12-04T00:34:18.699829+00:00",
-  "total_notified": 14284,
+  "last_run": "2026-12-04T01:05:20.983166+00:00",
+  "total_notified": 14291,
   "channels": {
     "pm-jobs": [
       "jobright-88ecc95c293e",
@@ -23597,15 +23629,11 @@
       "zapply-7bb047124cbe",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2029509",
       "simplify-676966ec-6a83-4556-8d1d-192a150374cb",
-      "url:https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c"
+      "url:https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c",
+      "jobright-780e91fbaa24",
+      "url:https://jobright.ai/jobs/info/6b11f832085aa0770a931746"
     ],
     "swe-ai-full-time": [
-      "ashby-render-a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "url:https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "simplify-0cec02b3-ff62-4d80-a261-00b08bf13994",
-      "url:https://jobs.bytedance.com/en/position/7704089625815468293/detail",
-      "simplify-c9942f0a-e3da-4b00-9ee2-be611a85daca",
-      "url:https://jobs.smartrecruiters.com/LinkedIn3/744000159509679",
       "simplify-a5cf27fe-80ca-49c4-9a38-0471c67712ba",
       "url:https://go.vansh.nyc/1fQ",
       "jobright-543af3f9eefa",
@@ -27786,7 +27814,15 @@
       "simplify-caf13ac0-d984-4f1c-93b2-9bfc48ae2275",
       "url:https://go.vansh.nyc/1RZ",
       "simplify-41454576-899e-4f9d-8130-c14409ffbc21",
-      "url:https://boards.greenhouse.io/relativity/jobs/8969954002"
+      "url:https://boards.greenhouse.io/relativity/jobs/8969954002",
+      "amazon-10620651",
+      "url:https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads",
+      "jobright-fc54b32a39ac",
+      "url:https://jobright.ai/jobs/info/6b11f8c8d9699dd7c0d90ff9",
+      "jobright-b1b613256fa8",
+      "url:https://jobright.ai/jobs/info/6b11f77f59467c9f3c098871",
+      "jobright-f72d0d1f4103",
+      "url:https://jobright.ai/jobs/info/6b11f6b1cb4e76ecee63d16a"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28244,7 +28280,11 @@
       "jobright-cbbd5a822c68",
       "url:https://jobright.ai/jobs/info/6b11d0b7ceef8eadd2d6ff75",
       "zapply-a98fce0b13c0",
-      "url:https://zapply.jobs/l/d/workday-copart-copart-JR113150"
+      "url:https://zapply.jobs/l/d/workday-copart-copart-JR113150",
+      "jobright-55e56d1019cb",
+      "url:https://jobright.ai/jobs/info/6b11f562ceef8eadd2d71f09",
+      "jobright-71f3b38158bb",
+      "url:https://jobright.ai/jobs/info/6af7621341166cab7564aeef"
     ]
   }
 }
