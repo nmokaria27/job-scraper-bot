@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10597211",
-      "seen_at": "2026-11-04T23:01:24.499268+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10597211/software-dev-engineer-antenna-calibration-amazon-leo",
-      "seen_at": "2026-11-04T23:01:24.499622+00:00"
-    },
-    {
-      "id": "amazon-10597214",
-      "seen_at": "2026-11-04T23:01:24.499926+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10597214/applied-scientist-fauna-robotics",
-      "seen_at": "2026-11-04T23:01:24.500188+00:00"
-    },
-    {
-      "id": "jobright-5a9a56507005",
-      "seen_at": "2026-11-04T23:01:24.500447+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeba035fbe13dfb53df5f59",
-      "seen_at": "2026-11-04T23:01:24.500711+00:00"
-    },
-    {
-      "id": "jobright-982426f862d9",
-      "seen_at": "2026-11-04T23:01:26.033501+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb9df182f0ac077443b957",
-      "seen_at": "2026-11-04T23:01:26.033830+00:00"
-    },
-    {
-      "id": "jobright-1519b0452e4d",
-      "seen_at": "2026-11-04T23:01:26.034100+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb9718f40efa43f4a18de4",
-      "seen_at": "2026-11-04T23:01:26.034342+00:00"
-    },
-    {
       "id": "ashby-notion-f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
       "seen_at": "2026-11-04T23:31:26.617016+00:00"
     },
@@ -22871,16 +22831,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b132964593d8542eff54ec0",
       "seen_at": "2026-12-04T23:03:59.015283+00:00"
+    },
+    {
+      "id": "ashby-openai-cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "seen_at": "2026-12-04T23:34:21.263686+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "seen_at": "2026-12-04T23:34:21.264164+00:00"
+    },
+    {
+      "id": "applyguy-6b954ed6-a9d9-40f9-a4c3-af4f00070b8b",
+      "seen_at": "2026-12-04T23:34:21.264561+00:00"
+    },
+    {
+      "id": "url:https://dover.wd103.myworkdayjobs.com/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603",
+      "seen_at": "2026-12-04T23:34:21.264996+00:00"
+    },
+    {
+      "id": "jobright-540400ca3e02",
+      "seen_at": "2026-12-04T23:34:27.629028+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b132ffe7a4d7d5d6e91d640",
+      "seen_at": "2026-12-04T23:34:27.629414+00:00"
     }
   ],
-  "last_run": "2026-12-04T23:04:03.238128+00:00",
-  "total_notified": 14427,
+  "last_run": "2026-12-04T23:34:27.820520+00:00",
+  "total_notified": 14430,
   "channels": {
     "pm-jobs": [
-      "jobright-982426f862d9",
-      "url:https://jobright.ai/jobs/info/6aeb9df182f0ac077443b957",
-      "jobright-1519b0452e4d",
-      "url:https://jobright.ai/jobs/info/6aeb9718f40efa43f4a18de4",
       "zapply-a5358f1a5a16",
       "url:https://zapply.jobs/l/d/workday-allstate-allstate-careers-R35359",
       "jobright-6f1d84d3a0ba",
@@ -23932,12 +23912,6 @@
       "url:https://jobright.ai/jobs/info/6b1327b87a4d7d5d6e91d0fd"
     ],
     "swe-ai-full-time": [
-      "amazon-10597211",
-      "url:https://www.amazon.jobs/en/jobs/10597211/software-dev-engineer-antenna-calibration-amazon-leo",
-      "amazon-10597214",
-      "url:https://www.amazon.jobs/en/jobs/10597214/applied-scientist-fauna-robotics",
-      "jobright-5a9a56507005",
-      "url:https://jobright.ai/jobs/info/6aeba035fbe13dfb53df5f59",
       "ashby-notion-f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
       "url:https://jobs.ashbyhq.com/notion/f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
       "zapply-2e83e4cdcaef",
@@ -28100,7 +28074,11 @@
       "jobright-880dd8fbeb51",
       "url:https://jobright.ai/jobs/info/6b13330527e95e21ac71805a",
       "jobright-c69deb245e99",
-      "url:https://jobright.ai/jobs/info/6b132964593d8542eff54ec0"
+      "url:https://jobright.ai/jobs/info/6b132964593d8542eff54ec0",
+      "ashby-openai-cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "url:https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "applyguy-6b954ed6-a9d9-40f9-a4c3-af4f00070b8b",
+      "url:https://dover.wd103.myworkdayjobs.com/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28604,7 +28582,9 @@
       "jobright-5cbdbbe9f403",
       "url:https://jobright.ai/jobs/info/6b131e6c8871bada0e27faca",
       "jobright-ea879f3cf0fd",
-      "url:https://jobright.ai/jobs/info/6af6527ba4a5218a07e8565d"
+      "url:https://jobright.ai/jobs/info/6af6527ba4a5218a07e8565d",
+      "jobright-540400ca3e02",
+      "url:https://jobright.ai/jobs/info/6b132ffe7a4d7d5d6e91d640"
     ]
   }
 }
