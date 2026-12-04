@@ -22591,10 +22591,50 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322482",
       "seen_at": "2026-12-04T15:33:13.842770+00:00"
+    },
+    {
+      "id": "zapply-f03365ead0aa",
+      "seen_at": "2026-12-04T16:04:08.612403+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370421",
+      "seen_at": "2026-12-04T16:04:08.612883+00:00"
+    },
+    {
+      "id": "simplify-d48c43d0-bb2a-488e-981e-b4850f5087fe",
+      "seen_at": "2026-12-04T16:04:10.970012+00:00"
+    },
+    {
+      "id": "url:https://simventions.jibeapply.com/jobs/1769",
+      "seen_at": "2026-12-04T16:04:10.970505+00:00"
+    },
+    {
+      "id": "simplify-8dc49e0e-92de-4be9-ac1e-b4eb1cf51112",
+      "seen_at": "2026-12-04T16:04:10.970943+00:00"
+    },
+    {
+      "id": "url:https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901",
+      "seen_at": "2026-12-04T16:04:10.971323+00:00"
+    },
+    {
+      "id": "jobright-e8d9b5c0c9a7",
+      "seen_at": "2026-12-04T16:04:10.971747+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12c560cb4e76ecee64125d",
+      "seen_at": "2026-12-04T16:04:10.972126+00:00"
+    },
+    {
+      "id": "jobright-adc805253f09",
+      "seen_at": "2026-12-04T16:04:17.114719+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af5cbe479862a378dcedb9b",
+      "seen_at": "2026-12-04T16:04:17.115138+00:00"
     }
   ],
-  "last_run": "2026-12-04T15:33:18.557720+00:00",
-  "total_notified": 14339,
+  "last_run": "2026-12-04T16:04:17.287082+00:00",
+  "total_notified": 14344,
   "channels": {
     "pm-jobs": [
       "workday-capitalone-R1005013",
@@ -23613,7 +23653,9 @@
       "zapply-d17a76de02a1",
       "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R67475",
       "zapply-56c78865e150",
-      "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322482"
+      "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322482",
+      "zapply-f03365ead0aa",
+      "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370421"
     ],
     "swe-ai-full-time": [
       "greenhouse-lightmatter-5467063008",
@@ -27774,7 +27816,13 @@
       "jobright-0872f8229d4d",
       "url:https://jobright.ai/jobs/info/6a7cf4c0d77e8156a8e35419",
       "jobright-5f1cc9027caf",
-      "url:https://jobright.ai/jobs/info/6ae8f580777c336eb6d67fe5"
+      "url:https://jobright.ai/jobs/info/6ae8f580777c336eb6d67fe5",
+      "simplify-d48c43d0-bb2a-488e-981e-b4850f5087fe",
+      "url:https://simventions.jibeapply.com/jobs/1769",
+      "simplify-8dc49e0e-92de-4be9-ac1e-b4eb1cf51112",
+      "url:https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901",
+      "jobright-e8d9b5c0c9a7",
+      "url:https://jobright.ai/jobs/info/6b12c560cb4e76ecee64125d"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28254,7 +28302,9 @@
       "jobright-33729e61bc61",
       "url:https://jobright.ai/jobs/info/6b122acacb4e76ecee63e791",
       "jobright-9e89c887a54d",
-      "url:https://jobright.ai/jobs/info/6aa04826ea127c37946962a3"
+      "url:https://jobright.ai/jobs/info/6aa04826ea127c37946962a3",
+      "jobright-adc805253f09",
+      "url:https://jobright.ai/jobs/info/6af5cbe479862a378dcedb9b"
     ]
   }
 }
