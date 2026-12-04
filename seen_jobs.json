@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-81d055b70a45",
-      "seen_at": "2026-11-04T16:31:35.500079+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10595864/software-development-engineer-bottlerocket",
-      "seen_at": "2026-11-04T16:31:35.500517+00:00"
-    },
-    {
-      "id": "workday-capitalone-R1005013",
-      "seen_at": "2026-11-04T16:31:37.266671+00:00"
-    },
-    {
-      "id": "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Product-Manager--Consumer-and-Developer-Experience_R1005013-1",
-      "seen_at": "2026-11-04T16:31:37.267073+00:00"
-    },
-    {
       "id": "jobright-841b7332d4d0",
       "seen_at": "2026-11-04T17:01:32.681425+00:00"
     },
@@ -22599,14 +22583,92 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af5cbe479862a378dcedb9b",
       "seen_at": "2026-12-04T16:04:17.115138+00:00"
+    },
+    {
+      "id": "zapply-c6899ee7fd9d",
+      "seen_at": "2026-12-04T17:03:23.992843+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-stubhubinc-5059428101",
+      "seen_at": "2026-12-04T17:03:23.993153+00:00"
+    },
+    {
+      "id": "ashby-decagon-04ecd31d-338c-443a-8937-4ce371e5fa55",
+      "seen_at": "2026-12-04T17:03:23.993452+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/decagon/04ecd31d-338c-443a-8937-4ce371e5fa55",
+      "seen_at": "2026-12-04T17:03:23.993701+00:00"
+    },
+    {
+      "id": "zapply-97e411695e89",
+      "seen_at": "2026-12-04T17:03:23.993948+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-visa-visa-REF091174W",
+      "seen_at": "2026-12-04T17:03:23.994178+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR370421",
+      "seen_at": "2026-12-04T17:03:23.994416+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Product-Owner--Employee-Success_JR370421",
+      "seen_at": "2026-12-04T17:03:23.994634+00:00"
+    },
+    {
+      "id": "greenhouse-coinbase-8443733",
+      "seen_at": "2026-12-04T17:03:25.839405+00:00"
+    },
+    {
+      "id": "url:https://www.coinbase.com/careers/positions/8443733",
+      "seen_at": "2026-12-04T17:03:25.839782+00:00"
+    },
+    {
+      "id": "jobright-8ecec28ade17",
+      "seen_at": "2026-12-04T17:03:25.840115+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12d65927e95e21ac713d76",
+      "seen_at": "2026-12-04T17:03:25.840403+00:00"
+    },
+    {
+      "id": "amazon-10621038",
+      "seen_at": "2026-12-04T17:03:25.840669+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software",
+      "seen_at": "2026-12-04T17:03:25.840927+00:00"
+    },
+    {
+      "id": "amazon-10620922",
+      "seen_at": "2026-12-04T17:03:25.841179+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620922/applied-scientist-alexa-for-shopping",
+      "seen_at": "2026-12-04T17:03:25.841430+00:00"
+    },
+    {
+      "id": "zapply-a4ddb5b6778b",
+      "seen_at": "2026-12-04T17:03:30.425005+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-drivetime-drivetime-R16696",
+      "seen_at": "2026-12-04T17:03:30.425311+00:00"
+    },
+    {
+      "id": "jobright-186cc38cd85a",
+      "seen_at": "2026-12-04T17:03:30.425607+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12d16bb7f88d2004a8a2f5",
+      "seen_at": "2026-12-04T17:03:30.425851+00:00"
     }
   ],
-  "last_run": "2026-12-04T16:34:17.108222+00:00",
-  "total_notified": 14344,
+  "last_run": "2026-12-04T17:03:30.786534+00:00",
+  "total_notified": 14354,
   "channels": {
     "pm-jobs": [
-      "workday-capitalone-R1005013",
-      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Product-Manager--Consumer-and-Developer-Experience_R1005013-1",
       "workday-nvidia-JR2023506",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Product-Manager---Open-Models_JR2023506",
       "zapply-7ad57e101d75",
@@ -23623,11 +23685,17 @@
       "zapply-56c78865e150",
       "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322482",
       "zapply-f03365ead0aa",
-      "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370421"
+      "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370421",
+      "zapply-c6899ee7fd9d",
+      "url:https://zapply.jobs/l/d/greenhouse-stubhubinc-5059428101",
+      "ashby-decagon-04ecd31d-338c-443a-8937-4ce371e5fa55",
+      "url:https://jobs.ashbyhq.com/decagon/04ecd31d-338c-443a-8937-4ce371e5fa55",
+      "zapply-97e411695e89",
+      "url:https://zapply.jobs/l/d/workday-visa-visa-REF091174W",
+      "workday-salesforce-JR370421",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Product-Owner--Employee-Success_JR370421"
     ],
     "swe-ai-full-time": [
-      "gradtracker-81d055b70a45",
-      "url:https://www.amazon.jobs/en/jobs/10595864/software-development-engineer-bottlerocket",
       "jobright-841b7332d4d0",
       "url:https://jobright.ai/jobs/info/6aeb48b7f40efa43f4a15a70",
       "jobright-a23622e9aa8b",
@@ -27782,7 +27850,15 @@
       "simplify-8dc49e0e-92de-4be9-ac1e-b4eb1cf51112",
       "url:https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901",
       "jobright-e8d9b5c0c9a7",
-      "url:https://jobright.ai/jobs/info/6b12c560cb4e76ecee64125d"
+      "url:https://jobright.ai/jobs/info/6b12c560cb4e76ecee64125d",
+      "greenhouse-coinbase-8443733",
+      "url:https://www.coinbase.com/careers/positions/8443733",
+      "jobright-8ecec28ade17",
+      "url:https://jobright.ai/jobs/info/6b12d65927e95e21ac713d76",
+      "amazon-10621038",
+      "url:https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software",
+      "amazon-10620922",
+      "url:https://www.amazon.jobs/en/jobs/10620922/applied-scientist-alexa-for-shopping"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28264,7 +28340,11 @@
       "jobright-9e89c887a54d",
       "url:https://jobright.ai/jobs/info/6aa04826ea127c37946962a3",
       "jobright-adc805253f09",
-      "url:https://jobright.ai/jobs/info/6af5cbe479862a378dcedb9b"
+      "url:https://jobright.ai/jobs/info/6af5cbe479862a378dcedb9b",
+      "zapply-a4ddb5b6778b",
+      "url:https://zapply.jobs/l/d/workday-drivetime-drivetime-R16696",
+      "jobright-186cc38cd85a",
+      "url:https://jobright.ai/jobs/info/6b12d16bb7f88d2004a8a2f5"
     ]
   }
 }
