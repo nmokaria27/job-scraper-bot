@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-841b7332d4d0",
-      "seen_at": "2026-11-04T17:01:32.681425+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb48b7f40efa43f4a15a70",
-      "seen_at": "2026-11-04T17:01:32.682001+00:00"
-    },
-    {
-      "id": "jobright-a23622e9aa8b",
-      "seen_at": "2026-11-04T17:01:32.682519+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeb437ff40efa43f4a15805",
-      "seen_at": "2026-11-04T17:01:32.682998+00:00"
-    },
-    {
       "id": "amazon-10596654",
       "seen_at": "2026-11-04T17:31:17.104252+00:00"
     },
@@ -22663,10 +22647,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b12d16bb7f88d2004a8a2f5",
       "seen_at": "2026-12-04T17:03:30.425851+00:00"
+    },
+    {
+      "id": "applyguy-75e83e81-69db-4c6e-9521-5ce3e6d99884",
+      "seen_at": "2026-12-04T17:33:10.546050+00:00"
+    },
+    {
+      "id": "url:https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162",
+      "seen_at": "2026-12-04T17:33:10.546655+00:00"
+    },
+    {
+      "id": "amazon-10621039",
+      "seen_at": "2026-12-04T17:33:10.547151+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software",
+      "seen_at": "2026-12-04T17:33:10.547521+00:00"
     }
   ],
-  "last_run": "2026-12-04T17:03:30.786534+00:00",
-  "total_notified": 14354,
+  "last_run": "2026-12-04T17:33:14.952778+00:00",
+  "total_notified": 14356,
   "channels": {
     "pm-jobs": [
       "workday-nvidia-JR2023506",
@@ -23696,10 +23696,6 @@
       "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Product-Owner--Employee-Success_JR370421"
     ],
     "swe-ai-full-time": [
-      "jobright-841b7332d4d0",
-      "url:https://jobright.ai/jobs/info/6aeb48b7f40efa43f4a15a70",
-      "jobright-a23622e9aa8b",
-      "url:https://jobright.ai/jobs/info/6aeb437ff40efa43f4a15805",
       "amazon-10596654",
       "url:https://www.amazon.jobs/en/jobs/10596654/software-development-engineer-aws-experience-analytics",
       "jobright-faa5a07187f8",
@@ -27858,7 +27854,11 @@
       "amazon-10621038",
       "url:https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software",
       "amazon-10620922",
-      "url:https://www.amazon.jobs/en/jobs/10620922/applied-scientist-alexa-for-shopping"
+      "url:https://www.amazon.jobs/en/jobs/10620922/applied-scientist-alexa-for-shopping",
+      "applyguy-75e83e81-69db-4c6e-9521-5ce3e6d99884",
+      "url:https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162",
+      "amazon-10621039",
+      "url:https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
