@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-applied-ff77f315-2e95-49aa-94e8-84ffd3dcaa09",
-      "seen_at": "2026-11-03T23:31:24.091136+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/applied/ff77f315-2e95-49aa-94e8-84ffd3dcaa09",
-      "seen_at": "2026-11-03T23:31:24.091840+00:00"
-    },
-    {
-      "id": "simplify-fe2e0cd4-e180-442f-8ec3-c0ce348cd4e7",
-      "seen_at": "2026-11-03T23:31:24.092336+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1fu",
-      "seen_at": "2026-11-03T23:31:24.092823+00:00"
-    },
-    {
-      "id": "ashby-applied-f9926b5d-475a-42cc-bd6e-f39bae5d26a8",
-      "seen_at": "2026-11-03T23:31:26.239877+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/applied/f9926b5d-475a-42cc-bd6e-f39bae5d26a8",
-      "seen_at": "2026-11-03T23:31:26.240432+00:00"
-    },
-    {
-      "id": "simplify-9276c377-0f8e-47c4-b813-b5d5be35a978",
-      "seen_at": "2026-11-03T23:39:17.065152+00:00"
-    },
-    {
-      "id": "url:https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
-      "seen_at": "2026-11-03T23:39:17.065579+00:00"
-    },
-    {
-      "id": "simplify-ad7ee672-286b-4929-9c20-6a5cdab58d98",
-      "seen_at": "2026-11-03T23:39:17.065897+00:00"
-    },
-    {
-      "id": "url:https://jobs.smartrecruiters.com/ServiceNow/744000159509479",
-      "seen_at": "2026-11-03T23:39:17.066185+00:00"
-    },
-    {
-      "id": "simplify-35b0df10-483b-41f5-916e-ae22b1d1cdd6",
-      "seen_at": "2026-11-03T23:39:17.066486+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/rocketlab/jobs/8182050003",
-      "seen_at": "2026-11-03T23:39:17.066754+00:00"
-    },
-    {
-      "id": "simplify-74c3232a-e951-409c-8610-a4da9c34320f",
-      "seen_at": "2026-11-03T23:39:17.067020+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/plsn/fc551b74-07b0-4dfe-b830-d4c437995100/application",
-      "seen_at": "2026-11-03T23:39:17.067280+00:00"
-    },
-    {
-      "id": "simplify-b1b0194a-88c7-43f5-a69c-3ec0133181a7",
-      "seen_at": "2026-11-03T23:39:18.708603+00:00"
-    },
-    {
-      "id": "url:https://blackhawknetwork.jibeapply.com/jobs/27263",
-      "seen_at": "2026-11-03T23:39:18.708947+00:00"
-    },
-    {
       "id": "simplify-ce683986-a9b6-4a10-9626-0d617282a20e",
       "seen_at": "2026-11-04T00:01:25.419148+00:00"
     },
@@ -22615,16 +22551,36 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-copart-copart-JR113150",
       "seen_at": "2026-12-03T23:33:35.812141+00:00"
+    },
+    {
+      "id": "simplify-19e6999a-76af-45f3-859f-86d64b44496d",
+      "seen_at": "2026-12-04T00:04:12.656488+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1RN",
+      "seen_at": "2026-12-04T00:04:12.656961+00:00"
+    },
+    {
+      "id": "simplify-c6183245-ad17-49a7-96db-41e43441af2d",
+      "seen_at": "2026-12-04T00:04:12.657319+00:00"
+    },
+    {
+      "id": "url:https://jobs.keysight.com/jobs/60963",
+      "seen_at": "2026-12-04T00:04:12.657657+00:00"
+    },
+    {
+      "id": "jobright-581c685b20ae",
+      "seen_at": "2026-12-04T00:04:12.657974+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11e46f085aa0770a93048a",
+      "seen_at": "2026-12-04T00:04:12.658283+00:00"
     }
   ],
-  "last_run": "2026-12-03T23:33:36.210140+00:00",
-  "total_notified": 14276,
+  "last_run": "2026-12-04T00:04:14.585710+00:00",
+  "total_notified": 14279,
   "channels": {
     "pm-jobs": [
-      "ashby-applied-f9926b5d-475a-42cc-bd6e-f39bae5d26a8",
-      "url:https://jobs.ashbyhq.com/applied/f9926b5d-475a-42cc-bd6e-f39bae5d26a8",
-      "simplify-b1b0194a-88c7-43f5-a69c-3ec0133181a7",
-      "url:https://blackhawknetwork.jibeapply.com/jobs/27263",
       "jobright-88ecc95c293e",
       "url:https://jobright.ai/jobs/info/6aea37f0913589212b1f4acf",
       "zapply-19c70e1f9f9b",
@@ -23634,18 +23590,6 @@
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2029509"
     ],
     "swe-ai-full-time": [
-      "ashby-applied-ff77f315-2e95-49aa-94e8-84ffd3dcaa09",
-      "url:https://jobs.ashbyhq.com/applied/ff77f315-2e95-49aa-94e8-84ffd3dcaa09",
-      "simplify-fe2e0cd4-e180-442f-8ec3-c0ce348cd4e7",
-      "url:https://go.vansh.nyc/1fu",
-      "simplify-9276c377-0f8e-47c4-b813-b5d5be35a978",
-      "url:https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
-      "simplify-ad7ee672-286b-4929-9c20-6a5cdab58d98",
-      "url:https://jobs.smartrecruiters.com/ServiceNow/744000159509479",
-      "simplify-35b0df10-483b-41f5-916e-ae22b1d1cdd6",
-      "url:https://job-boards.greenhouse.io/rocketlab/jobs/8182050003",
-      "simplify-74c3232a-e951-409c-8610-a4da9c34320f",
-      "url:https://jobs.ashbyhq.com/plsn/fc551b74-07b0-4dfe-b830-d4c437995100/application",
       "simplify-ce683986-a9b6-4a10-9626-0d617282a20e",
       "url:https://go.vansh.nyc/1fH",
       "simplify-a723def0-2c80-4b17-b37a-96f2e25a438d",
@@ -27826,7 +27770,13 @@
       "zapply-8a7545d480db",
       "url:https://zapply.jobs/l/d/greenhouse-relativity-8969954002",
       "zapply-c6cb13660a57",
-      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027661"
+      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027661",
+      "simplify-19e6999a-76af-45f3-859f-86d64b44496d",
+      "url:https://go.vansh.nyc/1RN",
+      "simplify-c6183245-ad17-49a7-96db-41e43441af2d",
+      "url:https://jobs.keysight.com/jobs/60963",
+      "jobright-581c685b20ae",
+      "url:https://jobright.ai/jobs/info/6b11e46f085aa0770a93048a"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
