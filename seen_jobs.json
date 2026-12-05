@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-2d7cb1e2-852d-4269-8b7a-b22661e6a514",
-      "seen_at": "2026-11-05T18:31:28.701254+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1iQ",
-      "seen_at": "2026-11-05T18:31:28.701667+00:00"
-    },
-    {
-      "id": "zapply-7db22808e9ed",
-      "seen_at": "2026-11-05T18:31:28.702016+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-stubhubinc-5027626101",
-      "seen_at": "2026-11-05T18:31:28.702344+00:00"
-    },
-    {
-      "id": "amazon-10591972",
-      "seen_at": "2026-11-05T18:31:28.702646+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10591972/software-development-engineer-aws-context",
-      "seen_at": "2026-11-05T18:31:28.702950+00:00"
-    },
-    {
-      "id": "amazon-10597866",
-      "seen_at": "2026-11-05T18:31:28.703237+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10597866/applied-scientist-genai-trust-and-store-integrity-science",
-      "seen_at": "2026-11-05T18:31:28.703506+00:00"
-    },
-    {
-      "id": "amazon-10587388",
-      "seen_at": "2026-11-05T18:31:28.703781+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10587388/applied-scientist-wwos-tech",
-      "seen_at": "2026-11-05T18:31:28.704046+00:00"
-    },
-    {
       "id": "greenhouse-anthropic-5468937008",
       "seen_at": "2026-11-05T19:01:23.150509+00:00"
     },
@@ -22511,10 +22471,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aa197d33272060a8e3f0d3b",
       "seen_at": "2026-12-05T18:02:58.831044+00:00"
+    },
+    {
+      "id": "jobright-640c939f9d4a",
+      "seen_at": "2026-12-05T18:59:09.344637+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b",
+      "seen_at": "2026-12-05T18:59:09.344973+00:00"
+    },
+    {
+      "id": "jobright-fcdd29895a24",
+      "seen_at": "2026-12-05T18:59:09.345277+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b14426394d171c12f0e4701",
+      "seen_at": "2026-12-05T18:59:09.345559+00:00"
+    },
+    {
+      "id": "jobright-8b1927ac9119",
+      "seen_at": "2026-12-05T18:59:13.270604+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad8e60439284cd5242814d0",
+      "seen_at": "2026-12-05T18:59:13.270905+00:00"
+    },
+    {
+      "id": "jobright-9aee392276d8",
+      "seen_at": "2026-12-05T18:59:13.271182+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aa1a7373272060a8e3f14ae",
+      "seen_at": "2026-12-05T18:59:13.271428+00:00"
     }
   ],
-  "last_run": "2026-12-05T18:32:53.497002+00:00",
-  "total_notified": 14465,
+  "last_run": "2026-12-05T18:59:13.552806+00:00",
+  "total_notified": 14469,
   "channels": {
     "pm-jobs": [
       "zapply-010b936bf671",
@@ -23546,16 +23538,6 @@
       "url:https://jobright.ai/jobs/info/6b13695f05340fd786c5048f"
     ],
     "swe-ai-full-time": [
-      "simplify-2d7cb1e2-852d-4269-8b7a-b22661e6a514",
-      "url:https://go.vansh.nyc/1iQ",
-      "zapply-7db22808e9ed",
-      "url:https://zapply.jobs/l/d/greenhouse-stubhubinc-5027626101",
-      "amazon-10591972",
-      "url:https://www.amazon.jobs/en/jobs/10591972/software-development-engineer-aws-context",
-      "amazon-10597866",
-      "url:https://www.amazon.jobs/en/jobs/10597866/applied-scientist-genai-trust-and-store-integrity-science",
-      "amazon-10587388",
-      "url:https://www.amazon.jobs/en/jobs/10587388/applied-scientist-wwos-tech",
       "greenhouse-anthropic-5468937008",
       "url:https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
       "jobright-bb77c709e1b1",
@@ -27626,7 +27608,11 @@
       "jobright-7b3474a7d86e",
       "url:https://jobright.ai/jobs/info/6a8cdd5725fc4e7ae3dbac71",
       "jobright-f61fd7c88259",
-      "url:https://jobright.ai/jobs/info/6ad90e5239284cd524283b61"
+      "url:https://jobright.ai/jobs/info/6ad90e5239284cd524283b61",
+      "jobright-640c939f9d4a",
+      "url:https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b",
+      "jobright-fcdd29895a24",
+      "url:https://jobright.ai/jobs/info/6b14426394d171c12f0e4701"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28154,7 +28140,11 @@
       "jobright-51245382efc3",
       "url:https://jobright.ai/jobs/info/6b140f22b9c61e97cf3d1f04",
       "jobright-07cb056c9795",
-      "url:https://jobright.ai/jobs/info/6aa197d33272060a8e3f0d3b"
+      "url:https://jobright.ai/jobs/info/6aa197d33272060a8e3f0d3b",
+      "jobright-8b1927ac9119",
+      "url:https://jobright.ai/jobs/info/6ad8e60439284cd5242814d0",
+      "jobright-9aee392276d8",
+      "url:https://jobright.ai/jobs/info/6aa1a7373272060a8e3f14ae"
     ]
   }
 }
