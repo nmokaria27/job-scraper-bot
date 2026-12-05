@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-d501231bec5e",
-      "seen_at": "2026-11-05T00:01:38.252319+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aebb1daa0b134121d99d364",
-      "seen_at": "2026-11-05T00:01:38.252646+00:00"
-    },
-    {
-      "id": "applyguy-21099638-8951-467e-9497-a44dba92293f",
-      "seen_at": "2026-11-05T00:01:38.252919+00:00"
-    },
-    {
-      "id": "url:https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Associate-Software-Engineer--Hybrid-_35731R-1",
-      "seen_at": "2026-11-05T00:01:38.253163+00:00"
-    },
-    {
-      "id": "zapply-a5358f1a5a16",
-      "seen_at": "2026-11-05T00:01:43.400232+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-allstate-allstate-careers-R35359",
-      "seen_at": "2026-11-05T00:01:43.400503+00:00"
-    },
-    {
-      "id": "jobright-6f1d84d3a0ba",
-      "seen_at": "2026-11-05T00:01:43.400740+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac3f10e8ff3fb9b3bc831ad",
-      "seen_at": "2026-11-05T00:01:43.400956+00:00"
-    },
-    {
-      "id": "amazon-10597255",
-      "seen_at": "2026-11-05T00:01:43.401168+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10597255/product-manager-nas-ship-cost-optimization-nas-ship-cost-optimization",
-      "seen_at": "2026-11-05T00:01:43.401374+00:00"
-    },
-    {
       "id": "zapply-d0d57666c24b",
       "seen_at": "2026-11-05T00:31:10.578165+00:00"
     },
@@ -22897,16 +22857,10 @@
       "seen_at": "2026-12-05T00:05:47.698102+00:00"
     }
   ],
-  "last_run": "2026-12-05T00:05:50.986320+00:00",
+  "last_run": "2026-12-05T00:34:00.627667+00:00",
   "total_notified": 14440,
   "channels": {
     "pm-jobs": [
-      "zapply-a5358f1a5a16",
-      "url:https://zapply.jobs/l/d/workday-allstate-allstate-careers-R35359",
-      "jobright-6f1d84d3a0ba",
-      "url:https://jobright.ai/jobs/info/6ac3f10e8ff3fb9b3bc831ad",
-      "amazon-10597255",
-      "url:https://www.amazon.jobs/en/jobs/10597255/product-manager-nas-ship-cost-optimization-nas-ship-cost-optimization",
       "jobright-cbb1a76aeea0",
       "url:https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87",
       "greenhouse-chime-8724243002",
@@ -23960,10 +23914,6 @@
       "url:https://jobright.ai/jobs/info/6b1335811d0a5ca530b41c60"
     ],
     "swe-ai-full-time": [
-      "jobright-d501231bec5e",
-      "url:https://jobright.ai/jobs/info/6aebb1daa0b134121d99d364",
-      "applyguy-21099638-8951-467e-9497-a44dba92293f",
-      "url:https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Associate-Software-Engineer--Hybrid-_35731R-1",
       "zapply-d0d57666c24b",
       "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10403885",
       "jobright-742ed3795726",
