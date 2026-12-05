@@ -22767,10 +22767,66 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b13675d77e3753873e1e584",
       "seen_at": "2026-12-05T04:05:58.522170+00:00"
+    },
+    {
+      "id": "zapply-95110d5eb856",
+      "seen_at": "2026-12-05T11:04:49.079838+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131343",
+      "seen_at": "2026-12-05T11:04:49.080100+00:00"
+    },
+    {
+      "id": "greenhouse-doordashusa-8448696",
+      "seen_at": "2026-12-05T11:04:49.080316+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/doordashusa/jobs/8448696",
+      "seen_at": "2026-12-05T11:04:49.080511+00:00"
+    },
+    {
+      "id": "jobright-35822c5feb11",
+      "seen_at": "2026-12-05T11:04:49.080692+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b13695f05340fd786c5048f",
+      "seen_at": "2026-12-05T11:04:49.080862+00:00"
+    },
+    {
+      "id": "greenhouse-doordashusa-8448683",
+      "seen_at": "2026-12-05T11:04:50.515729+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
+      "seen_at": "2026-12-05T11:04:50.515979+00:00"
+    },
+    {
+      "id": "jobright-9f2b30965428",
+      "seen_at": "2026-12-05T11:04:50.516232+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b135fe01d0a5ca530b43718",
+      "seen_at": "2026-12-05T11:04:50.516456+00:00"
+    },
+    {
+      "id": "jobright-732ec8abc237",
+      "seen_at": "2026-12-05T11:04:58.554069+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b13b4e477e3753873e1f51f",
+      "seen_at": "2026-12-05T11:04:58.554297+00:00"
+    },
+    {
+      "id": "jobright-bbf3ef699601",
+      "seen_at": "2026-12-05T11:04:58.554510+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b13b30a77e3753873e1f35d",
+      "seen_at": "2026-12-05T11:04:58.554703+00:00"
     }
   ],
-  "last_run": "2026-12-05T04:34:43.230314+00:00",
-  "total_notified": 14450,
+  "last_run": "2026-12-05T11:04:59.026466+00:00",
+  "total_notified": 14457,
   "channels": {
     "pm-jobs": [
       "zapply-5599034c9783",
@@ -23809,7 +23865,13 @@
       "jobright-f47265434445",
       "url:https://jobright.ai/jobs/info/6b1335811d0a5ca530b41c60",
       "jobright-12483cd87fc1",
-      "url:https://jobright.ai/jobs/info/6b1336b564a918e3999f975e"
+      "url:https://jobright.ai/jobs/info/6b1336b564a918e3999f975e",
+      "zapply-95110d5eb856",
+      "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131343",
+      "greenhouse-doordashusa-8448696",
+      "url:https://job-boards.greenhouse.io/doordashusa/jobs/8448696",
+      "jobright-35822c5feb11",
+      "url:https://jobright.ai/jobs/info/6b13695f05340fd786c5048f"
     ],
     "swe-ai-full-time": [
       "simplify-e81918c1-9586-4872-85c8-8a2b88c4537c",
@@ -27958,7 +28020,11 @@
       "applyguy-5266e3e9-9c83-4276-bbfd-d32c3f0d3115",
       "url:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1",
       "jobright-5dbfe0206aa4",
-      "url:https://jobright.ai/jobs/info/6b13675d77e3753873e1e584"
+      "url:https://jobright.ai/jobs/info/6b13675d77e3753873e1e584",
+      "greenhouse-doordashusa-8448683",
+      "url:https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
+      "jobright-9f2b30965428",
+      "url:https://jobright.ai/jobs/info/6b135fe01d0a5ca530b43718"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28474,7 +28540,11 @@
       "jobright-8d5ffd187dbd",
       "url:https://jobright.ai/jobs/info/6b13083e1d0a5ca530b3ff61",
       "jobright-966e0b0fccae",
-      "url:https://jobright.ai/jobs/info/6b1337e427e95e21ac718284"
+      "url:https://jobright.ai/jobs/info/6b1337e427e95e21ac718284",
+      "jobright-732ec8abc237",
+      "url:https://jobright.ai/jobs/info/6b13b4e477e3753873e1f51f",
+      "jobright-bbf3ef699601",
+      "url:https://jobright.ai/jobs/info/6b13b30a77e3753873e1f35d"
     ]
   }
 }
