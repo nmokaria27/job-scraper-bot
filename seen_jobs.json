@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-anthropic-5468937008",
-      "seen_at": "2026-11-05T19:01:23.150509+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
-      "seen_at": "2026-11-05T19:01:23.150890+00:00"
-    },
-    {
-      "id": "jobright-bb77c709e1b1",
-      "seen_at": "2026-11-05T19:01:23.151228+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aecba7e3a3fa7f03ea8897f",
-      "seen_at": "2026-11-05T19:01:23.151558+00:00"
-    },
-    {
-      "id": "jobright-8d36c82f12b6",
-      "seen_at": "2026-11-05T19:01:23.151869+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aecb49e465e3d2371380c14",
-      "seen_at": "2026-11-05T19:01:23.152168+00:00"
-    },
-    {
-      "id": "applyguy-add09e27-0922-4568-bc6b-8e50969633fb",
-      "seen_at": "2026-11-05T19:01:23.152494+00:00"
-    },
-    {
-      "id": "url:https://priceline.wd1.myworkdayjobs.com/priceline/job/New-York/Associate-Software-Engineer_R5911",
-      "seen_at": "2026-11-05T19:01:23.152772+00:00"
-    },
-    {
-      "id": "amazon-10598021",
-      "seen_at": "2026-11-05T19:01:23.153061+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us",
-      "seen_at": "2026-11-05T19:01:23.153359+00:00"
-    },
-    {
-      "id": "jobright-23e9c15c7ee6",
-      "seen_at": "2026-11-05T19:01:23.153662+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aecb1be3a3fa7f03ea88229",
-      "seen_at": "2026-11-05T19:01:23.153948+00:00"
-    },
-    {
-      "id": "zapply-010b936bf671",
-      "seen_at": "2026-11-05T19:01:24.851484+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/eightfold-micron-45374172",
-      "seen_at": "2026-11-05T19:01:24.851818+00:00"
-    },
-    {
       "id": "zapply-aef126dfa11a",
       "seen_at": "2026-11-05T19:31:34.187122+00:00"
     },
@@ -22505,12 +22449,10 @@
       "seen_at": "2026-12-05T18:59:13.271428+00:00"
     }
   ],
-  "last_run": "2026-12-05T19:03:09.829597+00:00",
+  "last_run": "2026-12-05T19:32:56.394669+00:00",
   "total_notified": 14469,
   "channels": {
     "pm-jobs": [
-      "zapply-010b936bf671",
-      "url:https://zapply.jobs/l/d/eightfold-micron-45374172",
       "zapply-adbbed684408",
       "url:https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000053202",
       "jobright-132af1212956",
@@ -23538,18 +23480,6 @@
       "url:https://jobright.ai/jobs/info/6b13695f05340fd786c5048f"
     ],
     "swe-ai-full-time": [
-      "greenhouse-anthropic-5468937008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
-      "jobright-bb77c709e1b1",
-      "url:https://jobright.ai/jobs/info/6aecba7e3a3fa7f03ea8897f",
-      "jobright-8d36c82f12b6",
-      "url:https://jobright.ai/jobs/info/6aecb49e465e3d2371380c14",
-      "applyguy-add09e27-0922-4568-bc6b-8e50969633fb",
-      "url:https://priceline.wd1.myworkdayjobs.com/priceline/job/New-York/Associate-Software-Engineer_R5911",
-      "amazon-10598021",
-      "url:https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us",
-      "jobright-23e9c15c7ee6",
-      "url:https://jobright.ai/jobs/info/6aecb1be3a3fa7f03ea88229",
       "zapply-aef126dfa11a",
       "url:https://zapply.jobs/l/d/amazon-2cae847c-3842-4c98-b3d1-03fe5d938312",
       "amazon-10598028",
