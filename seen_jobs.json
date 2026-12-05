@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10597320",
-      "seen_at": "2026-11-05T23:01:31.693699+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10597320/software-development-engineer",
-      "seen_at": "2026-11-05T23:01:31.694291+00:00"
-    },
-    {
       "id": "greenhouse-coinbase-8356838",
       "seen_at": "2026-11-05T23:31:30.675903+00:00"
     },
@@ -22185,7 +22177,7 @@
       "seen_at": "2026-12-05T23:02:55.180679+00:00"
     }
   ],
-  "last_run": "2026-12-05T23:02:58.875318+00:00",
+  "last_run": "2026-12-05T23:33:19.609633+00:00",
   "total_notified": 14471,
   "channels": {
     "pm-jobs": [
@@ -23204,8 +23196,6 @@
       "url:https://jobright.ai/jobs/info/6b13695f05340fd786c5048f"
     ],
     "swe-ai-full-time": [
-      "amazon-10597320",
-      "url:https://www.amazon.jobs/en/jobs/10597320/software-development-engineer",
       "ashby-openai-c90cfa58-7513-4998-a1ce-f6168dd8fc95",
       "url:https://jobs.ashbyhq.com/openai/c90cfa58-7513-4998-a1ce-f6168dd8fc95",
       "simplify-e286c81e-9d91-47e7-9629-9185635680de",
