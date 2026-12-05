@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-d0d57666c24b",
-      "seen_at": "2026-11-05T00:31:10.578165+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10403885",
-      "seen_at": "2026-11-05T00:31:10.578782+00:00"
-    },
-    {
       "id": "jobright-742ed3795726",
       "seen_at": "2026-11-05T01:01:28.565387+00:00"
     },
@@ -22855,10 +22847,58 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6adb2a709e3e874dbfb9e9b0",
       "seen_at": "2026-12-05T00:05:47.698102+00:00"
+    },
+    {
+      "id": "jobright-12483cd87fc1",
+      "seen_at": "2026-12-05T01:04:14.988856+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1336b564a918e3999f975e",
+      "seen_at": "2026-12-05T01:04:14.989346+00:00"
+    },
+    {
+      "id": "jobright-1b8e07fc6482",
+      "seen_at": "2026-12-05T01:04:19.679250+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b13414927e95e21ac71890c",
+      "seen_at": "2026-12-05T01:04:19.679647+00:00"
+    },
+    {
+      "id": "jobright-1ac52af1cf83",
+      "seen_at": "2026-12-05T01:04:19.680032+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1342298871bada0e2811d3",
+      "seen_at": "2026-12-05T01:04:19.680405+00:00"
+    },
+    {
+      "id": "jobright-a1bef4f15b06",
+      "seen_at": "2026-12-05T01:04:19.680778+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1346ea1d0a5ca530b427f3",
+      "seen_at": "2026-12-05T01:04:19.681225+00:00"
+    },
+    {
+      "id": "jobright-8d5ffd187dbd",
+      "seen_at": "2026-12-05T01:04:19.681667+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b13083e1d0a5ca530b3ff61",
+      "seen_at": "2026-12-05T01:04:19.682077+00:00"
+    },
+    {
+      "id": "jobright-966e0b0fccae",
+      "seen_at": "2026-12-05T01:04:19.682404+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1337e427e95e21ac718284",
+      "seen_at": "2026-12-05T01:04:19.682720+00:00"
     }
   ],
-  "last_run": "2026-12-05T00:34:00.627667+00:00",
-  "total_notified": 14440,
+  "last_run": "2026-12-05T01:04:19.844747+00:00",
+  "total_notified": 14446,
   "channels": {
     "pm-jobs": [
       "jobright-cbb1a76aeea0",
@@ -23911,11 +23951,11 @@
       "simplify-b6d5e0ac-8ad7-4fe2-8aa4-925ed75a9557",
       "url:https://job-boards.greenhouse.io/evio/jobs/4760465005",
       "jobright-f47265434445",
-      "url:https://jobright.ai/jobs/info/6b1335811d0a5ca530b41c60"
+      "url:https://jobright.ai/jobs/info/6b1335811d0a5ca530b41c60",
+      "jobright-12483cd87fc1",
+      "url:https://jobright.ai/jobs/info/6b1336b564a918e3999f975e"
     ],
     "swe-ai-full-time": [
-      "zapply-d0d57666c24b",
-      "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10403885",
       "jobright-742ed3795726",
       "url:https://jobright.ai/jobs/info/6aebbcf4fbe13dfb53df6e8a",
       "jobright-dcccb50961d6",
@@ -28584,7 +28624,17 @@
       "jobright-ea879f3cf0fd",
       "url:https://jobright.ai/jobs/info/6af6527ba4a5218a07e8565d",
       "jobright-540400ca3e02",
-      "url:https://jobright.ai/jobs/info/6b132ffe7a4d7d5d6e91d640"
+      "url:https://jobright.ai/jobs/info/6b132ffe7a4d7d5d6e91d640",
+      "jobright-1b8e07fc6482",
+      "url:https://jobright.ai/jobs/info/6b13414927e95e21ac71890c",
+      "jobright-1ac52af1cf83",
+      "url:https://jobright.ai/jobs/info/6b1342298871bada0e2811d3",
+      "jobright-a1bef4f15b06",
+      "url:https://jobright.ai/jobs/info/6b1346ea1d0a5ca530b427f3",
+      "jobright-8d5ffd187dbd",
+      "url:https://jobright.ai/jobs/info/6b13083e1d0a5ca530b3ff61",
+      "jobright-966e0b0fccae",
+      "url:https://jobright.ai/jobs/info/6b1337e427e95e21ac718284"
     ]
   }
 }
