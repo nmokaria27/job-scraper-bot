@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-826db8a34fb2",
-      "seen_at": "2026-11-06T03:01:16.344241+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-88601134075126470",
-      "seen_at": "2026-11-06T03:01:16.344522+00:00"
-    },
-    {
       "id": "simplify-8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
       "seen_at": "2026-11-06T11:01:15.578307+00:00"
     },
@@ -22025,12 +22017,10 @@
       "seen_at": "2026-12-05T23:02:55.180679+00:00"
     }
   ],
-  "last_run": "2026-12-06T03:02:56.787354+00:00",
+  "last_run": "2026-12-06T03:33:05.037779+00:00",
   "total_notified": 14471,
   "channels": {
     "pm-jobs": [
-      "zapply-826db8a34fb2",
-      "url:https://zapply.jobs/l/d/google-88601134075126470",
       "ashby-cohere-fe2e2971-e2c0-43fd-9ab1-187571776a5d",
       "url:https://jobs.ashbyhq.com/cohere/fe2e2971-e2c0-43fd-9ab1-187571776a5d",
       "jobright-9632b28ef61e",
