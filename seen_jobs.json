@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-8afef6269f79",
-      "seen_at": "2026-11-06T02:01:17.019171+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed12dd3a3fa7f03ea8bcfe",
-      "seen_at": "2026-11-06T02:01:17.019786+00:00"
-    },
-    {
-      "id": "jobright-338dae121a63",
-      "seen_at": "2026-11-06T02:01:17.020251+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed1c85a9ea762a04094fad",
-      "seen_at": "2026-11-06T02:01:17.020717+00:00"
-    },
-    {
-      "id": "jobright-1ff1e6b1990d",
-      "seen_at": "2026-11-06T02:01:17.021158+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed1b563a3fa7f03ea8c08e",
-      "seen_at": "2026-11-06T02:01:17.021595+00:00"
-    },
-    {
-      "id": "jobright-03f95dfdda28",
-      "seen_at": "2026-11-06T02:01:17.022031+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed15633a3fa7f03ea8bde1",
-      "seen_at": "2026-11-06T02:01:17.022469+00:00"
-    },
-    {
-      "id": "jobright-a3cec79550fd",
-      "seen_at": "2026-11-06T02:01:17.022904+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed0fc9ab48a70793821075",
-      "seen_at": "2026-11-06T02:01:17.023341+00:00"
-    },
-    {
-      "id": "jobright-ee26f94cc311",
-      "seen_at": "2026-11-06T02:01:18.991446+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed16da3a3fa7f03ea8be91",
-      "seen_at": "2026-11-06T02:01:18.991862+00:00"
-    },
-    {
       "id": "greenhouse-xai-5286889007",
       "seen_at": "2026-11-06T02:31:10.780170+00:00"
     },
@@ -22081,12 +22033,10 @@
       "seen_at": "2026-12-05T23:02:55.180679+00:00"
     }
   ],
-  "last_run": "2026-12-06T02:03:15.205719+00:00",
+  "last_run": "2026-12-06T02:33:15.207164+00:00",
   "total_notified": 14471,
   "channels": {
     "pm-jobs": [
-      "jobright-ee26f94cc311",
-      "url:https://jobright.ai/jobs/info/6aed16da3a3fa7f03ea8be91",
       "zapply-826db8a34fb2",
       "url:https://zapply.jobs/l/d/google-88601134075126470",
       "ashby-cohere-fe2e2971-e2c0-43fd-9ab1-187571776a5d",
@@ -23096,16 +23046,6 @@
       "url:https://jobright.ai/jobs/info/6b13695f05340fd786c5048f"
     ],
     "swe-ai-full-time": [
-      "jobright-8afef6269f79",
-      "url:https://jobright.ai/jobs/info/6aed12dd3a3fa7f03ea8bcfe",
-      "jobright-338dae121a63",
-      "url:https://jobright.ai/jobs/info/6aed1c85a9ea762a04094fad",
-      "jobright-1ff1e6b1990d",
-      "url:https://jobright.ai/jobs/info/6aed1b563a3fa7f03ea8c08e",
-      "jobright-03f95dfdda28",
-      "url:https://jobright.ai/jobs/info/6aed15633a3fa7f03ea8bde1",
-      "jobright-a3cec79550fd",
-      "url:https://jobright.ai/jobs/info/6aed0fc9ab48a70793821075",
       "greenhouse-xai-5286889007",
       "url:https://job-boards.greenhouse.io/xai/jobs/5286889007",
       "simplify-8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
