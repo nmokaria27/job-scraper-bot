@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-imc-4960533101",
-      "seen_at": "2026-11-06T17:01:52.788177+00:00"
-    },
-    {
-      "id": "url:https://job-boards.eu.greenhouse.io/imc/jobs/4960533101",
-      "seen_at": "2026-11-06T17:01:52.788588+00:00"
-    },
-    {
-      "id": "jobright-0dd1d153fa79",
-      "seen_at": "2026-11-06T17:01:52.788928+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aedec67caf8e660b87d871b",
-      "seen_at": "2026-11-06T17:01:52.789241+00:00"
-    },
-    {
-      "id": "jobright-4687a7351e78",
-      "seen_at": "2026-11-06T17:01:52.789552+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aede9ebe0c9de7b05f87ca6",
-      "seen_at": "2026-11-06T17:01:52.789879+00:00"
-    },
-    {
-      "id": "amazon-10598770",
-      "seen_at": "2026-11-06T17:01:52.790213+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10598770/data-scientist-phased-array-antenna-system-validation",
-      "seen_at": "2026-11-06T17:01:52.790497+00:00"
-    },
-    {
-      "id": "workday-salesforce-JR364486",
-      "seen_at": "2026-11-06T17:01:52.790782+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/DevOps-Engineer---Member-of-Technical-Staff--MTS-_JR364486",
-      "seen_at": "2026-11-06T17:01:52.791053+00:00"
-    },
-    {
-      "id": "jobright-62bb1f382319",
-      "seen_at": "2026-11-06T17:01:52.791322+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeded03c7498922fe0c5a2c",
-      "seen_at": "2026-11-06T17:01:52.791595+00:00"
-    },
-    {
-      "id": "jobright-d39ef916994b",
-      "seen_at": "2026-11-06T17:01:54.484109+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a98527bc8ed473c5c7634bc",
-      "seen_at": "2026-11-06T17:01:54.484471+00:00"
-    },
-    {
-      "id": "jobright-a28dcd4f3b5d",
-      "seen_at": "2026-11-06T17:01:54.484781+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abc6c4d73339662c772405e",
-      "seen_at": "2026-11-06T17:01:54.485062+00:00"
-    },
-    {
-      "id": "greenhouse-figma-6242561004",
-      "seen_at": "2026-11-06T17:26:38.552908+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/figma/jobs/6242561004",
-      "seen_at": "2026-11-06T17:26:38.553290+00:00"
-    },
-    {
       "id": "jobright-872dfc2671d6",
       "seen_at": "2026-11-06T18:01:24.490903+00:00"
     },
@@ -21921,14 +21849,10 @@
       "seen_at": "2026-12-06T16:03:23.099592+00:00"
     }
   ],
-  "last_run": "2026-12-06T17:04:27.942339+00:00",
+  "last_run": "2026-12-06T17:34:40.448066+00:00",
   "total_notified": 14488,
   "channels": {
     "pm-jobs": [
-      "jobright-d39ef916994b",
-      "url:https://jobright.ai/jobs/info/6a98527bc8ed473c5c7634bc",
-      "jobright-a28dcd4f3b5d",
-      "url:https://jobright.ai/jobs/info/6abc6c4d73339662c772405e",
       "ashby-notion-73b0e05e-317f-4f84-8fb2-58dc8c3790a6",
       "url:https://jobs.ashbyhq.com/notion/73b0e05e-317f-4f84-8fb2-58dc8c3790a6",
       "zapply-fd6103298679",
@@ -22938,20 +22862,6 @@
       "url:https://jobright.ai/jobs/info/6b0997bd5f0c27a3a3cebf64"
     ],
     "swe-ai-full-time": [
-      "greenhouse-imc-4960533101",
-      "url:https://job-boards.eu.greenhouse.io/imc/jobs/4960533101",
-      "jobright-0dd1d153fa79",
-      "url:https://jobright.ai/jobs/info/6aedec67caf8e660b87d871b",
-      "jobright-4687a7351e78",
-      "url:https://jobright.ai/jobs/info/6aede9ebe0c9de7b05f87ca6",
-      "amazon-10598770",
-      "url:https://www.amazon.jobs/en/jobs/10598770/data-scientist-phased-array-antenna-system-validation",
-      "workday-salesforce-JR364486",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/DevOps-Engineer---Member-of-Technical-Staff--MTS-_JR364486",
-      "jobright-62bb1f382319",
-      "url:https://jobright.ai/jobs/info/6aeded03c7498922fe0c5a2c",
-      "greenhouse-figma-6242561004",
-      "url:https://boards.greenhouse.io/figma/jobs/6242561004",
       "jobright-872dfc2671d6",
       "url:https://jobright.ai/jobs/info/6aedfd3ee0c9de7b05f887f1",
       "jobright-8b332b5d50f1",
