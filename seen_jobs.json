@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-9eb3883c5a04",
-      "seen_at": "2026-11-06T22:31:17.607954+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047474",
-      "seen_at": "2026-11-06T22:31:17.608591+00:00"
-    },
-    {
       "id": "ashby-openai-087aa4f5-1192-413a-ba34-3ae324cf90e5",
       "seen_at": "2026-11-06T23:01:20.256427+00:00"
     },
@@ -21433,12 +21425,10 @@
       "seen_at": "2026-12-06T22:34:30.161062+00:00"
     }
   ],
-  "last_run": "2026-12-06T22:34:32.017383+00:00",
+  "last_run": "2026-12-06T23:05:07.452442+00:00",
   "total_notified": 14491,
   "channels": {
     "pm-jobs": [
-      "zapply-9eb3883c5a04",
-      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047474",
       "simplify-a70aef59-61dd-4987-8190-8823e44a4c0d",
       "url:https://job-boards.greenhouse.io/tintai/jobs/4751433005",
       "jobright-0d5214dab0e9",
