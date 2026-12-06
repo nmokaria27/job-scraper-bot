@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-cohere-735f26a3-9456-49e2-8f84-23804534cfe4",
-      "seen_at": "2026-11-06T14:31:21.486216+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4",
-      "seen_at": "2026-11-06T14:31:21.486817+00:00"
-    },
-    {
       "id": "jobright-9e2905e55af9",
       "seen_at": "2026-11-06T15:01:35.022199+00:00"
     },
@@ -22017,7 +22009,7 @@
       "seen_at": "2026-12-06T14:03:04.308946+00:00"
     }
   ],
-  "last_run": "2026-12-06T14:32:56.800561+00:00",
+  "last_run": "2026-12-06T15:03:59.943644+00:00",
   "total_notified": 14487,
   "channels": {
     "pm-jobs": [
@@ -23040,8 +23032,6 @@
       "url:https://zapply.jobs/l/d/workday-chamberlain-chamberlain-group-JR31753"
     ],
     "swe-ai-full-time": [
-      "ashby-cohere-735f26a3-9456-49e2-8f84-23804534cfe4",
-      "url:https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4",
       "jobright-9e2905e55af9",
       "url:https://jobright.ai/jobs/info/6aedd97fcaf8e660b87d7ce8",
       "ashby-cohere-8f60b8e2-55b9-4258-a4cc-813273161f97",
