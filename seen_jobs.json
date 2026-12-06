@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-6c7986a2-d003-4d96-90dd-45acee9f8b0c",
-      "seen_at": "2026-11-06T20:01:22.370875+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1l1",
-      "seen_at": "2026-11-06T20:01:22.371413+00:00"
-    },
-    {
-      "id": "jobright-91f906a01f6e",
-      "seen_at": "2026-11-06T20:01:22.371897+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab55be74873fd3fd852928f",
-      "seen_at": "2026-11-06T20:01:22.372400+00:00"
-    },
-    {
-      "id": "jobright-b83b65502acc",
-      "seen_at": "2026-11-06T20:01:22.372845+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee1852d20350c7a5078417",
-      "seen_at": "2026-11-06T20:01:22.373277+00:00"
-    },
-    {
-      "id": "jobright-e0c5d111478c",
-      "seen_at": "2026-11-06T20:01:22.373723+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aedfc265c81f621d311000c",
-      "seen_at": "2026-11-06T20:01:22.374146+00:00"
-    },
-    {
-      "id": "jobright-e4bbdd680d6b",
-      "seen_at": "2026-11-06T20:01:22.374611+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee0ef85c81f621d3111270",
-      "seen_at": "2026-11-06T20:01:22.375032+00:00"
-    },
-    {
-      "id": "jobright-197e562c0258",
-      "seen_at": "2026-11-06T20:01:22.375502+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee10f45c81f621d3111360",
-      "seen_at": "2026-11-06T20:01:22.375922+00:00"
-    },
-    {
-      "id": "jobright-eaa99ef4f0d4",
-      "seen_at": "2026-11-06T20:01:22.376351+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee14c65c81f621d31114e8",
-      "seen_at": "2026-11-06T20:01:22.376785+00:00"
-    },
-    {
       "id": "amazon-10599071",
       "seen_at": "2026-11-06T20:31:19.140501+00:00"
     },
@@ -21697,7 +21641,7 @@
       "seen_at": "2026-12-06T16:03:23.099592+00:00"
     }
   ],
-  "last_run": "2026-12-06T20:03:09.848608+00:00",
+  "last_run": "2026-12-06T20:33:16.831401+00:00",
   "total_notified": 14488,
   "channels": {
     "pm-jobs": [
@@ -22696,20 +22640,6 @@
       "url:https://jobright.ai/jobs/info/6b0997bd5f0c27a3a3cebf64"
     ],
     "swe-ai-full-time": [
-      "simplify-6c7986a2-d003-4d96-90dd-45acee9f8b0c",
-      "url:https://go.vansh.nyc/1l1",
-      "jobright-91f906a01f6e",
-      "url:https://jobright.ai/jobs/info/6ab55be74873fd3fd852928f",
-      "jobright-b83b65502acc",
-      "url:https://jobright.ai/jobs/info/6aee1852d20350c7a5078417",
-      "jobright-e0c5d111478c",
-      "url:https://jobright.ai/jobs/info/6aedfc265c81f621d311000c",
-      "jobright-e4bbdd680d6b",
-      "url:https://jobright.ai/jobs/info/6aee0ef85c81f621d3111270",
-      "jobright-197e562c0258",
-      "url:https://jobright.ai/jobs/info/6aee10f45c81f621d3111360",
-      "jobright-eaa99ef4f0d4",
-      "url:https://jobright.ai/jobs/info/6aee14c65c81f621d31114e8",
       "amazon-10599071",
       "url:https://www.amazon.jobs/en/jobs/10599071/software-development-engineer-dynamodb",
       "ashby-applied-157089b3-4d1f-4e24-b7c9-9909b992640c",
