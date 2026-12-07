@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-2c0f0ca5-f8d1-44e1-99f9-ce7b7f79a736",
-      "seen_at": "2026-11-07T17:31:08.017560+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1ml",
-      "seen_at": "2026-11-07T17:31:08.018147+00:00"
-    },
-    {
-      "id": "simplify-3e4fffc8-067c-46ed-95c4-0109aa3a557d",
-      "seen_at": "2026-11-07T17:31:08.018708+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1mm",
-      "seen_at": "2026-11-07T17:31:08.019129+00:00"
-    },
-    {
-      "id": "simplify-cc160e77-55ac-4bdf-8ab7-31e78a8ee0bc",
-      "seen_at": "2026-11-07T17:31:08.019585+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1mi",
-      "seen_at": "2026-11-07T17:31:08.019996+00:00"
-    },
-    {
-      "id": "simplify-830e3711-d2c4-46fb-8771-ada440f1d884",
-      "seen_at": "2026-11-07T17:31:08.020435+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1mk",
-      "seen_at": "2026-11-07T17:31:08.020843+00:00"
-    },
-    {
       "id": "jobright-7d0a033cb9e5",
       "seen_at": "2026-11-07T18:01:18.518446+00:00"
     },
@@ -21095,10 +21063,66 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony",
       "seen_at": "2026-12-07T17:34:37.856820+00:00"
+    },
+    {
+      "id": "zapply-2ffeffabcc4d",
+      "seen_at": "2026-12-07T18:03:48.196333+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210741151",
+      "seen_at": "2026-12-07T18:03:48.196630+00:00"
+    },
+    {
+      "id": "jobright-2b778654caed",
+      "seen_at": "2026-12-07T18:03:49.540762+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16df34a0ce988b34cf7638",
+      "seen_at": "2026-12-07T18:03:49.541108+00:00"
+    },
+    {
+      "id": "jobright-71f281b0024e",
+      "seen_at": "2026-12-07T18:03:49.541400+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16da981b008128d0cd2f58",
+      "seen_at": "2026-12-07T18:03:49.541664+00:00"
+    },
+    {
+      "id": "jobright-8534a6a4aeed",
+      "seen_at": "2026-12-07T18:03:49.541987+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16da676bbb371406baabe7",
+      "seen_at": "2026-12-07T18:03:49.542260+00:00"
+    },
+    {
+      "id": "jobright-e068a3e3c223",
+      "seen_at": "2026-12-07T18:03:49.542515+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16d96f0e5f00f17d067ec6",
+      "seen_at": "2026-12-07T18:03:49.542770+00:00"
+    },
+    {
+      "id": "amazon-10622229",
+      "seen_at": "2026-12-07T18:03:49.543014+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability",
+      "seen_at": "2026-12-07T18:03:49.543273+00:00"
+    },
+    {
+      "id": "jobright-eee03e24b131",
+      "seen_at": "2026-12-07T18:03:49.543525+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16dab71b008128d0cd2f81",
+      "seen_at": "2026-12-07T18:03:49.543757+00:00"
     }
   ],
-  "last_run": "2026-12-07T17:34:39.425029+00:00",
-  "total_notified": 14517,
+  "last_run": "2026-12-07T18:03:52.157578+00:00",
+  "total_notified": 14524,
   "channels": {
     "pm-jobs": [
       "jobright-372ed875eee6",
@@ -22073,17 +22097,11 @@
       "zapply-6cdf3c8597be",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814582",
       "jobright-ff77047a6376",
-      "url:https://jobright.ai/jobs/info/6b16cf851b008128d0cd2970"
+      "url:https://jobright.ai/jobs/info/6b16cf851b008128d0cd2970",
+      "zapply-2ffeffabcc4d",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210741151"
     ],
     "swe-ai-full-time": [
-      "simplify-2c0f0ca5-f8d1-44e1-99f9-ce7b7f79a736",
-      "url:https://go.vansh.nyc/1ml",
-      "simplify-3e4fffc8-067c-46ed-95c4-0109aa3a557d",
-      "url:https://go.vansh.nyc/1mm",
-      "simplify-cc160e77-55ac-4bdf-8ab7-31e78a8ee0bc",
-      "url:https://go.vansh.nyc/1mi",
-      "simplify-830e3711-d2c4-46fb-8771-ada440f1d884",
-      "url:https://go.vansh.nyc/1mk",
       "jobright-7d0a033cb9e5",
       "url:https://jobright.ai/jobs/info/6aef4bb440b5de2d2b310181",
       "jobright-c678e8535b18",
@@ -25840,7 +25858,19 @@
       "amazon-10622197",
       "url:https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting",
       "amazon-10622182",
-      "url:https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony"
+      "url:https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony",
+      "jobright-2b778654caed",
+      "url:https://jobright.ai/jobs/info/6b16df34a0ce988b34cf7638",
+      "jobright-71f281b0024e",
+      "url:https://jobright.ai/jobs/info/6b16da981b008128d0cd2f58",
+      "jobright-8534a6a4aeed",
+      "url:https://jobright.ai/jobs/info/6b16da676bbb371406baabe7",
+      "jobright-e068a3e3c223",
+      "url:https://jobright.ai/jobs/info/6b16d96f0e5f00f17d067ec6",
+      "amazon-10622229",
+      "url:https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability",
+      "jobright-eee03e24b131",
+      "url:https://jobright.ai/jobs/info/6b16dab71b008128d0cd2f81"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
