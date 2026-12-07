@@ -21191,10 +21191,74 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218395",
       "seen_at": "2026-12-07T20:33:46.253675+00:00"
+    },
+    {
+      "id": "lever-zoox-c8bf3861-22f7-4c78-a055-f173dbdaf452",
+      "seen_at": "2026-12-07T21:04:35.941862+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
+      "seen_at": "2026-12-07T21:04:35.942285+00:00"
+    },
+    {
+      "id": "jobright-f6cfcb300e38",
+      "seen_at": "2026-12-07T21:04:35.942681+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1708be0e5f00f17d06a733",
+      "seen_at": "2026-12-07T21:04:35.943046+00:00"
+    },
+    {
+      "id": "jobright-031789d822fe",
+      "seen_at": "2026-12-07T21:04:35.943418+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16fdb2b9f85466568f1f1c",
+      "seen_at": "2026-12-07T21:04:35.943784+00:00"
+    },
+    {
+      "id": "jobright-8131809b0749",
+      "seen_at": "2026-12-07T21:04:35.944153+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b11d07059467c9f3c0967a7",
+      "seen_at": "2026-12-07T21:04:35.944507+00:00"
+    },
+    {
+      "id": "amazon-10622642",
+      "seen_at": "2026-12-07T21:04:35.944860+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622642/software-development-engineer-checkout-applications-team",
+      "seen_at": "2026-12-07T21:04:35.945199+00:00"
+    },
+    {
+      "id": "amazon-10622629",
+      "seen_at": "2026-12-07T21:04:35.945564+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622629/applied-scientist-navigation-fauna",
+      "seen_at": "2026-12-07T21:04:35.945894+00:00"
+    },
+    {
+      "id": "jobright-16cadd9700a0",
+      "seen_at": "2026-12-07T21:04:46.451169+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b170b180e5f00f17d06a8ae",
+      "seen_at": "2026-12-07T21:04:46.451562+00:00"
+    },
+    {
+      "id": "jobright-ca078c42b1d3",
+      "seen_at": "2026-12-07T21:04:46.451895+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16e3e6a0ce988b34cf7b84",
+      "seen_at": "2026-12-07T21:04:46.452219+00:00"
     }
   ],
-  "last_run": "2026-12-07T20:33:48.356601+00:00",
-  "total_notified": 14545,
+  "last_run": "2026-12-07T21:04:46.679038+00:00",
+  "total_notified": 14553,
   "channels": {
     "pm-jobs": [
       "jobright-c1e9b7fc0ea5",
@@ -25956,7 +26020,19 @@
       "amazon-10622580",
       "url:https://www.amazon.jobs/en/jobs/10622580/software-dev-engineer-amazon-leo-ai-foundations",
       "zapply-af6b9e74f39e",
-      "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218395"
+      "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218395",
+      "lever-zoox-c8bf3861-22f7-4c78-a055-f173dbdaf452",
+      "url:https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
+      "jobright-f6cfcb300e38",
+      "url:https://jobright.ai/jobs/info/6b1708be0e5f00f17d06a733",
+      "jobright-031789d822fe",
+      "url:https://jobright.ai/jobs/info/6b16fdb2b9f85466568f1f1c",
+      "jobright-8131809b0749",
+      "url:https://jobright.ai/jobs/info/6b11d07059467c9f3c0967a7",
+      "amazon-10622642",
+      "url:https://www.amazon.jobs/en/jobs/10622642/software-development-engineer-checkout-applications-team",
+      "amazon-10622629",
+      "url:https://www.amazon.jobs/en/jobs/10622629/applied-scientist-navigation-fauna"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -26506,7 +26582,11 @@
       "jobright-b5a037d60d06",
       "url:https://jobright.ai/jobs/info/6b16f237b9f85466568f1208",
       "jobright-f7639de56287",
-      "url:https://jobright.ai/jobs/info/6b16f4bfbacfefb9f725aabb"
+      "url:https://jobright.ai/jobs/info/6b16f4bfbacfefb9f725aabb",
+      "jobright-16cadd9700a0",
+      "url:https://jobright.ai/jobs/info/6b170b180e5f00f17d06a8ae",
+      "jobright-ca078c42b1d3",
+      "url:https://jobright.ai/jobs/info/6b16e3e6a0ce988b34cf7b84"
     ]
   }
 }
