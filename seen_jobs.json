@@ -1,110 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-287f26720433",
-      "seen_at": "2026-11-07T11:01:11.730888+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeef1269f8e479a8bcfaf5b",
-      "seen_at": "2026-11-07T11:01:11.731222+00:00"
-    },
-    {
-      "id": "jobright-3f9ec376bc3b",
-      "seen_at": "2026-11-07T11:01:11.731491+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab680f44873fd3fd852d7b6",
-      "seen_at": "2026-11-07T11:01:11.731753+00:00"
-    },
-    {
-      "id": "jobright-d44800394828",
-      "seen_at": "2026-11-07T11:01:11.731993+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed19fe3a3fa7f03ea8bfee",
-      "seen_at": "2026-11-07T11:01:11.732216+00:00"
-    },
-    {
-      "id": "jobright-3c34f77262c6",
-      "seen_at": "2026-11-07T11:01:11.732438+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab1263d32552369083e07a4",
-      "seen_at": "2026-11-07T11:01:11.732669+00:00"
-    },
-    {
-      "id": "gradtracker-324f62f4adfe",
-      "seen_at": "2026-11-07T11:01:11.732886+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10599299/software-development-engineer-amazon-leo-embedded-platform",
-      "seen_at": "2026-11-07T11:01:11.733081+00:00"
-    },
-    {
-      "id": "amazon-10597677",
-      "seen_at": "2026-11-07T11:01:11.733281+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10597677/software-development-engineer-platform-engineering-emerging-technology",
-      "seen_at": "2026-11-07T11:01:11.733480+00:00"
-    },
-    {
-      "id": "jobright-3d89e10b897d",
-      "seen_at": "2026-11-07T11:01:11.733687+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeedff59f8e479a8bcface1",
-      "seen_at": "2026-11-07T11:01:11.733888+00:00"
-    },
-    {
-      "id": "jobright-13528e19a709",
-      "seen_at": "2026-11-07T11:01:11.734098+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeec22a9f8e479a8bcfa9e7",
-      "seen_at": "2026-11-07T11:01:11.734306+00:00"
-    },
-    {
-      "id": "jobright-d7028499bc42",
-      "seen_at": "2026-11-07T11:01:11.734530+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4",
-      "seen_at": "2026-11-07T11:01:11.734768+00:00"
-    },
-    {
-      "id": "jobright-b6d9553c4735",
-      "seen_at": "2026-11-07T11:01:11.734990+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeeacff9f8e479a8bcfa19d",
-      "seen_at": "2026-11-07T11:01:11.735192+00:00"
-    },
-    {
-      "id": "jobright-4c5d44225511",
-      "seen_at": "2026-11-07T11:01:11.735406+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae438e9eab1f96730979d17",
-      "seen_at": "2026-11-07T11:01:11.735654+00:00"
-    },
-    {
-      "id": "workday-intel-JR0288917",
-      "seen_at": "2026-11-07T11:01:11.735869+00:00"
-    },
-    {
-      "id": "url:https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Software-Engineer---Datacenter_JR0288917",
-      "seen_at": "2026-11-07T11:01:11.736073+00:00"
-    },
-    {
-      "id": "jobright-0d5214dab0e9",
-      "seen_at": "2026-11-07T11:01:13.284932+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aeecdba40b5de2d2b30e7c6",
-      "seen_at": "2026-11-07T11:01:13.285202+00:00"
-    },
-    {
       "id": "jobright-09dfe70e6dfa",
       "seen_at": "2026-11-07T12:01:16.275230+00:00"
     },
@@ -21175,14 +21071,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1664601b008128d0cd102e",
       "seen_at": "2026-12-07T11:05:14.535726+00:00"
+    },
+    {
+      "id": "workday-intel-JR0289886",
+      "seen_at": "2026-12-07T11:34:21.456933+00:00"
+    },
+    {
+      "id": "url:https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Mfg-Systems-Software-Development-Engineer_JR0289886",
+      "seen_at": "2026-12-07T11:34:21.457272+00:00"
     }
   ],
-  "last_run": "2026-12-07T11:05:14.745461+00:00",
-  "total_notified": 14500,
+  "last_run": "2026-12-07T11:34:22.964300+00:00",
+  "total_notified": 14501,
   "channels": {
     "pm-jobs": [
-      "jobright-0d5214dab0e9",
-      "url:https://jobright.ai/jobs/info/6aeecdba40b5de2d2b30e7c6",
       "jobright-8f8d1f9bb0dd",
       "url:https://jobright.ai/jobs/info/6a4618034f64ba41dcb4fd12",
       "jobright-1c3e23633035",
@@ -22158,30 +22060,6 @@
       "url:https://zapply.jobs/l/d/google-137601912638710470"
     ],
     "swe-ai-full-time": [
-      "jobright-287f26720433",
-      "url:https://jobright.ai/jobs/info/6aeef1269f8e479a8bcfaf5b",
-      "jobright-3f9ec376bc3b",
-      "url:https://jobright.ai/jobs/info/6ab680f44873fd3fd852d7b6",
-      "jobright-d44800394828",
-      "url:https://jobright.ai/jobs/info/6aed19fe3a3fa7f03ea8bfee",
-      "jobright-3c34f77262c6",
-      "url:https://jobright.ai/jobs/info/6ab1263d32552369083e07a4",
-      "gradtracker-324f62f4adfe",
-      "url:https://www.amazon.jobs/en/jobs/10599299/software-development-engineer-amazon-leo-embedded-platform",
-      "amazon-10597677",
-      "url:https://www.amazon.jobs/en/jobs/10597677/software-development-engineer-platform-engineering-emerging-technology",
-      "jobright-3d89e10b897d",
-      "url:https://jobright.ai/jobs/info/6aeedff59f8e479a8bcface1",
-      "jobright-13528e19a709",
-      "url:https://jobright.ai/jobs/info/6aeec22a9f8e479a8bcfa9e7",
-      "jobright-d7028499bc42",
-      "url:https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4",
-      "jobright-b6d9553c4735",
-      "url:https://jobright.ai/jobs/info/6aeeacff9f8e479a8bcfa19d",
-      "jobright-4c5d44225511",
-      "url:https://jobright.ai/jobs/info/6ae438e9eab1f96730979d17",
-      "workday-intel-JR0288917",
-      "url:https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Software-Engineer---Datacenter_JR0288917",
       "jobright-09dfe70e6dfa",
       "url:https://jobright.ai/jobs/info/6aeef56c9f8e479a8bcfb081",
       "jobright-9fbb543b8185",
@@ -25944,7 +25822,9 @@
       "jobright-d2d4a196bf24",
       "url:https://jobright.ai/jobs/info/6b163c87a0ce988b34cf4717",
       "jobright-06288c568bd8",
-      "url:https://jobright.ai/jobs/info/6b1678d8762b44279961161a"
+      "url:https://jobright.ai/jobs/info/6b1678d8762b44279961161a",
+      "workday-intel-JR0289886",
+      "url:https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Mfg-Systems-Software-Development-Engineer_JR0289886"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
