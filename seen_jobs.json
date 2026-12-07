@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-b3f9dd1523e2",
-      "seen_at": "2026-11-07T23:01:34.387029+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aef97138022f8ddd319f203",
-      "seen_at": "2026-11-07T23:01:34.387548+00:00"
-    },
-    {
       "id": "jobright-b8146d8bc4b6",
       "seen_at": "2026-11-07T23:55:55.212474+00:00"
     },
@@ -21423,14 +21415,36 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-copart-copart-JR112337",
       "seen_at": "2026-12-07T23:03:52.811709+00:00"
+    },
+    {
+      "id": "zapply-e63929e0c58f",
+      "seen_at": "2026-12-07T23:34:38.979427+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/eightfold-eaton-687240528191",
+      "seen_at": "2026-12-07T23:34:38.979923+00:00"
+    },
+    {
+      "id": "zapply-a8e8a55d0594",
+      "seen_at": "2026-12-07T23:34:40.774568+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173587",
+      "seen_at": "2026-12-07T23:34:40.774992+00:00"
+    },
+    {
+      "id": "simplify-6fc1c407-3ae9-43e8-adca-f76699ef0f32",
+      "seen_at": "2026-12-07T23:34:40.775399+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1Ui",
+      "seen_at": "2026-12-07T23:34:40.775762+00:00"
     }
   ],
-  "last_run": "2026-12-07T23:03:52.935177+00:00",
-  "total_notified": 14582,
+  "last_run": "2026-12-07T23:34:42.698835+00:00",
+  "total_notified": 14585,
   "channels": {
     "pm-jobs": [
-      "jobright-b3f9dd1523e2",
-      "url:https://jobright.ai/jobs/info/6aef97138022f8ddd319f203",
       "zapply-17ad50558258",
       "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDouGGLoOqW-NEgGwON_zoIo",
       "zapply-1e70a0a9bf84",
@@ -22415,7 +22429,9 @@
       "zapply-517f73ca921a",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3157865",
       "zapply-a65619926199",
-      "url:https://zapply.jobs/l/d/oracle-bny-84088"
+      "url:https://zapply.jobs/l/d/oracle-bny-84088",
+      "zapply-e63929e0c58f",
+      "url:https://zapply.jobs/l/d/eightfold-eaton-687240528191"
     ],
     "swe-ai-full-time": [
       "jobright-b8146d8bc4b6",
@@ -26236,7 +26252,11 @@
       "greenhouse-anthropic-5503602008",
       "url:https://job-boards.greenhouse.io/anthropic/jobs/5503602008",
       "jobright-be152dcfac74",
-      "url:https://jobright.ai/jobs/info/6b171c910e5f00f17d06b55d"
+      "url:https://jobright.ai/jobs/info/6b171c910e5f00f17d06b55d",
+      "zapply-a8e8a55d0594",
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173587",
+      "simplify-6fc1c407-3ae9-43e8-adca-f76699ef0f32",
+      "url:https://go.vansh.nyc/1Ui"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
