@@ -21087,10 +21087,50 @@
     {
       "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
       "seen_at": "2026-12-07T18:33:21.718597+00:00"
+    },
+    {
+      "id": "jobright-cf94ee5bb7fa",
+      "seen_at": "2026-12-07T19:03:39.302387+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16eb57e00bdd2555939899",
+      "seen_at": "2026-12-07T19:03:39.302864+00:00"
+    },
+    {
+      "id": "amazon-10622252",
+      "seen_at": "2026-12-07T19:03:39.303192+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622252/software-development-engineer-aws-training-certification-lab-maker",
+      "seen_at": "2026-12-07T19:03:39.303485+00:00"
+    },
+    {
+      "id": "amazon-10622441",
+      "seen_at": "2026-12-07T19:03:39.303805+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622441/applied-scientist-optimization-one-mhs-scs",
+      "seen_at": "2026-12-07T19:03:39.304092+00:00"
+    },
+    {
+      "id": "workday-adobe-R173592",
+      "seen_at": "2026-12-07T19:03:39.304378+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173592",
+      "seen_at": "2026-12-07T19:03:39.304689+00:00"
+    },
+    {
+      "id": "jobright-47402093b459",
+      "seen_at": "2026-12-07T19:03:41.355290+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16e8a2e00bdd255593971b",
+      "seen_at": "2026-12-07T19:03:41.355705+00:00"
     }
   ],
-  "last_run": "2026-12-07T18:33:23.486740+00:00",
-  "total_notified": 14525,
+  "last_run": "2026-12-07T19:03:41.613941+00:00",
+  "total_notified": 14530,
   "channels": {
     "pm-jobs": [
       "jobright-372ed875eee6",
@@ -25830,7 +25870,15 @@
       "jobright-eee03e24b131",
       "url:https://jobright.ai/jobs/info/6b16dab71b008128d0cd2f81",
       "workday-adobe-R173587",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587"
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+      "jobright-cf94ee5bb7fa",
+      "url:https://jobright.ai/jobs/info/6b16eb57e00bdd2555939899",
+      "amazon-10622252",
+      "url:https://www.amazon.jobs/en/jobs/10622252/software-development-engineer-aws-training-certification-lab-maker",
+      "amazon-10622441",
+      "url:https://www.amazon.jobs/en/jobs/10622441/applied-scientist-optimization-one-mhs-scs",
+      "workday-adobe-R173592",
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173592"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -26374,7 +26422,9 @@
       "jobright-8bd6c9ddc834",
       "url:https://jobright.ai/jobs/info/6b168a68a0ce988b34cf59be",
       "jobright-37ea41ac64d3",
-      "url:https://jobright.ai/jobs/info/6b16c2496bbb371406baa092"
+      "url:https://jobright.ai/jobs/info/6b16c2496bbb371406baa092",
+      "jobright-47402093b459",
+      "url:https://jobright.ai/jobs/info/6b16e8a2e00bdd255593971b"
     ]
   }
 }
