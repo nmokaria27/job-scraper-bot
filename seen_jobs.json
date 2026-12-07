@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-003c28717bf4",
-      "seen_at": "2026-11-07T17:01:12.157032+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab7066262bb1fbd451dceed",
-      "seen_at": "2026-11-07T17:01:12.157429+00:00"
-    },
-    {
-      "id": "jobright-1c3e23633035",
-      "seen_at": "2026-11-07T17:01:13.948379+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aef3a0b0fe787d00ed1a0c0",
-      "seen_at": "2026-11-07T17:01:13.948747+00:00"
-    },
-    {
       "id": "simplify-2c0f0ca5-f8d1-44e1-99f9-ce7b7f79a736",
       "seen_at": "2026-11-07T17:31:08.017560+00:00"
     },
@@ -21095,14 +21079,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b16cb27a0ce988b34cf6a88",
       "seen_at": "2026-12-07T17:04:17.930290+00:00"
+    },
+    {
+      "id": "amazon-10622197",
+      "seen_at": "2026-12-07T17:34:37.855949+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting",
+      "seen_at": "2026-12-07T17:34:37.856266+00:00"
+    },
+    {
+      "id": "amazon-10622182",
+      "seen_at": "2026-12-07T17:34:37.856551+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony",
+      "seen_at": "2026-12-07T17:34:37.856820+00:00"
     }
   ],
-  "last_run": "2026-12-07T17:04:20.308421+00:00",
-  "total_notified": 14515,
+  "last_run": "2026-12-07T17:34:39.425029+00:00",
+  "total_notified": 14517,
   "channels": {
     "pm-jobs": [
-      "jobright-1c3e23633035",
-      "url:https://jobright.ai/jobs/info/6aef3a0b0fe787d00ed1a0c0",
       "jobright-372ed875eee6",
       "url:https://jobright.ai/jobs/info/6ab69867c6fe0dec811a55e7",
       "jobright-c1e9b7fc0ea5",
@@ -22078,8 +22076,6 @@
       "url:https://jobright.ai/jobs/info/6b16cf851b008128d0cd2970"
     ],
     "swe-ai-full-time": [
-      "jobright-003c28717bf4",
-      "url:https://jobright.ai/jobs/info/6ab7066262bb1fbd451dceed",
       "simplify-2c0f0ca5-f8d1-44e1-99f9-ce7b7f79a736",
       "url:https://go.vansh.nyc/1ml",
       "simplify-3e4fffc8-067c-46ed-95c4-0109aa3a557d",
@@ -25840,7 +25836,11 @@
       "jobright-1b3af9eae3f5",
       "url:https://jobright.ai/jobs/info/6b16d2906bbb371406baa7ae",
       "jobright-8e1293b34f39",
-      "url:https://jobright.ai/jobs/info/6b16cb27a0ce988b34cf6a88"
+      "url:https://jobright.ai/jobs/info/6b16cb27a0ce988b34cf6a88",
+      "amazon-10622197",
+      "url:https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting",
+      "amazon-10622182",
+      "url:https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
