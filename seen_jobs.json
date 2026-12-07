@@ -21135,10 +21135,82 @@
     {
       "id": "url:https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440",
       "seen_at": "2026-12-07T19:37:44.044991+00:00"
+    },
+    {
+      "id": "zapply-ce87d70ff5f4",
+      "seen_at": "2026-12-07T20:03:48.504817+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94753",
+      "seen_at": "2026-12-07T20:03:48.505146+00:00"
+    },
+    {
+      "id": "zapply-a5b1c83da4cb",
+      "seen_at": "2026-12-07T20:03:48.505418+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-citi-2-261011134",
+      "seen_at": "2026-12-07T20:03:48.505654+00:00"
+    },
+    {
+      "id": "zapply-e8d862c94b8a",
+      "seen_at": "2026-12-07T20:03:48.505876+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-fortive-11426",
+      "seen_at": "2026-12-07T20:03:48.506094+00:00"
+    },
+    {
+      "id": "jobright-17553aef407e",
+      "seen_at": "2026-12-07T20:03:48.506305+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16fcfd0e5f00f17d069e35",
+      "seen_at": "2026-12-07T20:03:48.506512+00:00"
+    },
+    {
+      "id": "jobright-dced30d0dfd1",
+      "seen_at": "2026-12-07T20:03:49.943449+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16f66ebacfefb9f725ac11",
+      "seen_at": "2026-12-07T20:03:49.943724+00:00"
+    },
+    {
+      "id": "jobright-92a0bc76cf3a",
+      "seen_at": "2026-12-07T20:03:49.943975+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16f449bacfefb9f725a96a",
+      "seen_at": "2026-12-07T20:03:49.944230+00:00"
+    },
+    {
+      "id": "amazon-10622580",
+      "seen_at": "2026-12-07T20:03:49.944479+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622580/software-dev-engineer-amazon-leo-ai-foundations",
+      "seen_at": "2026-12-07T20:03:49.944715+00:00"
+    },
+    {
+      "id": "jobright-b5a037d60d06",
+      "seen_at": "2026-12-07T20:04:00.195508+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16f237b9f85466568f1208",
+      "seen_at": "2026-12-07T20:04:00.195790+00:00"
+    },
+    {
+      "id": "jobright-f7639de56287",
+      "seen_at": "2026-12-07T20:04:00.196071+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16f4bfbacfefb9f725aabb",
+      "seen_at": "2026-12-07T20:04:00.196312+00:00"
     }
   ],
-  "last_run": "2026-12-07T19:37:45.659077+00:00",
-  "total_notified": 14534,
+  "last_run": "2026-12-07T20:04:00.497330+00:00",
+  "total_notified": 14544,
   "channels": {
     "pm-jobs": [
       "jobright-372ed875eee6",
@@ -22115,7 +22187,15 @@
       "jobright-ff77047a6376",
       "url:https://jobright.ai/jobs/info/6b16cf851b008128d0cd2970",
       "zapply-2ffeffabcc4d",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210741151"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210741151",
+      "zapply-ce87d70ff5f4",
+      "url:https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94753",
+      "zapply-a5b1c83da4cb",
+      "url:https://zapply.jobs/l/d/workday-citi-2-261011134",
+      "zapply-e8d862c94b8a",
+      "url:https://zapply.jobs/l/d/oracle-fortive-11426",
+      "jobright-17553aef407e",
+      "url:https://jobright.ai/jobs/info/6b16fcfd0e5f00f17d069e35"
     ],
     "swe-ai-full-time": [
       "jobright-bd07a23fc73d",
@@ -25888,7 +25968,15 @@
       "zapply-548319aa86fa",
       "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1218395",
       "workday-ms-JR037440",
-      "url:https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440"
+      "url:https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440",
+      "jobright-17553aef407e",
+      "url:https://jobright.ai/jobs/info/6b16fcfd0e5f00f17d069e35",
+      "jobright-dced30d0dfd1",
+      "url:https://jobright.ai/jobs/info/6b16f66ebacfefb9f725ac11",
+      "jobright-92a0bc76cf3a",
+      "url:https://jobright.ai/jobs/info/6b16f449bacfefb9f725a96a",
+      "amazon-10622580",
+      "url:https://www.amazon.jobs/en/jobs/10622580/software-dev-engineer-amazon-leo-ai-foundations"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -26434,7 +26522,11 @@
       "jobright-37ea41ac64d3",
       "url:https://jobright.ai/jobs/info/6b16c2496bbb371406baa092",
       "jobright-47402093b459",
-      "url:https://jobright.ai/jobs/info/6b16e8a2e00bdd255593971b"
+      "url:https://jobright.ai/jobs/info/6b16e8a2e00bdd255593971b",
+      "jobright-b5a037d60d06",
+      "url:https://jobright.ai/jobs/info/6b16f237b9f85466568f1208",
+      "jobright-f7639de56287",
+      "url:https://jobright.ai/jobs/info/6b16f4bfbacfefb9f725aabb"
     ]
   }
 }
