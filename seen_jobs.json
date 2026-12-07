@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-cloudflare-8360609",
-      "seen_at": "2026-11-07T00:01:18.103746+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/cloudflare/jobs/8360609",
-      "seen_at": "2026-11-07T00:01:18.104316+00:00"
-    },
-    {
-      "id": "simplify-ac1b1e21-ab83-4904-a0cf-7d1d4ff23c17",
-      "seen_at": "2026-11-07T00:01:18.104791+00:00"
-    },
-    {
-      "id": "url:https://apply.workable.com/prosync/j/6ECFBED6E7/apply",
-      "seen_at": "2026-11-07T00:01:18.105257+00:00"
-    },
-    {
-      "id": "simplify-e317b5ba-27f1-471c-9afe-7cec64d69a93",
-      "seen_at": "2026-11-07T00:01:18.105684+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/pendartechnologies/jobs/5475948008",
-      "seen_at": "2026-11-07T00:01:18.106135+00:00"
-    },
-    {
-      "id": "simplify-e1bbc0a6-ec75-452e-ad67-008b6abeeca0",
-      "seen_at": "2026-11-07T00:01:18.106648+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005",
-      "seen_at": "2026-11-07T00:01:18.107168+00:00"
-    },
-    {
-      "id": "jobright-c7c8d7d88bcf",
-      "seen_at": "2026-11-07T00:01:18.107621+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee53e8d20350c7a507bfe5",
-      "seen_at": "2026-11-07T00:01:18.108105+00:00"
-    },
-    {
-      "id": "jobright-2c49d3cfca18",
-      "seen_at": "2026-11-07T00:01:18.108574+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee52bdc7498922fe0cb690",
-      "seen_at": "2026-11-07T00:01:18.109039+00:00"
-    },
-    {
-      "id": "jobright-beec93c047e9",
-      "seen_at": "2026-11-07T00:01:18.109483+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa90257eff87f571fc98285",
-      "seen_at": "2026-11-07T00:01:18.109931+00:00"
-    },
-    {
-      "id": "simplify-a70aef59-61dd-4987-8190-8823e44a4c0d",
-      "seen_at": "2026-11-07T00:01:19.878719+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/tintai/jobs/4751433005",
-      "seen_at": "2026-11-07T00:01:19.879371+00:00"
-    },
-    {
       "id": "zapply-ef414f67cc5a",
       "seen_at": "2026-11-07T00:31:06.475094+00:00"
     },
@@ -21377,12 +21313,10 @@
       "seen_at": "2026-12-07T00:04:57.644639+00:00"
     }
   ],
-  "last_run": "2026-12-07T00:05:04.585815+00:00",
+  "last_run": "2026-12-07T00:34:51.989082+00:00",
   "total_notified": 14492,
   "channels": {
     "pm-jobs": [
-      "simplify-a70aef59-61dd-4987-8190-8823e44a4c0d",
-      "url:https://job-boards.greenhouse.io/tintai/jobs/4751433005",
       "jobright-0d5214dab0e9",
       "url:https://jobright.ai/jobs/info/6aeecdba40b5de2d2b30e7c6",
       "jobright-8f8d1f9bb0dd",
@@ -22360,20 +22294,6 @@
       "url:https://zapply.jobs/l/d/google-137601912638710470"
     ],
     "swe-ai-full-time": [
-      "greenhouse-cloudflare-8360609",
-      "url:https://boards.greenhouse.io/cloudflare/jobs/8360609",
-      "simplify-ac1b1e21-ab83-4904-a0cf-7d1d4ff23c17",
-      "url:https://apply.workable.com/prosync/j/6ECFBED6E7/apply",
-      "simplify-e317b5ba-27f1-471c-9afe-7cec64d69a93",
-      "url:https://job-boards.greenhouse.io/pendartechnologies/jobs/5475948008",
-      "simplify-e1bbc0a6-ec75-452e-ad67-008b6abeeca0",
-      "url:https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005",
-      "jobright-c7c8d7d88bcf",
-      "url:https://jobright.ai/jobs/info/6aee53e8d20350c7a507bfe5",
-      "jobright-2c49d3cfca18",
-      "url:https://jobright.ai/jobs/info/6aee52bdc7498922fe0cb690",
-      "jobright-beec93c047e9",
-      "url:https://jobright.ai/jobs/info/6aa90257eff87f571fc98285",
       "zapply-ef414f67cc5a",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2026739",
       "gradtracker-d788613326b4",
