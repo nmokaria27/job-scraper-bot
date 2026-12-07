@@ -21055,10 +21055,50 @@
     {
       "id": "url:https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
       "seen_at": "2026-12-07T16:34:46.507112+00:00"
+    },
+    {
+      "id": "jobright-ff77047a6376",
+      "seen_at": "2026-12-07T17:04:16.401641+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16cf851b008128d0cd2970",
+      "seen_at": "2026-12-07T17:04:16.401939+00:00"
+    },
+    {
+      "id": "zapply-4ac0b8021619",
+      "seen_at": "2026-12-07T17:04:17.928450+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-wsp-100692",
+      "seen_at": "2026-12-07T17:04:17.928778+00:00"
+    },
+    {
+      "id": "simplify-763049f3-73ff-4dba-b627-52c0136b95a7",
+      "seen_at": "2026-12-07T17:04:17.929068+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1U2",
+      "seen_at": "2026-12-07T17:04:17.929323+00:00"
+    },
+    {
+      "id": "jobright-1b3af9eae3f5",
+      "seen_at": "2026-12-07T17:04:17.929578+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16d2906bbb371406baa7ae",
+      "seen_at": "2026-12-07T17:04:17.929810+00:00"
+    },
+    {
+      "id": "jobright-8e1293b34f39",
+      "seen_at": "2026-12-07T17:04:17.930057+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b16cb27a0ce988b34cf6a88",
+      "seen_at": "2026-12-07T17:04:17.930290+00:00"
     }
   ],
-  "last_run": "2026-12-07T16:34:47.967020+00:00",
-  "total_notified": 14510,
+  "last_run": "2026-12-07T17:04:20.308421+00:00",
+  "total_notified": 14515,
   "channels": {
     "pm-jobs": [
       "jobright-1c3e23633035",
@@ -22033,7 +22073,9 @@
       "zapply-65b08b6afa61",
       "url:https://zapply.jobs/l/d/google-137601912638710470",
       "zapply-6cdf3c8597be",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814582"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814582",
+      "jobright-ff77047a6376",
+      "url:https://jobright.ai/jobs/info/6b16cf851b008128d0cd2970"
     ],
     "swe-ai-full-time": [
       "jobright-003c28717bf4",
@@ -25790,7 +25832,15 @@
       "zapply-70bd306dd540",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812512",
       "ashby-snowflake-c777f6ca-09f5-477c-80d9-39d5e677de83",
-      "url:https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83"
+      "url:https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
+      "zapply-4ac0b8021619",
+      "url:https://zapply.jobs/l/d/oracle-wsp-100692",
+      "simplify-763049f3-73ff-4dba-b627-52c0136b95a7",
+      "url:https://go.vansh.nyc/1U2",
+      "jobright-1b3af9eae3f5",
+      "url:https://jobright.ai/jobs/info/6b16d2906bbb371406baa7ae",
+      "jobright-8e1293b34f39",
+      "url:https://jobright.ai/jobs/info/6b16cb27a0ce988b34cf6a88"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
