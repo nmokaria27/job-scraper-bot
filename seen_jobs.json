@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-ef414f67cc5a",
-      "seen_at": "2026-11-07T00:31:06.475094+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2026739",
-      "seen_at": "2026-11-07T00:31:06.475415+00:00"
-    },
-    {
-      "id": "gradtracker-d788613326b4",
-      "seen_at": "2026-11-07T00:31:06.475671+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739",
-      "seen_at": "2026-11-07T00:31:06.475905+00:00"
-    },
-    {
-      "id": "zapply-a2067d277117",
-      "seen_at": "2026-11-07T00:31:06.476134+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024231",
-      "seen_at": "2026-11-07T00:31:06.476360+00:00"
-    },
-    {
-      "id": "simplify-536ab817-e285-42e5-aaad-a2a0c95b9622",
-      "seen_at": "2026-11-07T00:31:06.476575+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1lU",
-      "seen_at": "2026-11-07T00:31:06.476781+00:00"
-    },
-    {
-      "id": "simplify-85801986-18fe-48a1-b1ee-7391c3fd06be",
-      "seen_at": "2026-11-07T00:31:06.476987+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/engine/jobs/8046374003",
-      "seen_at": "2026-11-07T00:31:06.477194+00:00"
-    },
-    {
-      "id": "simplify-02cbd470-9f01-40bc-8248-e801a175f001",
-      "seen_at": "2026-11-07T00:31:06.477394+00:00"
-    },
-    {
-      "id": "url:https://careers.viasat.com/jobs/7118",
-      "seen_at": "2026-11-07T00:31:06.477590+00:00"
-    },
-    {
-      "id": "simplify-36b570ad-1769-44fd-89ed-0db2028bc57b",
-      "seen_at": "2026-11-07T00:31:06.477790+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/keyfactorinc/jobs/6242660004",
-      "seen_at": "2026-11-07T00:31:06.477985+00:00"
-    },
-    {
       "id": "jobright-23576e60fb78",
       "seen_at": "2026-11-07T01:01:24.521876+00:00"
     },
@@ -21313,7 +21257,7 @@
       "seen_at": "2026-12-07T00:04:57.644639+00:00"
     }
   ],
-  "last_run": "2026-12-07T00:34:51.989082+00:00",
+  "last_run": "2026-12-07T01:04:04.619297+00:00",
   "total_notified": 14492,
   "channels": {
     "pm-jobs": [
@@ -22294,20 +22238,6 @@
       "url:https://zapply.jobs/l/d/google-137601912638710470"
     ],
     "swe-ai-full-time": [
-      "zapply-ef414f67cc5a",
-      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2026739",
-      "gradtracker-d788613326b4",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739",
-      "zapply-a2067d277117",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024231",
-      "simplify-536ab817-e285-42e5-aaad-a2a0c95b9622",
-      "url:https://go.vansh.nyc/1lU",
-      "simplify-85801986-18fe-48a1-b1ee-7391c3fd06be",
-      "url:https://job-boards.greenhouse.io/engine/jobs/8046374003",
-      "simplify-02cbd470-9f01-40bc-8248-e801a175f001",
-      "url:https://careers.viasat.com/jobs/7118",
-      "simplify-36b570ad-1769-44fd-89ed-0db2028bc57b",
-      "url:https://job-boards.greenhouse.io/keyfactorinc/jobs/6242660004",
       "jobright-23576e60fb78",
       "url:https://jobright.ai/jobs/info/6aee6380bd2f33eea72dbc4e",
       "jobright-ab013fd790a0",
