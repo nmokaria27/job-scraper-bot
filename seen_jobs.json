@@ -21127,10 +21127,58 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10620685/software-development-engineer-leo-production-engineering-platfroms",
       "seen_at": "2026-12-07T02:34:54.286621+00:00"
+    },
+    {
+      "id": "simplify-516c4ff1-5a86-40aa-8fb5-6c6f6921ac73",
+      "seen_at": "2026-12-07T11:05:12.060715+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1TR",
+      "seen_at": "2026-12-07T11:05:12.061197+00:00"
+    },
+    {
+      "id": "applyguy-5a6ecfeb-ec72-4541-9db8-5d16976e8bc1",
+      "seen_at": "2026-12-07T11:05:12.061560+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742",
+      "seen_at": "2026-12-07T11:05:12.061906+00:00"
+    },
+    {
+      "id": "amazon-10620626",
+      "seen_at": "2026-12-07T11:05:12.062265+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering",
+      "seen_at": "2026-12-07T11:05:12.062588+00:00"
+    },
+    {
+      "id": "jobright-d2d4a196bf24",
+      "seen_at": "2026-12-07T11:05:12.062941+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b163c87a0ce988b34cf4717",
+      "seen_at": "2026-12-07T11:05:12.063294+00:00"
+    },
+    {
+      "id": "jobright-06288c568bd8",
+      "seen_at": "2026-12-07T11:05:12.063627+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1678d8762b44279961161a",
+      "seen_at": "2026-12-07T11:05:12.063951+00:00"
+    },
+    {
+      "id": "jobright-48b9de35d541",
+      "seen_at": "2026-12-07T11:05:14.535296+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1664601b008128d0cd102e",
+      "seen_at": "2026-12-07T11:05:14.535726+00:00"
     }
   ],
-  "last_run": "2026-12-07T04:34:50.019289+00:00",
-  "total_notified": 14494,
+  "last_run": "2026-12-07T11:05:14.745461+00:00",
+  "total_notified": 14500,
   "channels": {
     "pm-jobs": [
       "jobright-0d5214dab0e9",
@@ -25886,7 +25934,17 @@
       "jobright-cef39fdc7702",
       "url:https://jobright.ai/jobs/info/6b15f9d76bbb371406ba7735",
       "amazon-10620685",
-      "url:https://www.amazon.jobs/en/jobs/10620685/software-development-engineer-leo-production-engineering-platfroms"
+      "url:https://www.amazon.jobs/en/jobs/10620685/software-development-engineer-leo-production-engineering-platfroms",
+      "simplify-516c4ff1-5a86-40aa-8fb5-6c6f6921ac73",
+      "url:https://go.vansh.nyc/1TR",
+      "applyguy-5a6ecfeb-ec72-4541-9db8-5d16976e8bc1",
+      "url:https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742",
+      "amazon-10620626",
+      "url:https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering",
+      "jobright-d2d4a196bf24",
+      "url:https://jobright.ai/jobs/info/6b163c87a0ce988b34cf4717",
+      "jobright-06288c568bd8",
+      "url:https://jobright.ai/jobs/info/6b1678d8762b44279961161a"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -26424,7 +26482,9 @@
       "jobright-482aed945826",
       "url:https://jobright.ai/jobs/info/6b152d56a46132e54641a259",
       "jobright-7eb96aff0f58",
-      "url:https://jobright.ai/jobs/info/6b15c221762b44279960f65a"
+      "url:https://jobright.ai/jobs/info/6b15c221762b44279960f65a",
+      "jobright-48b9de35d541",
+      "url:https://jobright.ai/jobs/info/6b1664601b008128d0cd102e"
     ]
   }
 }
