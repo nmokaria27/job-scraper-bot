@@ -22071,10 +22071,66 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10623542/applied-scientist-amazon-devices",
       "seen_at": "2026-12-08T18:33:36.684069+00:00"
+    },
+    {
+      "id": "amazon-10614483",
+      "seen_at": "2026-12-08T19:03:31.939976+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10614483/product-manager-technical",
+      "seen_at": "2026-12-08T19:03:31.940495+00:00"
+    },
+    {
+      "id": "zapply-4f1ec007e831",
+      "seen_at": "2026-12-08T19:03:33.971812+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70668",
+      "seen_at": "2026-12-08T19:03:33.972329+00:00"
+    },
+    {
+      "id": "greenhouse-databricks-8931449002",
+      "seen_at": "2026-12-08T19:03:33.972734+00:00"
+    },
+    {
+      "id": "url:https://databricks.com/company/careers/open-positions/job",
+      "seen_at": "2026-12-08T19:03:33.973103+00:00"
+    },
+    {
+      "id": "zapply-4fa68d2cbe49",
+      "seen_at": "2026-12-08T19:03:33.973496+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-persona.ai-1835440e-bd08-4c06-a0f5-4865017c7376",
+      "seen_at": "2026-12-08T19:03:33.973863+00:00"
+    },
+    {
+      "id": "jobright-e0cf6a1f216e",
+      "seen_at": "2026-12-08T19:03:33.974267+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b183cb8cba916cb1a63507c",
+      "seen_at": "2026-12-08T19:03:33.974633+00:00"
+    },
+    {
+      "id": "jobright-af1d4f3bf971",
+      "seen_at": "2026-12-08T19:03:33.975018+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adf9541c5c64fa3d9cbd332",
+      "seen_at": "2026-12-08T19:03:33.975391+00:00"
+    },
+    {
+      "id": "jobright-70f5fba2016a",
+      "seen_at": "2026-12-08T19:03:33.975759+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12d945593d8542eff513e5",
+      "seen_at": "2026-12-08T19:03:33.976114+00:00"
     }
   ],
-  "last_run": "2026-12-08T18:33:38.969541+00:00",
-  "total_notified": 14675,
+  "last_run": "2026-12-08T19:03:37.011965+00:00",
+  "total_notified": 14682,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -23083,7 +23139,9 @@
       "zapply-9d08d57bb266",
       "url:https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004268",
       "zapply-0b00a21731a1",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813591"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813591",
+      "amazon-10614483",
+      "url:https://www.amazon.jobs/en/jobs/10614483/product-manager-technical"
     ],
     "swe-ai-full-time": [
       "jobright-44f67eb88318",
@@ -27008,7 +27066,19 @@
       "amazon-10623385",
       "url:https://www.amazon.jobs/en/jobs/10623385/applied-scientist-genai-trust-and-store-integrity-science",
       "amazon-10623542",
-      "url:https://www.amazon.jobs/en/jobs/10623542/applied-scientist-amazon-devices"
+      "url:https://www.amazon.jobs/en/jobs/10623542/applied-scientist-amazon-devices",
+      "zapply-4f1ec007e831",
+      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70668",
+      "greenhouse-databricks-8931449002",
+      "url:https://databricks.com/company/careers/open-positions/job",
+      "zapply-4fa68d2cbe49",
+      "url:https://zapply.jobs/l/d/ashby-persona.ai-1835440e-bd08-4c06-a0f5-4865017c7376",
+      "jobright-e0cf6a1f216e",
+      "url:https://jobright.ai/jobs/info/6b183cb8cba916cb1a63507c",
+      "jobright-af1d4f3bf971",
+      "url:https://jobright.ai/jobs/info/6adf9541c5c64fa3d9cbd332",
+      "jobright-70f5fba2016a",
+      "url:https://jobright.ai/jobs/info/6b12d945593d8542eff513e5"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
