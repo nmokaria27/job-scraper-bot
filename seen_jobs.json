@@ -22431,10 +22431,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1867ee125a56f8b6ca2dd9",
       "seen_at": "2026-12-08T22:04:40.509255+00:00"
+    },
+    {
+      "id": "zapply-c704fbf2c6ad",
+      "seen_at": "2026-12-08T22:34:36.384806+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-emerson-electric-26014925",
+      "seen_at": "2026-12-08T22:34:36.385193+00:00"
+    },
+    {
+      "id": "applyguy-4d4d3f5a-f2a8-49be-aca5-d312f3217933",
+      "seen_at": "2026-12-08T22:34:38.830550+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/grvty/jobs/4540874009",
+      "seen_at": "2026-12-08T22:34:38.830996+00:00"
+    },
+    {
+      "id": "applyguy-d701cf5c-ed36-4cc4-84a6-695902fef63c",
+      "seen_at": "2026-12-08T22:34:38.831382+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/grvty/jobs/4541078009",
+      "seen_at": "2026-12-08T22:34:38.831754+00:00"
     }
   ],
-  "last_run": "2026-12-08T22:23:14.492537+00:00",
-  "total_notified": 14725,
+  "last_run": "2026-12-08T22:34:44.846842+00:00",
+  "total_notified": 14728,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -23443,7 +23467,9 @@
       "workday-capitalone-R1007073",
       "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Product-Manager---Finance-Data_R1007073-2",
       "zapply-52485581090d",
-      "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R1007073"
+      "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R1007073",
+      "zapply-c704fbf2c6ad",
+      "url:https://zapply.jobs/l/d/oracle-emerson-electric-26014925"
     ],
     "swe-ai-full-time": [
       "jobright-df7ab0d8d635",
@@ -27428,7 +27454,11 @@
       "jobright-7b8dfc0d451b",
       "url:https://jobright.ai/jobs/info/6b185b66125a56f8b6ca282c",
       "jobright-6f5c5bfdd432",
-      "url:https://jobright.ai/jobs/info/6b185b07cba916cb1a636997"
+      "url:https://jobright.ai/jobs/info/6b185b07cba916cb1a636997",
+      "applyguy-4d4d3f5a-f2a8-49be-aca5-d312f3217933",
+      "url:https://job-boards.greenhouse.io/grvty/jobs/4540874009",
+      "applyguy-d701cf5c-ed36-4cc4-84a6-695902fef63c",
+      "url:https://job-boards.greenhouse.io/grvty/jobs/4541078009"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
