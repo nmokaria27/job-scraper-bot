@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-44f67eb88318",
-      "seen_at": "2026-11-08T20:01:10.023425+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a8d82d125fc4e7ae3dbc21a",
-      "seen_at": "2026-11-08T20:01:10.023793+00:00"
-    },
-    {
-      "id": "zapply-1e70a0a9bf84",
-      "seen_at": "2026-11-08T20:01:11.494157+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDqN28cT7_e6YCJqh8u7r9kP",
-      "seen_at": "2026-11-08T20:01:11.494507+00:00"
-    },
-    {
-      "id": "zapply-aa3c003f448b",
-      "seen_at": "2026-11-08T20:01:11.494796+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDrrEmHlqGoAfKZDgzC8QXEU",
-      "seen_at": "2026-11-08T20:01:11.495050+00:00"
-    },
-    {
-      "id": "zapply-05c1f72350ef",
-      "seen_at": "2026-11-08T20:01:11.495300+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDqWpbmzGWugEb4ii-7D4l8b",
-      "seen_at": "2026-11-08T20:01:11.495567+00:00"
-    },
-    {
       "id": "jobright-df7ab0d8d635",
       "seen_at": "2026-11-08T23:31:05.182066+00:00"
     },
@@ -22225,16 +22193,10 @@
       "seen_at": "2026-12-08T20:03:44.129563+00:00"
     }
   ],
-  "last_run": "2026-12-08T20:03:44.396784+00:00",
+  "last_run": "2026-12-08T20:34:41.409979+00:00",
   "total_notified": 14695,
   "channels": {
     "pm-jobs": [
-      "zapply-1e70a0a9bf84",
-      "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDqN28cT7_e6YCJqh8u7r9kP",
-      "zapply-aa3c003f448b",
-      "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDrrEmHlqGoAfKZDgzC8QXEU",
-      "zapply-05c1f72350ef",
-      "url:https://zapply.jobs/l/d/gem-nominal-am9icG9zdDqWpbmzGWugEb4ii-7D4l8b",
       "zapply-cac5d574bd28",
       "url:https://zapply.jobs/l/d/oracle-oracle-347042",
       "zapply-e2c670846890",
@@ -23244,8 +23206,6 @@
       "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R1007073"
     ],
     "swe-ai-full-time": [
-      "jobright-44f67eb88318",
-      "url:https://jobright.ai/jobs/info/6a8d82d125fc4e7ae3dbc21a",
       "jobright-df7ab0d8d635",
       "url:https://jobright.ai/jobs/info/6ab6dbf081e327c4bf20187e",
       "jobright-3dce9aa0dbbf",
