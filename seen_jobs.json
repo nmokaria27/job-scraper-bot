@@ -21527,10 +21527,74 @@
     {
       "id": "url:https://boards.greenhouse.io/spacex/jobs/8974631002",
       "seen_at": "2026-12-08T00:34:32.748994+00:00"
+    },
+    {
+      "id": "greenhouse-anthropic-5504571008",
+      "seen_at": "2026-12-08T01:04:24.334456+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
+      "seen_at": "2026-12-08T01:04:24.334948+00:00"
+    },
+    {
+      "id": "ashby-suno-f2f03ea8-18e1-460a-acae-4390ebe51771",
+      "seen_at": "2026-12-08T01:04:28.580747+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771",
+      "seen_at": "2026-12-08T01:04:28.581331+00:00"
+    },
+    {
+      "id": "amazon-10622826",
+      "seen_at": "2026-12-08T01:04:28.581714+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622826/software-development-engineer-fintech-ledger-technology",
+      "seen_at": "2026-12-08T01:04:28.582041+00:00"
+    },
+    {
+      "id": "simplify-09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+      "seen_at": "2026-12-08T01:04:28.582380+00:00"
+    },
+    {
+      "id": "url:https://jobs.apple.com/en-us/details/200693245",
+      "seen_at": "2026-12-08T01:04:28.582697+00:00"
+    },
+    {
+      "id": "simplify-890dcdde-3935-4128-b529-55d5c5bec77f",
+      "seen_at": "2026-12-08T01:04:28.583009+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+      "seen_at": "2026-12-08T01:04:28.583329+00:00"
+    },
+    {
+      "id": "jobright-d9a34243c932",
+      "seen_at": "2026-12-08T01:04:28.583639+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b173f8bde7588c096cb1829",
+      "seen_at": "2026-12-08T01:04:28.583946+00:00"
+    },
+    {
+      "id": "jobright-787845b63f38",
+      "seen_at": "2026-12-08T01:04:28.584284+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727",
+      "seen_at": "2026-12-08T01:04:28.584597+00:00"
+    },
+    {
+      "id": "jobright-64cea621b778",
+      "seen_at": "2026-12-08T01:04:28.584915+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adf9d31065c4e77efaf98bc",
+      "seen_at": "2026-12-08T01:04:28.585240+00:00"
     }
   ],
-  "last_run": "2026-12-08T00:34:34.056934+00:00",
-  "total_notified": 14597,
+  "last_run": "2026-12-08T01:04:29.975409+00:00",
+  "total_notified": 14605,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -22525,7 +22589,9 @@
       "jobright-f18281a4e600",
       "url:https://jobright.ai/jobs/info/6b1732b0b9f85466568f42be",
       "zapply-98a36a61d9ee",
-      "url:https://zapply.jobs/l/d/workday-amat-external-R2631637"
+      "url:https://zapply.jobs/l/d/workday-amat-external-R2631637",
+      "greenhouse-anthropic-5504571008",
+      "url:https://job-boards.greenhouse.io/anthropic/jobs/5504571008"
     ],
     "swe-ai-full-time": [
       "jobright-45c40279b653",
@@ -26366,7 +26432,21 @@
       "jobright-0ad8422211f0",
       "url:https://jobright.ai/jobs/info/6b172582cdbb1ec8fa4ac128",
       "simplify-03a80ed0-5e6f-4cef-becc-c4f0bf456077",
-      "url:https://boards.greenhouse.io/spacex/jobs/8974631002"
+      "url:https://boards.greenhouse.io/spacex/jobs/8974631002",
+      "ashby-suno-f2f03ea8-18e1-460a-acae-4390ebe51771",
+      "url:https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771",
+      "amazon-10622826",
+      "url:https://www.amazon.jobs/en/jobs/10622826/software-development-engineer-fintech-ledger-technology",
+      "simplify-09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+      "url:https://jobs.apple.com/en-us/details/200693245",
+      "simplify-890dcdde-3935-4128-b529-55d5c5bec77f",
+      "url:https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+      "jobright-d9a34243c932",
+      "url:https://jobright.ai/jobs/info/6b173f8bde7588c096cb1829",
+      "jobright-787845b63f38",
+      "url:https://jobright.ai/jobs/info/6b173e5cde7588c096cb1727",
+      "jobright-64cea621b778",
+      "url:https://jobright.ai/jobs/info/6adf9d31065c4e77efaf98bc"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
