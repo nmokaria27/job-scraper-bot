@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-f4bcdc3a-3cfc-45f6-b92e-4b18961afb5b",
-      "seen_at": "2026-11-08T13:31:06.179025+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1mR",
-      "seen_at": "2026-11-08T13:31:06.179688+00:00"
-    },
-    {
-      "id": "simplify-65ab575c-06c1-40fa-b34d-097c1bdb1fa2",
-      "seen_at": "2026-11-08T13:31:06.180255+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1mS",
-      "seen_at": "2026-11-08T13:31:06.180700+00:00"
-    },
-    {
       "id": "jobright-1ccc0d4bb537",
       "seen_at": "2026-11-08T14:01:14.637715+00:00"
     },
@@ -21895,10 +21879,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aded78d5dc7953215a3c4a9",
       "seen_at": "2026-12-08T13:03:50.123186+00:00"
+    },
+    {
+      "id": "jobright-53fce5c1e0aa",
+      "seen_at": "2026-12-08T14:03:36.003524+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a4fe2de9469c0662034f404",
+      "seen_at": "2026-12-08T14:03:36.003924+00:00"
+    },
+    {
+      "id": "gradtracker-3384b0c8cf5c",
+      "seen_at": "2026-12-08T14:03:36.004221+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+      "seen_at": "2026-12-08T14:03:36.004480+00:00"
+    },
+    {
+      "id": "gradtracker-c08f7a85e7d0",
+      "seen_at": "2026-12-08T14:03:36.004720+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+      "seen_at": "2026-12-08T14:03:36.004972+00:00"
     }
   ],
-  "last_run": "2026-12-08T13:33:05.984257+00:00",
-  "total_notified": 14649,
+  "last_run": "2026-12-08T14:03:38.096147+00:00",
+  "total_notified": 14652,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -22902,10 +22910,6 @@
       "url:https://zapply.jobs/l/d/sr-Experian-744000165965150"
     ],
     "swe-ai-full-time": [
-      "simplify-f4bcdc3a-3cfc-45f6-b92e-4b18961afb5b",
-      "url:https://go.vansh.nyc/1mR",
-      "simplify-65ab575c-06c1-40fa-b34d-097c1bdb1fa2",
-      "url:https://go.vansh.nyc/1mS",
       "jobright-1ccc0d4bb537",
       "url:https://jobright.ai/jobs/info/6af06f2a40b5de2d2b313fb3",
       "jobright-f5ddc2fc28ac",
@@ -26800,7 +26804,13 @@
       "applyguy-63a2ef1f-4127-4197-944e-e895fce6158f",
       "url:https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
       "jobright-342c352ccd77",
-      "url:https://jobright.ai/jobs/info/6adf8f26065c4e77efaf8dc2"
+      "url:https://jobright.ai/jobs/info/6adf8f26065c4e77efaf8dc2",
+      "jobright-53fce5c1e0aa",
+      "url:https://jobright.ai/jobs/info/6a4fe2de9469c0662034f404",
+      "gradtracker-3384b0c8cf5c",
+      "url:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+      "gradtracker-c08f7a85e7d0",
+      "url:https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
