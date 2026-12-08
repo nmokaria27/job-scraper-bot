@@ -21719,10 +21719,26 @@
     {
       "id": "url:https://careers.qualcomm.com/careers/job/446722333246",
       "seen_at": "2026-12-08T04:04:53.535789+00:00"
+    },
+    {
+      "id": "simplify-877fa3c9-93b1-4c4c-8474-3d4fa1157360",
+      "seen_at": "2026-12-08T04:33:57.463175+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1UM",
+      "seen_at": "2026-12-08T04:33:57.463464+00:00"
+    },
+    {
+      "id": "amazon-10622720",
+      "seen_at": "2026-12-08T04:33:57.463704+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering",
+      "seen_at": "2026-12-08T04:33:57.463906+00:00"
     }
   ],
-  "last_run": "2026-12-08T04:04:54.543756+00:00",
-  "total_notified": 14622,
+  "last_run": "2026-12-08T04:33:58.649571+00:00",
+  "total_notified": 14624,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -26604,7 +26620,11 @@
       "gradtracker-6d701c277133",
       "url:https://careers.qualcomm.com/careers/job/446722250582",
       "gradtracker-109aa88315a8",
-      "url:https://careers.qualcomm.com/careers/job/446722333246"
+      "url:https://careers.qualcomm.com/careers/job/446722333246",
+      "simplify-877fa3c9-93b1-4c4c-8474-3d4fa1157360",
+      "url:https://go.vansh.nyc/1UM",
+      "amazon-10622720",
+      "url:https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
