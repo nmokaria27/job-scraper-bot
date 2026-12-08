@@ -22287,10 +22287,66 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b184b469ba6f7c1231d399e",
       "seen_at": "2026-12-08T21:04:35.784796+00:00"
+    },
+    {
+      "id": "greenhouse-gitlab-8952867002",
+      "seen_at": "2026-12-08T21:34:22.243243+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+      "seen_at": "2026-12-08T21:34:22.243747+00:00"
+    },
+    {
+      "id": "applyguy-11d64b88-1c71-4617-9764-22e1d33a2c74",
+      "seen_at": "2026-12-08T21:34:22.244189+00:00"
+    },
+    {
+      "id": "url:https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668",
+      "seen_at": "2026-12-08T21:34:22.244565+00:00"
+    },
+    {
+      "id": "amazon-10623855",
+      "seen_at": "2026-12-08T21:34:22.244955+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10623855/software-development-engineer-prime-offers-tech",
+      "seen_at": "2026-12-08T21:34:22.245323+00:00"
+    },
+    {
+      "id": "amazon-10623833",
+      "seen_at": "2026-12-08T21:34:22.245685+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10623833/software-development-engineer-amazon-leo-leo-pop-control-plane",
+      "seen_at": "2026-12-08T21:34:22.246061+00:00"
+    },
+    {
+      "id": "amazon-10623836",
+      "seen_at": "2026-12-08T21:34:22.246432+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10623836/applied-scientist-fintelligence",
+      "seen_at": "2026-12-08T21:34:22.246931+00:00"
+    },
+    {
+      "id": "jobright-147a6292b444",
+      "seen_at": "2026-12-08T21:34:25.584868+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1859daa54f2b9c74e669f3",
+      "seen_at": "2026-12-08T21:34:25.585347+00:00"
+    },
+    {
+      "id": "jobright-94e9181fa824",
+      "seen_at": "2026-12-08T21:34:25.585718+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185428125a56f8b6ca21a5",
+      "seen_at": "2026-12-08T21:34:25.586076+00:00"
     }
   ],
-  "last_run": "2026-12-08T21:04:35.988370+00:00",
-  "total_notified": 14707,
+  "last_run": "2026-12-08T21:34:25.837011+00:00",
+  "total_notified": 14714,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -27264,7 +27320,17 @@
       "jobright-bde48e6d5b62",
       "url:https://jobright.ai/jobs/info/6b18580dcba916cb1a6365bd",
       "jobright-e80cc9b3c661",
-      "url:https://jobright.ai/jobs/info/6b184eb3cba916cb1a635e74"
+      "url:https://jobright.ai/jobs/info/6b184eb3cba916cb1a635e74",
+      "greenhouse-gitlab-8952867002",
+      "url:https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+      "applyguy-11d64b88-1c71-4617-9764-22e1d33a2c74",
+      "url:https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668",
+      "amazon-10623855",
+      "url:https://www.amazon.jobs/en/jobs/10623855/software-development-engineer-prime-offers-tech",
+      "amazon-10623833",
+      "url:https://www.amazon.jobs/en/jobs/10623833/software-development-engineer-amazon-leo-leo-pop-control-plane",
+      "amazon-10623836",
+      "url:https://www.amazon.jobs/en/jobs/10623836/applied-scientist-fintelligence"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27876,7 +27942,11 @@
       "jobright-639e5c77cc78",
       "url:https://jobright.ai/jobs/info/6b184b562577beec1bc1571e",
       "jobright-6012d96ba6e3",
-      "url:https://jobright.ai/jobs/info/6b184b469ba6f7c1231d399e"
+      "url:https://jobright.ai/jobs/info/6b184b469ba6f7c1231d399e",
+      "jobright-147a6292b444",
+      "url:https://jobright.ai/jobs/info/6b1859daa54f2b9c74e669f3",
+      "jobright-94e9181fa824",
+      "url:https://jobright.ai/jobs/info/6b185428125a56f8b6ca21a5"
     ]
   }
 }
