@@ -22343,10 +22343,98 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b185428125a56f8b6ca21a5",
       "seen_at": "2026-12-08T21:34:25.586076+00:00"
+    },
+    {
+      "id": "jobright-1b76e8593df0",
+      "seen_at": "2026-12-08T22:04:37.739814+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b05ea4045a65b5da366ca27",
+      "seen_at": "2026-12-08T22:04:37.740273+00:00"
+    },
+    {
+      "id": "jobright-cfa8bd5f899a",
+      "seen_at": "2026-12-08T22:04:37.740667+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b18619b6e492f1d10aa8e4b",
+      "seen_at": "2026-12-08T22:04:37.740994+00:00"
+    },
+    {
+      "id": "jobright-0bb5b90fb205",
+      "seen_at": "2026-12-08T22:04:37.741332+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185f2dcba916cb1a636c1d",
+      "seen_at": "2026-12-08T22:04:37.741668+00:00"
+    },
+    {
+      "id": "jobright-7b8dfc0d451b",
+      "seen_at": "2026-12-08T22:04:37.742018+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185b66125a56f8b6ca282c",
+      "seen_at": "2026-12-08T22:04:37.742331+00:00"
+    },
+    {
+      "id": "jobright-6f5c5bfdd432",
+      "seen_at": "2026-12-08T22:04:37.742684+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185b07cba916cb1a636997",
+      "seen_at": "2026-12-08T22:04:37.743003+00:00"
+    },
+    {
+      "id": "jobright-90256a882f4e",
+      "seen_at": "2026-12-08T22:04:40.505940+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185baa2577beec1bc165fc",
+      "seen_at": "2026-12-08T22:04:40.506360+00:00"
+    },
+    {
+      "id": "jobright-ac65d0e08833",
+      "seen_at": "2026-12-08T22:04:40.506703+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185b9f9ba6f7c1231d48b1",
+      "seen_at": "2026-12-08T22:04:40.507003+00:00"
+    },
+    {
+      "id": "jobright-412ee04851ac",
+      "seen_at": "2026-12-08T22:04:40.507314+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185b88cba916cb1a6369fe",
+      "seen_at": "2026-12-08T22:04:40.507594+00:00"
+    },
+    {
+      "id": "jobright-fccd8e8699d2",
+      "seen_at": "2026-12-08T22:04:40.507896+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185b506e492f1d10aa8b0e",
+      "seen_at": "2026-12-08T22:04:40.508163+00:00"
+    },
+    {
+      "id": "jobright-ae317e6613a4",
+      "seen_at": "2026-12-08T22:04:40.508432+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b185b44125a56f8b6ca2813",
+      "seen_at": "2026-12-08T22:04:40.508717+00:00"
+    },
+    {
+      "id": "jobright-e69a4b672312",
+      "seen_at": "2026-12-08T22:04:40.508992+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1867ee125a56f8b6ca2dd9",
+      "seen_at": "2026-12-08T22:04:40.509255+00:00"
     }
   ],
-  "last_run": "2026-12-08T21:34:25.837011+00:00",
-  "total_notified": 14714,
+  "last_run": "2026-12-08T22:04:40.788589+00:00",
+  "total_notified": 14725,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -27330,7 +27418,17 @@
       "amazon-10623833",
       "url:https://www.amazon.jobs/en/jobs/10623833/software-development-engineer-amazon-leo-leo-pop-control-plane",
       "amazon-10623836",
-      "url:https://www.amazon.jobs/en/jobs/10623836/applied-scientist-fintelligence"
+      "url:https://www.amazon.jobs/en/jobs/10623836/applied-scientist-fintelligence",
+      "jobright-1b76e8593df0",
+      "url:https://jobright.ai/jobs/info/6b05ea4045a65b5da366ca27",
+      "jobright-cfa8bd5f899a",
+      "url:https://jobright.ai/jobs/info/6b18619b6e492f1d10aa8e4b",
+      "jobright-0bb5b90fb205",
+      "url:https://jobright.ai/jobs/info/6b185f2dcba916cb1a636c1d",
+      "jobright-7b8dfc0d451b",
+      "url:https://jobright.ai/jobs/info/6b185b66125a56f8b6ca282c",
+      "jobright-6f5c5bfdd432",
+      "url:https://jobright.ai/jobs/info/6b185b07cba916cb1a636997"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27946,7 +28044,19 @@
       "jobright-147a6292b444",
       "url:https://jobright.ai/jobs/info/6b1859daa54f2b9c74e669f3",
       "jobright-94e9181fa824",
-      "url:https://jobright.ai/jobs/info/6b185428125a56f8b6ca21a5"
+      "url:https://jobright.ai/jobs/info/6b185428125a56f8b6ca21a5",
+      "jobright-90256a882f4e",
+      "url:https://jobright.ai/jobs/info/6b185baa2577beec1bc165fc",
+      "jobright-ac65d0e08833",
+      "url:https://jobright.ai/jobs/info/6b185b9f9ba6f7c1231d48b1",
+      "jobright-412ee04851ac",
+      "url:https://jobright.ai/jobs/info/6b185b88cba916cb1a6369fe",
+      "jobright-fccd8e8699d2",
+      "url:https://jobright.ai/jobs/info/6b185b506e492f1d10aa8b0e",
+      "jobright-ae317e6613a4",
+      "url:https://jobright.ai/jobs/info/6b185b44125a56f8b6ca2813",
+      "jobright-e69a4b672312",
+      "url:https://jobright.ai/jobs/info/6b1867ee125a56f8b6ca2dd9"
     ]
   }
 }
