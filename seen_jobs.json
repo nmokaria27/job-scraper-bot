@@ -21687,10 +21687,42 @@
     {
       "id": "url:https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
       "seen_at": "2026-12-08T03:34:51.954604+00:00"
+    },
+    {
+      "id": "simplify-4c89f10a-860e-47f2-9a1f-251053e69bc4",
+      "seen_at": "2026-12-08T04:04:53.533418+00:00"
+    },
+    {
+      "id": "url:https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail",
+      "seen_at": "2026-12-08T04:04:53.533912+00:00"
+    },
+    {
+      "id": "gradtracker-345d7af41965",
+      "seen_at": "2026-12-08T04:04:53.534243+00:00"
+    },
+    {
+      "id": "url:https://paypal.eightfold.ai/careers/job/274923558938",
+      "seen_at": "2026-12-08T04:04:53.534548+00:00"
+    },
+    {
+      "id": "gradtracker-6d701c277133",
+      "seen_at": "2026-12-08T04:04:53.534886+00:00"
+    },
+    {
+      "id": "url:https://careers.qualcomm.com/careers/job/446722250582",
+      "seen_at": "2026-12-08T04:04:53.535183+00:00"
+    },
+    {
+      "id": "gradtracker-109aa88315a8",
+      "seen_at": "2026-12-08T04:04:53.535479+00:00"
+    },
+    {
+      "id": "url:https://careers.qualcomm.com/careers/job/446722333246",
+      "seen_at": "2026-12-08T04:04:53.535789+00:00"
     }
   ],
-  "last_run": "2026-12-08T03:34:53.441048+00:00",
-  "total_notified": 14618,
+  "last_run": "2026-12-08T04:04:54.543756+00:00",
+  "total_notified": 14622,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -26564,7 +26596,15 @@
       "jobright-fb4e4b3b898a",
       "url:https://jobright.ai/jobs/info/6b17371d37079c74d558555b",
       "simplify-c04ecdf1-d5a2-4f0b-93ef-10b07851120b",
-      "url:https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003"
+      "url:https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
+      "simplify-4c89f10a-860e-47f2-9a1f-251053e69bc4",
+      "url:https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail",
+      "gradtracker-345d7af41965",
+      "url:https://paypal.eightfold.ai/careers/job/274923558938",
+      "gradtracker-6d701c277133",
+      "url:https://careers.qualcomm.com/careers/job/446722250582",
+      "gradtracker-109aa88315a8",
+      "url:https://careers.qualcomm.com/careers/job/446722333246"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
