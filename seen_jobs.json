@@ -22463,10 +22463,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b186c0e2577beec1bc16f28",
       "seen_at": "2026-12-08T23:04:49.261632+00:00"
+    },
+    {
+      "id": "zapply-29244f265ca4",
+      "seen_at": "2026-12-08T23:35:15.526060+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047723",
+      "seen_at": "2026-12-08T23:35:15.526516+00:00"
+    },
+    {
+      "id": "zapply-d6e58bdc4b52",
+      "seen_at": "2026-12-08T23:35:15.526895+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047724",
+      "seen_at": "2026-12-08T23:35:15.527246+00:00"
+    },
+    {
+      "id": "applyguy-941be51f-2b3e-44c0-8080-0d88965ac592",
+      "seen_at": "2026-12-08T23:35:17.787586+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
+      "seen_at": "2026-12-08T23:35:17.788070+00:00"
     }
   ],
-  "last_run": "2026-12-08T23:04:53.442747+00:00",
-  "total_notified": 14729,
+  "last_run": "2026-12-08T23:35:20.858978+00:00",
+  "total_notified": 14732,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -23477,7 +23501,11 @@
       "zapply-52485581090d",
       "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R1007073",
       "zapply-c704fbf2c6ad",
-      "url:https://zapply.jobs/l/d/oracle-emerson-electric-26014925"
+      "url:https://zapply.jobs/l/d/oracle-emerson-electric-26014925",
+      "zapply-29244f265ca4",
+      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047723",
+      "zapply-d6e58bdc4b52",
+      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047724"
     ],
     "swe-ai-full-time": [
       "jobright-df7ab0d8d635",
@@ -27468,7 +27496,9 @@
       "applyguy-d701cf5c-ed36-4cc4-84a6-695902fef63c",
       "url:https://job-boards.greenhouse.io/grvty/jobs/4541078009",
       "jobright-1894ef6619bd",
-      "url:https://jobright.ai/jobs/info/6b186c0e2577beec1bc16f28"
+      "url:https://jobright.ai/jobs/info/6b186c0e2577beec1bc16f28",
+      "applyguy-941be51f-2b3e-44c0-8080-0d88965ac592",
+      "url:https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
