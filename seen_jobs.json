@@ -22023,10 +22023,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a889faae8b6601d12907bcc",
       "seen_at": "2026-12-08T17:03:53.248666+00:00"
+    },
+    {
+      "id": "zapply-be7d9c13795a",
+      "seen_at": "2026-12-08T18:03:45.617505+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/eightfold-micron-45096301",
+      "seen_at": "2026-12-08T18:03:45.618136+00:00"
+    },
+    {
+      "id": "jobright-2e3edcb0566a",
+      "seen_at": "2026-12-08T18:03:45.618652+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b182d7937079c74d558ac74",
+      "seen_at": "2026-12-08T18:03:45.619160+00:00"
+    },
+    {
+      "id": "jobright-8eedf8d4532a",
+      "seen_at": "2026-12-08T18:03:45.619658+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1750d0b9f85466568f56b8",
+      "seen_at": "2026-12-08T18:03:45.620157+00:00"
+    },
+    {
+      "id": "amazon-10623385",
+      "seen_at": "2026-12-08T18:03:45.620643+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10623385/applied-scientist-genai-trust-and-store-integrity-science",
+      "seen_at": "2026-12-08T18:03:45.621136+00:00"
+    },
+    {
+      "id": "jobright-53b574809442",
+      "seen_at": "2026-12-08T18:03:48.859084+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b18329ba54f2b9c74e64907",
+      "seen_at": "2026-12-08T18:03:48.859713+00:00"
     }
   ],
-  "last_run": "2026-12-08T17:33:11.925372+00:00",
-  "total_notified": 14669,
+  "last_run": "2026-12-08T18:03:49.162967+00:00",
+  "total_notified": 14674,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -26950,7 +26990,15 @@
       "jobright-8c040168326c",
       "url:https://jobright.ai/jobs/info/6b181f8ef28a70c909495665",
       "jobright-0a2b94ec3f31",
-      "url:https://jobright.ai/jobs/info/6adf6daf5dc7953215a3ec09"
+      "url:https://jobright.ai/jobs/info/6adf6daf5dc7953215a3ec09",
+      "zapply-be7d9c13795a",
+      "url:https://zapply.jobs/l/d/eightfold-micron-45096301",
+      "jobright-2e3edcb0566a",
+      "url:https://jobright.ai/jobs/info/6b182d7937079c74d558ac74",
+      "jobright-8eedf8d4532a",
+      "url:https://jobright.ai/jobs/info/6b1750d0b9f85466568f56b8",
+      "amazon-10623385",
+      "url:https://www.amazon.jobs/en/jobs/10623385/applied-scientist-genai-trust-and-store-integrity-science"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27546,7 +27594,9 @@
       "jobright-00e1a7f74e62",
       "url:https://jobright.ai/jobs/info/6b1812c8d3076a5cf9a9f2d3",
       "jobright-750c76ca3db2",
-      "url:https://jobright.ai/jobs/info/6a889faae8b6601d12907bcc"
+      "url:https://jobright.ai/jobs/info/6a889faae8b6601d12907bcc",
+      "jobright-53b574809442",
+      "url:https://jobright.ai/jobs/info/6b18329ba54f2b9c74e64907"
     ]
   }
 }
