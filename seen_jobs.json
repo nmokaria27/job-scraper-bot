@@ -21623,10 +21623,74 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b17439b752291562189cd60",
       "seen_at": "2026-12-08T02:04:51.720607+00:00"
+    },
+    {
+      "id": "zapply-86a10ce20d36",
+      "seen_at": "2026-12-08T03:04:57.657638+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582",
+      "seen_at": "2026-12-08T03:04:57.658097+00:00"
+    },
+    {
+      "id": "jobright-b635f15525f4",
+      "seen_at": "2026-12-08T03:04:57.658481+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b175d6e37079c74d5586ab0",
+      "seen_at": "2026-12-08T03:04:57.658880+00:00"
+    },
+    {
+      "id": "jobright-aff8733a8894",
+      "seen_at": "2026-12-08T03:04:57.659248+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b17552037079c74d55867ae",
+      "seen_at": "2026-12-08T03:04:57.659592+00:00"
+    },
+    {
+      "id": "jobright-47c277198323",
+      "seen_at": "2026-12-08T03:04:57.659935+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b17551a846376c5e53cadcb",
+      "seen_at": "2026-12-08T03:04:57.660290+00:00"
+    },
+    {
+      "id": "jobright-176933f4a760",
+      "seen_at": "2026-12-08T03:04:57.660631+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1753f5b9f85466568f5a19",
+      "seen_at": "2026-12-08T03:04:57.660964+00:00"
+    },
+    {
+      "id": "jobright-ac99f23c1c60",
+      "seen_at": "2026-12-08T03:04:57.661324+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b173712b9f85466568f47c2",
+      "seen_at": "2026-12-08T03:04:57.661655+00:00"
+    },
+    {
+      "id": "jobright-fb4e4b3b898a",
+      "seen_at": "2026-12-08T03:04:57.661989+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b17371d37079c74d558555b",
+      "seen_at": "2026-12-08T03:04:57.662337+00:00"
+    },
+    {
+      "id": "jobright-572682e329f7",
+      "seen_at": "2026-12-08T03:05:00.611090+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aea135d897466e69e31b43d",
+      "seen_at": "2026-12-08T03:05:00.611512+00:00"
     }
   ],
-  "last_run": "2026-12-08T02:34:34.033047+00:00",
-  "total_notified": 14609,
+  "last_run": "2026-12-08T03:05:00.852773+00:00",
+  "total_notified": 14617,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -26486,7 +26550,21 @@
       "jobright-e4af418bd8b9",
       "url:https://jobright.ai/jobs/info/6b1751b7846376c5e53caaf9",
       "jobright-ebcd7a896f3c",
-      "url:https://jobright.ai/jobs/info/6b17439b752291562189cd60"
+      "url:https://jobright.ai/jobs/info/6b17439b752291562189cd60",
+      "zapply-86a10ce20d36",
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582",
+      "jobright-b635f15525f4",
+      "url:https://jobright.ai/jobs/info/6b175d6e37079c74d5586ab0",
+      "jobright-aff8733a8894",
+      "url:https://jobright.ai/jobs/info/6b17552037079c74d55867ae",
+      "jobright-47c277198323",
+      "url:https://jobright.ai/jobs/info/6b17551a846376c5e53cadcb",
+      "jobright-176933f4a760",
+      "url:https://jobright.ai/jobs/info/6b1753f5b9f85466568f5a19",
+      "jobright-ac99f23c1c60",
+      "url:https://jobright.ai/jobs/info/6b173712b9f85466568f47c2",
+      "jobright-fb4e4b3b898a",
+      "url:https://jobright.ai/jobs/info/6b17371d37079c74d558555b"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27046,7 +27124,9 @@
       "jobright-af534b83caca",
       "url:https://jobright.ai/jobs/info/6b171838846376c5e53c8321",
       "zapply-64cc3fb36bdd",
-      "url:https://zapply.jobs/l/d/workday-copart-copart-JR112337"
+      "url:https://zapply.jobs/l/d/workday-copart-copart-JR112337",
+      "jobright-572682e329f7",
+      "url:https://jobright.ai/jobs/info/6aea135d897466e69e31b43d"
     ]
   }
 }
