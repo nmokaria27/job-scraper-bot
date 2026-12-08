@@ -22127,10 +22127,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b12d945593d8542eff513e5",
       "seen_at": "2026-12-08T19:03:33.976114+00:00"
+    },
+    {
+      "id": "zapply-86c70506777b",
+      "seen_at": "2026-12-08T19:33:38.304942+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/apple-200654843",
+      "seen_at": "2026-12-08T19:33:38.305213+00:00"
+    },
+    {
+      "id": "workday-capitalone-R1007073",
+      "seen_at": "2026-12-08T19:33:38.305436+00:00"
+    },
+    {
+      "id": "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Product-Manager---Finance-Data_R1007073-2",
+      "seen_at": "2026-12-08T19:33:38.305638+00:00"
+    },
+    {
+      "id": "amazon-10623719",
+      "seen_at": "2026-12-08T19:33:39.959415+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science",
+      "seen_at": "2026-12-08T19:33:39.959690+00:00"
     }
   ],
-  "last_run": "2026-12-08T19:03:37.011965+00:00",
-  "total_notified": 14682,
+  "last_run": "2026-12-08T19:33:42.204042+00:00",
+  "total_notified": 14685,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -23141,7 +23165,11 @@
       "zapply-0b00a21731a1",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813591",
       "amazon-10614483",
-      "url:https://www.amazon.jobs/en/jobs/10614483/product-manager-technical"
+      "url:https://www.amazon.jobs/en/jobs/10614483/product-manager-technical",
+      "zapply-86c70506777b",
+      "url:https://zapply.jobs/l/d/apple-200654843",
+      "workday-capitalone-R1007073",
+      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Product-Manager---Finance-Data_R1007073-2"
     ],
     "swe-ai-full-time": [
       "jobright-44f67eb88318",
@@ -27078,7 +27106,9 @@
       "jobright-af1d4f3bf971",
       "url:https://jobright.ai/jobs/info/6adf9541c5c64fa3d9cbd332",
       "jobright-70f5fba2016a",
-      "url:https://jobright.ai/jobs/info/6b12d945593d8542eff513e5"
+      "url:https://jobright.ai/jobs/info/6b12d945593d8542eff513e5",
+      "amazon-10623719",
+      "url:https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
