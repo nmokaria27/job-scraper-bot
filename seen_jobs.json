@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-nvidia-JR2025037",
-      "seen_at": "2026-11-08T11:01:18.488182+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer--Cloud-Platforms_JR2025037",
-      "seen_at": "2026-11-08T11:01:18.488574+00:00"
-    },
-    {
-      "id": "jobright-6b0e89fcd0fb",
-      "seen_at": "2026-11-08T11:01:18.488896+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af023029f8e479a8bcff875",
-      "seen_at": "2026-11-08T11:01:18.489186+00:00"
-    },
-    {
-      "id": "jobright-96070b5cbea4",
-      "seen_at": "2026-11-08T11:01:18.489482+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af011c28022f8ddd31a08d0",
-      "seen_at": "2026-11-08T11:01:18.489764+00:00"
-    },
-    {
-      "id": "jobright-7cde80c914e8",
-      "seen_at": "2026-11-08T11:01:18.490052+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af004d640b5de2d2b31305f",
-      "seen_at": "2026-11-08T11:01:18.490333+00:00"
-    },
-    {
       "id": "jobright-4fc17af36b50",
       "seen_at": "2026-11-08T13:01:16.952429+00:00"
     },
@@ -21833,7 +21801,7 @@
       "seen_at": "2026-12-08T11:03:26.520620+00:00"
     }
   ],
-  "last_run": "2026-12-08T11:03:26.697389+00:00",
+  "last_run": "2026-12-08T11:34:20.826830+00:00",
   "total_notified": 14636,
   "channels": {
     "pm-jobs": [
@@ -22836,14 +22804,6 @@
       "url:https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360420"
     ],
     "swe-ai-full-time": [
-      "workday-nvidia-JR2025037",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer--Cloud-Platforms_JR2025037",
-      "jobright-6b0e89fcd0fb",
-      "url:https://jobright.ai/jobs/info/6af023029f8e479a8bcff875",
-      "jobright-96070b5cbea4",
-      "url:https://jobright.ai/jobs/info/6af011c28022f8ddd31a08d0",
-      "jobright-7cde80c914e8",
-      "url:https://jobright.ai/jobs/info/6af004d640b5de2d2b31305f",
       "jobright-4fc17af36b50",
       "url:https://jobright.ai/jobs/info/6af058c540b5de2d2b313d01",
       "simplify-f4bcdc3a-3cfc-45f6-b92e-4b18961afb5b",
