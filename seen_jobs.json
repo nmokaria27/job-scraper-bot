@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-f5ddc2fc28ac",
-      "seen_at": "2026-11-08T15:01:11.558338+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a52e53a8ef95364ead904ac",
-      "seen_at": "2026-11-08T15:01:11.559157+00:00"
-    },
-    {
       "id": "zapply-17ad50558258",
       "seen_at": "2026-11-08T19:31:07.169854+00:00"
     },
@@ -21951,10 +21943,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1800b175229156218a07e6",
       "seen_at": "2026-12-08T15:04:45.900113+00:00"
+    },
+    {
+      "id": "zapply-9d08d57bb266",
+      "seen_at": "2026-12-08T15:33:16.235527+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004268",
+      "seen_at": "2026-12-08T15:33:16.235987+00:00"
+    },
+    {
+      "id": "zapply-0b00a21731a1",
+      "seen_at": "2026-12-08T15:33:16.236365+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813591",
+      "seen_at": "2026-12-08T15:33:16.236739+00:00"
+    },
+    {
+      "id": "applyguy-9f1699b1-83e1-4234-a1a9-1672e5e85009",
+      "seen_at": "2026-12-08T15:33:18.193316+00:00"
+    },
+    {
+      "id": "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504",
+      "seen_at": "2026-12-08T15:33:18.193882+00:00"
     }
   ],
-  "last_run": "2026-12-08T15:04:46.321917+00:00",
-  "total_notified": 14659,
+  "last_run": "2026-12-08T15:33:20.094762+00:00",
+  "total_notified": 14662,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -22959,11 +22975,13 @@
       "zapply-a4b743a70aa4",
       "url:https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R022772",
       "jobright-cbb1a76aeea0",
-      "url:https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87"
+      "url:https://jobright.ai/jobs/info/6aebaffd765815f7d7462d87",
+      "zapply-9d08d57bb266",
+      "url:https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004268",
+      "zapply-0b00a21731a1",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813591"
     ],
     "swe-ai-full-time": [
-      "jobright-f5ddc2fc28ac",
-      "url:https://jobright.ai/jobs/info/6a52e53a8ef95364ead904ac",
       "jobright-44f67eb88318",
       "url:https://jobright.ai/jobs/info/6a8d82d125fc4e7ae3dbc21a",
       "jobright-df7ab0d8d635",
@@ -26864,7 +26882,9 @@
       "ashby-plaid-9d0d825c-08be-4460-82f1-ef464029d588",
       "url:https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588",
       "jobright-8c9c4e93a3b3",
-      "url:https://jobright.ai/jobs/info/6b18096d75229156218a09e7"
+      "url:https://jobright.ai/jobs/info/6b18096d75229156218a09e7",
+      "applyguy-9f1699b1-83e1-4234-a1a9-1672e5e85009",
+      "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
