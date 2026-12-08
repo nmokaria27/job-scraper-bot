@@ -21511,10 +21511,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b172582cdbb1ec8fa4ac128",
       "seen_at": "2026-12-08T00:04:07.536108+00:00"
+    },
+    {
+      "id": "zapply-98a36a61d9ee",
+      "seen_at": "2026-12-08T00:34:30.950809+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-amat-external-R2631637",
+      "seen_at": "2026-12-08T00:34:30.951204+00:00"
+    },
+    {
+      "id": "simplify-03a80ed0-5e6f-4cef-becc-c4f0bf456077",
+      "seen_at": "2026-12-08T00:34:32.748602+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/spacex/jobs/8974631002",
+      "seen_at": "2026-12-08T00:34:32.748994+00:00"
     }
   ],
-  "last_run": "2026-12-08T00:04:09.300340+00:00",
-  "total_notified": 14595,
+  "last_run": "2026-12-08T00:34:34.056934+00:00",
+  "total_notified": 14597,
   "channels": {
     "pm-jobs": [
       "zapply-17ad50558258",
@@ -22507,7 +22523,9 @@
       "zapply-c65e14c4a809",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210809648",
       "jobright-f18281a4e600",
-      "url:https://jobright.ai/jobs/info/6b1732b0b9f85466568f42be"
+      "url:https://jobright.ai/jobs/info/6b1732b0b9f85466568f42be",
+      "zapply-98a36a61d9ee",
+      "url:https://zapply.jobs/l/d/workday-amat-external-R2631637"
     ],
     "swe-ai-full-time": [
       "jobright-45c40279b653",
@@ -26346,7 +26364,9 @@
       "jobright-ca8f7a4b3a86",
       "url:https://jobright.ai/jobs/info/6b172848bacfefb9f725cf63",
       "jobright-0ad8422211f0",
-      "url:https://jobright.ai/jobs/info/6b172582cdbb1ec8fa4ac128"
+      "url:https://jobright.ai/jobs/info/6b172582cdbb1ec8fa4ac128",
+      "simplify-03a80ed0-5e6f-4cef-becc-c4f0bf456077",
+      "url:https://boards.greenhouse.io/spacex/jobs/8974631002"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
