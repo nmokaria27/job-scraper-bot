@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-4291cc71-c375-469b-b519-64f791e98a7b",
-      "seen_at": "2026-11-09T19:31:12.117304+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1p1",
-      "seen_at": "2026-11-09T19:31:12.117632+00:00"
-    },
-    {
-      "id": "amazon-10600201",
-      "seen_at": "2026-11-09T19:31:12.117885+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10600201/applied-scientist-trust-and-store-integrity-science",
-      "seen_at": "2026-11-09T19:31:12.118115+00:00"
-    },
-    {
-      "id": "workday-adobe-R173455",
-      "seen_at": "2026-11-09T19:31:12.118338+00:00"
-    },
-    {
-      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Engineer_R173455",
-      "seen_at": "2026-11-09T19:31:12.118564+00:00"
-    },
-    {
       "id": "greenhouse-coinbase-8278991",
       "seen_at": "2026-11-09T20:01:22.218115+00:00"
     },
@@ -22695,10 +22671,34 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk",
       "seen_at": "2026-12-09T19:33:00.313264+00:00"
+    },
+    {
+      "id": "zapply-81a2391974b8",
+      "seen_at": "2026-12-09T20:03:48.184050+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-bpinternational-bpprivateexternalcareers-RQ118063",
+      "seen_at": "2026-12-09T20:03:48.184426+00:00"
+    },
+    {
+      "id": "zapply-9ed11807e7bb",
+      "seen_at": "2026-12-09T20:03:48.184710+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/eightfold-micron-45919034",
+      "seen_at": "2026-12-09T20:03:48.184966+00:00"
+    },
+    {
+      "id": "amazon-10624874",
+      "seen_at": "2026-12-09T20:03:50.376747+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform",
+      "seen_at": "2026-12-09T20:03:50.377084+00:00"
     }
   ],
-  "last_run": "2026-12-09T19:33:06.137784+00:00",
-  "total_notified": 14808,
+  "last_run": "2026-12-09T20:03:53.603963+00:00",
+  "total_notified": 14811,
   "channels": {
     "pm-jobs": [
       "jobright-99df059ef95b",
@@ -23707,15 +23707,13 @@
       "greenhouse-robinhood-8469698",
       "url:https://boards.greenhouse.io/robinhood/jobs/8469698",
       "zapply-bebe0cdad426",
-      "url:https://zapply.jobs/l/d/workday-fox-domestic-R50032248"
+      "url:https://zapply.jobs/l/d/workday-fox-domestic-R50032248",
+      "zapply-81a2391974b8",
+      "url:https://zapply.jobs/l/d/workday-bpinternational-bpprivateexternalcareers-RQ118063",
+      "zapply-9ed11807e7bb",
+      "url:https://zapply.jobs/l/d/eightfold-micron-45919034"
     ],
     "swe-ai-full-time": [
-      "simplify-4291cc71-c375-469b-b519-64f791e98a7b",
-      "url:https://go.vansh.nyc/1p1",
-      "amazon-10600201",
-      "url:https://www.amazon.jobs/en/jobs/10600201/applied-scientist-trust-and-store-integrity-science",
-      "workday-adobe-R173455",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Engineer_R173455",
       "greenhouse-coinbase-8278991",
       "url:https://www.coinbase.com/careers/positions/8278991",
       "simplify-8f1a3e3b-9081-4212-8c51-544821eaafe6",
@@ -27718,7 +27716,9 @@
       "zapply-de1a19437a37",
       "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173443",
       "amazon-10624803",
-      "url:https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk"
+      "url:https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk",
+      "amazon-10624874",
+      "url:https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
