@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-df7ab0d8d635",
-      "seen_at": "2026-11-08T23:31:05.182066+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab6dbf081e327c4bf20187e",
-      "seen_at": "2026-11-08T23:31:05.182546+00:00"
-    },
-    {
-      "id": "jobright-3dce9aa0dbbf",
-      "seen_at": "2026-11-08T23:31:05.183005+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab6d884d7fde2c08ec89bc8",
-      "seen_at": "2026-11-08T23:31:05.183405+00:00"
-    },
-    {
       "id": "jobright-2920714c9ede",
       "seen_at": "2026-11-09T03:01:38.282995+00:00"
     },
@@ -22487,10 +22471,58 @@
     {
       "id": "url:https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
       "seen_at": "2026-12-08T23:35:17.788070+00:00"
+    },
+    {
+      "id": "zapply-87f05a6cd537",
+      "seen_at": "2026-12-09T00:04:35.753505+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210811792",
+      "seen_at": "2026-12-09T00:04:35.753896+00:00"
+    },
+    {
+      "id": "simplify-a21e3a2e-d864-4af3-b91d-fdc9d345dec3",
+      "seen_at": "2026-12-09T00:04:38.180280+00:00"
+    },
+    {
+      "id": "url:https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
+      "seen_at": "2026-12-09T00:04:38.180811+00:00"
+    },
+    {
+      "id": "jobright-2e3d7ae1219b",
+      "seen_at": "2026-12-09T00:04:38.181206+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1880d06e492f1d10aaa1a2",
+      "seen_at": "2026-12-09T00:04:38.181609+00:00"
+    },
+    {
+      "id": "jobright-fcb2f8c1f652",
+      "seen_at": "2026-12-09T00:04:38.181991+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b188029cba916cb1a637f5c",
+      "seen_at": "2026-12-09T00:04:38.182383+00:00"
+    },
+    {
+      "id": "amazon-10623976",
+      "seen_at": "2026-12-09T00:04:38.182758+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10623976/software-development-engineer-brand-measurement",
+      "seen_at": "2026-12-09T00:04:38.183111+00:00"
+    },
+    {
+      "id": "zapply-f39c9bc04a7f",
+      "seen_at": "2026-12-09T00:04:38.183471+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/bytedance-7716613823698241797",
+      "seen_at": "2026-12-09T00:04:38.183814+00:00"
     }
   ],
-  "last_run": "2026-12-08T23:35:20.858978+00:00",
-  "total_notified": 14732,
+  "last_run": "2026-12-09T00:04:43.815186+00:00",
+  "total_notified": 14738,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -23505,13 +23537,11 @@
       "zapply-29244f265ca4",
       "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047723",
       "zapply-d6e58bdc4b52",
-      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047724"
+      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047724",
+      "zapply-87f05a6cd537",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210811792"
     ],
     "swe-ai-full-time": [
-      "jobright-df7ab0d8d635",
-      "url:https://jobright.ai/jobs/info/6ab6dbf081e327c4bf20187e",
-      "jobright-3dce9aa0dbbf",
-      "url:https://jobright.ai/jobs/info/6ab6d884d7fde2c08ec89bc8",
       "jobright-2920714c9ede",
       "url:https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303",
       "jobright-b4d76e9cfd1e",
@@ -27498,7 +27528,17 @@
       "jobright-1894ef6619bd",
       "url:https://jobright.ai/jobs/info/6b186c0e2577beec1bc16f28",
       "applyguy-941be51f-2b3e-44c0-8080-0d88965ac592",
-      "url:https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
+      "url:https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
+      "simplify-a21e3a2e-d864-4af3-b91d-fdc9d345dec3",
+      "url:https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
+      "jobright-2e3d7ae1219b",
+      "url:https://jobright.ai/jobs/info/6b1880d06e492f1d10aaa1a2",
+      "jobright-fcb2f8c1f652",
+      "url:https://jobright.ai/jobs/info/6b188029cba916cb1a637f5c",
+      "amazon-10623976",
+      "url:https://www.amazon.jobs/en/jobs/10623976/software-development-engineer-brand-measurement",
+      "zapply-f39c9bc04a7f",
+      "url:https://zapply.jobs/l/d/bytedance-7716613823698241797"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
