@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-2920714c9ede",
-      "seen_at": "2026-11-09T03:01:38.282995+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303",
-      "seen_at": "2026-11-09T03:01:38.283472+00:00"
-    },
-    {
       "id": "jobright-b4d76e9cfd1e",
       "seen_at": "2026-11-09T11:01:14.595024+00:00"
     },
@@ -22743,10 +22735,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b185325a54f2b9c74e66529",
       "seen_at": "2026-12-09T03:04:38.083056+00:00"
+    },
+    {
+      "id": "simplify-5b3eafec-a328-4448-a9bc-570c116fd430",
+      "seen_at": "2026-12-09T03:34:23.174997+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+      "seen_at": "2026-12-09T03:34:23.175649+00:00"
+    },
+    {
+      "id": "simplify-c68cb181-f995-447e-839a-a356b1d2e537",
+      "seen_at": "2026-12-09T03:34:23.176178+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1VB",
+      "seen_at": "2026-12-09T03:34:23.176701+00:00"
     }
   ],
-  "last_run": "2026-12-09T03:04:38.441176+00:00",
-  "total_notified": 14766,
+  "last_run": "2026-12-09T03:34:26.371247+00:00",
+  "total_notified": 14768,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -23772,8 +23780,6 @@
       "url:https://zapply.jobs/l/d/apple-200698291"
     ],
     "swe-ai-full-time": [
-      "jobright-2920714c9ede",
-      "url:https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303",
       "jobright-b4d76e9cfd1e",
       "url:https://jobright.ai/jobs/info/6af17458e30b2aa57a83dea9",
       "jobright-f31e20c9c5e4",
@@ -27796,7 +27802,11 @@
       "jobright-2dc0f230acb5",
       "url:https://jobright.ai/jobs/info/6abfd7570e027c0f3b39e2d1",
       "jobright-dea3fae75756",
-      "url:https://jobright.ai/jobs/info/6aadc5560ebc8fb2313eb747"
+      "url:https://jobright.ai/jobs/info/6aadc5560ebc8fb2313eb747",
+      "simplify-5b3eafec-a328-4448-a9bc-570c116fd430",
+      "url:https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+      "simplify-c68cb181-f995-447e-839a-a356b1d2e537",
+      "url:https://go.vansh.nyc/1VB"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
