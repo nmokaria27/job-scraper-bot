@@ -22687,10 +22687,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aef38d40fe787d00ed1a063",
       "seen_at": "2026-12-09T01:34:30.468835+00:00"
+    },
+    {
+      "id": "jobright-2dc0f230acb5",
+      "seen_at": "2026-12-09T02:04:43.872267+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6abfd7570e027c0f3b39e2d1",
+      "seen_at": "2026-12-09T02:04:43.872718+00:00"
+    },
+    {
+      "id": "jobright-86e111b84ccf",
+      "seen_at": "2026-12-09T02:04:50.722149+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b18532a9ba6f7c1231d4169",
+      "seen_at": "2026-12-09T02:04:50.722540+00:00"
     }
   ],
-  "last_run": "2026-12-09T01:34:30.727100+00:00",
-  "total_notified": 14759,
+  "last_run": "2026-12-09T02:04:51.067579+00:00",
+  "total_notified": 14761,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -27736,7 +27752,9 @@
       "amazon-10624049",
       "url:https://www.amazon.jobs/en/jobs/10624049/robotics-sde-safe-autonomy-compass",
       "workday-nvidia-JR2028980",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Performance-Instrumentation_JR2028980-1"
+      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Performance-Instrumentation_JR2028980-1",
+      "jobright-2dc0f230acb5",
+      "url:https://jobright.ai/jobs/info/6abfd7570e027c0f3b39e2d1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28376,7 +28394,9 @@
       "jobright-99036e57cba4",
       "url:https://jobright.ai/jobs/info/6b189428a54f2b9c74e68be8",
       "jobright-df1d595bfb0b",
-      "url:https://jobright.ai/jobs/info/6aef38d40fe787d00ed1a063"
+      "url:https://jobright.ai/jobs/info/6aef38d40fe787d00ed1a063",
+      "jobright-86e111b84ccf",
+      "url:https://jobright.ai/jobs/info/6b18532a9ba6f7c1231d4169"
     ]
   }
 }
