@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-510a583f9aa4",
-      "seen_at": "2026-11-09T13:01:23.007376+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af1ad781aaffa49f737d940",
-      "seen_at": "2026-11-09T13:01:23.007749+00:00"
-    },
-    {
       "id": "greenhouse-anthropic-5468930008",
       "seen_at": "2026-11-09T13:31:21.158437+00:00"
     },
@@ -22761,7 +22753,7 @@
       "seen_at": "2026-12-09T13:04:17.793586+00:00"
     }
   ],
-  "last_run": "2026-12-09T13:04:23.594268+00:00",
+  "last_run": "2026-12-09T13:34:07.065617+00:00",
   "total_notified": 14781,
   "channels": {
     "pm-jobs": [
@@ -23780,8 +23772,6 @@
       "url:https://jobright.ai/jobs/info/6b188fc42577beec1bc1859d"
     ],
     "swe-ai-full-time": [
-      "jobright-510a583f9aa4",
-      "url:https://jobright.ai/jobs/info/6af1ad781aaffa49f737d940",
       "greenhouse-anthropic-5468930008",
       "url:https://job-boards.greenhouse.io/anthropic/jobs/5468930008",
       "jobright-647d69451f38",
