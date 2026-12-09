@@ -22519,10 +22519,66 @@
     {
       "id": "url:https://zapply.jobs/l/d/bytedance-7716613823698241797",
       "seen_at": "2026-12-09T00:04:38.183814+00:00"
+    },
+    {
+      "id": "greenhouse-anthropic-5506000008",
+      "seen_at": "2026-12-09T00:34:38.820108+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+      "seen_at": "2026-12-09T00:34:38.820587+00:00"
+    },
+    {
+      "id": "simplify-16d15172-a33e-465c-8d23-095d0910da42",
+      "seen_at": "2026-12-09T00:34:38.821013+00:00"
+    },
+    {
+      "id": "url:https://metrostar.com/job-post",
+      "seen_at": "2026-12-09T00:34:38.821444+00:00"
+    },
+    {
+      "id": "simplify-b3306615-0079-4c58-9488-9dee109b234b",
+      "seen_at": "2026-12-09T00:34:38.821815+00:00"
+    },
+    {
+      "id": "url:https://careers.ctg.com/jobs/20643",
+      "seen_at": "2026-12-09T00:34:38.822169+00:00"
+    },
+    {
+      "id": "simplify-047a78e5-b88c-4c90-8614-dd43ab6e23f6",
+      "seen_at": "2026-12-09T00:34:38.822531+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/pathward/jobs/6275418004",
+      "seen_at": "2026-12-09T00:34:38.822931+00:00"
+    },
+    {
+      "id": "simplify-ebfd24b8-23b2-49f1-9654-01f9424299af",
+      "seen_at": "2026-12-09T00:34:38.823297+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/grvty/jobs/4540894009",
+      "seen_at": "2026-12-09T00:34:38.823641+00:00"
+    },
+    {
+      "id": "jobright-601b8f1ffd46",
+      "seen_at": "2026-12-09T00:34:43.055175+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b184e4d2577beec1bc15a8d",
+      "seen_at": "2026-12-09T00:34:43.055687+00:00"
+    },
+    {
+      "id": "jobright-afc505eda091",
+      "seen_at": "2026-12-09T00:34:43.056128+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adf62225dc7953215a3e501",
+      "seen_at": "2026-12-09T00:34:43.056543+00:00"
     }
   ],
-  "last_run": "2026-12-09T00:04:43.815186+00:00",
-  "total_notified": 14738,
+  "last_run": "2026-12-09T00:34:43.398565+00:00",
+  "total_notified": 14745,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -27538,7 +27594,17 @@
       "amazon-10623976",
       "url:https://www.amazon.jobs/en/jobs/10623976/software-development-engineer-brand-measurement",
       "zapply-f39c9bc04a7f",
-      "url:https://zapply.jobs/l/d/bytedance-7716613823698241797"
+      "url:https://zapply.jobs/l/d/bytedance-7716613823698241797",
+      "greenhouse-anthropic-5506000008",
+      "url:https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+      "simplify-16d15172-a33e-465c-8d23-095d0910da42",
+      "url:https://metrostar.com/job-post",
+      "simplify-b3306615-0079-4c58-9488-9dee109b234b",
+      "url:https://careers.ctg.com/jobs/20643",
+      "simplify-047a78e5-b88c-4c90-8614-dd43ab6e23f6",
+      "url:https://job-boards.greenhouse.io/pathward/jobs/6275418004",
+      "simplify-ebfd24b8-23b2-49f1-9654-01f9424299af",
+      "url:https://job-boards.greenhouse.io/grvty/jobs/4540894009"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28166,7 +28232,11 @@
       "jobright-ae317e6613a4",
       "url:https://jobright.ai/jobs/info/6b185b44125a56f8b6ca2813",
       "jobright-e69a4b672312",
-      "url:https://jobright.ai/jobs/info/6b1867ee125a56f8b6ca2dd9"
+      "url:https://jobright.ai/jobs/info/6b1867ee125a56f8b6ca2dd9",
+      "jobright-601b8f1ffd46",
+      "url:https://jobright.ai/jobs/info/6b184e4d2577beec1bc15a8d",
+      "jobright-afc505eda091",
+      "url:https://jobright.ai/jobs/info/6adf62225dc7953215a3e501"
     ]
   }
 }
