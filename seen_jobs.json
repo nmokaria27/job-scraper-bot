@@ -22575,10 +22575,82 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6adf62225dc7953215a3e501",
       "seen_at": "2026-12-09T00:34:43.056543+00:00"
+    },
+    {
+      "id": "zapply-fc72fd4c03af",
+      "seen_at": "2026-12-09T01:04:15.002067+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-resmed-resmed-external-careers-JR_054678",
+      "seen_at": "2026-12-09T01:04:15.002384+00:00"
+    },
+    {
+      "id": "jobright-a8f408ba54a2",
+      "seen_at": "2026-12-09T01:04:15.002622+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aa80899654b2a9424cfa404",
+      "seen_at": "2026-12-09T01:04:15.002835+00:00"
+    },
+    {
+      "id": "ashby-snowflake-50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "seen_at": "2026-12-09T01:04:16.659922+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "seen_at": "2026-12-09T01:04:16.660255+00:00"
+    },
+    {
+      "id": "ashby-snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a",
+      "seen_at": "2026-12-09T01:04:16.660502+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+      "seen_at": "2026-12-09T01:04:16.660727+00:00"
+    },
+    {
+      "id": "ashby-snowflake-0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "seen_at": "2026-12-09T01:04:16.660937+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "seen_at": "2026-12-09T01:04:16.661141+00:00"
+    },
+    {
+      "id": "simplify-b9f55211-e683-47a0-b39c-14212b3cfd7d",
+      "seen_at": "2026-12-09T01:04:16.661329+00:00"
+    },
+    {
+      "id": "url:https://jobs.bytedance.com/en/position/7716613823698241797/detail",
+      "seen_at": "2026-12-09T01:04:16.661510+00:00"
+    },
+    {
+      "id": "jobright-a7786bee0ce8",
+      "seen_at": "2026-12-09T01:04:16.661689+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b188d792577beec1bc1845f",
+      "seen_at": "2026-12-09T01:04:16.661870+00:00"
+    },
+    {
+      "id": "jobright-3528391fc5d3",
+      "seen_at": "2026-12-09T01:04:20.221560+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b188a67125a56f8b6ca44a0",
+      "seen_at": "2026-12-09T01:04:20.221832+00:00"
+    },
+    {
+      "id": "jobright-471b72f15a2c",
+      "seen_at": "2026-12-09T01:04:20.222073+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b18933acba916cb1a638b0a",
+      "seen_at": "2026-12-09T01:04:20.222288+00:00"
     }
   ],
-  "last_run": "2026-12-09T00:34:43.398565+00:00",
-  "total_notified": 14745,
+  "last_run": "2026-12-09T01:04:20.447756+00:00",
+  "total_notified": 14754,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -23595,7 +23667,11 @@
       "zapply-d6e58bdc4b52",
       "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047724",
       "zapply-87f05a6cd537",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210811792"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210811792",
+      "zapply-fc72fd4c03af",
+      "url:https://zapply.jobs/l/d/workday-resmed-resmed-external-careers-JR_054678",
+      "jobright-a8f408ba54a2",
+      "url:https://jobright.ai/jobs/info/6aa80899654b2a9424cfa404"
     ],
     "swe-ai-full-time": [
       "jobright-2920714c9ede",
@@ -27604,7 +27680,17 @@
       "simplify-047a78e5-b88c-4c90-8614-dd43ab6e23f6",
       "url:https://job-boards.greenhouse.io/pathward/jobs/6275418004",
       "simplify-ebfd24b8-23b2-49f1-9654-01f9424299af",
-      "url:https://job-boards.greenhouse.io/grvty/jobs/4540894009"
+      "url:https://job-boards.greenhouse.io/grvty/jobs/4540894009",
+      "ashby-snowflake-50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "url:https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "ashby-snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a",
+      "url:https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+      "ashby-snowflake-0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "url:https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "simplify-b9f55211-e683-47a0-b39c-14212b3cfd7d",
+      "url:https://jobs.bytedance.com/en/position/7716613823698241797/detail",
+      "jobright-a7786bee0ce8",
+      "url:https://jobright.ai/jobs/info/6b188d792577beec1bc1845f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28236,7 +28322,11 @@
       "jobright-601b8f1ffd46",
       "url:https://jobright.ai/jobs/info/6b184e4d2577beec1bc15a8d",
       "jobright-afc505eda091",
-      "url:https://jobright.ai/jobs/info/6adf62225dc7953215a3e501"
+      "url:https://jobright.ai/jobs/info/6adf62225dc7953215a3e501",
+      "jobright-3528391fc5d3",
+      "url:https://jobright.ai/jobs/info/6b188a67125a56f8b6ca44a0",
+      "jobright-471b72f15a2c",
+      "url:https://jobright.ai/jobs/info/6b18933acba916cb1a638b0a"
     ]
   }
 }
