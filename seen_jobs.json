@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-ramp-939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "seen_at": "2026-11-09T18:31:19.069167+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "seen_at": "2026-11-09T18:31:19.069461+00:00"
-    },
-    {
-      "id": "simplify-bb00ca5a-ce6a-41e7-a4d7-c772d5389e96",
-      "seen_at": "2026-11-09T18:31:19.069723+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1oT",
-      "seen_at": "2026-11-09T18:31:19.069939+00:00"
-    },
-    {
       "id": "jobright-1792cf7503c1",
       "seen_at": "2026-11-09T19:01:59.857190+00:00"
     },
@@ -22775,10 +22759,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6afcbc8494232f5ac42d13ea",
       "seen_at": "2026-12-09T18:33:15.857124+00:00"
+    },
+    {
+      "id": "greenhouse-robinhood-8469698",
+      "seen_at": "2026-12-09T19:03:06.886108+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8469698",
+      "seen_at": "2026-12-09T19:03:06.886448+00:00"
+    },
+    {
+      "id": "zapply-bebe0cdad426",
+      "seen_at": "2026-12-09T19:03:06.886762+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-fox-domestic-R50032248",
+      "seen_at": "2026-12-09T19:03:06.887020+00:00"
+    },
+    {
+      "id": "workday-adobe-R173443",
+      "seen_at": "2026-12-09T19:03:08.770867+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Mgr--Software-Development_R173443",
+      "seen_at": "2026-12-09T19:03:08.771245+00:00"
     }
   ],
-  "last_run": "2026-12-09T18:33:18.205808+00:00",
-  "total_notified": 14802,
+  "last_run": "2026-12-09T19:03:13.936792+00:00",
+  "total_notified": 14805,
   "channels": {
     "pm-jobs": [
       "greenhouse-reddit-8331370",
@@ -23785,13 +23793,13 @@
       "jobright-edc95f92567a",
       "url:https://jobright.ai/jobs/info/6b188fc42577beec1bc1859d",
       "zapply-688e2287f126",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210815267"
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210815267",
+      "greenhouse-robinhood-8469698",
+      "url:https://boards.greenhouse.io/robinhood/jobs/8469698",
+      "zapply-bebe0cdad426",
+      "url:https://zapply.jobs/l/d/workday-fox-domestic-R50032248"
     ],
     "swe-ai-full-time": [
-      "ashby-ramp-939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "url:https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-      "simplify-bb00ca5a-ce6a-41e7-a4d7-c772d5389e96",
-      "url:https://go.vansh.nyc/1oT",
       "jobright-1792cf7503c1",
       "url:https://jobright.ai/jobs/info/6af1fee3905985ccaa4077d3",
       "jobright-c22bbc8045f8",
@@ -27818,7 +27826,9 @@
       "amazon-10621279",
       "url:https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
       "amazon-10624601",
-      "url:https://www.amazon.jobs/en/jobs/10624601/software-development-engineer"
+      "url:https://www.amazon.jobs/en/jobs/10624601/software-development-engineer",
+      "workday-adobe-R173443",
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Mgr--Software-Development_R173443"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
