@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-7b87f2628fea",
-      "seen_at": "2026-11-09T21:01:20.772337+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/ashby-whoop-d31312c2-236a-45f1-8da7-61a7ca8d1622",
-      "seen_at": "2026-11-09T21:01:20.772655+00:00"
-    },
-    {
-      "id": "zapply-8a27c72fb949",
-      "seen_at": "2026-11-09T21:01:22.365741+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R246557",
-      "seen_at": "2026-11-09T21:01:22.366011+00:00"
-    },
-    {
       "id": "greenhouse-assemblyai-4752670005",
       "seen_at": "2026-11-09T21:31:38.073725+00:00"
     },
@@ -22639,14 +22623,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6afcd07ee8a9612f4e0dbd0d",
       "seen_at": "2026-12-09T21:05:00.516577+00:00"
+    },
+    {
+      "id": "applyguy-8279f72f-43a4-48b2-b7f3-1a586fa82a2e",
+      "seen_at": "2026-12-09T21:35:10.623113+00:00"
+    },
+    {
+      "id": "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
+      "seen_at": "2026-12-09T21:35:10.623602+00:00"
     }
   ],
-  "last_run": "2026-12-09T21:05:00.850485+00:00",
-  "total_notified": 14818,
+  "last_run": "2026-12-09T21:35:16.680040+00:00",
+  "total_notified": 14819,
   "channels": {
     "pm-jobs": [
-      "zapply-8a27c72fb949",
-      "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R246557",
       "zapply-cf1f37ed8a41",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030428",
       "jobright-6eda572d665c",
@@ -23654,8 +23644,6 @@
       "url:https://zapply.jobs/l/d/ashby-matx-4db4905d-6306-4deb-af8c-4c30a3724d26"
     ],
     "swe-ai-full-time": [
-      "zapply-7b87f2628fea",
-      "url:https://zapply.jobs/l/d/ashby-whoop-d31312c2-236a-45f1-8da7-61a7ca8d1622",
       "greenhouse-assemblyai-4752670005",
       "url:https://job-boards.greenhouse.io/assemblyai/jobs/4752670005",
       "greenhouse-assemblyai-4752669005",
@@ -27644,7 +27632,9 @@
       "amazon-10624883",
       "url:https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience",
       "jobright-3c2232dc1d48",
-      "url:https://jobright.ai/jobs/info/6ab4f74c3362fb9a8705f58e"
+      "url:https://jobright.ai/jobs/info/6ab4f74c3362fb9a8705f58e",
+      "applyguy-8279f72f-43a4-48b2-b7f3-1a586fa82a2e",
+      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
