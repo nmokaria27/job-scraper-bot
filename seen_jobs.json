@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-coinbase-8278991",
-      "seen_at": "2026-11-09T20:01:22.218115+00:00"
-    },
-    {
-      "id": "url:https://www.coinbase.com/careers/positions/8278991",
-      "seen_at": "2026-11-09T20:01:22.218609+00:00"
-    },
-    {
-      "id": "simplify-8f1a3e3b-9081-4212-8c51-544821eaafe6",
-      "seen_at": "2026-11-09T20:01:22.219050+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1p4",
-      "seen_at": "2026-11-09T20:01:22.219418+00:00"
-    },
-    {
-      "id": "jobright-628075a07d62",
-      "seen_at": "2026-11-09T20:01:22.219803+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af208c962fb9f5fcd892fe7",
-      "seen_at": "2026-11-09T20:01:22.220194+00:00"
-    },
-    {
-      "id": "jobright-081089ad2564",
-      "seen_at": "2026-11-09T20:01:22.220588+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae83e99bad9293a40a44c1c",
-      "seen_at": "2026-11-09T20:01:22.220976+00:00"
-    },
-    {
-      "id": "amazon-10600252",
-      "seen_at": "2026-11-09T20:01:22.221362+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10600252/software-development-engineer-amazon-leo-leo-pop-control-plane",
-      "seen_at": "2026-11-09T20:01:22.221720+00:00"
-    },
-    {
-      "id": "jobright-99df059ef95b",
-      "seen_at": "2026-11-09T20:01:24.027144+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af2071d8cbcfef4a59d77ec",
-      "seen_at": "2026-11-09T20:01:24.027574+00:00"
-    },
-    {
       "id": "greenhouse-gusto-8360497",
       "seen_at": "2026-11-09T20:31:14.731927+00:00"
     },
@@ -22695,14 +22647,44 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform",
       "seen_at": "2026-12-09T20:03:50.377084+00:00"
+    },
+    {
+      "id": "zapply-114cbdfe9fff",
+      "seen_at": "2026-12-09T20:34:35.389991+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-matx-4db4905d-6306-4deb-af8c-4c30a3724d26",
+      "seen_at": "2026-12-09T20:34:35.390414+00:00"
+    },
+    {
+      "id": "simplify-a148052c-f82b-4bd9-97d1-7a8ea4d751ca",
+      "seen_at": "2026-12-09T20:34:37.515602+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1W8",
+      "seen_at": "2026-12-09T20:34:37.516100+00:00"
+    },
+    {
+      "id": "simplify-b208c245-7f9a-4326-a4c6-148cbc76b2f3",
+      "seen_at": "2026-12-09T20:34:37.516555+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1W9",
+      "seen_at": "2026-12-09T20:34:37.516964+00:00"
+    },
+    {
+      "id": "amazon-10624883",
+      "seen_at": "2026-12-09T20:34:37.517329+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience",
+      "seen_at": "2026-12-09T20:34:37.517693+00:00"
     }
   ],
-  "last_run": "2026-12-09T20:03:53.603963+00:00",
-  "total_notified": 14811,
+  "last_run": "2026-12-09T20:34:41.951543+00:00",
+  "total_notified": 14815,
   "channels": {
     "pm-jobs": [
-      "jobright-99df059ef95b",
-      "url:https://jobright.ai/jobs/info/6af2071d8cbcfef4a59d77ec",
       "zapply-a92bf4e055b3",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210804856",
       "workday-capitalone-R246557",
@@ -23711,19 +23693,11 @@
       "zapply-81a2391974b8",
       "url:https://zapply.jobs/l/d/workday-bpinternational-bpprivateexternalcareers-RQ118063",
       "zapply-9ed11807e7bb",
-      "url:https://zapply.jobs/l/d/eightfold-micron-45919034"
+      "url:https://zapply.jobs/l/d/eightfold-micron-45919034",
+      "zapply-114cbdfe9fff",
+      "url:https://zapply.jobs/l/d/ashby-matx-4db4905d-6306-4deb-af8c-4c30a3724d26"
     ],
     "swe-ai-full-time": [
-      "greenhouse-coinbase-8278991",
-      "url:https://www.coinbase.com/careers/positions/8278991",
-      "simplify-8f1a3e3b-9081-4212-8c51-544821eaafe6",
-      "url:https://go.vansh.nyc/1p4",
-      "jobright-628075a07d62",
-      "url:https://jobright.ai/jobs/info/6af208c962fb9f5fcd892fe7",
-      "jobright-081089ad2564",
-      "url:https://jobright.ai/jobs/info/6ae83e99bad9293a40a44c1c",
-      "amazon-10600252",
-      "url:https://www.amazon.jobs/en/jobs/10600252/software-development-engineer-amazon-leo-leo-pop-control-plane",
       "greenhouse-gusto-8360497",
       "url:https://job-boards.greenhouse.io/gusto/jobs/8360497",
       "amazon-10598228",
@@ -27718,7 +27692,13 @@
       "amazon-10624803",
       "url:https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk",
       "amazon-10624874",
-      "url:https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform"
+      "url:https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform",
+      "simplify-a148052c-f82b-4bd9-97d1-7a8ea4d751ca",
+      "url:https://go.vansh.nyc/1W8",
+      "simplify-b208c245-7f9a-4326-a4c6-148cbc76b2f3",
+      "url:https://go.vansh.nyc/1W9",
+      "amazon-10624883",
+      "url:https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
