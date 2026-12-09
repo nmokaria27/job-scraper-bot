@@ -22647,10 +22647,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b18933acba916cb1a638b0a",
       "seen_at": "2026-12-09T01:04:20.222288+00:00"
+    },
+    {
+      "id": "zapply-ca9eeeb25f18",
+      "seen_at": "2026-12-09T01:34:23.662580+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/apple-200698291",
+      "seen_at": "2026-12-09T01:34:23.663023+00:00"
+    },
+    {
+      "id": "amazon-10624049",
+      "seen_at": "2026-12-09T01:34:25.816840+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10624049/robotics-sde-safe-autonomy-compass",
+      "seen_at": "2026-12-09T01:34:25.817248+00:00"
+    },
+    {
+      "id": "workday-nvidia-JR2028980",
+      "seen_at": "2026-12-09T01:34:25.817648+00:00"
+    },
+    {
+      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Performance-Instrumentation_JR2028980-1",
+      "seen_at": "2026-12-09T01:34:25.818018+00:00"
+    },
+    {
+      "id": "jobright-99036e57cba4",
+      "seen_at": "2026-12-09T01:34:30.467743+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b189428a54f2b9c74e68be8",
+      "seen_at": "2026-12-09T01:34:30.468116+00:00"
+    },
+    {
+      "id": "jobright-df1d595bfb0b",
+      "seen_at": "2026-12-09T01:34:30.468494+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aef38d40fe787d00ed1a063",
+      "seen_at": "2026-12-09T01:34:30.468835+00:00"
     }
   ],
-  "last_run": "2026-12-09T01:04:20.447756+00:00",
-  "total_notified": 14754,
+  "last_run": "2026-12-09T01:34:30.727100+00:00",
+  "total_notified": 14759,
   "channels": {
     "pm-jobs": [
       "zapply-cac5d574bd28",
@@ -23671,7 +23711,9 @@
       "zapply-fc72fd4c03af",
       "url:https://zapply.jobs/l/d/workday-resmed-resmed-external-careers-JR_054678",
       "jobright-a8f408ba54a2",
-      "url:https://jobright.ai/jobs/info/6aa80899654b2a9424cfa404"
+      "url:https://jobright.ai/jobs/info/6aa80899654b2a9424cfa404",
+      "zapply-ca9eeeb25f18",
+      "url:https://zapply.jobs/l/d/apple-200698291"
     ],
     "swe-ai-full-time": [
       "jobright-2920714c9ede",
@@ -27690,7 +27732,11 @@
       "simplify-b9f55211-e683-47a0-b39c-14212b3cfd7d",
       "url:https://jobs.bytedance.com/en/position/7716613823698241797/detail",
       "jobright-a7786bee0ce8",
-      "url:https://jobright.ai/jobs/info/6b188d792577beec1bc1845f"
+      "url:https://jobright.ai/jobs/info/6b188d792577beec1bc1845f",
+      "amazon-10624049",
+      "url:https://www.amazon.jobs/en/jobs/10624049/robotics-sde-safe-autonomy-compass",
+      "workday-nvidia-JR2028980",
+      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Performance-Instrumentation_JR2028980-1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28326,7 +28372,11 @@
       "jobright-3528391fc5d3",
       "url:https://jobright.ai/jobs/info/6b188a67125a56f8b6ca44a0",
       "jobright-471b72f15a2c",
-      "url:https://jobright.ai/jobs/info/6b18933acba916cb1a638b0a"
+      "url:https://jobright.ai/jobs/info/6b18933acba916cb1a638b0a",
+      "jobright-99036e57cba4",
+      "url:https://jobright.ai/jobs/info/6b189428a54f2b9c74e68be8",
+      "jobright-df1d595bfb0b",
+      "url:https://jobright.ai/jobs/info/6aef38d40fe787d00ed1a063"
     ]
   }
 }
