@@ -22735,10 +22735,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b189d9d125a56f8b6ca4d3f",
       "seen_at": "2026-12-09T11:03:11.373262+00:00"
+    },
+    {
+      "id": "jobright-8e0c5a4e8f10",
+      "seen_at": "2026-12-09T12:34:33.375628+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afc7c6840b855eb290cb225",
+      "seen_at": "2026-12-09T12:34:33.375927+00:00"
+    },
+    {
+      "id": "jobright-6b1e8031bec7",
+      "seen_at": "2026-12-09T12:34:33.376161+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adf82dbc5c64fa3d9cbc4be",
+      "seen_at": "2026-12-09T12:34:33.376370+00:00"
     }
   ],
-  "last_run": "2026-12-09T12:03:55.036220+00:00",
-  "total_notified": 14778,
+  "last_run": "2026-12-09T12:34:33.606687+00:00",
+  "total_notified": 14780,
   "channels": {
     "pm-jobs": [
       "greenhouse-oscar-8312402",
@@ -28436,7 +28452,11 @@
       "jobright-4c45455d07a0",
       "url:https://jobright.ai/jobs/info/6b185325a54f2b9c74e66529",
       "jobright-817772743833",
-      "url:https://jobright.ai/jobs/info/6b189d9d125a56f8b6ca4d3f"
+      "url:https://jobright.ai/jobs/info/6b189d9d125a56f8b6ca4d3f",
+      "jobright-8e0c5a4e8f10",
+      "url:https://jobright.ai/jobs/info/6afc7c6840b855eb290cb225",
+      "jobright-6b1e8031bec7",
+      "url:https://jobright.ai/jobs/info/6adf82dbc5c64fa3d9cbc4be"
     ]
   }
 }
