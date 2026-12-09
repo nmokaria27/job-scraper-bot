@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-7cee74e0ac38",
-      "seen_at": "2026-11-09T17:31:11.826102+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-pentair-pentair-careers-R23789",
-      "seen_at": "2026-11-09T17:31:11.826423+00:00"
-    },
-    {
       "id": "workday-intel-JR0287695",
       "seen_at": "2026-11-09T18:01:29.681483+00:00"
     },
@@ -22751,14 +22743,60 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6afc9d79d86c15318a38c52d",
       "seen_at": "2026-12-09T17:04:24.572051+00:00"
+    },
+    {
+      "id": "zapply-688e2287f126",
+      "seen_at": "2026-12-09T18:03:33.617919+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210815267",
+      "seen_at": "2026-12-09T18:03:33.618336+00:00"
+    },
+    {
+      "id": "jobright-90707f6f6a91",
+      "seen_at": "2026-12-09T18:03:35.361726+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a95c390cabc9f6703e19b1a",
+      "seen_at": "2026-12-09T18:03:35.362189+00:00"
+    },
+    {
+      "id": "jobright-c6056e82e914",
+      "seen_at": "2026-12-09T18:03:35.362559+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12dabc5be91c60e8da2dcf",
+      "seen_at": "2026-12-09T18:03:35.362884+00:00"
+    },
+    {
+      "id": "jobright-0c84098ac49d",
+      "seen_at": "2026-12-09T18:03:35.363226+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae0f23e05a39c3e2c70e648",
+      "seen_at": "2026-12-09T18:03:35.363579+00:00"
+    },
+    {
+      "id": "jobright-b9ca495f1b11",
+      "seen_at": "2026-12-09T18:03:35.363905+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a34a336649fdf16292f6b17",
+      "seen_at": "2026-12-09T18:03:35.364214+00:00"
+    },
+    {
+      "id": "amazon-10621279",
+      "seen_at": "2026-12-09T18:03:35.364552+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+      "seen_at": "2026-12-09T18:03:35.364857+00:00"
     }
   ],
-  "last_run": "2026-12-09T17:33:38.881848+00:00",
-  "total_notified": 14794,
+  "last_run": "2026-12-09T18:03:40.690641+00:00",
+  "total_notified": 14800,
   "channels": {
     "pm-jobs": [
-      "zapply-7cee74e0ac38",
-      "url:https://zapply.jobs/l/d/workday-pentair-pentair-careers-R23789",
       "jobright-abd1f5eb6ce9",
       "url:https://jobright.ai/jobs/info/6af1f40962fb9f5fcd8920c0",
       "jobright-fd3738586ef0",
@@ -23767,7 +23805,9 @@
       "greenhouse-figma-6282558004",
       "url:https://boards.greenhouse.io/figma/jobs/6282558004",
       "jobright-edc95f92567a",
-      "url:https://jobright.ai/jobs/info/6b188fc42577beec1bc1859d"
+      "url:https://jobright.ai/jobs/info/6b188fc42577beec1bc1859d",
+      "zapply-688e2287f126",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210815267"
     ],
     "swe-ai-full-time": [
       "workday-intel-JR0287695",
@@ -27790,7 +27830,17 @@
       "simplify-8a05a2a2-8257-405e-b7d8-99b6b13eb75c",
       "url:https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378",
       "applyguy-9f4d3445-d824-4871-81de-4c95eddfdd73",
-      "url:https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378"
+      "url:https://lifefitness.wd1.myworkdayjobs.com/searchlfn/job/Schaumburg-IL/Software-Engineer-I_JR-025378",
+      "jobright-90707f6f6a91",
+      "url:https://jobright.ai/jobs/info/6a95c390cabc9f6703e19b1a",
+      "jobright-c6056e82e914",
+      "url:https://jobright.ai/jobs/info/6b12dabc5be91c60e8da2dcf",
+      "jobright-0c84098ac49d",
+      "url:https://jobright.ai/jobs/info/6ae0f23e05a39c3e2c70e648",
+      "jobright-b9ca495f1b11",
+      "url:https://jobright.ai/jobs/info/6a34a336649fdf16292f6b17",
+      "amazon-10621279",
+      "url:https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
