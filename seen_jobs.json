@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-30bf77dd025d",
-      "seen_at": "2026-11-10T18:31:44.397406+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2028004",
-      "seen_at": "2026-11-10T18:31:44.397769+00:00"
-    },
-    {
-      "id": "zapply-dbdf4783c306",
-      "seen_at": "2026-11-10T18:31:44.398067+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/ashby-eliseai-ace2ba35-b2fa-41a2-a3da-e9279241d3da",
-      "seen_at": "2026-11-10T18:31:44.398364+00:00"
-    },
-    {
       "id": "zapply-2162b8976a1d",
       "seen_at": "2026-11-10T19:01:38.469611+00:00"
     },
@@ -22247,16 +22231,52 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af77841c7349029d709610a",
       "seen_at": "2026-12-10T18:33:13.995850+00:00"
+    },
+    {
+      "id": "simplify-5eeab467-3f85-419b-aadd-86f3b5eae017",
+      "seen_at": "2026-12-10T19:03:24.666678+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1X2",
+      "seen_at": "2026-12-10T19:03:24.667023+00:00"
+    },
+    {
+      "id": "amazon-10626058",
+      "seen_at": "2026-12-10T19:03:24.667309+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10626058/software-development-engineer-guidance-navigation-and-control-software-and-propulsion",
+      "seen_at": "2026-12-10T19:03:24.667563+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR370566",
+      "seen_at": "2026-12-10T19:03:24.667810+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
+      "seen_at": "2026-12-10T19:03:24.668024+00:00"
+    },
+    {
+      "id": "jobright-f5e4447806ba",
+      "seen_at": "2026-12-10T19:03:24.668232+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1ae2c7c431073053252826",
+      "seen_at": "2026-12-10T19:03:24.668454+00:00"
+    },
+    {
+      "id": "jobright-0dea0dfdb5fb",
+      "seen_at": "2026-12-10T19:03:28.990563+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1ada618a4d453428afd919",
+      "seen_at": "2026-12-10T19:03:28.990811+00:00"
     }
   ],
-  "last_run": "2026-12-10T18:33:14.206711+00:00",
-  "total_notified": 14910,
+  "last_run": "2026-12-10T19:03:29.226149+00:00",
+  "total_notified": 14915,
   "channels": {
     "pm-jobs": [
-      "zapply-30bf77dd025d",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2028004",
-      "zapply-dbdf4783c306",
-      "url:https://zapply.jobs/l/d/ashby-eliseai-ace2ba35-b2fa-41a2-a3da-e9279241d3da",
       "zapply-77e18012520d",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028051",
       "jobright-d89c0785632e",
@@ -27116,7 +27136,15 @@
       "jobright-64fb726d9b58",
       "url:https://jobright.ai/jobs/info/6b1ac65e8bc4b81ca059c84a",
       "workday-intel-JR0289979",
-      "url:https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Quantum-Software-Engineer_JR0289979"
+      "url:https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Quantum-Software-Engineer_JR0289979",
+      "simplify-5eeab467-3f85-419b-aadd-86f3b5eae017",
+      "url:https://go.vansh.nyc/1X2",
+      "amazon-10626058",
+      "url:https://www.amazon.jobs/en/jobs/10626058/software-development-engineer-guidance-navigation-and-control-software-and-propulsion",
+      "workday-salesforce-JR370566",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
+      "jobright-f5e4447806ba",
+      "url:https://jobright.ai/jobs/info/6b1ae2c7c431073053252826"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27824,7 +27852,9 @@
       "jobright-398336e37de2",
       "url:https://jobright.ai/jobs/info/6a7e4510ad9ff00c26baa6df",
       "jobright-647385d6053e",
-      "url:https://jobright.ai/jobs/info/6af77841c7349029d709610a"
+      "url:https://jobright.ai/jobs/info/6af77841c7349029d709610a",
+      "jobright-0dea0dfdb5fb",
+      "url:https://jobright.ai/jobs/info/6b1ada618a4d453428afd919"
     ]
   }
 }
