@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-1812d5697d14",
-      "seen_at": "2026-11-10T13:01:34.302652+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af2fe7580020ca3a8971d23",
-      "seen_at": "2026-11-10T13:01:34.303011+00:00"
-    },
-    {
       "id": "jobright-c1ce85132455",
       "seen_at": "2026-11-10T14:01:35.631257+00:00"
     },
@@ -22281,7 +22273,7 @@
       "seen_at": "2026-12-10T13:04:38.317387+00:00"
     }
   ],
-  "last_run": "2026-12-10T13:04:38.600892+00:00",
+  "last_run": "2026-12-10T13:34:37.403432+00:00",
   "total_notified": 14879,
   "channels": {
     "pm-jobs": [
@@ -23278,8 +23270,6 @@
       "url:https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc"
     ],
     "swe-ai-full-time": [
-      "jobright-1812d5697d14",
-      "url:https://jobright.ai/jobs/info/6af2fe7580020ca3a8971d23",
       "jobright-c1ce85132455",
       "url:https://jobright.ai/jobs/info/6af311827c81de7a524bc0b7",
       "jobright-0d8e1ead9cf2",
