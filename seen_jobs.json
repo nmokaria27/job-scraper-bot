@@ -22271,10 +22271,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1a16193323ac5e829eba1c",
       "seen_at": "2026-12-10T13:04:38.317387+00:00"
+    },
+    {
+      "id": "jobright-4b3d3238e142",
+      "seen_at": "2026-12-10T14:04:30.063431+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a7544ca7b3417772ade3dab",
+      "seen_at": "2026-12-10T14:04:30.064092+00:00"
+    },
+    {
+      "id": "jobright-06b4fc445acd",
+      "seen_at": "2026-12-10T14:04:30.064640+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a3f83b8651404064c02ad77",
+      "seen_at": "2026-12-10T14:04:30.065090+00:00"
+    },
+    {
+      "id": "jobright-08934f170ba9",
+      "seen_at": "2026-12-10T14:04:34.672525+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a18ae857c8513ea4d3401",
+      "seen_at": "2026-12-10T14:04:34.672968+00:00"
+    },
+    {
+      "id": "jobright-3bccbc470594",
+      "seen_at": "2026-12-10T14:04:34.673345+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a19d94d6c2f815f48a71f",
+      "seen_at": "2026-12-10T14:04:34.673724+00:00"
     }
   ],
-  "last_run": "2026-12-10T13:34:37.403432+00:00",
-  "total_notified": 14879,
+  "last_run": "2026-12-10T14:04:34.827239+00:00",
+  "total_notified": 14883,
   "channels": {
     "pm-jobs": [
       "zapply-8bceab898e63",
@@ -27157,7 +27189,11 @@
       "jobright-1d7c94b8d9eb",
       "url:https://jobright.ai/jobs/info/6afdd5788cffea7c97c8d4be",
       "jobright-ba6d294a2f23",
-      "url:https://jobright.ai/jobs/info/6b1a8c70b24cbc6d68328cf8"
+      "url:https://jobright.ai/jobs/info/6b1a8c70b24cbc6d68328cf8",
+      "jobright-4b3d3238e142",
+      "url:https://jobright.ai/jobs/info/6a7544ca7b3417772ade3dab",
+      "jobright-06b4fc445acd",
+      "url:https://jobright.ai/jobs/info/6a3f83b8651404064c02ad77"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27855,7 +27891,11 @@
       "jobright-9cd436943a23",
       "url:https://jobright.ai/jobs/info/6af7783ad0eefb7d11b8cc8c",
       "jobright-fa8c96cd3c5c",
-      "url:https://jobright.ai/jobs/info/6b1a16193323ac5e829eba1c"
+      "url:https://jobright.ai/jobs/info/6b1a16193323ac5e829eba1c",
+      "jobright-08934f170ba9",
+      "url:https://jobright.ai/jobs/info/6b1a18ae857c8513ea4d3401",
+      "jobright-3bccbc470594",
+      "url:https://jobright.ai/jobs/info/6b1a19d94d6c2f815f48a71f"
     ]
   }
 }
