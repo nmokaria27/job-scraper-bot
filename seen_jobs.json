@@ -22415,10 +22415,26 @@
     {
       "id": "url:https://go.vansh.nyc/1WC",
       "seen_at": "2026-12-10T02:34:59.939775+00:00"
+    },
+    {
+      "id": "jobright-2143c361da0c",
+      "seen_at": "2026-12-10T03:04:14.824469+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b19ff158efeb8502719b3b4",
+      "seen_at": "2026-12-10T03:04:14.824960+00:00"
+    },
+    {
+      "id": "jobright-887313d0310f",
+      "seen_at": "2026-12-10T03:04:14.825354+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b19ff07387a0d745d646ee8",
+      "seen_at": "2026-12-10T03:04:14.825701+00:00"
     }
   ],
-  "last_run": "2026-12-10T02:35:01.967118+00:00",
-  "total_notified": 14846,
+  "last_run": "2026-12-10T03:04:17.235457+00:00",
+  "total_notified": 14848,
   "channels": {
     "pm-jobs": [
       "jobright-f25925f44606",
@@ -27355,7 +27371,11 @@
       "simplify-ef166231-ad4d-4eef-86bf-fcf90eefa4bb",
       "url:https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
       "simplify-4e5a7592-9be7-4603-83aa-23fd76a5e613",
-      "url:https://go.vansh.nyc/1WC"
+      "url:https://go.vansh.nyc/1WC",
+      "jobright-2143c361da0c",
+      "url:https://jobright.ai/jobs/info/6b19ff158efeb8502719b3b4",
+      "jobright-887313d0310f",
+      "url:https://jobright.ai/jobs/info/6b19ff07387a0d745d646ee8"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
