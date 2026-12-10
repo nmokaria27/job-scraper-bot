@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-9d9439f1a364",
-      "seen_at": "2026-11-10T15:01:26.922424+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a639b0ce8d8d22e32929bc5",
-      "seen_at": "2026-11-10T15:01:26.922741+00:00"
-    },
-    {
-      "id": "jobright-5e601d41d725",
-      "seen_at": "2026-11-10T15:01:26.923006+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af319474ac248020e8cdc9d",
-      "seen_at": "2026-11-10T15:01:26.923242+00:00"
-    },
-    {
-      "id": "jobright-a1de85dd0772",
-      "seen_at": "2026-11-10T15:01:26.923494+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af313b080020ca3a897226a",
-      "seen_at": "2026-11-10T15:01:26.923719+00:00"
-    },
-    {
-      "id": "zapply-8bceab898e63",
-      "seen_at": "2026-11-10T15:01:28.498596+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0046919",
-      "seen_at": "2026-11-10T15:01:28.498870+00:00"
-    },
-    {
-      "id": "zapply-364c38660f09",
-      "seen_at": "2026-11-10T15:01:28.499110+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-etsy-etsy-careers-JR6117",
-      "seen_at": "2026-11-10T15:01:28.499326+00:00"
-    },
-    {
-      "id": "zapply-58a884f78a79",
-      "seen_at": "2026-11-10T15:01:28.499545+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/amd-97342",
-      "seen_at": "2026-11-10T15:01:28.499741+00:00"
-    },
-    {
       "id": "amazon-10601102",
       "seen_at": "2026-11-10T15:31:16.438750+00:00"
     },
@@ -22271,18 +22223,20 @@
     {
       "id": "url:https://zapply.jobs/l/d/sr-SmithsGroup2-744000166460687",
       "seen_at": "2026-12-10T15:03:45.397066+00:00"
+    },
+    {
+      "id": "ashby-plaid-1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9",
+      "seen_at": "2026-12-10T15:21:31.610156+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9",
+      "seen_at": "2026-12-10T15:21:31.610514+00:00"
     }
   ],
-  "last_run": "2026-12-10T15:03:53.445433+00:00",
-  "total_notified": 14884,
+  "last_run": "2026-12-10T15:21:33.757504+00:00",
+  "total_notified": 14885,
   "channels": {
     "pm-jobs": [
-      "zapply-8bceab898e63",
-      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0046919",
-      "zapply-364c38660f09",
-      "url:https://zapply.jobs/l/d/workday-etsy-etsy-careers-JR6117",
-      "zapply-58a884f78a79",
-      "url:https://zapply.jobs/l/d/amd-97342",
       "zapply-4c1bdf46cb3f",
       "url:https://zapply.jobs/l/d/sr-BoschGroup-744000160905288",
       "zapply-67e4e2d0f0c1",
@@ -23272,12 +23226,6 @@
       "url:https://zapply.jobs/l/d/sr-SmithsGroup2-744000166460687"
     ],
     "swe-ai-full-time": [
-      "jobright-9d9439f1a364",
-      "url:https://jobright.ai/jobs/info/6a639b0ce8d8d22e32929bc5",
-      "jobright-5e601d41d725",
-      "url:https://jobright.ai/jobs/info/6af319474ac248020e8cdc9d",
-      "jobright-a1de85dd0772",
-      "url:https://jobright.ai/jobs/info/6af313b080020ca3a897226a",
       "amazon-10601102",
       "url:https://www.amazon.jobs/en/jobs/10601102/software-development-engineer",
       "ashby-perplexity-b85c4547-fa75-41a8-bd36-6f2c70117764",
@@ -27153,7 +27101,9 @@
       "jobright-4b3d3238e142",
       "url:https://jobright.ai/jobs/info/6a7544ca7b3417772ade3dab",
       "jobright-06b4fc445acd",
-      "url:https://jobright.ai/jobs/info/6a3f83b8651404064c02ad77"
+      "url:https://jobright.ai/jobs/info/6a3f83b8651404064c02ad77",
+      "ashby-plaid-1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9",
+      "url:https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
