@@ -22231,10 +22231,18 @@
     {
       "id": "url:https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9",
       "seen_at": "2026-12-10T15:21:31.610514+00:00"
+    },
+    {
+      "id": "jobright-c7e072b51456",
+      "seen_at": "2026-12-10T15:33:14.967129+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a18a9acbb325ef7207659",
+      "seen_at": "2026-12-10T15:33:14.967529+00:00"
     }
   ],
-  "last_run": "2026-12-10T15:21:33.757504+00:00",
-  "total_notified": 14885,
+  "last_run": "2026-12-10T15:33:15.207105+00:00",
+  "total_notified": 14886,
   "channels": {
     "pm-jobs": [
       "zapply-4c1bdf46cb3f",
@@ -27805,7 +27813,9 @@
       "jobright-08934f170ba9",
       "url:https://jobright.ai/jobs/info/6b1a18ae857c8513ea4d3401",
       "jobright-3bccbc470594",
-      "url:https://jobright.ai/jobs/info/6b1a19d94d6c2f815f48a71f"
+      "url:https://jobright.ai/jobs/info/6b1a19d94d6c2f815f48a71f",
+      "jobright-c7e072b51456",
+      "url:https://jobright.ai/jobs/info/6b1a18a9acbb325ef7207659"
     ]
   }
 }
