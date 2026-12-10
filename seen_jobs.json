@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10598014",
-      "seen_at": "2026-11-10T20:31:13.004062+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10598014/software-development-engineer-amazon-leo-commerce",
-      "seen_at": "2026-11-10T20:31:13.004376+00:00"
-    },
-    {
       "id": "jobright-916136d9009a",
       "seen_at": "2026-11-10T21:01:41.138967+00:00"
     },
@@ -22239,10 +22231,42 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10626301/applied-scientist-i-amazon-lists",
       "seen_at": "2026-12-10T20:34:53.079961+00:00"
+    },
+    {
+      "id": "jobright-d1c9ad9e1d60",
+      "seen_at": "2026-12-10T21:04:49.230909+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae15bed829a3bada15fcb90",
+      "seen_at": "2026-12-10T21:04:49.231499+00:00"
+    },
+    {
+      "id": "greenhouse-waymo-8469964",
+      "seen_at": "2026-12-10T21:04:51.208676+00:00"
+    },
+    {
+      "id": "url:https://careers.withwaymo.com/jobs",
+      "seen_at": "2026-12-10T21:04:51.209334+00:00"
+    },
+    {
+      "id": "jobright-bb02ebeec526",
+      "seen_at": "2026-12-10T21:04:51.209929+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1af65062673928271bb35b",
+      "seen_at": "2026-12-10T21:04:51.210450+00:00"
+    },
+    {
+      "id": "amazon-10622545",
+      "seen_at": "2026-12-10T21:04:51.210887+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10622545/software-development-engineer-l7-ddos-shield-advanced",
+      "seen_at": "2026-12-10T21:04:51.211294+00:00"
     }
   ],
-  "last_run": "2026-12-10T20:34:55.035707+00:00",
-  "total_notified": 14924,
+  "last_run": "2026-12-10T21:05:03.547768+00:00",
+  "total_notified": 14928,
   "channels": {
     "pm-jobs": [
       "greenhouse-anthropic-5477601008",
@@ -23206,11 +23230,11 @@
       "zapply-0e909aea334c",
       "url:https://zapply.jobs/l/d/sr-Experian-744000166512874",
       "zapply-046f2e64283e",
-      "url:https://zapply.jobs/l/d/workday-workday-workday-JR-0111213"
+      "url:https://zapply.jobs/l/d/workday-workday-workday-JR-0111213",
+      "jobright-d1c9ad9e1d60",
+      "url:https://jobright.ai/jobs/info/6ae15bed829a3bada15fcb90"
     ],
     "swe-ai-full-time": [
-      "amazon-10598014",
-      "url:https://www.amazon.jobs/en/jobs/10598014/software-development-engineer-amazon-leo-commerce",
       "jobright-916136d9009a",
       "url:https://jobright.ai/jobs/info/6af3698880020ca3a8975743",
       "applyguy-f734144f-fd20-4d90-9624-e04e62a0ac3e",
@@ -27104,7 +27128,13 @@
       "zapply-0dd157b52548",
       "url:https://zapply.jobs/l/d/amazon-bbf76329-dca3-451e-a167-e5de576706b3",
       "amazon-10626301",
-      "url:https://www.amazon.jobs/en/jobs/10626301/applied-scientist-i-amazon-lists"
+      "url:https://www.amazon.jobs/en/jobs/10626301/applied-scientist-i-amazon-lists",
+      "greenhouse-waymo-8469964",
+      "url:https://careers.withwaymo.com/jobs",
+      "jobright-bb02ebeec526",
+      "url:https://jobright.ai/jobs/info/6b1af65062673928271bb35b",
+      "amazon-10622545",
+      "url:https://www.amazon.jobs/en/jobs/10622545/software-development-engineer-l7-ddos-shield-advanced"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
