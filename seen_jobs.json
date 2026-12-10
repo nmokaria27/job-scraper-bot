@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-a2219508495d",
-      "seen_at": "2026-11-10T04:01:15.458531+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a57938ea791c6211befedb5",
-      "seen_at": "2026-11-10T04:01:15.459079+00:00"
-    },
-    {
-      "id": "jobright-02701991bb4f",
-      "seen_at": "2026-11-10T04:01:15.459545+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a427c50a5e15b1068379165",
-      "seen_at": "2026-11-10T04:01:15.459963+00:00"
-    },
-    {
-      "id": "jobright-40f2a248dc2e",
-      "seen_at": "2026-11-10T04:01:15.460400+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a4298466c326942b4e835ad",
-      "seen_at": "2026-11-10T04:01:15.460809+00:00"
-    },
-    {
-      "id": "jobright-bdb0eee135c7",
-      "seen_at": "2026-11-10T04:01:15.461225+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adb5ba8c5c64fa3d9caf02c",
-      "seen_at": "2026-11-10T04:01:15.461640+00:00"
-    },
-    {
-      "id": "jobright-01f4637e40ae",
-      "seen_at": "2026-11-10T04:01:15.462052+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af27b4f8cbcfef4a59dc640",
-      "seen_at": "2026-11-10T04:01:15.462482+00:00"
-    },
-    {
-      "id": "jobright-5b453a3bca9b",
-      "seen_at": "2026-11-10T04:01:15.462895+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af27f8cf1ee406a27fddcf3",
-      "seen_at": "2026-11-10T04:01:15.463295+00:00"
-    },
-    {
       "id": "amazon-10600812",
       "seen_at": "2026-11-10T04:31:09.816991+00:00"
     },
@@ -22473,7 +22425,7 @@
       "seen_at": "2026-12-10T04:04:56.862673+00:00"
     }
   ],
-  "last_run": "2026-12-10T04:04:57.202289+00:00",
+  "last_run": "2026-12-10T04:34:35.023702+00:00",
   "total_notified": 14855,
   "channels": {
     "pm-jobs": [
@@ -23474,18 +23426,6 @@
       "url:https://jobright.ai/jobs/info/6b1a087275b6738bbb62cc83"
     ],
     "swe-ai-full-time": [
-      "jobright-a2219508495d",
-      "url:https://jobright.ai/jobs/info/6a57938ea791c6211befedb5",
-      "jobright-02701991bb4f",
-      "url:https://jobright.ai/jobs/info/6a427c50a5e15b1068379165",
-      "jobright-40f2a248dc2e",
-      "url:https://jobright.ai/jobs/info/6a4298466c326942b4e835ad",
-      "jobright-bdb0eee135c7",
-      "url:https://jobright.ai/jobs/info/6adb5ba8c5c64fa3d9caf02c",
-      "jobright-01f4637e40ae",
-      "url:https://jobright.ai/jobs/info/6af27b4f8cbcfef4a59dc640",
-      "jobright-5b453a3bca9b",
-      "url:https://jobright.ai/jobs/info/6af27f8cf1ee406a27fddcf3",
       "amazon-10600812",
       "url:https://www.amazon.jobs/en/jobs/10600812/software-development-engineer-amazon-publisher-monetization-video-ads-ads-video-demand-fixed",
       "ashby-lumaai-cb69274a-7161-44e5-abda-4a12cca6e057",
