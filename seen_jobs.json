@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-4b10cd29-777b-498b-9f03-e36ff08bf591",
-      "seen_at": "2026-11-10T17:01:43.092605+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1rp",
-      "seen_at": "2026-11-10T17:01:43.093015+00:00"
-    },
-    {
-      "id": "gradtracker-793354cbc86c",
-      "seen_at": "2026-11-10T17:01:43.093339+00:00"
-    },
-    {
-      "id": "url:https://morganstanley.eightfold.ai/careers/job/549794721569",
-      "seen_at": "2026-11-10T17:01:43.093624+00:00"
-    },
-    {
-      "id": "gradtracker-1340ee2f0c6f",
-      "seen_at": "2026-11-10T17:01:43.093919+00:00"
-    },
-    {
-      "id": "url:https://paypal.eightfold.ai/careers/job/274923348283",
-      "seen_at": "2026-11-10T17:01:43.094180+00:00"
-    },
-    {
-      "id": "zapply-7cd63dbbc752",
-      "seen_at": "2026-11-10T17:01:44.685796+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55099",
-      "seen_at": "2026-11-10T17:01:44.686133+00:00"
-    },
-    {
-      "id": "amazon-10601217",
-      "seen_at": "2026-11-10T17:01:44.686427+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10601217/technical-program-manager-aws-availability-product-team",
-      "seen_at": "2026-11-10T17:01:44.686703+00:00"
-    },
-    {
       "id": "simplify-8f2faed9-16c7-4a45-8d95-d8b7c7a2ec8f",
       "seen_at": "2026-11-10T17:31:37.078390+00:00"
     },
@@ -22239,16 +22199,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a7e4510ad9ff00c26baa6df",
       "seen_at": "2026-12-10T17:04:08.572902+00:00"
+    },
+    {
+      "id": "gradtracker-f5f5a26b7869",
+      "seen_at": "2026-12-10T17:35:12.924284+00:00"
+    },
+    {
+      "id": "url:https://careers.qualcomm.com/careers/job/446722543799",
+      "seen_at": "2026-12-10T17:35:12.924725+00:00"
+    },
+    {
+      "id": "amazon-10625889",
+      "seen_at": "2026-12-10T17:35:12.925108+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+      "seen_at": "2026-12-10T17:35:12.925454+00:00"
     }
   ],
-  "last_run": "2026-12-10T17:04:08.941401+00:00",
-  "total_notified": 14898,
+  "last_run": "2026-12-10T17:35:16.104610+00:00",
+  "total_notified": 14900,
   "channels": {
     "pm-jobs": [
-      "zapply-7cd63dbbc752",
-      "url:https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55099",
-      "amazon-10601217",
-      "url:https://www.amazon.jobs/en/jobs/10601217/technical-program-manager-aws-availability-product-team",
       "jobright-a505a8c11c27",
       "url:https://jobright.ai/jobs/info/6af3452a10c7aed778618a49",
       "jobright-09707a0c58c3",
@@ -23221,12 +23193,6 @@
       "url:https://zapply.jobs/l/d/sr-SmithsGroup2-744000166460687"
     ],
     "swe-ai-full-time": [
-      "simplify-4b10cd29-777b-498b-9f03-e36ff08bf591",
-      "url:https://go.vansh.nyc/1rp",
-      "gradtracker-793354cbc86c",
-      "url:https://morganstanley.eightfold.ai/careers/job/549794721569",
-      "gradtracker-1340ee2f0c6f",
-      "url:https://paypal.eightfold.ai/careers/job/274923348283",
       "simplify-8f2faed9-16c7-4a45-8d95-d8b7c7a2ec8f",
       "url:https://go.vansh.nyc/1rD",
       "simplify-f42173bd-a50a-46bc-b57d-cc9b11f46490",
@@ -27108,7 +27074,11 @@
       "amazon-10621557",
       "url:https://www.amazon.jobs/en/jobs/10621557/software-dev-engineer-universal-brand-catalog",
       "jobright-58a08f33138b",
-      "url:https://jobright.ai/jobs/info/6ad10313a4f99fef81941014"
+      "url:https://jobright.ai/jobs/info/6ad10313a4f99fef81941014",
+      "gradtracker-f5f5a26b7869",
+      "url:https://careers.qualcomm.com/careers/job/446722543799",
+      "amazon-10625889",
+      "url:https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
