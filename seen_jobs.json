@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10601553",
-      "seen_at": "2026-11-10T19:31:24.721229+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10601553/software-development-engineer-adc2s",
-      "seen_at": "2026-11-10T19:31:24.721959+00:00"
-    },
-    {
-      "id": "amazon-10599518",
-      "seen_at": "2026-11-10T19:31:24.722657+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10599518/software-engineer-aws-applied-ai-solutions",
-      "seen_at": "2026-11-10T19:31:24.723237+00:00"
-    },
-    {
-      "id": "zapply-77e18012520d",
-      "seen_at": "2026-11-10T19:31:26.422126+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028051",
-      "seen_at": "2026-11-10T19:31:26.422824+00:00"
-    },
-    {
-      "id": "jobright-0e682bad4229",
-      "seen_at": "2026-11-10T19:39:50.281728+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af34bb8f6053e296fc7b14f",
-      "seen_at": "2026-11-10T19:39:50.282228+00:00"
-    },
-    {
-      "id": "jobright-d89c0785632e",
-      "seen_at": "2026-11-10T19:39:52.249380+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af35b7780020ca3a8974ccb",
-      "seen_at": "2026-11-10T19:39:52.249858+00:00"
-    },
-    {
       "id": "simplify-b752819d-38fe-4910-841d-b071c3969f93",
       "seen_at": "2026-11-10T20:01:46.150475+00:00"
     },
@@ -22247,16 +22207,52 @@
     {
       "id": "url:https://zapply.jobs/l/d/sr-Experian-744000166512874",
       "seen_at": "2026-12-10T19:34:43.702134+00:00"
+    },
+    {
+      "id": "zapply-046f2e64283e",
+      "seen_at": "2026-12-10T20:04:26.829532+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-workday-workday-JR-0111213",
+      "seen_at": "2026-12-10T20:04:26.829865+00:00"
+    },
+    {
+      "id": "jobright-efd8d8f7cd3d",
+      "seen_at": "2026-12-10T20:04:28.862930+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a30f2e1524fd5657fe12995",
+      "seen_at": "2026-12-10T20:04:28.863297+00:00"
+    },
+    {
+      "id": "jobright-2228a5144303",
+      "seen_at": "2026-12-10T20:04:28.863590+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12f29164a918e3999f6a66",
+      "seen_at": "2026-12-10T20:04:28.863852+00:00"
+    },
+    {
+      "id": "amazon-10625294",
+      "seen_at": "2026-12-10T20:04:28.864126+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10625294/software-development-engineer-audio-advertising",
+      "seen_at": "2026-12-10T20:04:28.864377+00:00"
+    },
+    {
+      "id": "amazon-10626282",
+      "seen_at": "2026-12-10T20:04:28.864626+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance",
+      "seen_at": "2026-12-10T20:04:28.864875+00:00"
     }
   ],
-  "last_run": "2026-12-10T19:34:46.384814+00:00",
-  "total_notified": 14917,
+  "last_run": "2026-12-10T20:04:31.236455+00:00",
+  "total_notified": 14922,
   "channels": {
     "pm-jobs": [
-      "zapply-77e18012520d",
-      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028051",
-      "jobright-d89c0785632e",
-      "url:https://jobright.ai/jobs/info/6af35b7780020ca3a8974ccb",
       "amazon-10600830",
       "url:https://www.amazon.jobs/en/jobs/10600830/product-manager-aws-battery-team",
       "greenhouse-anthropic-5477601008",
@@ -23218,15 +23214,11 @@
       "zapply-00662e08156d",
       "url:https://zapply.jobs/l/d/workday-visa-visa-REF091280W",
       "zapply-0e909aea334c",
-      "url:https://zapply.jobs/l/d/sr-Experian-744000166512874"
+      "url:https://zapply.jobs/l/d/sr-Experian-744000166512874",
+      "zapply-046f2e64283e",
+      "url:https://zapply.jobs/l/d/workday-workday-workday-JR-0111213"
     ],
     "swe-ai-full-time": [
-      "amazon-10601553",
-      "url:https://www.amazon.jobs/en/jobs/10601553/software-development-engineer-adc2s",
-      "amazon-10599518",
-      "url:https://www.amazon.jobs/en/jobs/10599518/software-engineer-aws-applied-ai-solutions",
-      "jobright-0e682bad4229",
-      "url:https://jobright.ai/jobs/info/6af34bb8f6053e296fc7b14f",
       "simplify-b752819d-38fe-4910-841d-b071c3969f93",
       "url:https://go.vansh.nyc/1s0",
       "amazon-10599520",
@@ -27114,7 +27106,15 @@
       "workday-salesforce-JR370566",
       "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Analytics-Engineer_JR370566",
       "jobright-f5e4447806ba",
-      "url:https://jobright.ai/jobs/info/6b1ae2c7c431073053252826"
+      "url:https://jobright.ai/jobs/info/6b1ae2c7c431073053252826",
+      "jobright-efd8d8f7cd3d",
+      "url:https://jobright.ai/jobs/info/6a30f2e1524fd5657fe12995",
+      "jobright-2228a5144303",
+      "url:https://jobright.ai/jobs/info/6b12f29164a918e3999f6a66",
+      "amazon-10625294",
+      "url:https://www.amazon.jobs/en/jobs/10625294/software-development-engineer-audio-advertising",
+      "amazon-10626282",
+      "url:https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
