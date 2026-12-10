@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-fb423ebc-8446-4ede-a5d2-7142d03e548f",
-      "seen_at": "2026-11-10T11:31:18.933028+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1qj",
-      "seen_at": "2026-11-10T11:31:18.933556+00:00"
-    },
-    {
-      "id": "simplify-f9b5c3bd-1531-4e19-99aa-9f38164add27",
-      "seen_at": "2026-11-10T11:31:18.934066+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1qk",
-      "seen_at": "2026-11-10T11:31:18.934469+00:00"
-    },
-    {
-      "id": "simplify-bfeb1b0f-cfff-49ae-9e46-beab7029bbe4",
-      "seen_at": "2026-11-10T11:31:18.934951+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1qm",
-      "seen_at": "2026-11-10T11:31:18.935349+00:00"
-    },
-    {
-      "id": "simplify-7f0254fe-9c00-438d-a6d2-293fb21c6dc4",
-      "seen_at": "2026-11-10T11:31:18.935758+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1qn",
-      "seen_at": "2026-11-10T11:31:18.936168+00:00"
-    },
-    {
-      "id": "simplify-1d0612f6-6b43-47c4-9a7f-65017afa789c",
-      "seen_at": "2026-11-10T11:31:18.936579+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6/application",
-      "seen_at": "2026-11-10T11:31:18.937007+00:00"
-    },
-    {
-      "id": "jobright-23041bd4e384",
-      "seen_at": "2026-11-10T11:43:16.072682+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af2f3eaf6053e296fc78761",
-      "seen_at": "2026-11-10T11:43:16.073251+00:00"
-    },
-    {
-      "id": "jobright-9480117f889e",
-      "seen_at": "2026-11-10T11:43:16.073806+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abac1eb1acb8fc6f09c15dc",
-      "seen_at": "2026-11-10T11:43:16.074268+00:00"
-    },
-    {
-      "id": "jobright-2a46edbbd468",
-      "seen_at": "2026-11-10T11:43:17.897834+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af2ee3f80020ca3a89716da",
-      "seen_at": "2026-11-10T11:43:17.898357+00:00"
-    },
-    {
       "id": "greenhouse-anthropic-5467305008",
       "seen_at": "2026-11-10T12:31:31.820755+00:00"
     },
@@ -22279,14 +22215,60 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1a2c5618e1c1bd2ce4be75",
       "seen_at": "2026-12-10T11:04:41.072705+00:00"
+    },
+    {
+      "id": "simplify-7a807123-bbcf-4525-8db3-a33cf5d241fc",
+      "seen_at": "2026-12-10T12:04:41.464380+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application",
+      "seen_at": "2026-12-10T12:04:41.464664+00:00"
+    },
+    {
+      "id": "jobright-00fe6eb6d2d1",
+      "seen_at": "2026-12-10T12:04:41.464922+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a7a1dc4310730532503c6",
+      "seen_at": "2026-12-10T12:04:41.465141+00:00"
+    },
+    {
+      "id": "jobright-aad5329974f4",
+      "seen_at": "2026-12-10T12:04:41.465349+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae209e5829a3bada1600607",
+      "seen_at": "2026-12-10T12:04:41.465540+00:00"
+    },
+    {
+      "id": "jobright-355baeb98604",
+      "seen_at": "2026-12-10T12:04:44.798647+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a1ba63f510bd6ac4e8257",
+      "seen_at": "2026-12-10T12:04:44.798922+00:00"
+    },
+    {
+      "id": "jobright-3265b1ae51cf",
+      "seen_at": "2026-12-10T12:04:44.799145+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a18c6251d77672327da10",
+      "seen_at": "2026-12-10T12:04:44.799344+00:00"
+    },
+    {
+      "id": "jobright-9cd436943a23",
+      "seen_at": "2026-12-10T12:04:44.799529+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af7783ad0eefb7d11b8cc8c",
+      "seen_at": "2026-12-10T12:04:44.799697+00:00"
     }
   ],
-  "last_run": "2026-12-10T11:34:35.986649+00:00",
-  "total_notified": 14869,
+  "last_run": "2026-12-10T12:04:44.995014+00:00",
+  "total_notified": 14875,
   "channels": {
     "pm-jobs": [
-      "jobright-2a46edbbd468",
-      "url:https://jobright.ai/jobs/info/6af2ee3f80020ca3a89716da",
       "zapply-8bceab898e63",
       "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0046919",
       "zapply-364c38660f09",
@@ -23280,20 +23262,6 @@
       "url:https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc"
     ],
     "swe-ai-full-time": [
-      "simplify-fb423ebc-8446-4ede-a5d2-7142d03e548f",
-      "url:https://go.vansh.nyc/1qj",
-      "simplify-f9b5c3bd-1531-4e19-99aa-9f38164add27",
-      "url:https://go.vansh.nyc/1qk",
-      "simplify-bfeb1b0f-cfff-49ae-9e46-beab7029bbe4",
-      "url:https://go.vansh.nyc/1qm",
-      "simplify-7f0254fe-9c00-438d-a6d2-293fb21c6dc4",
-      "url:https://go.vansh.nyc/1qn",
-      "simplify-1d0612f6-6b43-47c4-9a7f-65017afa789c",
-      "url:https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6/application",
-      "jobright-23041bd4e384",
-      "url:https://jobright.ai/jobs/info/6af2f3eaf6053e296fc78761",
-      "jobright-9480117f889e",
-      "url:https://jobright.ai/jobs/info/6abac1eb1acb8fc6f09c15dc",
       "greenhouse-anthropic-5467305008",
       "url:https://job-boards.greenhouse.io/anthropic/jobs/5467305008",
       "workday-salesforce-JR334858",
@@ -27175,7 +27143,13 @@
       "jobright-9ffedeb8913d",
       "url:https://jobright.ai/jobs/info/6b1a12887bf664e5f2a2cbf0",
       "jobright-fdedf609b3d0",
-      "url:https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d"
+      "url:https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d",
+      "simplify-7a807123-bbcf-4525-8db3-a33cf5d241fc",
+      "url:https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application",
+      "jobright-00fe6eb6d2d1",
+      "url:https://jobright.ai/jobs/info/6b1a7a1dc4310730532503c6",
+      "jobright-aad5329974f4",
+      "url:https://jobright.ai/jobs/info/6ae209e5829a3bada1600607"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27865,7 +27839,13 @@
       "jobright-88b44e90d947",
       "url:https://jobright.ai/jobs/info/6b1a33823f510bd6ac4e8b0e",
       "jobright-19815cfffe11",
-      "url:https://jobright.ai/jobs/info/6b1a2c5618e1c1bd2ce4be75"
+      "url:https://jobright.ai/jobs/info/6b1a2c5618e1c1bd2ce4be75",
+      "jobright-355baeb98604",
+      "url:https://jobright.ai/jobs/info/6b1a1ba63f510bd6ac4e8257",
+      "jobright-3265b1ae51cf",
+      "url:https://jobright.ai/jobs/info/6b1a18c6251d77672327da10",
+      "jobright-9cd436943a23",
+      "url:https://jobright.ai/jobs/info/6af7783ad0eefb7d11b8cc8c"
     ]
   }
 }
