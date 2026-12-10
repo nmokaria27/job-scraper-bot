@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-openai-57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "seen_at": "2026-11-10T01:01:35.515756+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/openai/57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "seen_at": "2026-11-10T01:01:35.516063+00:00"
-    },
-    {
-      "id": "jobright-75ceae8a6c1b",
-      "seen_at": "2026-11-10T01:01:35.516339+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af24fb662fb9f5fcd896e7a",
-      "seen_at": "2026-11-10T01:01:35.516572+00:00"
-    },
-    {
-      "id": "jobright-e386059f6dbf",
-      "seen_at": "2026-11-10T01:01:37.176761+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af24e661aaffa49f7383cd7",
-      "seen_at": "2026-11-10T01:01:37.177024+00:00"
-    },
-    {
       "id": "jobright-d6fb29105360",
       "seen_at": "2026-11-10T02:01:16.601449+00:00"
     },
@@ -22439,14 +22415,20 @@
     {
       "id": "url:https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
       "seen_at": "2026-12-10T00:34:27.217011+00:00"
+    },
+    {
+      "id": "zapply-72a18f98367a",
+      "seen_at": "2026-12-10T01:35:04.230548+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R76792",
+      "seen_at": "2026-12-10T01:35:04.230951+00:00"
     }
   ],
-  "last_run": "2026-12-10T01:04:49.032270+00:00",
-  "total_notified": 14844,
+  "last_run": "2026-12-10T01:35:04.542335+00:00",
+  "total_notified": 14845,
   "channels": {
     "pm-jobs": [
-      "jobright-e386059f6dbf",
-      "url:https://jobright.ai/jobs/info/6af24e661aaffa49f7383cd7",
       "ashby-supabase-a9ad80ae-4514-41c0-8062-35963d33748e",
       "url:https://jobs.ashbyhq.com/supabase/a9ad80ae-4514-41c0-8062-35963d33748e",
       "jobright-f25925f44606",
@@ -23446,10 +23428,6 @@
       "url:https://jobright.ai/jobs/info/6ac3f10e8ff3fb9b3bc831ad"
     ],
     "swe-ai-full-time": [
-      "ashby-openai-57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "url:https://jobs.ashbyhq.com/openai/57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-      "jobright-75ceae8a6c1b",
-      "url:https://jobright.ai/jobs/info/6af24fb662fb9f5fcd896e7a",
       "jobright-d6fb29105360",
       "url:https://jobright.ai/jobs/info/6af25e3b1116f6f0a0768c60",
       "jobright-306704c467d3",
@@ -28065,7 +28043,9 @@
       "jobright-744e2de0d0ce",
       "url:https://jobright.ai/jobs/info/6a830fdfb5a0ac0e84a232fb",
       "jobright-f42ab5968429",
-      "url:https://jobright.ai/jobs/info/6afc6ffe40b855eb290cad1f"
+      "url:https://jobright.ai/jobs/info/6afc6ffe40b855eb290cad1f",
+      "zapply-72a18f98367a",
+      "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R76792"
     ]
   }
 }
