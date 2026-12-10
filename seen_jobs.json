@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10600812",
-      "seen_at": "2026-11-10T04:31:09.816991+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10600812/software-development-engineer-amazon-publisher-monetization-video-ads-ads-video-demand-fixed",
-      "seen_at": "2026-11-10T04:31:09.817494+00:00"
-    },
-    {
       "id": "ashby-lumaai-cb69274a-7161-44e5-abda-4a12cca6e057",
       "seen_at": "2026-11-10T11:01:15.727598+00:00"
     },
@@ -22423,10 +22415,122 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1a0be575b6738bbb62cf92",
       "seen_at": "2026-12-10T04:04:56.862673+00:00"
+    },
+    {
+      "id": "jobright-da9e364454d8",
+      "seen_at": "2026-12-10T11:04:34.609655+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74",
+      "seen_at": "2026-12-10T11:04:34.609994+00:00"
+    },
+    {
+      "id": "jobright-8e6752f0c41c",
+      "seen_at": "2026-12-10T11:04:34.610277+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc",
+      "seen_at": "2026-12-10T11:04:34.610532+00:00"
+    },
+    {
+      "id": "jobright-194f10d9c10d",
+      "seen_at": "2026-12-10T11:04:36.323049+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a2d9a857c8513ea4d404c",
+      "seen_at": "2026-12-10T11:04:36.323395+00:00"
+    },
+    {
+      "id": "gradtracker-2bea408971f8",
+      "seen_at": "2026-12-10T11:04:36.323698+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10608179/software-development-engineer-workshop-studio",
+      "seen_at": "2026-12-10T11:04:36.323976+00:00"
+    },
+    {
+      "id": "amazon-10620056",
+      "seen_at": "2026-12-10T11:04:36.324234+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10620056/applied-scientist-center-for-quantum-computing-cqc",
+      "seen_at": "2026-12-10T11:04:36.324490+00:00"
+    },
+    {
+      "id": "jobright-36dbc9b4bc7f",
+      "seen_at": "2026-12-10T11:04:36.324780+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a4c15cb7d2a9b3f64e77e",
+      "seen_at": "2026-12-10T11:04:36.325061+00:00"
+    },
+    {
+      "id": "jobright-b87839cafc24",
+      "seen_at": "2026-12-10T11:04:36.325310+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a1a23857c8513ea4d35a8",
+      "seen_at": "2026-12-10T11:04:36.325545+00:00"
+    },
+    {
+      "id": "jobright-e28455778154",
+      "seen_at": "2026-12-10T11:04:36.325783+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a1125e7b99e06befc3c71",
+      "seen_at": "2026-12-10T11:04:36.326025+00:00"
+    },
+    {
+      "id": "jobright-dcc45a8d6480",
+      "seen_at": "2026-12-10T11:04:36.326259+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a1f1f857c8513ea4d38c4",
+      "seen_at": "2026-12-10T11:04:36.326485+00:00"
+    },
+    {
+      "id": "jobright-ddf7afe35702",
+      "seen_at": "2026-12-10T11:04:36.326714+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af4d7cb9144106c56a21f01",
+      "seen_at": "2026-12-10T11:04:36.326992+00:00"
+    },
+    {
+      "id": "jobright-9ffedeb8913d",
+      "seen_at": "2026-12-10T11:04:36.327232+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a12887bf664e5f2a2cbf0",
+      "seen_at": "2026-12-10T11:04:36.327482+00:00"
+    },
+    {
+      "id": "jobright-fdedf609b3d0",
+      "seen_at": "2026-12-10T11:04:36.327723+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d",
+      "seen_at": "2026-12-10T11:04:36.327973+00:00"
+    },
+    {
+      "id": "jobright-88b44e90d947",
+      "seen_at": "2026-12-10T11:04:41.071852+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a33823f510bd6ac4e8b0e",
+      "seen_at": "2026-12-10T11:04:41.072173+00:00"
+    },
+    {
+      "id": "jobright-19815cfffe11",
+      "seen_at": "2026-12-10T11:04:41.072446+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a2c5618e1c1bd2ce4be75",
+      "seen_at": "2026-12-10T11:04:41.072705+00:00"
     }
   ],
-  "last_run": "2026-12-10T04:34:35.023702+00:00",
-  "total_notified": 14855,
+  "last_run": "2026-12-10T11:04:41.226803+00:00",
+  "total_notified": 14869,
   "channels": {
     "pm-jobs": [
       "jobright-16d49f3f0bab",
@@ -23423,11 +23527,13 @@
       "jobright-6f1d84d3a0ba",
       "url:https://jobright.ai/jobs/info/6ac3f10e8ff3fb9b3bc831ad",
       "jobright-b4b31b24f11c",
-      "url:https://jobright.ai/jobs/info/6b1a087275b6738bbb62cc83"
+      "url:https://jobright.ai/jobs/info/6b1a087275b6738bbb62cc83",
+      "jobright-da9e364454d8",
+      "url:https://jobright.ai/jobs/info/6b1a2c80b93830dd54935e74",
+      "jobright-8e6752f0c41c",
+      "url:https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc"
     ],
     "swe-ai-full-time": [
-      "amazon-10600812",
-      "url:https://www.amazon.jobs/en/jobs/10600812/software-development-engineer-amazon-publisher-monetization-video-ads-ads-video-demand-fixed",
       "ashby-lumaai-cb69274a-7161-44e5-abda-4a12cca6e057",
       "url:https://jobs.ashbyhq.com/lumaai/cb69274a-7161-44e5-abda-4a12cca6e057",
       "simplify-f176a641-a962-4f88-9bd2-efbcb4092590",
@@ -27359,7 +27465,27 @@
       "jobright-c000b51e2053",
       "url:https://jobright.ai/jobs/info/6aee30d1c7498922fe0c9bcb",
       "jobright-9bc1167c6dcb",
-      "url:https://jobright.ai/jobs/info/6b1a0965a6d9897b41ee958d"
+      "url:https://jobright.ai/jobs/info/6b1a0965a6d9897b41ee958d",
+      "jobright-194f10d9c10d",
+      "url:https://jobright.ai/jobs/info/6b1a2d9a857c8513ea4d404c",
+      "gradtracker-2bea408971f8",
+      "url:https://www.amazon.jobs/en/jobs/10608179/software-development-engineer-workshop-studio",
+      "amazon-10620056",
+      "url:https://www.amazon.jobs/en/jobs/10620056/applied-scientist-center-for-quantum-computing-cqc",
+      "jobright-36dbc9b4bc7f",
+      "url:https://jobright.ai/jobs/info/6b1a4c15cb7d2a9b3f64e77e",
+      "jobright-b87839cafc24",
+      "url:https://jobright.ai/jobs/info/6b1a1a23857c8513ea4d35a8",
+      "jobright-e28455778154",
+      "url:https://jobright.ai/jobs/info/6b1a1125e7b99e06befc3c71",
+      "jobright-dcc45a8d6480",
+      "url:https://jobright.ai/jobs/info/6b1a1f1f857c8513ea4d38c4",
+      "jobright-ddf7afe35702",
+      "url:https://jobright.ai/jobs/info/6af4d7cb9144106c56a21f01",
+      "jobright-9ffedeb8913d",
+      "url:https://jobright.ai/jobs/info/6b1a12887bf664e5f2a2cbf0",
+      "jobright-fdedf609b3d0",
+      "url:https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28045,7 +28171,11 @@
       "jobright-e53202c4667d",
       "url:https://jobright.ai/jobs/info/6b1a0a4a75b6738bbb62ce1b",
       "jobright-11acca37eada",
-      "url:https://jobright.ai/jobs/info/6b1a0be575b6738bbb62cf92"
+      "url:https://jobright.ai/jobs/info/6b1a0be575b6738bbb62cf92",
+      "jobright-88b44e90d947",
+      "url:https://jobright.ai/jobs/info/6b1a33823f510bd6ac4e8b0e",
+      "jobright-19815cfffe11",
+      "url:https://jobright.ai/jobs/info/6b1a2c5618e1c1bd2ce4be75"
     ]
   }
 }
