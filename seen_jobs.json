@@ -1,86 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-5c3120be-1000-4564-b946-44523735e697",
-      "seen_at": "2026-11-11T22:01:22.016734+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1vk",
-      "seen_at": "2026-11-11T22:01:22.017315+00:00"
-    },
-    {
-      "id": "zapply-17f1b25189c0",
-      "seen_at": "2026-11-11T22:01:22.017780+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173462",
-      "seen_at": "2026-11-11T22:01:22.018200+00:00"
-    },
-    {
-      "id": "jobright-9631112d32a9",
-      "seen_at": "2026-11-11T22:01:22.018656+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4b8a92278454e18c37e84",
-      "seen_at": "2026-11-11T22:01:22.019088+00:00"
-    },
-    {
-      "id": "jobright-8c7dc601e21d",
-      "seen_at": "2026-11-11T22:01:22.019551+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4cbae1b2c5dcbbcd64245",
-      "seen_at": "2026-11-11T22:01:22.019980+00:00"
-    },
-    {
-      "id": "jobright-8cf2eeeedac6",
-      "seen_at": "2026-11-11T22:01:22.020450+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4c7bf3a9a26aee70a0720",
-      "seen_at": "2026-11-11T22:01:22.020882+00:00"
-    },
-    {
-      "id": "jobright-25a996a3e6a9",
-      "seen_at": "2026-11-11T22:01:22.021363+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4c7bc3a9a26aee70a071d",
-      "seen_at": "2026-11-11T22:01:22.021789+00:00"
-    },
-    {
-      "id": "jobright-737e7939c491",
-      "seen_at": "2026-11-11T22:01:22.022230+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4c689cbd2ee75d155cffa",
-      "seen_at": "2026-11-11T22:01:22.022638+00:00"
-    },
-    {
-      "id": "gradtracker-f4d1ce72c8ca",
-      "seen_at": "2026-11-11T22:01:22.023081+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10593632/software-development-engineer-3p-measurement-tech",
-      "seen_at": "2026-11-11T22:01:22.023504+00:00"
-    },
-    {
-      "id": "gradtracker-38eb1e009541",
-      "seen_at": "2026-11-11T22:01:22.023937+00:00"
-    },
-    {
-      "id": "url:https://paypal.eightfold.ai/careers/job/274923311654",
-      "seen_at": "2026-11-11T22:01:22.024361+00:00"
-    },
-    {
-      "id": "jobright-ed92d51d3331",
-      "seen_at": "2026-11-11T22:01:22.024791+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4bf773a9a26aee70a0388",
-      "seen_at": "2026-11-11T22:01:22.025214+00:00"
-    },
-    {
       "id": "applyguy-32399a2d-68be-4ed0-b803-a61afa4eeac1",
       "seen_at": "2026-11-11T22:31:10.503348+00:00"
     },
@@ -22219,10 +22139,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c57b24818b9566e3198f3",
       "seen_at": "2026-12-11T22:03:24.192806+00:00"
+    },
+    {
+      "id": "applyguy-9000d7ba-9ce0-4632-83c7-afe05c29f8e8",
+      "seen_at": "2026-12-11T22:33:07.185473+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10",
+      "seen_at": "2026-12-11T22:33:07.186018+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR371805",
+      "seen_at": "2026-12-11T22:33:07.186426+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805",
+      "seen_at": "2026-12-11T22:33:07.186829+00:00"
     }
   ],
-  "last_run": "2026-12-11T22:03:24.496151+00:00",
-  "total_notified": 15059,
+  "last_run": "2026-12-11T22:33:09.784535+00:00",
+  "total_notified": 15061,
   "channels": {
     "pm-jobs": [
       "zapply-c419ab8b87fe",
@@ -23161,26 +23097,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "simplify-5c3120be-1000-4564-b946-44523735e697",
-      "url:https://go.vansh.nyc/1vk",
-      "zapply-17f1b25189c0",
-      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173462",
-      "jobright-9631112d32a9",
-      "url:https://jobright.ai/jobs/info/6af4b8a92278454e18c37e84",
-      "jobright-8c7dc601e21d",
-      "url:https://jobright.ai/jobs/info/6af4cbae1b2c5dcbbcd64245",
-      "jobright-8cf2eeeedac6",
-      "url:https://jobright.ai/jobs/info/6af4c7bf3a9a26aee70a0720",
-      "jobright-25a996a3e6a9",
-      "url:https://jobright.ai/jobs/info/6af4c7bc3a9a26aee70a071d",
-      "jobright-737e7939c491",
-      "url:https://jobright.ai/jobs/info/6af4c689cbd2ee75d155cffa",
-      "gradtracker-f4d1ce72c8ca",
-      "url:https://www.amazon.jobs/en/jobs/10593632/software-development-engineer-3p-measurement-tech",
-      "gradtracker-38eb1e009541",
-      "url:https://paypal.eightfold.ai/careers/job/274923311654",
-      "jobright-ed92d51d3331",
-      "url:https://jobright.ai/jobs/info/6af4bf773a9a26aee70a0388",
       "applyguy-32399a2d-68be-4ed0-b803-a61afa4eeac1",
       "url:https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Robotics-Software-Engineer_R8496",
       "greenhouse-rubrik-8351288",
@@ -27050,7 +26966,11 @@
       "amazon-10627329",
       "url:https://www.amazon.jobs/en/jobs/10627329/applied-scientist-simulation-fauna",
       "jobright-9615d32972b6",
-      "url:https://jobright.ai/jobs/info/6b1c5bc4c556152b40921c68"
+      "url:https://jobright.ai/jobs/info/6b1c5bc4c556152b40921c68",
+      "applyguy-9000d7ba-9ce0-4632-83c7-afe05c29f8e8",
+      "url:https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10",
+      "workday-salesforce-JR371805",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
