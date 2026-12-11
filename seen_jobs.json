@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-9a8defc0-b26b-42ec-9116-695ab2078099",
-      "seen_at": "2026-11-11T20:01:33.143488+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1v8",
-      "seen_at": "2026-11-11T20:01:33.144077+00:00"
-    },
-    {
-      "id": "jobright-5351b380ad1c",
-      "seen_at": "2026-11-11T20:01:33.144613+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d",
-      "seen_at": "2026-11-11T20:01:33.145072+00:00"
-    },
-    {
-      "id": "jobright-2e6e806c2418",
-      "seen_at": "2026-11-11T20:01:33.145508+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4adeecbd2ee75d155c309",
-      "seen_at": "2026-11-11T20:01:33.145948+00:00"
-    },
-    {
-      "id": "jobright-ab608a55c45d",
-      "seen_at": "2026-11-11T20:01:33.146378+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4ac863a9a26aee709f93c",
-      "seen_at": "2026-11-11T20:01:33.146809+00:00"
-    },
-    {
-      "id": "jobright-1808807ebccb",
-      "seen_at": "2026-11-11T20:01:33.147250+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af49196cd7be4db20d862fa",
-      "seen_at": "2026-11-11T20:01:33.147684+00:00"
-    },
-    {
-      "id": "amazon-10602674",
-      "seen_at": "2026-11-11T20:01:33.148120+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602674/software-development-engineer-special-projects",
-      "seen_at": "2026-11-11T20:01:33.148529+00:00"
-    },
-    {
-      "id": "jobright-ad561e3e9731",
-      "seen_at": "2026-11-11T20:01:33.148965+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4a42bcd7be4db20d87219",
-      "seen_at": "2026-11-11T20:01:33.149379+00:00"
-    },
-    {
-      "id": "jobright-51c44dabb8f1",
-      "seen_at": "2026-11-11T20:01:35.187517+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a50f65e57513b72e0c629cc",
-      "seen_at": "2026-11-11T20:01:35.188073+00:00"
-    },
-    {
       "id": "jobright-7b1a6d9f93b9",
       "seen_at": "2026-11-11T21:01:17.120708+00:00"
     },
@@ -22139,14 +22075,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1a112d04b7a4c0cd6a2635",
       "seen_at": "2026-12-11T20:04:02.175846+00:00"
+    },
+    {
+      "id": "ashby-openai-5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "seen_at": "2026-12-11T20:33:06.805148+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "seen_at": "2026-12-11T20:33:06.805622+00:00"
+    },
+    {
+      "id": "zapply-76f83bbbeb83",
+      "seen_at": "2026-12-11T20:33:06.806045+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/apple-200698338",
+      "seen_at": "2026-12-11T20:33:06.806440+00:00"
     }
   ],
-  "last_run": "2026-12-11T20:04:03.837228+00:00",
-  "total_notified": 15028,
+  "last_run": "2026-12-11T20:33:09.356493+00:00",
+  "total_notified": 15030,
   "channels": {
     "pm-jobs": [
-      "jobright-51c44dabb8f1",
-      "url:https://jobright.ai/jobs/info/6a50f65e57513b72e0c629cc",
       "zapply-95ff419bd3be",
       "url:https://zapply.jobs/l/d/workday-autostore-autostore-JR102793",
       "zapply-bf2735710bb5",
@@ -23083,20 +23033,6 @@
       "url:https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5"
     ],
     "swe-ai-full-time": [
-      "simplify-9a8defc0-b26b-42ec-9116-695ab2078099",
-      "url:https://go.vansh.nyc/1v8",
-      "jobright-5351b380ad1c",
-      "url:https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d",
-      "jobright-2e6e806c2418",
-      "url:https://jobright.ai/jobs/info/6af4adeecbd2ee75d155c309",
-      "jobright-ab608a55c45d",
-      "url:https://jobright.ai/jobs/info/6af4ac863a9a26aee709f93c",
-      "jobright-1808807ebccb",
-      "url:https://jobright.ai/jobs/info/6af49196cd7be4db20d862fa",
-      "amazon-10602674",
-      "url:https://www.amazon.jobs/en/jobs/10602674/software-development-engineer-special-projects",
-      "jobright-ad561e3e9731",
-      "url:https://jobright.ai/jobs/info/6af4a42bcd7be4db20d87219",
       "jobright-7b1a6d9f93b9",
       "url:https://jobright.ai/jobs/info/6af4c0802278454e18c381b8",
       "jobright-35fb6dc21951",
@@ -26960,7 +26896,11 @@
       "jobright-c273eef763f7",
       "url:https://jobright.ai/jobs/info/6b1c3d8149b4975ff6bddd9f",
       "jobright-c9cfaaae7ab4",
-      "url:https://jobright.ai/jobs/info/6b1a112d04b7a4c0cd6a2635"
+      "url:https://jobright.ai/jobs/info/6b1a112d04b7a4c0cd6a2635",
+      "ashby-openai-5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "url:https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "zapply-76f83bbbeb83",
+      "url:https://zapply.jobs/l/d/apple-200698338"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
