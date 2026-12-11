@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0d85337064c7",
-      "seen_at": "2026-11-11T14:01:19.074976+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a534f5d8576ec69c014f57f",
-      "seen_at": "2026-11-11T14:01:19.075349+00:00"
-    },
-    {
-      "id": "jobright-9fee9be565e8",
-      "seen_at": "2026-11-11T14:01:19.075708+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae9d2ed43826864b0fbac99",
-      "seen_at": "2026-11-11T14:01:19.076007+00:00"
-    },
-    {
-      "id": "jobright-0ba01b0f5124",
-      "seen_at": "2026-11-11T14:01:19.076302+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a83c40f2dbaf907b076a8b1",
-      "seen_at": "2026-11-11T14:01:19.076582+00:00"
-    },
-    {
       "id": "zapply-119aa21f8aff",
       "seen_at": "2026-11-11T15:01:29.079927+00:00"
     },
@@ -22207,10 +22183,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1be876c556152b4092004b",
       "seen_at": "2026-12-11T14:04:29.850121+00:00"
+    },
+    {
+      "id": "ashby-cohere-1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "seen_at": "2026-12-11T14:34:23.581297+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "seen_at": "2026-12-11T14:34:23.581802+00:00"
     }
   ],
-  "last_run": "2026-12-11T14:04:32.865931+00:00",
-  "total_notified": 14988,
+  "last_run": "2026-12-11T14:34:25.223598+00:00",
+  "total_notified": 14989,
   "channels": {
     "pm-jobs": [
       "ashby-snowflake-44a8bfd1-593c-4024-8745-a01cca587cb6",
@@ -23159,12 +23143,6 @@
       "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e"
     ],
     "swe-ai-full-time": [
-      "jobright-0d85337064c7",
-      "url:https://jobright.ai/jobs/info/6a534f5d8576ec69c014f57f",
-      "jobright-9fee9be565e8",
-      "url:https://jobright.ai/jobs/info/6ae9d2ed43826864b0fbac99",
-      "jobright-0ba01b0f5124",
-      "url:https://jobright.ai/jobs/info/6a83c40f2dbaf907b076a8b1",
       "zapply-119aa21f8aff",
       "url:https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4728305006",
       "jobright-daf4d47c6e8a",
@@ -27052,7 +27030,9 @@
       "jobright-a1b049fc4e34",
       "url:https://jobright.ai/jobs/info/69a819d21dfc787e9aa348fa",
       "jobright-37ac6e861d81",
-      "url:https://jobright.ai/jobs/info/6b1be876c556152b4092004b"
+      "url:https://jobright.ai/jobs/info/6b1be876c556152b4092004b",
+      "ashby-cohere-1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "url:https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
