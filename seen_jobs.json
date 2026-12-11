@@ -22159,10 +22159,58 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6ae23d0a1f9d9308370afd1d",
       "seen_at": "2026-12-11T12:04:35.811883+00:00"
+    },
+    {
+      "id": "jobright-bd82207f928f",
+      "seen_at": "2026-12-11T14:04:29.845909+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aaa094ea2db131437b605f4",
+      "seen_at": "2026-12-11T14:04:29.846355+00:00"
+    },
+    {
+      "id": "jobright-18d254466c58",
+      "seen_at": "2026-12-11T14:04:29.846789+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a551cb64119652ff38636db",
+      "seen_at": "2026-12-11T14:04:29.847165+00:00"
+    },
+    {
+      "id": "jobright-f07285bcc692",
+      "seen_at": "2026-12-11T14:04:29.847549+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6acabeb9e7a1d9333210beb9",
+      "seen_at": "2026-12-11T14:04:29.847925+00:00"
+    },
+    {
+      "id": "jobright-f78f475e2ca3",
+      "seen_at": "2026-12-11T14:04:29.848292+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae42f4eeab1f967309799f4",
+      "seen_at": "2026-12-11T14:04:29.848656+00:00"
+    },
+    {
+      "id": "jobright-a1b049fc4e34",
+      "seen_at": "2026-12-11T14:04:29.849027+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/69a819d21dfc787e9aa348fa",
+      "seen_at": "2026-12-11T14:04:29.849374+00:00"
+    },
+    {
+      "id": "jobright-37ac6e861d81",
+      "seen_at": "2026-12-11T14:04:29.849761+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1be876c556152b4092004b",
+      "seen_at": "2026-12-11T14:04:29.850121+00:00"
     }
   ],
-  "last_run": "2026-12-11T13:34:22.287270+00:00",
-  "total_notified": 14982,
+  "last_run": "2026-12-11T14:04:32.865931+00:00",
+  "total_notified": 14988,
   "channels": {
     "pm-jobs": [
       "ashby-snowflake-44a8bfd1-593c-4024-8745-a01cca587cb6",
@@ -26992,7 +27040,19 @@
       "gradtracker-1857c2f1e613",
       "url:https://www.amazon.jobs/en/jobs/10608207/software-development-engineer-workshop-studio",
       "jobright-85a07b8b8f2c",
-      "url:https://jobright.ai/jobs/info/6ae23d0a1f9d9308370afd1d"
+      "url:https://jobright.ai/jobs/info/6ae23d0a1f9d9308370afd1d",
+      "jobright-bd82207f928f",
+      "url:https://jobright.ai/jobs/info/6aaa094ea2db131437b605f4",
+      "jobright-18d254466c58",
+      "url:https://jobright.ai/jobs/info/6a551cb64119652ff38636db",
+      "jobright-f07285bcc692",
+      "url:https://jobright.ai/jobs/info/6acabeb9e7a1d9333210beb9",
+      "jobright-f78f475e2ca3",
+      "url:https://jobright.ai/jobs/info/6ae42f4eeab1f967309799f4",
+      "jobright-a1b049fc4e34",
+      "url:https://jobright.ai/jobs/info/69a819d21dfc787e9aa348fa",
+      "jobright-37ac6e861d81",
+      "url:https://jobright.ai/jobs/info/6b1be876c556152b4092004b"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
