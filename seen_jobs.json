@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-3191c0915f1b",
-      "seen_at": "2026-11-11T12:01:18.542232+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af446b755dfd18e245c3c2b",
-      "seen_at": "2026-11-11T12:01:18.542553+00:00"
-    },
-    {
-      "id": "jobright-d974d607e320",
-      "seen_at": "2026-11-11T12:01:18.542890+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adb10c091f93f4b05716613",
-      "seen_at": "2026-11-11T12:01:18.543141+00:00"
-    },
-    {
-      "id": "jobright-5aaaca153be8",
-      "seen_at": "2026-11-11T12:01:18.543380+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9",
-      "seen_at": "2026-11-11T12:01:18.543601+00:00"
-    },
-    {
-      "id": "jobright-f1ddacb354aa",
-      "seen_at": "2026-11-11T12:01:18.543823+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac599ead9621c5b283a60be",
-      "seen_at": "2026-11-11T12:01:18.544040+00:00"
-    },
-    {
-      "id": "jobright-1b6652485853",
-      "seen_at": "2026-11-11T12:01:18.544252+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a7cf4b2a346cb6c8d5f1132",
-      "seen_at": "2026-11-11T12:01:18.544453+00:00"
-    },
-    {
-      "id": "jobright-8faf3bec5d90",
-      "seen_at": "2026-11-11T12:01:20.050535+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df",
-      "seen_at": "2026-11-11T12:01:20.050812+00:00"
-    },
-    {
       "id": "zapply-603f70084a15",
       "seen_at": "2026-11-11T13:01:18.532509+00:00"
     },
@@ -22217,12 +22169,10 @@
       "seen_at": "2026-12-11T12:04:35.811883+00:00"
     }
   ],
-  "last_run": "2026-12-11T12:04:38.394651+00:00",
+  "last_run": "2026-12-11T12:33:45.592527+00:00",
   "total_notified": 14982,
   "channels": {
     "pm-jobs": [
-      "jobright-8faf3bec5d90",
-      "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df",
       "zapply-603f70084a15",
       "url:https://zapply.jobs/l/d/google-81255526670705350",
       "ashby-snowflake-44a8bfd1-593c-4024-8745-a01cca587cb6",
@@ -23171,16 +23121,6 @@
       "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e"
     ],
     "swe-ai-full-time": [
-      "jobright-3191c0915f1b",
-      "url:https://jobright.ai/jobs/info/6af446b755dfd18e245c3c2b",
-      "jobright-d974d607e320",
-      "url:https://jobright.ai/jobs/info/6adb10c091f93f4b05716613",
-      "jobright-5aaaca153be8",
-      "url:https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9",
-      "jobright-f1ddacb354aa",
-      "url:https://jobright.ai/jobs/info/6ac599ead9621c5b283a60be",
-      "jobright-1b6652485853",
-      "url:https://jobright.ai/jobs/info/6a7cf4b2a346cb6c8d5f1132",
       "jobright-0d85337064c7",
       "url:https://jobright.ai/jobs/info/6a534f5d8576ec69c014f57f",
       "jobright-9fee9be565e8",
