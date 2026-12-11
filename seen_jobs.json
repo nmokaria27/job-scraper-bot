@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-603f70084a15",
-      "seen_at": "2026-11-11T13:01:18.532509+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-81255526670705350",
-      "seen_at": "2026-11-11T13:01:18.532845+00:00"
-    },
-    {
       "id": "jobright-0d85337064c7",
       "seen_at": "2026-11-11T14:01:19.074976+00:00"
     },
@@ -22169,12 +22161,10 @@
       "seen_at": "2026-12-11T12:04:35.811883+00:00"
     }
   ],
-  "last_run": "2026-12-11T13:04:28.044349+00:00",
+  "last_run": "2026-12-11T13:34:22.287270+00:00",
   "total_notified": 14982,
   "channels": {
     "pm-jobs": [
-      "zapply-603f70084a15",
-      "url:https://zapply.jobs/l/d/google-81255526670705350",
       "ashby-snowflake-44a8bfd1-593c-4024-8745-a01cca587cb6",
       "url:https://jobs.ashbyhq.com/snowflake/44a8bfd1-593c-4024-8745-a01cca587cb6",
       "zapply-061b1d0b9a3e",
