@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10599912",
-      "seen_at": "2026-11-11T02:31:25.655796+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
-      "seen_at": "2026-11-11T02:31:25.656201+00:00"
-    },
-    {
-      "id": "zapply-a7eaf91cdbd4",
-      "seen_at": "2026-11-11T02:31:27.322840+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cadence-external-careers-R56838",
-      "seen_at": "2026-11-11T02:31:27.323176+00:00"
-    },
-    {
-      "id": "amazon-10602003",
-      "seen_at": "2026-11-11T02:31:27.323491+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602003/product-manager-tech-adoption-enablement-comms-tech",
-      "seen_at": "2026-11-11T02:31:27.323750+00:00"
-    },
-    {
       "id": "simplify-fc9a2814-e6ac-4198-a6bd-4f77d7941d78",
       "seen_at": "2026-11-11T03:01:15.546562+00:00"
     },
@@ -22183,16 +22159,52 @@
     {
       "id": "url:https://paypal.eightfold.ai/careers/job/274923927529",
       "seen_at": "2026-12-11T02:03:11.915663+00:00"
+    },
+    {
+      "id": "jobright-babb498ec910",
+      "seen_at": "2026-12-11T03:03:05.041338+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b46c45eb9f35750a9ad0b",
+      "seen_at": "2026-12-11T03:03:05.041646+00:00"
+    },
+    {
+      "id": "jobright-5c136fbdc7da",
+      "seen_at": "2026-12-11T03:03:06.801360+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b4222b24cbc6d6832d0c3",
+      "seen_at": "2026-12-11T03:03:06.801693+00:00"
+    },
+    {
+      "id": "jobright-6f66d3873c5d",
+      "seen_at": "2026-12-11T03:03:06.801995+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b39d633da2cbc90ec6a6e",
+      "seen_at": "2026-12-11T03:03:06.802286+00:00"
+    },
+    {
+      "id": "jobright-c85872eaab39",
+      "seen_at": "2026-12-11T03:03:09.587403+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b36c5b24cbc6d6832ce41",
+      "seen_at": "2026-12-11T03:03:09.587703+00:00"
+    },
+    {
+      "id": "jobright-40dc902e5495",
+      "seen_at": "2026-12-11T03:03:09.587977+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1adf921cfd1407e7fdea3c",
+      "seen_at": "2026-12-11T03:03:09.588240+00:00"
     }
   ],
-  "last_run": "2026-12-11T02:33:31.772489+00:00",
-  "total_notified": 14959,
+  "last_run": "2026-12-11T03:03:09.785113+00:00",
+  "total_notified": 14964,
   "channels": {
     "pm-jobs": [
-      "zapply-a7eaf91cdbd4",
-      "url:https://zapply.jobs/l/d/workday-cadence-external-careers-R56838",
-      "amazon-10602003",
-      "url:https://www.amazon.jobs/en/jobs/10602003/product-manager-tech-adoption-enablement-comms-tech",
       "simplify-fc9a2814-e6ac-4198-a6bd-4f77d7941d78",
       "url:https://apply.workable.com/bask-health-1/j/10419258C9/apply",
       "simplify-700d3a35-4abc-4ee4-b603-d2547a1f716f",
@@ -23146,11 +23158,11 @@
       "zapply-a4920a1fb266",
       "url:https://zapply.jobs/l/d/eightfold-bostonscientific-563602814103459",
       "jobright-e34cd4eb025a",
-      "url:https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836"
+      "url:https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836",
+      "jobright-babb498ec910",
+      "url:https://jobright.ai/jobs/info/6b1b46c45eb9f35750a9ad0b"
     ],
     "swe-ai-full-time": [
-      "amazon-10599912",
-      "url:https://www.amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
       "simplify-794be3df-1425-488c-b884-a8d29f0732f1",
       "url:https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
       "jobright-223568af2eac",
@@ -27028,7 +27040,11 @@
       "greenhouse-roku-8475677",
       "url:https://www.weareroku.com/jobs/8475677",
       "gradtracker-a973f9550099",
-      "url:https://paypal.eightfold.ai/careers/job/274923927529"
+      "url:https://paypal.eightfold.ai/careers/job/274923927529",
+      "jobright-5c136fbdc7da",
+      "url:https://jobright.ai/jobs/info/6b1b4222b24cbc6d6832d0c3",
+      "jobright-6f66d3873c5d",
+      "url:https://jobright.ai/jobs/info/6b1b39d633da2cbc90ec6a6e"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27744,7 +27760,11 @@
       "jobright-3686c9c33e61",
       "url:https://jobright.ai/jobs/info/6b1ad98a4bab701e690c8f84",
       "jobright-cd573d0d3055",
-      "url:https://jobright.ai/jobs/info/6b1b265549662caa721b0432"
+      "url:https://jobright.ai/jobs/info/6b1b265549662caa721b0432",
+      "jobright-c85872eaab39",
+      "url:https://jobright.ai/jobs/info/6b1b36c5b24cbc6d6832ce41",
+      "jobright-40dc902e5495",
+      "url:https://jobright.ai/jobs/info/6b1adf921cfd1407e7fdea3c"
     ]
   }
 }
