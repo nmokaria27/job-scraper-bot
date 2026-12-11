@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-794be3df-1425-488c-b884-a8d29f0732f1",
-      "seen_at": "2026-11-11T03:31:16.188571+00:00"
-    },
-    {
-      "id": "url:https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
-      "seen_at": "2026-11-11T03:31:16.188877+00:00"
-    },
-    {
       "id": "ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
       "seen_at": "2026-11-11T04:31:08.151748+00:00"
     },
@@ -22215,10 +22207,26 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick",
       "seen_at": "2026-12-11T03:34:50.810109+00:00"
+    },
+    {
+      "id": "jobright-9908d6d0bcc3",
+      "seen_at": "2026-12-11T04:04:31.430153+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b5778b24cbc6d6832d4e6",
+      "seen_at": "2026-12-11T04:04:31.430483+00:00"
+    },
+    {
+      "id": "jobright-12795c9426c9",
+      "seen_at": "2026-12-11T04:04:31.430796+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b514dc431073053255e8e",
+      "seen_at": "2026-12-11T04:04:31.431056+00:00"
     }
   ],
-  "last_run": "2026-12-11T03:34:52.338145+00:00",
-  "total_notified": 14969,
+  "last_run": "2026-12-11T04:04:33.812570+00:00",
+  "total_notified": 14971,
   "channels": {
     "pm-jobs": [
       "ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
@@ -23173,8 +23181,6 @@
       "url:https://jobright.ai/jobs/info/6b1b46c45eb9f35750a9ad0b"
     ],
     "swe-ai-full-time": [
-      "simplify-794be3df-1425-488c-b884-a8d29f0732f1",
-      "url:https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
       "jobright-223568af2eac",
       "url:https://jobright.ai/jobs/info/6af3eaa3e841cc0145ad64a5",
       "jobright-a60708eb7898",
@@ -27064,7 +27070,11 @@
       "simplify-ec26fa80-3419-4e45-9ea2-d0aad3a51b7d",
       "url:https://go.vansh.nyc/1XG",
       "amazon-10626380",
-      "url:https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick"
+      "url:https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick",
+      "jobright-9908d6d0bcc3",
+      "url:https://jobright.ai/jobs/info/6b1b5778b24cbc6d6832d4e6",
+      "jobright-12795c9426c9",
+      "url:https://jobright.ai/jobs/info/6b1b514dc431073053255e8e"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
