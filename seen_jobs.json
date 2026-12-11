@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10602570",
-      "seen_at": "2026-11-11T18:31:15.313104+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602570/applied-scientist-sp-agentic-intelligence",
-      "seen_at": "2026-11-11T18:31:15.313761+00:00"
-    },
-    {
-      "id": "ashby-baseten-8c49e4ee-615d-4ef8-a189-8c9da532e33a",
-      "seen_at": "2026-11-11T18:31:17.617084+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/8c49e4ee-615d-4ef8-a189-8c9da532e33a",
-      "seen_at": "2026-11-11T18:31:17.617663+00:00"
-    },
-    {
-      "id": "ashby-baseten-0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa",
-      "seen_at": "2026-11-11T18:31:17.618233+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa",
-      "seen_at": "2026-11-11T18:31:17.618622+00:00"
-    },
-    {
-      "id": "ashby-baseten-bed53da9-5d16-482a-94ed-12992dfe0cfe",
-      "seen_at": "2026-11-11T18:31:17.619037+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/bed53da9-5d16-482a-94ed-12992dfe0cfe",
-      "seen_at": "2026-11-11T18:31:17.619415+00:00"
-    },
-    {
-      "id": "zapply-ba56b53a8ba7",
-      "seen_at": "2026-11-11T18:31:17.619800+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/ashby-baseten-36f9e1be-a876-478b-b7ce-fa216ba12972",
-      "seen_at": "2026-11-11T18:31:17.620189+00:00"
-    },
-    {
-      "id": "ashby-baseten-36f9e1be-a876-478b-b7ce-fa216ba12972",
-      "seen_at": "2026-11-11T18:31:17.620570+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/36f9e1be-a876-478b-b7ce-fa216ba12972",
-      "seen_at": "2026-11-11T18:31:17.620938+00:00"
-    },
-    {
       "id": "greenhouse-twitch-8934067002",
       "seen_at": "2026-11-11T19:01:33.824715+00:00"
     },
@@ -22063,22 +22015,132 @@
     {
       "id": "url:https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
       "seen_at": "2026-12-11T18:33:10.211545+00:00"
+    },
+    {
+      "id": "zapply-2d1d7e6a9ee7",
+      "seen_at": "2026-12-11T19:03:11.933472+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104232",
+      "seen_at": "2026-12-11T19:03:11.933878+00:00"
+    },
+    {
+      "id": "zapply-a56dd91c433c",
+      "seen_at": "2026-12-11T19:03:11.934231+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-anthropic-5504455008",
+      "seen_at": "2026-12-11T19:03:11.934562+00:00"
+    },
+    {
+      "id": "greenhouse-anthropic-5504455008",
+      "seen_at": "2026-12-11T19:03:11.934910+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
+      "seen_at": "2026-12-11T19:03:11.935241+00:00"
+    },
+    {
+      "id": "zapply-a9cea157d8aa",
+      "seen_at": "2026-12-11T19:03:11.935564+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564",
+      "seen_at": "2026-12-11T19:03:11.935893+00:00"
+    },
+    {
+      "id": "workday-capitalone-R1002654",
+      "seen_at": "2026-12-11T19:03:11.936211+00:00"
+    },
+    {
+      "id": "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Houston-TX/Product-Manager--PULSE_R1002654",
+      "seen_at": "2026-12-11T19:03:11.936521+00:00"
+    },
+    {
+      "id": "greenhouse-block-5509010008",
+      "seen_at": "2026-12-11T19:03:14.285349+00:00"
+    },
+    {
+      "id": "url:http://block.xyz/careers/jobs/5509010008",
+      "seen_at": "2026-12-11T19:03:14.285839+00:00"
+    },
+    {
+      "id": "greenhouse-block-5505294008",
+      "seen_at": "2026-12-11T19:03:14.286219+00:00"
+    },
+    {
+      "id": "url:http://block.xyz/careers/jobs/5505294008",
+      "seen_at": "2026-12-11T19:03:14.286580+00:00"
+    },
+    {
+      "id": "jobright-496d81e3b9c2",
+      "seen_at": "2026-12-11T19:03:14.286945+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2bf890b92e4d0cd5632f",
+      "seen_at": "2026-12-11T19:03:14.287290+00:00"
+    },
+    {
+      "id": "jobright-9a9c683bd532",
+      "seen_at": "2026-12-11T19:03:14.287658+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2be6ca2a1f46a594371d",
+      "seen_at": "2026-12-11T19:03:14.288001+00:00"
+    },
+    {
+      "id": "jobright-07d61fc58da2",
+      "seen_at": "2026-12-11T19:03:14.288348+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2b1475a7562d0085bb26",
+      "seen_at": "2026-12-11T19:03:14.288700+00:00"
+    },
+    {
+      "id": "jobright-259fec3c1a5e",
+      "seen_at": "2026-12-11T19:03:14.289046+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad105f0e2d41540d4a6d7c5",
+      "seen_at": "2026-12-11T19:03:14.289387+00:00"
+    },
+    {
+      "id": "jobright-7fcdc39164bd",
+      "seen_at": "2026-12-11T19:03:14.289761+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad039bfc9f40bec9080032d",
+      "seen_at": "2026-12-11T19:03:14.290102+00:00"
+    },
+    {
+      "id": "jobright-4e4707e5a3fd",
+      "seen_at": "2026-12-11T19:03:14.290447+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c30fe8765b02ed79b62a1",
+      "seen_at": "2026-12-11T19:03:14.290807+00:00"
+    },
+    {
+      "id": "gradtracker-d34d7db58200",
+      "seen_at": "2026-12-11T19:03:14.291151+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627022/data-engineer",
+      "seen_at": "2026-12-11T19:03:14.291481+00:00"
+    },
+    {
+      "id": "amazon-10627161",
+      "seen_at": "2026-12-11T19:03:14.291840+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627161/software-development-engineer",
+      "seen_at": "2026-12-11T19:03:14.292171+00:00"
     }
   ],
-  "last_run": "2026-12-11T18:33:13.416201+00:00",
-  "total_notified": 15002,
+  "last_run": "2026-12-11T19:03:17.040400+00:00",
+  "total_notified": 15017,
   "channels": {
     "pm-jobs": [
-      "ashby-baseten-8c49e4ee-615d-4ef8-a189-8c9da532e33a",
-      "url:https://jobs.ashbyhq.com/baseten/8c49e4ee-615d-4ef8-a189-8c9da532e33a",
-      "ashby-baseten-0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa",
-      "url:https://jobs.ashbyhq.com/baseten/0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa",
-      "ashby-baseten-bed53da9-5d16-482a-94ed-12992dfe0cfe",
-      "url:https://jobs.ashbyhq.com/baseten/bed53da9-5d16-482a-94ed-12992dfe0cfe",
-      "zapply-ba56b53a8ba7",
-      "url:https://zapply.jobs/l/d/ashby-baseten-36f9e1be-a876-478b-b7ce-fa216ba12972",
-      "ashby-baseten-36f9e1be-a876-478b-b7ce-fa216ba12972",
-      "url:https://jobs.ashbyhq.com/baseten/36f9e1be-a876-478b-b7ce-fa216ba12972",
       "zapply-e462d5a680ea",
       "url:https://zapply.jobs/l/d/ashby-baseten-0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa",
       "zapply-bc49ad8c5897",
@@ -23006,11 +23068,19 @@
       "zapply-04986f176e42",
       "url:https://zapply.jobs/l/d/phenom-cisco-2027604",
       "ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564",
-      "url:https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564"
+      "url:https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
+      "zapply-2d1d7e6a9ee7",
+      "url:https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104232",
+      "zapply-a56dd91c433c",
+      "url:https://zapply.jobs/l/d/greenhouse-anthropic-5504455008",
+      "greenhouse-anthropic-5504455008",
+      "url:https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
+      "zapply-a9cea157d8aa",
+      "url:https://zapply.jobs/l/d/ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564",
+      "workday-capitalone-R1002654",
+      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Houston-TX/Product-Manager--PULSE_R1002654"
     ],
     "swe-ai-full-time": [
-      "amazon-10602570",
-      "url:https://www.amazon.jobs/en/jobs/10602570/applied-scientist-sp-agentic-intelligence",
       "greenhouse-twitch-8934067002",
       "url:https://job-boards.greenhouse.io/twitch/jobs/8934067002",
       "jobright-451cf25716c3",
@@ -26864,7 +26934,27 @@
       "jobright-ca2cc0ff4c2e",
       "url:https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8",
       "jobright-f0cf3598429b",
-      "url:https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891"
+      "url:https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891",
+      "greenhouse-block-5509010008",
+      "url:http://block.xyz/careers/jobs/5509010008",
+      "greenhouse-block-5505294008",
+      "url:http://block.xyz/careers/jobs/5505294008",
+      "jobright-496d81e3b9c2",
+      "url:https://jobright.ai/jobs/info/6b1c2bf890b92e4d0cd5632f",
+      "jobright-9a9c683bd532",
+      "url:https://jobright.ai/jobs/info/6b1c2be6ca2a1f46a594371d",
+      "jobright-07d61fc58da2",
+      "url:https://jobright.ai/jobs/info/6b1c2b1475a7562d0085bb26",
+      "jobright-259fec3c1a5e",
+      "url:https://jobright.ai/jobs/info/6ad105f0e2d41540d4a6d7c5",
+      "jobright-7fcdc39164bd",
+      "url:https://jobright.ai/jobs/info/6ad039bfc9f40bec9080032d",
+      "jobright-4e4707e5a3fd",
+      "url:https://jobright.ai/jobs/info/6b1c30fe8765b02ed79b62a1",
+      "gradtracker-d34d7db58200",
+      "url:https://www.amazon.jobs/en/jobs/10627022/data-engineer",
+      "amazon-10627161",
+      "url:https://www.amazon.jobs/en/jobs/10627161/software-development-engineer"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
