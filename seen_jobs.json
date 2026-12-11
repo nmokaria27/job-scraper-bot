@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-1712cac2-b710-4c41-a381-3eb6e3155972",
-      "seen_at": "2026-11-11T16:01:54.288517+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006",
-      "seen_at": "2026-11-11T16:01:54.288941+00:00"
-    },
-    {
-      "id": "simplify-5d1a3f0e-ab9b-430a-affb-25361ff9d644",
-      "seen_at": "2026-11-11T16:01:54.289269+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047",
-      "seen_at": "2026-11-11T16:01:54.289564+00:00"
-    },
-    {
-      "id": "jobright-7f1801cb8086",
-      "seen_at": "2026-11-11T16:01:54.289850+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af47a329144106c56a1e672",
-      "seen_at": "2026-11-11T16:01:54.290168+00:00"
-    },
-    {
-      "id": "amazon-10602358",
-      "seen_at": "2026-11-11T16:01:54.290471+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602358/software-development-engineer-platform-engineering-emerging-technology",
-      "seen_at": "2026-11-11T16:01:54.290740+00:00"
-    },
-    {
       "id": "zapply-7f3cffb601c7",
       "seen_at": "2026-11-11T16:31:30.674399+00:00"
     },
@@ -22175,10 +22143,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c00a48765b02ed79b563d",
       "seen_at": "2026-12-11T16:03:27.891990+00:00"
+    },
+    {
+      "id": "zapply-04986f176e42",
+      "seen_at": "2026-12-11T16:33:10.988689+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/phenom-cisco-2027604",
+      "seen_at": "2026-12-11T16:33:10.989119+00:00"
     }
   ],
-  "last_run": "2026-12-11T16:03:28.244634+00:00",
-  "total_notified": 14993,
+  "last_run": "2026-12-11T16:33:14.676698+00:00",
+  "total_notified": 14994,
   "channels": {
     "pm-jobs": [
       "zapply-061b1d0b9a3e",
@@ -23122,17 +23098,11 @@
       "jobright-babb498ec910",
       "url:https://jobright.ai/jobs/info/6b1b46c45eb9f35750a9ad0b",
       "jobright-20af84ae8d5f",
-      "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e"
+      "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e",
+      "zapply-04986f176e42",
+      "url:https://zapply.jobs/l/d/phenom-cisco-2027604"
     ],
     "swe-ai-full-time": [
-      "simplify-1712cac2-b710-4c41-a381-3eb6e3155972",
-      "url:https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006",
-      "simplify-5d1a3f0e-ab9b-430a-affb-25361ff9d644",
-      "url:https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047",
-      "jobright-7f1801cb8086",
-      "url:https://jobright.ai/jobs/info/6af47a329144106c56a1e672",
-      "amazon-10602358",
-      "url:https://www.amazon.jobs/en/jobs/10602358/software-development-engineer-platform-engineering-emerging-technology",
       "zapply-7f3cffb601c7",
       "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527992",
       "zapply-4488e213d894",
