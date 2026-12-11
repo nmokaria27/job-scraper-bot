@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10602535",
-      "seen_at": "2026-11-11T18:01:41.081242+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602535/software-development-engineer-customer-experience-and-business-trends",
-      "seen_at": "2026-11-11T18:01:41.081853+00:00"
-    },
-    {
       "id": "amazon-10602570",
       "seen_at": "2026-11-11T18:31:15.313104+00:00"
     },
@@ -22063,10 +22055,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1b513c49662caa721b13aa",
       "seen_at": "2026-12-11T18:03:16.761850+00:00"
+    },
+    {
+      "id": "ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564",
+      "seen_at": "2026-12-11T18:33:10.211251+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
+      "seen_at": "2026-12-11T18:33:10.211545+00:00"
     }
   ],
-  "last_run": "2026-12-11T18:03:17.011843+00:00",
-  "total_notified": 15001,
+  "last_run": "2026-12-11T18:33:13.416201+00:00",
+  "total_notified": 15002,
   "channels": {
     "pm-jobs": [
       "ashby-baseten-8c49e4ee-615d-4ef8-a189-8c9da532e33a",
@@ -23004,11 +23004,11 @@
       "jobright-20af84ae8d5f",
       "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e",
       "zapply-04986f176e42",
-      "url:https://zapply.jobs/l/d/phenom-cisco-2027604"
+      "url:https://zapply.jobs/l/d/phenom-cisco-2027604",
+      "ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564",
+      "url:https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564"
     ],
     "swe-ai-full-time": [
-      "amazon-10602535",
-      "url:https://www.amazon.jobs/en/jobs/10602535/software-development-engineer-customer-experience-and-business-trends",
       "amazon-10602570",
       "url:https://www.amazon.jobs/en/jobs/10602570/applied-scientist-sp-agentic-intelligence",
       "greenhouse-twitch-8934067002",
