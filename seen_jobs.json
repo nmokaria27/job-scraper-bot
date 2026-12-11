@@ -22191,10 +22191,26 @@
     {
       "id": "url:https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
       "seen_at": "2026-12-11T14:34:23.581802+00:00"
+    },
+    {
+      "id": "jobright-cc8994a9d03b",
+      "seen_at": "2026-12-11T15:03:23.448508+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1bef902e69ff207dfb992e",
+      "seen_at": "2026-12-11T15:03:23.448857+00:00"
+    },
+    {
+      "id": "jobright-bf870ba64604",
+      "seen_at": "2026-12-11T15:03:23.449173+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae23c5105a39c3e2c71826b",
+      "seen_at": "2026-12-11T15:03:23.449449+00:00"
     }
   ],
-  "last_run": "2026-12-11T14:34:25.223598+00:00",
-  "total_notified": 14989,
+  "last_run": "2026-12-11T15:03:25.870138+00:00",
+  "total_notified": 14991,
   "channels": {
     "pm-jobs": [
       "ashby-snowflake-44a8bfd1-593c-4024-8745-a01cca587cb6",
@@ -27032,7 +27048,11 @@
       "jobright-37ac6e861d81",
       "url:https://jobright.ai/jobs/info/6b1be876c556152b4092004b",
       "ashby-cohere-1fa01a03-9253-4f62-8f10-0fe368b38cb9",
-      "url:https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9"
+      "url:https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "jobright-cc8994a9d03b",
+      "url:https://jobright.ai/jobs/info/6b1bef902e69ff207dfb992e",
+      "jobright-bf870ba64604",
+      "url:https://jobright.ai/jobs/info/6ae23c5105a39c3e2c71826b"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
