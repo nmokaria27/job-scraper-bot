@@ -1,94 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-223568af2eac",
-      "seen_at": "2026-11-11T11:01:23.048458+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3eaa3e841cc0145ad64a5",
-      "seen_at": "2026-11-11T11:01:23.048947+00:00"
-    },
-    {
-      "id": "jobright-a60708eb7898",
-      "seen_at": "2026-11-11T11:01:23.049432+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3f7ace841cc0145ad6bd3",
-      "seen_at": "2026-11-11T11:01:23.049856+00:00"
-    },
-    {
-      "id": "jobright-98f6ae6b8e45",
-      "seen_at": "2026-11-11T11:01:23.050362+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af40c4ee841cc0145ad7227",
-      "seen_at": "2026-11-11T11:01:23.050785+00:00"
-    },
-    {
-      "id": "jobright-c634838b9df0",
-      "seen_at": "2026-11-11T11:01:23.051227+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3fba5e229a09f42379f02",
-      "seen_at": "2026-11-11T11:01:23.051643+00:00"
-    },
-    {
-      "id": "jobright-f9731714694c",
-      "seen_at": "2026-11-11T11:01:23.052071+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3f065fee40b4fffbdcd20",
-      "seen_at": "2026-11-11T11:01:23.052522+00:00"
-    },
-    {
-      "id": "jobright-ddc4bedca1ef",
-      "seen_at": "2026-11-11T11:01:23.052953+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3e5ceebe39ae3299d9358",
-      "seen_at": "2026-11-11T11:01:23.053394+00:00"
-    },
-    {
-      "id": "jobright-06683c91e301",
-      "seen_at": "2026-11-11T11:01:23.053820+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4189fe841cc0145ad75a2",
-      "seen_at": "2026-11-11T11:01:23.054243+00:00"
-    },
-    {
-      "id": "jobright-aa6ec4245369",
-      "seen_at": "2026-11-11T11:01:23.054665+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3f67be841cc0145ad6af6",
-      "seen_at": "2026-11-11T11:01:23.055077+00:00"
-    },
-    {
-      "id": "applyguy-f335954a-2b7d-4d4c-a001-0d74b314e3e6",
-      "seen_at": "2026-11-11T11:01:23.055513+00:00"
-    },
-    {
-      "id": "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Junior-Software-Developer_R0175040",
-      "seen_at": "2026-11-11T11:01:23.055917+00:00"
-    },
-    {
-      "id": "applyguy-c18bb249-f588-4f7a-a8a4-e03d1675ac85",
-      "seen_at": "2026-11-11T11:01:23.056340+00:00"
-    },
-    {
-      "id": "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096",
-      "seen_at": "2026-11-11T11:01:23.056743+00:00"
-    },
-    {
-      "id": "zapply-9fbbf865d38f",
-      "seen_at": "2026-11-11T11:01:24.784185+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
-      "seen_at": "2026-11-11T11:01:24.784686+00:00"
-    },
-    {
       "id": "jobright-3191c0915f1b",
       "seen_at": "2026-11-11T12:01:18.542232+00:00"
     },
@@ -22297,12 +22209,10 @@
       "seen_at": "2026-12-11T11:04:13.931569+00:00"
     }
   ],
-  "last_run": "2026-12-11T11:04:14.115918+00:00",
+  "last_run": "2026-12-11T11:34:35.393860+00:00",
   "total_notified": 14981,
   "channels": {
     "pm-jobs": [
-      "zapply-9fbbf865d38f",
-      "url:https://zapply.jobs/l/d/ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
       "jobright-8faf3bec5d90",
       "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df",
       "zapply-603f70084a15",
@@ -23253,26 +23163,6 @@
       "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e"
     ],
     "swe-ai-full-time": [
-      "jobright-223568af2eac",
-      "url:https://jobright.ai/jobs/info/6af3eaa3e841cc0145ad64a5",
-      "jobright-a60708eb7898",
-      "url:https://jobright.ai/jobs/info/6af3f7ace841cc0145ad6bd3",
-      "jobright-98f6ae6b8e45",
-      "url:https://jobright.ai/jobs/info/6af40c4ee841cc0145ad7227",
-      "jobright-c634838b9df0",
-      "url:https://jobright.ai/jobs/info/6af3fba5e229a09f42379f02",
-      "jobright-f9731714694c",
-      "url:https://jobright.ai/jobs/info/6af3f065fee40b4fffbdcd20",
-      "jobright-ddc4bedca1ef",
-      "url:https://jobright.ai/jobs/info/6af3e5ceebe39ae3299d9358",
-      "jobright-06683c91e301",
-      "url:https://jobright.ai/jobs/info/6af4189fe841cc0145ad75a2",
-      "jobright-aa6ec4245369",
-      "url:https://jobright.ai/jobs/info/6af3f67be841cc0145ad6af6",
-      "applyguy-f335954a-2b7d-4d4c-a001-0d74b314e3e6",
-      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Junior-Software-Developer_R0175040",
-      "applyguy-c18bb249-f588-4f7a-a8a4-e03d1675ac85",
-      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096",
       "jobright-3191c0915f1b",
       "url:https://jobright.ai/jobs/info/6af446b755dfd18e245c3c2b",
       "jobright-d974d607e320",
