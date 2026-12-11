@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-7b14f0f7fb04",
-      "seen_at": "2026-11-11T21:31:14.816142+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529463",
-      "seen_at": "2026-11-11T21:31:14.816972+00:00"
-    },
-    {
-      "id": "amazon-10602773",
-      "seen_at": "2026-11-11T21:31:14.817524+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602773/software-development-engineer-checkout-applications-team",
-      "seen_at": "2026-11-11T21:31:14.817973+00:00"
-    },
-    {
-      "id": "gradtracker-0d9fcfd7a48a",
-      "seen_at": "2026-11-11T21:31:14.818478+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10599517/software-engineer-aws-applied-ai-solutions",
-      "seen_at": "2026-11-11T21:31:14.818921+00:00"
-    },
-    {
-      "id": "zapply-95ff419bd3be",
-      "seen_at": "2026-11-11T21:31:16.593408+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-autostore-autostore-JR102793",
-      "seen_at": "2026-11-11T21:31:16.594062+00:00"
-    },
-    {
-      "id": "zapply-bf2735710bb5",
-      "seen_at": "2026-11-11T21:31:16.594552+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-alarmcom-8916792002",
-      "seen_at": "2026-11-11T21:31:16.594972+00:00"
-    },
-    {
       "id": "simplify-5c3120be-1000-4564-b946-44523735e697",
       "seen_at": "2026-11-11T22:01:22.016734+00:00"
     },
@@ -22115,16 +22075,156 @@
     {
       "id": "url:https://job-boards.greenhouse.io/gusto/jobs/8039553",
       "seen_at": "2026-12-11T21:33:34.577396+00:00"
+    },
+    {
+      "id": "jobright-63795fc188e6",
+      "seen_at": "2026-12-11T22:03:17.423768+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c557e75a7562d0085c626",
+      "seen_at": "2026-12-11T22:03:17.424227+00:00"
+    },
+    {
+      "id": "jobright-af788b767d23",
+      "seen_at": "2026-12-11T22:03:17.424611+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458",
+      "seen_at": "2026-12-11T22:03:17.424979+00:00"
+    },
+    {
+      "id": "jobright-8c644cb638da",
+      "seen_at": "2026-12-11T22:03:19.983958+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5f052e69ff207dfbb5fd",
+      "seen_at": "2026-12-11T22:03:19.984451+00:00"
+    },
+    {
+      "id": "jobright-d004bd18e9e7",
+      "seen_at": "2026-12-11T22:03:19.984893+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5efd75a7562d0085ca6b",
+      "seen_at": "2026-12-11T22:03:19.985273+00:00"
+    },
+    {
+      "id": "jobright-e06d2caaa593",
+      "seen_at": "2026-12-11T22:03:19.985746+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5ef78765b02ed79b70be",
+      "seen_at": "2026-12-11T22:03:19.986115+00:00"
+    },
+    {
+      "id": "jobright-77311ea679d3",
+      "seen_at": "2026-12-11T22:03:19.986499+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c542c959ce4f699bfadc3",
+      "seen_at": "2026-12-11T22:03:19.986876+00:00"
+    },
+    {
+      "id": "jobright-e8d37ca4c5da",
+      "seen_at": "2026-12-11T22:03:19.987267+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c542b90b92e4d0cd56dd1",
+      "seen_at": "2026-12-11T22:03:19.987630+00:00"
+    },
+    {
+      "id": "jobright-b2293f667813",
+      "seen_at": "2026-12-11T22:03:19.988022+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5426ca2a1f46a59442ba",
+      "seen_at": "2026-12-11T22:03:19.988378+00:00"
+    },
+    {
+      "id": "jobright-c95f78540c60",
+      "seen_at": "2026-12-11T22:03:19.988764+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c541e959ce4f699bfadbc",
+      "seen_at": "2026-12-11T22:03:19.989122+00:00"
+    },
+    {
+      "id": "jobright-bd5df4996f0f",
+      "seen_at": "2026-12-11T22:03:19.989493+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c541c90b92e4d0cd56dca",
+      "seen_at": "2026-12-11T22:03:19.989871+00:00"
+    },
+    {
+      "id": "jobright-23ec77f5c4c0",
+      "seen_at": "2026-12-11T22:03:19.990248+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c541b959ce4f699bfadba",
+      "seen_at": "2026-12-11T22:03:19.990631+00:00"
+    },
+    {
+      "id": "jobright-60ad9a0007bd",
+      "seen_at": "2026-12-11T22:03:19.991031+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c540d8765b02ed79b6c2f",
+      "seen_at": "2026-12-11T22:03:19.991388+00:00"
+    },
+    {
+      "id": "jobright-c65b1f2f8bfb",
+      "seen_at": "2026-12-11T22:03:19.991768+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c540c49b4975ff6bde35f",
+      "seen_at": "2026-12-11T22:03:19.992132+00:00"
+    },
+    {
+      "id": "amazon-10627329",
+      "seen_at": "2026-12-11T22:03:19.992503+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627329/applied-scientist-simulation-fauna",
+      "seen_at": "2026-12-11T22:03:19.992866+00:00"
+    },
+    {
+      "id": "jobright-9615d32972b6",
+      "seen_at": "2026-12-11T22:03:19.993234+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5bc4c556152b40921c68",
+      "seen_at": "2026-12-11T22:03:19.993586+00:00"
+    },
+    {
+      "id": "jobright-525e40663627",
+      "seen_at": "2026-12-11T22:03:24.190799+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5a52959ce4f699bfb019",
+      "seen_at": "2026-12-11T22:03:24.191281+00:00"
+    },
+    {
+      "id": "jobright-7cd0f52a3b63",
+      "seen_at": "2026-12-11T22:03:24.191694+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c57cd4818b9566e31990b",
+      "seen_at": "2026-12-11T22:03:24.192042+00:00"
+    },
+    {
+      "id": "jobright-1f9691b467ee",
+      "seen_at": "2026-12-11T22:03:24.192389+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c57b24818b9566e3198f3",
+      "seen_at": "2026-12-11T22:03:24.192806+00:00"
     }
   ],
-  "last_run": "2026-12-11T21:33:36.524602+00:00",
-  "total_notified": 15041,
+  "last_run": "2026-12-11T22:03:24.496151+00:00",
+  "total_notified": 15059,
   "channels": {
     "pm-jobs": [
-      "zapply-95ff419bd3be",
-      "url:https://zapply.jobs/l/d/workday-autostore-autostore-JR102793",
-      "zapply-bf2735710bb5",
-      "url:https://zapply.jobs/l/d/greenhouse-alarmcom-8916792002",
       "zapply-c419ab8b87fe",
       "url:https://zapply.jobs/l/d/workday-keybank-external-career-site-R-42649",
       "jobright-ef13c5f09b20",
@@ -23054,15 +23154,13 @@
       "zapply-b472b910805f",
       "url:https://zapply.jobs/l/d/ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5",
       "ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5",
-      "url:https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5"
+      "url:https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5",
+      "jobright-63795fc188e6",
+      "url:https://jobright.ai/jobs/info/6b1c557e75a7562d0085c626",
+      "jobright-af788b767d23",
+      "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "zapply-7b14f0f7fb04",
-      "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529463",
-      "amazon-10602773",
-      "url:https://www.amazon.jobs/en/jobs/10602773/software-development-engineer-checkout-applications-team",
-      "gradtracker-0d9fcfd7a48a",
-      "url:https://www.amazon.jobs/en/jobs/10599517/software-engineer-aws-applied-ai-solutions",
       "simplify-5c3120be-1000-4564-b946-44523735e697",
       "url:https://go.vansh.nyc/1vk",
       "zapply-17f1b25189c0",
@@ -26926,7 +27024,33 @@
       "applyguy-6ee6dc9e-cda0-4031-9c54-61198ed8b33a",
       "url:https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
       "greenhouse-gusto-8039553",
-      "url:https://job-boards.greenhouse.io/gusto/jobs/8039553"
+      "url:https://job-boards.greenhouse.io/gusto/jobs/8039553",
+      "jobright-8c644cb638da",
+      "url:https://jobright.ai/jobs/info/6b1c5f052e69ff207dfbb5fd",
+      "jobright-d004bd18e9e7",
+      "url:https://jobright.ai/jobs/info/6b1c5efd75a7562d0085ca6b",
+      "jobright-e06d2caaa593",
+      "url:https://jobright.ai/jobs/info/6b1c5ef78765b02ed79b70be",
+      "jobright-77311ea679d3",
+      "url:https://jobright.ai/jobs/info/6b1c542c959ce4f699bfadc3",
+      "jobright-e8d37ca4c5da",
+      "url:https://jobright.ai/jobs/info/6b1c542b90b92e4d0cd56dd1",
+      "jobright-b2293f667813",
+      "url:https://jobright.ai/jobs/info/6b1c5426ca2a1f46a59442ba",
+      "jobright-c95f78540c60",
+      "url:https://jobright.ai/jobs/info/6b1c541e959ce4f699bfadbc",
+      "jobright-bd5df4996f0f",
+      "url:https://jobright.ai/jobs/info/6b1c541c90b92e4d0cd56dca",
+      "jobright-23ec77f5c4c0",
+      "url:https://jobright.ai/jobs/info/6b1c541b959ce4f699bfadba",
+      "jobright-60ad9a0007bd",
+      "url:https://jobright.ai/jobs/info/6b1c540d8765b02ed79b6c2f",
+      "jobright-c65b1f2f8bfb",
+      "url:https://jobright.ai/jobs/info/6b1c540c49b4975ff6bde35f",
+      "amazon-10627329",
+      "url:https://www.amazon.jobs/en/jobs/10627329/applied-scientist-simulation-fauna",
+      "jobright-9615d32972b6",
+      "url:https://jobright.ai/jobs/info/6b1c5bc4c556152b40921c68"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27660,7 +27784,13 @@
       "jobright-981754bfb256",
       "url:https://jobright.ai/jobs/info/6b1c4fdcf37a0e9d31bf6e15",
       "jobright-269ee88c90c2",
-      "url:https://jobright.ai/jobs/info/6b1c482190b92e4d0cd56bd7"
+      "url:https://jobright.ai/jobs/info/6b1c482190b92e4d0cd56bd7",
+      "jobright-525e40663627",
+      "url:https://jobright.ai/jobs/info/6b1c5a52959ce4f699bfb019",
+      "jobright-7cd0f52a3b63",
+      "url:https://jobright.ai/jobs/info/6b1c57cd4818b9566e31990b",
+      "jobright-1f9691b467ee",
+      "url:https://jobright.ai/jobs/info/6b1c57b24818b9566e3198f3"
     ]
   }
 }
