@@ -22075,10 +22075,74 @@
     {
       "id": "url:http://block.xyz/careers/jobs/5505322008",
       "seen_at": "2026-12-11T19:33:05.509410+00:00"
+    },
+    {
+      "id": "zapply-e01de2e942bb",
+      "seen_at": "2026-12-11T20:04:00.313976+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R1002654",
+      "seen_at": "2026-12-11T20:04:00.314394+00:00"
+    },
+    {
+      "id": "zapply-b472b910805f",
+      "seen_at": "2026-12-11T20:04:00.314699+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5",
+      "seen_at": "2026-12-11T20:04:00.314974+00:00"
+    },
+    {
+      "id": "ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5",
+      "seen_at": "2026-12-11T20:04:00.315256+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5",
+      "seen_at": "2026-12-11T20:04:00.315554+00:00"
+    },
+    {
+      "id": "greenhouse-roblox-8402973",
+      "seen_at": "2026-12-11T20:04:02.172873+00:00"
+    },
+    {
+      "id": "url:https://careers.roblox.com/jobs/8402973",
+      "seen_at": "2026-12-11T20:04:02.173344+00:00"
+    },
+    {
+      "id": "jobright-254ecdbe12ab",
+      "seen_at": "2026-12-11T20:04:02.173675+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b17d2a5b9f85466568f7ccd",
+      "seen_at": "2026-12-11T20:04:02.173986+00:00"
+    },
+    {
+      "id": "amazon-10627195",
+      "seen_at": "2026-12-11T20:04:02.174326+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo",
+      "seen_at": "2026-12-11T20:04:02.174627+00:00"
+    },
+    {
+      "id": "jobright-c273eef763f7",
+      "seen_at": "2026-12-11T20:04:02.174930+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c3d8149b4975ff6bddd9f",
+      "seen_at": "2026-12-11T20:04:02.175222+00:00"
+    },
+    {
+      "id": "jobright-c9cfaaae7ab4",
+      "seen_at": "2026-12-11T20:04:02.175550+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a112d04b7a4c0cd6a2635",
+      "seen_at": "2026-12-11T20:04:02.175846+00:00"
     }
   ],
-  "last_run": "2026-12-11T19:33:07.658921+00:00",
-  "total_notified": 15020,
+  "last_run": "2026-12-11T20:04:03.837228+00:00",
+  "total_notified": 15028,
   "channels": {
     "pm-jobs": [
       "jobright-51c44dabb8f1",
@@ -23010,7 +23074,13 @@
       "zapply-a9cea157d8aa",
       "url:https://zapply.jobs/l/d/ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564",
       "workday-capitalone-R1002654",
-      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Houston-TX/Product-Manager--PULSE_R1002654"
+      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Houston-TX/Product-Manager--PULSE_R1002654",
+      "zapply-e01de2e942bb",
+      "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R1002654",
+      "zapply-b472b910805f",
+      "url:https://zapply.jobs/l/d/ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5",
+      "ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5",
+      "url:https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5"
     ],
     "swe-ai-full-time": [
       "simplify-9a8defc0-b26b-42ec-9116-695ab2078099",
@@ -26880,7 +26950,17 @@
       "greenhouse-block-5509033008",
       "url:http://block.xyz/careers/jobs/5509033008",
       "greenhouse-block-5505322008",
-      "url:http://block.xyz/careers/jobs/5505322008"
+      "url:http://block.xyz/careers/jobs/5505322008",
+      "greenhouse-roblox-8402973",
+      "url:https://careers.roblox.com/jobs/8402973",
+      "jobright-254ecdbe12ab",
+      "url:https://jobright.ai/jobs/info/6b17d2a5b9f85466568f7ccd",
+      "amazon-10627195",
+      "url:https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo",
+      "jobright-c273eef763f7",
+      "url:https://jobright.ai/jobs/info/6b1c3d8149b4975ff6bddd9f",
+      "jobright-c9cfaaae7ab4",
+      "url:https://jobright.ai/jobs/info/6b1a112d04b7a4c0cd6a2635"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
