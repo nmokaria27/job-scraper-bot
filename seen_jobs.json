@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
-      "seen_at": "2026-11-11T04:31:08.151748+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/9b71cb02-d82c-421c-b73b-4b783076409e",
-      "seen_at": "2026-11-11T04:31:08.152336+00:00"
-    },
-    {
       "id": "jobright-223568af2eac",
       "seen_at": "2026-11-11T11:01:23.048458+00:00"
     },
@@ -22231,14 +22223,84 @@
     {
       "id": "url:https://zapply.jobs/l/d/radancy-sanofi-47668112896",
       "seen_at": "2026-12-11T04:33:02.433541+00:00"
+    },
+    {
+      "id": "jobright-20af84ae8d5f",
+      "seen_at": "2026-12-11T11:04:08.831201+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e",
+      "seen_at": "2026-12-11T11:04:08.831644+00:00"
+    },
+    {
+      "id": "simplify-0ec07291-13ab-4c54-9e72-6cd5860c6f55",
+      "seen_at": "2026-12-11T11:04:10.683504+00:00"
+    },
+    {
+      "id": "url:https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400",
+      "seen_at": "2026-12-11T11:04:10.684017+00:00"
+    },
+    {
+      "id": "zapply-ae185548021b",
+      "seen_at": "2026-12-11T11:04:10.684428+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/phenom-cisco-2023935",
+      "seen_at": "2026-12-11T11:04:10.684839+00:00"
+    },
+    {
+      "id": "applyguy-52963fcb-2edc-4d30-b258-2419cc95aae5",
+      "seen_at": "2026-12-11T11:04:10.685252+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+      "seen_at": "2026-12-11T11:04:10.685622+00:00"
+    },
+    {
+      "id": "jobright-b3e7ea1226bf",
+      "seen_at": "2026-12-11T11:04:10.686003+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b7e2a1922760aba7723ef",
+      "seen_at": "2026-12-11T11:04:10.686375+00:00"
+    },
+    {
+      "id": "jobright-2edea4665960",
+      "seen_at": "2026-12-11T11:04:10.686747+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b340eb24cbc6d6832cd8c",
+      "seen_at": "2026-12-11T11:04:10.687126+00:00"
+    },
+    {
+      "id": "jobright-fca810504e63",
+      "seen_at": "2026-12-11T11:04:10.687503+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b30b08a4d453428b00808",
+      "seen_at": "2026-12-11T11:04:10.687865+00:00"
+    },
+    {
+      "id": "gradtracker-1857c2f1e613",
+      "seen_at": "2026-12-11T11:04:10.688258+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10608207/software-development-engineer-workshop-studio",
+      "seen_at": "2026-12-11T11:04:10.688615+00:00"
+    },
+    {
+      "id": "jobright-cf5f0a1e17ab",
+      "seen_at": "2026-12-11T11:04:13.931133+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b9485a4269d0b6f883a5a",
+      "seen_at": "2026-12-11T11:04:13.931569+00:00"
     }
   ],
-  "last_run": "2026-12-11T04:33:04.852696+00:00",
-  "total_notified": 14972,
+  "last_run": "2026-12-11T11:04:14.115918+00:00",
+  "total_notified": 14981,
   "channels": {
     "pm-jobs": [
-      "ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
-      "url:https://jobs.ashbyhq.com/baseten/9b71cb02-d82c-421c-b73b-4b783076409e",
       "zapply-9fbbf865d38f",
       "url:https://zapply.jobs/l/d/ashby-baseten-9b71cb02-d82c-421c-b73b-4b783076409e",
       "jobright-8faf3bec5d90",
@@ -23186,7 +23248,9 @@
       "jobright-e34cd4eb025a",
       "url:https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836",
       "jobright-babb498ec910",
-      "url:https://jobright.ai/jobs/info/6b1b46c45eb9f35750a9ad0b"
+      "url:https://jobright.ai/jobs/info/6b1b46c45eb9f35750a9ad0b",
+      "jobright-20af84ae8d5f",
+      "url:https://jobright.ai/jobs/info/6b1b61c11cfd1407e7fe2a3e"
     ],
     "swe-ai-full-time": [
       "jobright-223568af2eac",
@@ -27084,7 +27148,21 @@
       "jobright-12795c9426c9",
       "url:https://jobright.ai/jobs/info/6b1b514dc431073053255e8e",
       "zapply-6e7cb5cf85ef",
-      "url:https://zapply.jobs/l/d/radancy-sanofi-47668112896"
+      "url:https://zapply.jobs/l/d/radancy-sanofi-47668112896",
+      "simplify-0ec07291-13ab-4c54-9e72-6cd5860c6f55",
+      "url:https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400",
+      "zapply-ae185548021b",
+      "url:https://zapply.jobs/l/d/phenom-cisco-2023935",
+      "applyguy-52963fcb-2edc-4d30-b258-2419cc95aae5",
+      "url:https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+      "jobright-b3e7ea1226bf",
+      "url:https://jobright.ai/jobs/info/6b1b7e2a1922760aba7723ef",
+      "jobright-2edea4665960",
+      "url:https://jobright.ai/jobs/info/6b1b340eb24cbc6d6832cd8c",
+      "jobright-fca810504e63",
+      "url:https://jobright.ai/jobs/info/6b1b30b08a4d453428b00808",
+      "gradtracker-1857c2f1e613",
+      "url:https://www.amazon.jobs/en/jobs/10608207/software-development-engineer-workshop-studio"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27804,7 +27882,9 @@
       "jobright-c85872eaab39",
       "url:https://jobright.ai/jobs/info/6b1b36c5b24cbc6d6832ce41",
       "jobright-40dc902e5495",
-      "url:https://jobright.ai/jobs/info/6b1adf921cfd1407e7fdea3c"
+      "url:https://jobright.ai/jobs/info/6b1adf921cfd1407e7fdea3c",
+      "jobright-cf5f0a1e17ab",
+      "url:https://jobright.ai/jobs/info/6b1b9485a4269d0b6f883a5a"
     ]
   }
 }
