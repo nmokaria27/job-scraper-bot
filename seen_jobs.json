@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-a8dc959c-a131-4ab3-8ebf-3a97642af63b",
-      "seen_at": "2026-11-12T16:31:37.316575+00:00"
-    },
-    {
-      "id": "url:https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery--AIDD-_202611-128905",
-      "seen_at": "2026-11-12T16:31:37.317164+00:00"
-    },
-    {
-      "id": "workday-salesforce-JR350067",
-      "seen_at": "2026-11-12T16:31:37.317714+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Barcelona/Forward-Deployed-Engineer_JR350067",
-      "seen_at": "2026-11-12T16:31:37.318130+00:00"
-    },
-    {
       "id": "greenhouse-point72-8939660002",
       "seen_at": "2026-11-12T17:02:20.026738+00:00"
     },
@@ -22067,10 +22051,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1d4fc3be37db81c2bca01c",
       "seen_at": "2026-12-12T16:03:30.294444+00:00"
+    },
+    {
+      "id": "jobright-4a32293d3167",
+      "seen_at": "2026-12-12T17:03:20.909609+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae4d830c3139b475b5b6802",
+      "seen_at": "2026-12-12T17:03:20.910023+00:00"
+    },
+    {
+      "id": "jobright-b866b451874b",
+      "seen_at": "2026-12-12T17:03:20.910336+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1d5d245ce7b69084d9fd32",
+      "seen_at": "2026-12-12T17:03:20.910613+00:00"
+    },
+    {
+      "id": "jobright-550c0b3eeeb6",
+      "seen_at": "2026-12-12T17:03:20.910883+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2b98be37db81c2bc6d2f",
+      "seen_at": "2026-12-12T17:03:20.911119+00:00"
     }
   ],
-  "last_run": "2026-12-12T16:32:51.988982+00:00",
-  "total_notified": 15126,
+  "last_run": "2026-12-12T17:03:24.346376+00:00",
+  "total_notified": 15129,
   "channels": {
     "pm-jobs": [
       "ashby-ramp-a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
@@ -22987,10 +22995,6 @@
       "url:https://jobright.ai/jobs/info/6b1c7b41ca2a1f46a5944eed"
     ],
     "swe-ai-full-time": [
-      "simplify-a8dc959c-a131-4ab3-8ebf-3a97642af63b",
-      "url:https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery--AIDD-_202611-128905",
-      "workday-salesforce-JR350067",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Barcelona/Forward-Deployed-Engineer_JR350067",
       "greenhouse-point72-8939660002",
       "url:https://boards.greenhouse.io/point72/jobs/8939660002",
       "amazon-10603380",
@@ -26830,7 +26834,13 @@
       "jobright-12027e6cac5e",
       "url:https://jobright.ai/jobs/info/6b1c2bcc90b92e4d0cd5631b",
       "jobright-211454a689bd",
-      "url:https://jobright.ai/jobs/info/6b1d4fc3be37db81c2bca01c"
+      "url:https://jobright.ai/jobs/info/6b1d4fc3be37db81c2bca01c",
+      "jobright-4a32293d3167",
+      "url:https://jobright.ai/jobs/info/6ae4d830c3139b475b5b6802",
+      "jobright-b866b451874b",
+      "url:https://jobright.ai/jobs/info/6b1d5d245ce7b69084d9fd32",
+      "jobright-550c0b3eeeb6",
+      "url:https://jobright.ai/jobs/info/6b1c2b98be37db81c2bc6d2f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
