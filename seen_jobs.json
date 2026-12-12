@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-9bdaea42af5a",
-      "seen_at": "2026-11-12T23:01:19.851800+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af62936f10ae27369e1744a",
-      "seen_at": "2026-11-12T23:01:19.852287+00:00"
-    },
-    {
-      "id": "jobright-c5531b4ca484",
-      "seen_at": "2026-11-12T23:01:19.852774+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af621e4a4a5218a07e837c0",
-      "seen_at": "2026-11-12T23:01:19.853196+00:00"
-    },
-    {
-      "id": "jobright-3280fb6e1ae1",
-      "seen_at": "2026-11-12T23:01:19.853643+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4f8f0cd7be4db20d8a35b",
-      "seen_at": "2026-11-12T23:01:19.854101+00:00"
-    },
-    {
-      "id": "amazon-10603879",
-      "seen_at": "2026-11-12T23:01:19.854556+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10603879/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
-      "seen_at": "2026-11-12T23:01:19.854967+00:00"
-    },
-    {
-      "id": "zapply-b8ae4efc4c8a",
-      "seen_at": "2026-11-12T23:01:22.768698+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/eightfold-micron-45500942",
-      "seen_at": "2026-11-12T23:01:22.769123+00:00"
-    },
-    {
       "id": "greenhouse-affirm-8181183003",
       "seen_at": "2026-11-12T23:31:22.216469+00:00"
     },
@@ -21721,12 +21681,10 @@
       "seen_at": "2026-12-12T23:02:49.454741+00:00"
     }
   ],
-  "last_run": "2026-12-12T23:02:52.512230+00:00",
+  "last_run": "2026-12-12T23:32:46.325532+00:00",
   "total_notified": 15142,
   "channels": {
     "pm-jobs": [
-      "zapply-b8ae4efc4c8a",
-      "url:https://zapply.jobs/l/d/eightfold-micron-45500942",
       "zapply-1bbe97728fe0",
       "url:https://zapply.jobs/l/d/workday-abb-external-career-page-JR00050962",
       "zapply-c02489434509",
@@ -22622,14 +22580,6 @@
       "url:https://boards.greenhouse.io/cloudflare/jobs/8384330"
     ],
     "swe-ai-full-time": [
-      "jobright-9bdaea42af5a",
-      "url:https://jobright.ai/jobs/info/6af62936f10ae27369e1744a",
-      "jobright-c5531b4ca484",
-      "url:https://jobright.ai/jobs/info/6af621e4a4a5218a07e837c0",
-      "jobright-3280fb6e1ae1",
-      "url:https://jobright.ai/jobs/info/6af4f8f0cd7be4db20d8a35b",
-      "amazon-10603879",
-      "url:https://www.amazon.jobs/en/jobs/10603879/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
       "greenhouse-affirm-8181183003",
       "url:https://job-boards.greenhouse.io/affirm/jobs/8181183003",
       "simplify-f28de8cd-1902-4fee-969b-6defdce6acd3",
