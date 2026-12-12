@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-410f4ee6-ba7d-40ff-aa83-0a5ded8136f9",
-      "seen_at": "2026-11-12T19:31:24.022105+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1wP",
-      "seen_at": "2026-11-12T19:31:24.022720+00:00"
-    },
-    {
-      "id": "simplify-96e97c13-d66e-432a-8849-d54507509c6d",
-      "seen_at": "2026-11-12T19:31:24.023299+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1wQ",
-      "seen_at": "2026-11-12T19:31:24.023723+00:00"
-    },
-    {
-      "id": "ashby-benchling-bafdc1eb-9742-4769-9d93-13f59d0af75d",
-      "seen_at": "2026-11-12T19:31:25.915653+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/benchling/bafdc1eb-9742-4769-9d93-13f59d0af75d",
-      "seen_at": "2026-11-12T19:31:25.916257+00:00"
-    },
-    {
       "id": "zapply-728d0ddf43ec",
       "seen_at": "2026-11-12T20:01:25.388757+00:00"
     },
@@ -21923,14 +21899,28 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090559",
       "seen_at": "2026-12-12T19:02:56.105774+00:00"
+    },
+    {
+      "id": "jobright-5f21498790f4",
+      "seen_at": "2026-12-12T20:03:13.347999+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae3c3b1d7424a2a828e2bbc",
+      "seen_at": "2026-12-12T20:03:13.348724+00:00"
+    },
+    {
+      "id": "jobright-20dca62c4265",
+      "seen_at": "2026-12-12T20:03:15.362973+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c5529c556152b40921964",
+      "seen_at": "2026-12-12T20:03:15.363731+00:00"
     }
   ],
-  "last_run": "2026-12-12T19:32:58.328280+00:00",
-  "total_notified": 15134,
+  "last_run": "2026-12-12T20:03:19.361589+00:00",
+  "total_notified": 15136,
   "channels": {
     "pm-jobs": [
-      "ashby-benchling-bafdc1eb-9742-4769-9d93-13f59d0af75d",
-      "url:https://jobs.ashbyhq.com/benchling/bafdc1eb-9742-4769-9d93-13f59d0af75d",
       "zapply-dc58848b85be",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3157641",
       "zapply-34cf94b70072",
@@ -22838,13 +22828,11 @@
       "jobright-9323886f339c",
       "url:https://jobright.ai/jobs/info/6b12711c085aa0770a934276",
       "zapply-98d86a0c8721",
-      "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090559"
+      "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090559",
+      "jobright-5f21498790f4",
+      "url:https://jobright.ai/jobs/info/6ae3c3b1d7424a2a828e2bbc"
     ],
     "swe-ai-full-time": [
-      "simplify-410f4ee6-ba7d-40ff-aa83-0a5ded8136f9",
-      "url:https://go.vansh.nyc/1wP",
-      "simplify-96e97c13-d66e-432a-8849-d54507509c6d",
-      "url:https://go.vansh.nyc/1wQ",
       "zapply-728d0ddf43ec",
       "url:https://zapply.jobs/l/d/eightfold-micron-44144084",
       "jobright-8b4ec59fdf70",
@@ -26646,7 +26634,9 @@
       "jobright-550c0b3eeeb6",
       "url:https://jobright.ai/jobs/info/6b1c2b98be37db81c2bc6d2f",
       "jobright-3f2bcf855e15",
-      "url:https://jobright.ai/jobs/info/6ae38cddc3139b475b5ae199"
+      "url:https://jobright.ai/jobs/info/6ae38cddc3139b475b5ae199",
+      "jobright-20dca62c4265",
+      "url:https://jobright.ai/jobs/info/6b1c5529c556152b40921964"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
