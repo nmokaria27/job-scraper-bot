@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10602351",
-      "seen_at": "2026-11-12T00:31:12.452132+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602351/software-development-engineer-ads-ai-core-infra",
-      "seen_at": "2026-11-12T00:31:12.452767+00:00"
-    },
-    {
-      "id": "simplify-c189aa66-c9c8-469f-ba67-3b1adf8bebc9",
-      "seen_at": "2026-11-12T00:31:12.453273+00:00"
-    },
-    {
-      "id": "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153873",
-      "seen_at": "2026-11-12T00:31:12.453748+00:00"
-    },
-    {
-      "id": "simplify-a432dd27-2a8c-429e-aaab-8c63d4132ef5",
-      "seen_at": "2026-11-12T00:31:12.454218+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1vO",
-      "seen_at": "2026-11-12T00:31:12.454672+00:00"
-    },
-    {
-      "id": "simplify-56be81ef-fbd1-4642-a0ad-c830b36a8e70",
-      "seen_at": "2026-11-12T00:31:12.455158+00:00"
-    },
-    {
-      "id": "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153878",
-      "seen_at": "2026-11-12T00:31:12.455610+00:00"
-    },
-    {
-      "id": "simplify-356907c3-9720-4359-ab11-6d64deb43267",
-      "seen_at": "2026-11-12T00:31:12.456177+00:00"
-    },
-    {
-      "id": "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153877",
-      "seen_at": "2026-11-12T00:31:12.456644+00:00"
-    },
-    {
-      "id": "simplify-318aef66-c06b-44af-aaa1-fb5e89fae8cc",
-      "seen_at": "2026-11-12T00:31:12.457150+00:00"
-    },
-    {
-      "id": "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153874",
-      "seen_at": "2026-11-12T00:31:12.457606+00:00"
-    },
-    {
-      "id": "simplify-2ef7437a-69c6-4f9f-a3b1-bf81f8a54c49",
-      "seen_at": "2026-11-12T00:31:12.458114+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1vM",
-      "seen_at": "2026-11-12T00:31:12.458562+00:00"
-    },
-    {
-      "id": "simplify-7fcdda00-c9d9-4fd7-804d-46589d32cdf4",
-      "seen_at": "2026-11-12T00:31:12.459064+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1vP",
-      "seen_at": "2026-11-12T00:31:12.459541+00:00"
-    },
-    {
       "id": "amazon-10602944",
       "seen_at": "2026-11-12T01:01:14.057514+00:00"
     },
@@ -22179,10 +22115,42 @@
     {
       "id": "url:https://job-boards.greenhouse.io/atoms/jobs/8980500002",
       "seen_at": "2026-12-12T00:33:17.715462+00:00"
+    },
+    {
+      "id": "simplify-59c0aef8-33e8-4682-8905-508f98a1e1cf",
+      "seen_at": "2026-12-12T01:03:02.765154+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
+      "seen_at": "2026-12-12T01:03:02.765576+00:00"
+    },
+    {
+      "id": "jobright-2215ece6510a",
+      "seen_at": "2026-12-12T01:03:02.765872+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c8738f37a0e9d31bf7e74",
+      "seen_at": "2026-12-12T01:03:02.766160+00:00"
+    },
+    {
+      "id": "jobright-b149bf1c3a81",
+      "seen_at": "2026-12-12T01:03:02.766472+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c7dd290b92e4d0cd57b43",
+      "seen_at": "2026-12-12T01:03:02.766749+00:00"
+    },
+    {
+      "id": "jobright-197d4c13a3b9",
+      "seen_at": "2026-12-12T01:03:02.767036+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2bbbbe37db81c2bc6d42",
+      "seen_at": "2026-12-12T01:03:02.767334+00:00"
     }
   ],
-  "last_run": "2026-12-12T00:33:19.345332+00:00",
-  "total_notified": 15081,
+  "last_run": "2026-12-12T01:03:04.860673+00:00",
+  "total_notified": 15085,
   "channels": {
     "pm-jobs": [
       "jobright-1fd26dd04c8e",
@@ -23117,22 +23085,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "amazon-10602351",
-      "url:https://www.amazon.jobs/en/jobs/10602351/software-development-engineer-ads-ai-core-infra",
-      "simplify-c189aa66-c9c8-469f-ba67-3b1adf8bebc9",
-      "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153873",
-      "simplify-a432dd27-2a8c-429e-aaab-8c63d4132ef5",
-      "url:https://go.vansh.nyc/1vO",
-      "simplify-56be81ef-fbd1-4642-a0ad-c830b36a8e70",
-      "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153878",
-      "simplify-356907c3-9720-4359-ab11-6d64deb43267",
-      "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153877",
-      "simplify-318aef66-c06b-44af-aaa1-fb5e89fae8cc",
-      "url:https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153874",
-      "simplify-2ef7437a-69c6-4f9f-a3b1-bf81f8a54c49",
-      "url:https://go.vansh.nyc/1vM",
-      "simplify-7fcdda00-c9d9-4fd7-804d-46589d32cdf4",
-      "url:https://go.vansh.nyc/1vP",
       "amazon-10602944",
       "url:https://www.amazon.jobs/en/jobs/10602944/applied-scientist-search-ranking-and-exploration",
       "jobright-8bf85cc0b38d",
@@ -26990,7 +26942,15 @@
       "simplify-7afc768c-5f3b-4b02-aa76-c73b7589aa5c",
       "url:https://go.vansh.nyc/1YB",
       "simplify-64a83075-0a3c-4960-8c27-e093fbff1245",
-      "url:https://job-boards.greenhouse.io/atoms/jobs/8980500002"
+      "url:https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+      "simplify-59c0aef8-33e8-4682-8905-508f98a1e1cf",
+      "url:https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
+      "jobright-2215ece6510a",
+      "url:https://jobright.ai/jobs/info/6b1c8738f37a0e9d31bf7e74",
+      "jobright-b149bf1c3a81",
+      "url:https://jobright.ai/jobs/info/6b1c7dd290b92e4d0cd57b43",
+      "jobright-197d4c13a3b9",
+      "url:https://jobright.ai/jobs/info/6b1c2bbbbe37db81c2bc6d42"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
