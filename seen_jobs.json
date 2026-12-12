@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-1addcfa036da",
-      "seen_at": "2026-11-12T04:31:12.699415+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-queracomputinginc-5479905008",
-      "seen_at": "2026-11-12T04:31:12.699861+00:00"
-    },
-    {
-      "id": "zapply-592f2bc7989b",
-      "seen_at": "2026-11-12T04:31:12.700288+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-queracomputinginc-5479903008",
-      "seen_at": "2026-11-12T04:31:12.700651+00:00"
-    },
-    {
       "id": "simplify-83c52e8a-0bc9-4526-889a-a6871b82a2e4",
       "seen_at": "2026-11-12T11:01:24.413860+00:00"
     },
@@ -22115,16 +22099,60 @@
     {
       "id": "url:https://zapply.jobs/l/d/radancy-sanofi-47696729216",
       "seen_at": "2026-12-12T04:33:15.925144+00:00"
+    },
+    {
+      "id": "jobright-042443207088",
+      "seen_at": "2026-12-12T11:03:02.707220+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c7b41ca2a1f46a5944eed",
+      "seen_at": "2026-12-12T11:03:02.707613+00:00"
+    },
+    {
+      "id": "amazon-10627458",
+      "seen_at": "2026-12-12T11:03:04.897281+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
+      "seen_at": "2026-12-12T11:03:04.897756+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR356580",
+      "seen_at": "2026-12-12T11:03:04.898133+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+      "seen_at": "2026-12-12T11:03:04.898469+00:00"
+    },
+    {
+      "id": "jobright-7a17c5ede15c",
+      "seen_at": "2026-12-12T11:03:04.898820+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1cbbb275a7562d0085de93",
+      "seen_at": "2026-12-12T11:03:04.899150+00:00"
+    },
+    {
+      "id": "jobright-8667b2fa28b3",
+      "seen_at": "2026-12-12T11:03:04.899510+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2b974818b9566e318cec",
+      "seen_at": "2026-12-12T11:03:04.899855+00:00"
+    },
+    {
+      "id": "jobright-cd5aef20053b",
+      "seen_at": "2026-12-12T11:03:04.900190+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1ce0e85ce7b69084d9f321",
+      "seen_at": "2026-12-12T11:03:04.900515+00:00"
     }
   ],
-  "last_run": "2026-12-12T04:33:19.072178+00:00",
-  "total_notified": 15104,
+  "last_run": "2026-12-12T11:03:07.981416+00:00",
+  "total_notified": 15110,
   "channels": {
     "pm-jobs": [
-      "zapply-1addcfa036da",
-      "url:https://zapply.jobs/l/d/greenhouse-queracomputinginc-5479905008",
-      "zapply-592f2bc7989b",
-      "url:https://zapply.jobs/l/d/greenhouse-queracomputinginc-5479903008",
       "zapply-49618fcb384c",
       "url:https://zapply.jobs/l/d/greenhouse-anthropic-5479122008",
       "zapply-c16586a4a497",
@@ -23046,7 +23074,9 @@
       "jobright-63795fc188e6",
       "url:https://jobright.ai/jobs/info/6b1c557e75a7562d0085c626",
       "jobright-af788b767d23",
-      "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
+      "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458",
+      "jobright-042443207088",
+      "url:https://jobright.ai/jobs/info/6b1c7b41ca2a1f46a5944eed"
     ],
     "swe-ai-full-time": [
       "simplify-83c52e8a-0bc9-4526-889a-a6871b82a2e4",
@@ -26902,7 +26932,17 @@
       "applyguy-367e23ee-73d7-4135-9087-66ac505bd3df",
       "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
       "zapply-685c65d48093",
-      "url:https://zapply.jobs/l/d/radancy-sanofi-47696729216"
+      "url:https://zapply.jobs/l/d/radancy-sanofi-47696729216",
+      "amazon-10627458",
+      "url:https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
+      "workday-salesforce-JR356580",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+      "jobright-7a17c5ede15c",
+      "url:https://jobright.ai/jobs/info/6b1cbbb275a7562d0085de93",
+      "jobright-8667b2fa28b3",
+      "url:https://jobright.ai/jobs/info/6b1c2b974818b9566e318cec",
+      "jobright-cd5aef20053b",
+      "url:https://jobright.ai/jobs/info/6b1ce0e85ce7b69084d9f321"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
