@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-cab32c75ceca",
-      "seen_at": "2026-11-12T20:31:15.632394+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1215821",
-      "seen_at": "2026-11-12T20:31:15.633125+00:00"
-    },
-    {
-      "id": "zapply-a16c26c6cf8f",
-      "seen_at": "2026-11-12T20:31:15.633760+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1215821",
-      "seen_at": "2026-11-12T20:31:15.634343+00:00"
-    },
-    {
-      "id": "ashby-openai-e70a2b94-17d7-4083-a028-943bae53d126",
-      "seen_at": "2026-11-12T20:31:15.634950+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/openai/e70a2b94-17d7-4083-a028-943bae53d126",
-      "seen_at": "2026-11-12T20:31:15.635541+00:00"
-    },
-    {
-      "id": "zapply-dc58848b85be",
-      "seen_at": "2026-11-12T20:31:17.438562+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3157641",
-      "seen_at": "2026-11-12T20:31:17.439190+00:00"
-    },
-    {
       "id": "ashby-snowflake-d699971b-0c25-48e4-8733-7e8bd2328536",
       "seen_at": "2026-11-12T21:01:29.322860+00:00"
     },
@@ -21899,14 +21867,28 @@
     {
       "id": "url:https://boards.greenhouse.io/cloudflare/jobs/8384330",
       "seen_at": "2026-12-12T20:33:45.312874+00:00"
+    },
+    {
+      "id": "jobright-803261146ce3",
+      "seen_at": "2026-12-12T21:03:15.556191+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae2ca89d52406f6fbf738af",
+      "seen_at": "2026-12-12T21:03:15.556611+00:00"
+    },
+    {
+      "id": "jobright-e201579ad964",
+      "seen_at": "2026-12-12T21:03:15.556994+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2bacf37a0e9d31bf638f",
+      "seen_at": "2026-12-12T21:03:15.557301+00:00"
     }
   ],
-  "last_run": "2026-12-12T20:33:49.295601+00:00",
-  "total_notified": 15137,
+  "last_run": "2026-12-12T21:03:18.326477+00:00",
+  "total_notified": 15139,
   "channels": {
     "pm-jobs": [
-      "zapply-dc58848b85be",
-      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3157641",
       "zapply-34cf94b70072",
       "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090565",
       "zapply-e26ff07405ea",
@@ -22819,12 +22801,6 @@
       "url:https://boards.greenhouse.io/cloudflare/jobs/8384330"
     ],
     "swe-ai-full-time": [
-      "zapply-cab32c75ceca",
-      "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1215821",
-      "zapply-a16c26c6cf8f",
-      "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1215821",
-      "ashby-openai-e70a2b94-17d7-4083-a028-943bae53d126",
-      "url:https://jobs.ashbyhq.com/openai/e70a2b94-17d7-4083-a028-943bae53d126",
       "ashby-snowflake-d699971b-0c25-48e4-8733-7e8bd2328536",
       "url:https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536",
       "jobright-56a97b71ec12",
@@ -26616,7 +26592,11 @@
       "jobright-3f2bcf855e15",
       "url:https://jobright.ai/jobs/info/6ae38cddc3139b475b5ae199",
       "jobright-20dca62c4265",
-      "url:https://jobright.ai/jobs/info/6b1c5529c556152b40921964"
+      "url:https://jobright.ai/jobs/info/6b1c5529c556152b40921964",
+      "jobright-803261146ce3",
+      "url:https://jobright.ai/jobs/info/6ae2ca89d52406f6fbf738af",
+      "jobright-e201579ad964",
+      "url:https://jobright.ai/jobs/info/6b1c2bacf37a0e9d31bf638f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
