@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-b7c6465e0198",
-      "seen_at": "2026-11-12T03:31:14.682491+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abb10603db4ca81fc7c5b41",
-      "seen_at": "2026-11-12T03:31:14.683018+00:00"
-    },
-    {
-      "id": "ashby-perplexity-f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
-      "seen_at": "2026-11-12T03:31:16.254160+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
-      "seen_at": "2026-11-12T03:31:16.254652+00:00"
-    },
-    {
       "id": "jobright-99cab98502a3",
       "seen_at": "2026-11-12T04:01:16.056742+00:00"
     },
@@ -22115,14 +22099,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c2bb8be37db81c2bc6d3f",
       "seen_at": "2026-12-12T03:03:38.055691+00:00"
+    },
+    {
+      "id": "jobright-9c147ae036ce",
+      "seen_at": "2026-12-12T04:03:04.826426+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1cb363f37a0e9d31bf869d",
+      "seen_at": "2026-12-12T04:03:04.826761+00:00"
+    },
+    {
+      "id": "applyguy-367e23ee-73d7-4135-9087-66ac505bd3df",
+      "seen_at": "2026-12-12T04:03:04.827087+00:00"
+    },
+    {
+      "id": "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
+      "seen_at": "2026-12-12T04:03:04.827350+00:00"
     }
   ],
-  "last_run": "2026-12-12T03:33:15.485169+00:00",
-  "total_notified": 15101,
+  "last_run": "2026-12-12T04:03:08.005697+00:00",
+  "total_notified": 15103,
   "channels": {
     "pm-jobs": [
-      "ashby-perplexity-f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
-      "url:https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
       "zapply-1addcfa036da",
       "url:https://zapply.jobs/l/d/greenhouse-queracomputinginc-5479905008",
       "zapply-592f2bc7989b",
@@ -23051,8 +23049,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "jobright-b7c6465e0198",
-      "url:https://jobright.ai/jobs/info/6abb10603db4ca81fc7c5b41",
       "jobright-99cab98502a3",
       "url:https://jobright.ai/jobs/info/6af4f73bcd7be4db20d8a26e",
       "simplify-83c52e8a-0bc9-4526-889a-a6871b82a2e4",
@@ -26902,7 +26898,11 @@
       "jobright-145e8f2ced47",
       "url:https://jobright.ai/jobs/info/6b1c8d6fca2a1f46a59453e3",
       "jobright-96c465cd535c",
-      "url:https://jobright.ai/jobs/info/6b1c2bb8be37db81c2bc6d3f"
+      "url:https://jobright.ai/jobs/info/6b1c2bb8be37db81c2bc6d3f",
+      "jobright-9c147ae036ce",
+      "url:https://jobright.ai/jobs/info/6b1cb363f37a0e9d31bf869d",
+      "applyguy-367e23ee-73d7-4135-9087-66ac505bd3df",
+      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
