@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-958aaf69-42ec-4bd2-8555-d96382f1c021",
-      "seen_at": "2026-11-12T00:01:23.588675+00:00"
-    },
-    {
-      "id": "url:https://www.jamf.com/about/careers/jobs",
-      "seen_at": "2026-11-12T00:01:23.589242+00:00"
-    },
-    {
-      "id": "simplify-f2780a21-a21c-43d2-97ce-2c496ab82c90",
-      "seen_at": "2026-11-12T00:01:23.589693+00:00"
-    },
-    {
-      "id": "url:https://apply.workable.com/bask-health-1/j/3AC4353728/apply",
-      "seen_at": "2026-11-12T00:01:23.590154+00:00"
-    },
-    {
-      "id": "simplify-74d82beb-3517-4872-9c8b-d941ed96a360",
-      "seen_at": "2026-11-12T00:01:23.590592+00:00"
-    },
-    {
-      "id": "url:https://apply.workable.com/bask-health-1/j/DFC51193B4/apply",
-      "seen_at": "2026-11-12T00:01:23.591108+00:00"
-    },
-    {
-      "id": "simplify-c23aab68-23dc-4a16-8eb3-ccc62a259ab3",
-      "seen_at": "2026-11-12T00:01:23.591558+00:00"
-    },
-    {
-      "id": "url:https://apply.workable.com/bask-health-1/j/472CF47F60/apply",
-      "seen_at": "2026-11-12T00:01:23.592010+00:00"
-    },
-    {
-      "id": "simplify-71bb8b85-79c8-4fba-af9b-ff7cba137689",
-      "seen_at": "2026-11-12T00:01:23.592448+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1vF",
-      "seen_at": "2026-11-12T00:01:23.592902+00:00"
-    },
-    {
-      "id": "simplify-42c18703-03b0-4206-9280-c89c414cffec",
-      "seen_at": "2026-11-12T00:01:23.593344+00:00"
-    },
-    {
-      "id": "url:https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference",
-      "seen_at": "2026-11-12T00:01:23.593768+00:00"
-    },
-    {
-      "id": "applyguy-388a45fc-6d91-4804-8675-6c0f3850a0fc",
-      "seen_at": "2026-11-12T00:01:23.594221+00:00"
-    },
-    {
-      "id": "url:https://cdk.wd1.myworkdayjobs.com/cdk/job/Austin-TX-USA/Associate-Software-Engineer_JR9345-1",
-      "seen_at": "2026-11-12T00:01:23.594642+00:00"
-    },
-    {
-      "id": "amazon-10602900",
-      "seen_at": "2026-11-12T00:01:23.595092+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10602900/software-development-engineer-ec2-ultraserver-delivery-team",
-      "seen_at": "2026-11-12T00:01:23.595516+00:00"
-    },
-    {
       "id": "amazon-10602351",
       "seen_at": "2026-11-12T00:31:12.452132+00:00"
     },
@@ -22195,10 +22131,58 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c71a95ce7b69084d9de7b",
       "seen_at": "2026-12-12T00:03:27.204623+00:00"
+    },
+    {
+      "id": "amazon-10627427",
+      "seen_at": "2026-12-12T00:33:17.711326+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627427/applied-scientist-amazon-agentic-workspaces",
+      "seen_at": "2026-12-12T00:33:17.711807+00:00"
+    },
+    {
+      "id": "simplify-d42625ac-cea4-4554-9034-c0f91fd192a8",
+      "seen_at": "2026-12-12T00:33:17.712223+00:00"
+    },
+    {
+      "id": "url:https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+      "seen_at": "2026-12-12T00:33:17.712622+00:00"
+    },
+    {
+      "id": "zapply-815a46cd1a5e",
+      "seen_at": "2026-12-12T00:33:17.712980+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-spacex-8743440002",
+      "seen_at": "2026-12-12T00:33:17.713360+00:00"
+    },
+    {
+      "id": "simplify-a26b31bb-b57c-4d26-851b-616138498e9a",
+      "seen_at": "2026-12-12T00:33:17.713709+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/spacex/jobs/8743440002",
+      "seen_at": "2026-12-12T00:33:17.714060+00:00"
+    },
+    {
+      "id": "simplify-7afc768c-5f3b-4b02-aa76-c73b7589aa5c",
+      "seen_at": "2026-12-12T00:33:17.714421+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1YB",
+      "seen_at": "2026-12-12T00:33:17.714762+00:00"
+    },
+    {
+      "id": "simplify-64a83075-0a3c-4960-8c27-e093fbff1245",
+      "seen_at": "2026-12-12T00:33:17.715102+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+      "seen_at": "2026-12-12T00:33:17.715462+00:00"
     }
   ],
-  "last_run": "2026-12-12T00:03:27.427138+00:00",
-  "total_notified": 15075,
+  "last_run": "2026-12-12T00:33:19.345332+00:00",
+  "total_notified": 15081,
   "channels": {
     "pm-jobs": [
       "jobright-1fd26dd04c8e",
@@ -23133,22 +23117,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "simplify-958aaf69-42ec-4bd2-8555-d96382f1c021",
-      "url:https://www.jamf.com/about/careers/jobs",
-      "simplify-f2780a21-a21c-43d2-97ce-2c496ab82c90",
-      "url:https://apply.workable.com/bask-health-1/j/3AC4353728/apply",
-      "simplify-74d82beb-3517-4872-9c8b-d941ed96a360",
-      "url:https://apply.workable.com/bask-health-1/j/DFC51193B4/apply",
-      "simplify-c23aab68-23dc-4a16-8eb3-ccc62a259ab3",
-      "url:https://apply.workable.com/bask-health-1/j/472CF47F60/apply",
-      "simplify-71bb8b85-79c8-4fba-af9b-ff7cba137689",
-      "url:https://go.vansh.nyc/1vF",
-      "simplify-42c18703-03b0-4206-9280-c89c414cffec",
-      "url:https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference",
-      "applyguy-388a45fc-6d91-4804-8675-6c0f3850a0fc",
-      "url:https://cdk.wd1.myworkdayjobs.com/cdk/job/Austin-TX-USA/Associate-Software-Engineer_JR9345-1",
-      "amazon-10602900",
-      "url:https://www.amazon.jobs/en/jobs/10602900/software-development-engineer-ec2-ultraserver-delivery-team",
       "amazon-10602351",
       "url:https://www.amazon.jobs/en/jobs/10602351/software-development-engineer-ads-ai-core-infra",
       "simplify-c189aa66-c9c8-469f-ba67-3b1adf8bebc9",
@@ -27010,7 +26978,19 @@
       "jobright-84d8b6283d79",
       "url:https://jobright.ai/jobs/info/6b1c706a959ce4f699bfb704",
       "zapply-7604fef85eae",
-      "url:https://zapply.jobs/l/d/bytedance-7709968441256888629"
+      "url:https://zapply.jobs/l/d/bytedance-7709968441256888629",
+      "amazon-10627427",
+      "url:https://www.amazon.jobs/en/jobs/10627427/applied-scientist-amazon-agentic-workspaces",
+      "simplify-d42625ac-cea4-4554-9034-c0f91fd192a8",
+      "url:https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+      "zapply-815a46cd1a5e",
+      "url:https://zapply.jobs/l/d/greenhouse-spacex-8743440002",
+      "simplify-a26b31bb-b57c-4d26-851b-616138498e9a",
+      "url:https://boards.greenhouse.io/spacex/jobs/8743440002",
+      "simplify-7afc768c-5f3b-4b02-aa76-c73b7589aa5c",
+      "url:https://go.vansh.nyc/1YB",
+      "simplify-64a83075-0a3c-4960-8c27-e093fbff1245",
+      "url:https://job-boards.greenhouse.io/atoms/jobs/8980500002"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
