@@ -1,26 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-stripe-8384438",
-      "seen_at": "2026-11-12T22:31:22.392099+00:00"
-    },
-    {
-      "id": "greenhouse-reddit-8367400",
-      "seen_at": "2026-11-12T22:31:22.392771+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/reddit/jobs/8367400",
-      "seen_at": "2026-11-12T22:31:22.393038+00:00"
-    },
-    {
-      "id": "greenhouse-reddit-8148055",
-      "seen_at": "2026-11-12T22:31:22.393298+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/reddit/jobs/8148055",
-      "seen_at": "2026-11-12T22:31:22.393533+00:00"
-    },
-    {
       "id": "jobright-9bdaea42af5a",
       "seen_at": "2026-11-12T23:01:19.851800+00:00"
     },
@@ -21723,17 +21703,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c2bf05ce7b69084d9c9f4",
       "seen_at": "2026-12-12T22:02:55.317687+00:00"
+    },
+    {
+      "id": "jobright-928f1000a998",
+      "seen_at": "2026-12-12T23:02:49.454015+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2be1ca2a1f46a5943719",
+      "seen_at": "2026-12-12T23:02:49.454301+00:00"
+    },
+    {
+      "id": "applyguy-956fe48b-e5e4-4e7d-8f59-ff759a06fa94",
+      "seen_at": "2026-12-12T23:02:49.454535+00:00"
+    },
+    {
+      "id": "url:https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+      "seen_at": "2026-12-12T23:02:49.454741+00:00"
     }
   ],
-  "last_run": "2026-12-12T22:33:03.925062+00:00",
-  "total_notified": 15140,
+  "last_run": "2026-12-12T23:02:52.512230+00:00",
+  "total_notified": 15142,
   "channels": {
     "pm-jobs": [
-      "greenhouse-stripe-8384438",
-      "greenhouse-reddit-8367400",
-      "url:https://job-boards.greenhouse.io/reddit/jobs/8367400",
-      "greenhouse-reddit-8148055",
-      "url:https://job-boards.greenhouse.io/reddit/jobs/8148055",
       "zapply-b8ae4efc4c8a",
       "url:https://zapply.jobs/l/d/eightfold-micron-45500942",
       "zapply-1bbe97728fe0",
@@ -26396,7 +26387,11 @@
       "jobright-e201579ad964",
       "url:https://jobright.ai/jobs/info/6b1c2bacf37a0e9d31bf638f",
       "jobright-131ef5f650c9",
-      "url:https://jobright.ai/jobs/info/6b1c2bf05ce7b69084d9c9f4"
+      "url:https://jobright.ai/jobs/info/6b1c2bf05ce7b69084d9c9f4",
+      "jobright-928f1000a998",
+      "url:https://jobright.ai/jobs/info/6b1c2be1ca2a1f46a5943719",
+      "applyguy-956fe48b-e5e4-4e7d-8f59-ff759a06fa94",
+      "url:https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
