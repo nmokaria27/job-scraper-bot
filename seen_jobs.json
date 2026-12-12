@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-cfa01228-4121-42f0-b992-bf3e66010f38",
-      "seen_at": "2026-11-11T23:31:11.579192+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/selffinancial/jobs/6255478004",
-      "seen_at": "2026-11-11T23:31:11.579560+00:00"
-    },
-    {
       "id": "simplify-958aaf69-42ec-4bd2-8555-d96382f1c021",
       "seen_at": "2026-11-12T00:01:23.588675+00:00"
     },
@@ -22131,10 +22123,82 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c671949b4975ff6bdeae5",
       "seen_at": "2026-12-11T23:03:25.491183+00:00"
+    },
+    {
+      "id": "ashby-handshake-900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "seen_at": "2026-12-12T00:03:24.763914+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/handshake/900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "seen_at": "2026-12-12T00:03:24.764360+00:00"
+    },
+    {
+      "id": "simplify-fa70cb0c-6452-4965-b5f4-b30ed1580ebf",
+      "seen_at": "2026-12-12T00:03:24.764722+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+      "seen_at": "2026-12-12T00:03:24.765035+00:00"
+    },
+    {
+      "id": "simplify-18aea5c4-ae90-4187-88ed-3b8c2f34b0ca",
+      "seen_at": "2026-12-12T00:03:24.765337+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/1Yv",
+      "seen_at": "2026-12-12T00:03:24.765632+00:00"
+    },
+    {
+      "id": "jobright-03108af4ffe5",
+      "seen_at": "2026-12-12T00:03:24.765953+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c721390b92e4d0cd5776e",
+      "seen_at": "2026-12-12T00:03:24.766248+00:00"
+    },
+    {
+      "id": "jobright-84d8b6283d79",
+      "seen_at": "2026-12-12T00:03:24.766548+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c706a959ce4f699bfb704",
+      "seen_at": "2026-12-12T00:03:24.766862+00:00"
+    },
+    {
+      "id": "zapply-7604fef85eae",
+      "seen_at": "2026-12-12T00:03:24.767166+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/bytedance-7709968441256888629",
+      "seen_at": "2026-12-12T00:03:24.767448+00:00"
+    },
+    {
+      "id": "jobright-554cf0c6855a",
+      "seen_at": "2026-12-12T00:03:27.203022+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c71c2ca2a1f46a5944c9c",
+      "seen_at": "2026-12-12T00:03:27.203431+00:00"
+    },
+    {
+      "id": "jobright-9c14255323b6",
+      "seen_at": "2026-12-12T00:03:27.203761+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c71b3be37db81c2bc8288",
+      "seen_at": "2026-12-12T00:03:27.204050+00:00"
+    },
+    {
+      "id": "jobright-a019e13ef2bd",
+      "seen_at": "2026-12-12T00:03:27.204336+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c71a95ce7b69084d9de7b",
+      "seen_at": "2026-12-12T00:03:27.204623+00:00"
     }
   ],
-  "last_run": "2026-12-11T23:33:11.883076+00:00",
-  "total_notified": 15066,
+  "last_run": "2026-12-12T00:03:27.427138+00:00",
+  "total_notified": 15075,
   "channels": {
     "pm-jobs": [
       "jobright-1fd26dd04c8e",
@@ -23069,8 +23133,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "applyguy-cfa01228-4121-42f0-b992-bf3e66010f38",
-      "url:https://job-boards.greenhouse.io/selffinancial/jobs/6255478004",
       "simplify-958aaf69-42ec-4bd2-8555-d96382f1c021",
       "url:https://www.jamf.com/about/careers/jobs",
       "simplify-f2780a21-a21c-43d2-97ce-2c496ab82c90",
@@ -26936,7 +26998,19 @@
       "jobright-bf22c853551f",
       "url:https://jobright.ai/jobs/info/6b1c694349b4975ff6bdeb68",
       "jobright-0a86c71cf48c",
-      "url:https://jobright.ai/jobs/info/6b1c63912e69ff207dfbb79d"
+      "url:https://jobright.ai/jobs/info/6b1c63912e69ff207dfbb79d",
+      "ashby-handshake-900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "url:https://jobs.ashbyhq.com/handshake/900c3f02-ea0e-493c-b2c9-51d444003bc1",
+      "simplify-fa70cb0c-6452-4965-b5f4-b30ed1580ebf",
+      "url:https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+      "simplify-18aea5c4-ae90-4187-88ed-3b8c2f34b0ca",
+      "url:https://go.vansh.nyc/1Yv",
+      "jobright-03108af4ffe5",
+      "url:https://jobright.ai/jobs/info/6b1c721390b92e4d0cd5776e",
+      "jobright-84d8b6283d79",
+      "url:https://jobright.ai/jobs/info/6b1c706a959ce4f699bfb704",
+      "zapply-7604fef85eae",
+      "url:https://zapply.jobs/l/d/bytedance-7709968441256888629"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27680,7 +27754,13 @@
       "zapply-8d22e27a93e3",
       "url:https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2139838",
       "jobright-32fdd7e32106",
-      "url:https://jobright.ai/jobs/info/6b1c671949b4975ff6bdeae5"
+      "url:https://jobright.ai/jobs/info/6b1c671949b4975ff6bdeae5",
+      "jobright-554cf0c6855a",
+      "url:https://jobright.ai/jobs/info/6b1c71c2ca2a1f46a5944c9c",
+      "jobright-9c14255323b6",
+      "url:https://jobright.ai/jobs/info/6b1c71b3be37db81c2bc8288",
+      "jobright-a019e13ef2bd",
+      "url:https://jobright.ai/jobs/info/6b1c71a95ce7b69084d9de7b"
     ]
   }
 }
