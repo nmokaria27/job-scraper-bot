@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-a5322cfc9c21",
-      "seen_at": "2026-11-12T02:31:28.438901+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446721614073",
-      "seen_at": "2026-11-12T02:31:28.439288+00:00"
-    },
-    {
       "id": "simplify-313bd68b-d18b-43ab-b3df-d8486aeb24ba",
       "seen_at": "2026-11-12T03:01:14.655338+00:00"
     },
@@ -22123,10 +22115,34 @@
     {
       "id": "url:https://careers.shiseido.com/job/New-York-Analyst%2C-Finance%2C-FP&A-NY-10001/1457331433",
       "seen_at": "2026-12-12T02:33:37.300550+00:00"
+    },
+    {
+      "id": "jobright-d6b535041cf7",
+      "seen_at": "2026-12-12T03:03:38.053805+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c9e40be37db81c2bc8db0",
+      "seen_at": "2026-12-12T03:03:38.054309+00:00"
+    },
+    {
+      "id": "jobright-145e8f2ced47",
+      "seen_at": "2026-12-12T03:03:38.054691+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c8d6fca2a1f46a59453e3",
+      "seen_at": "2026-12-12T03:03:38.055017+00:00"
+    },
+    {
+      "id": "jobright-96c465cd535c",
+      "seen_at": "2026-12-12T03:03:38.055336+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2bb8be37db81c2bc6d3f",
+      "seen_at": "2026-12-12T03:03:38.055691+00:00"
     }
   ],
-  "last_run": "2026-12-12T02:33:37.506250+00:00",
-  "total_notified": 15098,
+  "last_run": "2026-12-12T03:03:40.960964+00:00",
+  "total_notified": 15101,
   "channels": {
     "pm-jobs": [
       "ashby-perplexity-f4312e0a-7d39-4af9-9a7d-b0fe041a228a",
@@ -23059,8 +23075,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "gradtracker-a5322cfc9c21",
-      "url:https://careers.qualcomm.com/careers/job/446721614073",
       "simplify-313bd68b-d18b-43ab-b3df-d8486aeb24ba",
       "url:https://careers.viasat.com/jobs/7147",
       "zapply-4a06d98fb40b",
@@ -26912,7 +26926,13 @@
       "gradtracker-bb9dda59c6fe",
       "url:https://careers.qualcomm.com/careers/job/446718541124",
       "gradtracker-270154a6f26b",
-      "url:https://careers.qualcomm.com/careers/job/446722178141"
+      "url:https://careers.qualcomm.com/careers/job/446722178141",
+      "jobright-d6b535041cf7",
+      "url:https://jobright.ai/jobs/info/6b1c9e40be37db81c2bc8db0",
+      "jobright-145e8f2ced47",
+      "url:https://jobright.ai/jobs/info/6b1c8d6fca2a1f46a59453e3",
+      "jobright-96c465cd535c",
+      "url:https://jobright.ai/jobs/info/6b1c2bb8be37db81c2bc6d3f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
