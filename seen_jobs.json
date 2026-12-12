@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-99cab98502a3",
-      "seen_at": "2026-11-12T04:01:16.056742+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4f73bcd7be4db20d8a26e",
-      "seen_at": "2026-11-12T04:01:16.057325+00:00"
-    },
-    {
       "id": "zapply-1addcfa036da",
       "seen_at": "2026-11-12T04:31:12.699415+00:00"
     },
@@ -22115,10 +22107,18 @@
     {
       "id": "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
       "seen_at": "2026-12-12T04:03:04.827350+00:00"
+    },
+    {
+      "id": "zapply-685c65d48093",
+      "seen_at": "2026-12-12T04:33:15.924810+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/radancy-sanofi-47696729216",
+      "seen_at": "2026-12-12T04:33:15.925144+00:00"
     }
   ],
-  "last_run": "2026-12-12T04:03:08.005697+00:00",
-  "total_notified": 15103,
+  "last_run": "2026-12-12T04:33:19.072178+00:00",
+  "total_notified": 15104,
   "channels": {
     "pm-jobs": [
       "zapply-1addcfa036da",
@@ -23049,8 +23049,6 @@
       "url:https://jobright.ai/jobs/info/6b1c58e3ca2a1f46a5944458"
     ],
     "swe-ai-full-time": [
-      "jobright-99cab98502a3",
-      "url:https://jobright.ai/jobs/info/6af4f73bcd7be4db20d8a26e",
       "simplify-83c52e8a-0bc9-4526-889a-a6871b82a2e4",
       "url:https://go.vansh.nyc/1wf",
       "simplify-ca8d4e99-7c1a-43f6-9730-cb0083351686",
@@ -26902,7 +26900,9 @@
       "jobright-9c147ae036ce",
       "url:https://jobright.ai/jobs/info/6b1cb363f37a0e9d31bf869d",
       "applyguy-367e23ee-73d7-4135-9087-66ac505bd3df",
-      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1"
+      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
+      "zapply-685c65d48093",
+      "url:https://zapply.jobs/l/d/radancy-sanofi-47696729216"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
