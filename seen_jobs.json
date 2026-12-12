@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-728d0ddf43ec",
-      "seen_at": "2026-11-12T20:01:25.388757+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/eightfold-micron-44144084",
-      "seen_at": "2026-11-12T20:01:25.389146+00:00"
-    },
-    {
-      "id": "jobright-8b4ec59fdf70",
-      "seen_at": "2026-11-12T20:01:25.389502+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abbccd0d6acfd3dd29f9f08",
-      "seen_at": "2026-11-12T20:01:25.389801+00:00"
-    },
-    {
-      "id": "jobright-91aab4d9793b",
-      "seen_at": "2026-11-12T20:01:25.390099+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af5fe3c323c531f31e2ea90",
-      "seen_at": "2026-11-12T20:01:25.390372+00:00"
-    },
-    {
       "id": "zapply-cab32c75ceca",
       "seen_at": "2026-11-12T20:31:15.632394+00:00"
     },
@@ -21915,10 +21891,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c5529c556152b40921964",
       "seen_at": "2026-12-12T20:03:15.363731+00:00"
+    },
+    {
+      "id": "greenhouse-cloudflare-8384330",
+      "seen_at": "2026-12-12T20:33:45.312575+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/cloudflare/jobs/8384330",
+      "seen_at": "2026-12-12T20:33:45.312874+00:00"
     }
   ],
-  "last_run": "2026-12-12T20:03:19.361589+00:00",
-  "total_notified": 15136,
+  "last_run": "2026-12-12T20:33:49.295601+00:00",
+  "total_notified": 15137,
   "channels": {
     "pm-jobs": [
       "zapply-dc58848b85be",
@@ -22830,15 +22814,11 @@
       "zapply-98d86a0c8721",
       "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090559",
       "jobright-5f21498790f4",
-      "url:https://jobright.ai/jobs/info/6ae3c3b1d7424a2a828e2bbc"
+      "url:https://jobright.ai/jobs/info/6ae3c3b1d7424a2a828e2bbc",
+      "greenhouse-cloudflare-8384330",
+      "url:https://boards.greenhouse.io/cloudflare/jobs/8384330"
     ],
     "swe-ai-full-time": [
-      "zapply-728d0ddf43ec",
-      "url:https://zapply.jobs/l/d/eightfold-micron-44144084",
-      "jobright-8b4ec59fdf70",
-      "url:https://jobright.ai/jobs/info/6abbccd0d6acfd3dd29f9f08",
-      "jobright-91aab4d9793b",
-      "url:https://jobright.ai/jobs/info/6af5fe3c323c531f31e2ea90",
       "zapply-cab32c75ceca",
       "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1215821",
       "zapply-a16c26c6cf8f",
