@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-ramp-6e717b06-6613-42ad-a1ee-f852a305fa37",
-      "seen_at": "2026-11-13T22:02:51.765065+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/ramp/6e717b06-6613-42ad-a1ee-f852a305fa37",
-      "seen_at": "2026-11-13T22:02:51.765558+00:00"
-    },
-    {
-      "id": "zapply-21ba8f906609",
-      "seen_at": "2026-11-13T22:02:51.765990+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nwis-nw-01677525",
-      "seen_at": "2026-11-13T22:02:51.766392+00:00"
-    },
-    {
-      "id": "jobright-3fabf59c88ee",
-      "seen_at": "2026-11-13T22:02:51.766823+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af76c71e3d8d612bf4233cd",
-      "seen_at": "2026-11-13T22:02:51.767231+00:00"
-    },
-    {
-      "id": "jobright-ebdccfba85f7",
-      "seen_at": "2026-11-13T22:02:51.767662+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7698141166cab7564b374",
-      "seen_at": "2026-11-13T22:02:51.768069+00:00"
-    },
-    {
-      "id": "jobright-394fa1eeb186",
-      "seen_at": "2026-11-13T22:02:51.768496+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adbfe7c46a8cabdc1ff5e6b",
-      "seen_at": "2026-11-13T22:02:51.768915+00:00"
-    },
-    {
-      "id": "greenhouse-anthropic-5481980008",
-      "seen_at": "2026-11-13T22:02:53.742618+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5481980008",
-      "seen_at": "2026-11-13T22:02:53.743037+00:00"
-    },
-    {
-      "id": "jobright-643c4e6e1725",
-      "seen_at": "2026-11-13T22:02:53.743457+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af76e5341166cab7564b661",
-      "seen_at": "2026-11-13T22:02:53.743833+00:00"
-    },
-    {
       "id": "greenhouse-xai-5290321007",
       "seen_at": "2026-11-13T22:31:22.897058+00:00"
     },
@@ -21053,14 +20997,10 @@
       "seen_at": "2026-12-13T22:03:16.932155+00:00"
     }
   ],
-  "last_run": "2026-12-13T22:03:19.339010+00:00",
+  "last_run": "2026-12-13T22:34:05.383524+00:00",
   "total_notified": 15158,
   "channels": {
     "pm-jobs": [
-      "greenhouse-anthropic-5481980008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5481980008",
-      "jobright-643c4e6e1725",
-      "url:https://jobright.ai/jobs/info/6af76e5341166cab7564b661",
       "zapply-a6b99c806295",
       "url:https://zapply.jobs/l/d/greenhouse-stripe-8384438",
       "jobright-399d242cd8bf",
@@ -21911,16 +21851,6 @@
       "url:https://jobright.ai/jobs/info/6a57d0aef7517b519ad5d48a"
     ],
     "swe-ai-full-time": [
-      "ashby-ramp-6e717b06-6613-42ad-a1ee-f852a305fa37",
-      "url:https://jobs.ashbyhq.com/ramp/6e717b06-6613-42ad-a1ee-f852a305fa37",
-      "zapply-21ba8f906609",
-      "url:https://zapply.jobs/l/d/workday-nwis-nw-01677525",
-      "jobright-3fabf59c88ee",
-      "url:https://jobright.ai/jobs/info/6af76c71e3d8d612bf4233cd",
-      "jobright-ebdccfba85f7",
-      "url:https://jobright.ai/jobs/info/6af7698141166cab7564b374",
-      "jobright-394fa1eeb186",
-      "url:https://jobright.ai/jobs/info/6adbfe7c46a8cabdc1ff5e6b",
       "greenhouse-xai-5290321007",
       "url:https://job-boards.greenhouse.io/xai/jobs/5290321007",
       "amazon-10605024",
