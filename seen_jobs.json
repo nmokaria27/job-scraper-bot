@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-55475e2ee69b",
-      "seen_at": "2026-11-13T16:31:31.008730+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031593",
-      "seen_at": "2026-11-13T16:31:31.009309+00:00"
-    },
-    {
-      "id": "simplify-4bbbf732-35b2-45f5-9c77-3d3536bef7f0",
-      "seen_at": "2026-11-13T16:31:31.009724+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1yI",
-      "seen_at": "2026-11-13T16:31:31.010086+00:00"
-    },
-    {
-      "id": "simplify-e83b2b8a-4be2-4964-85be-319d2e951209",
-      "seen_at": "2026-11-13T16:31:31.010490+00:00"
-    },
-    {
-      "id": "url:https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953",
-      "seen_at": "2026-11-13T16:31:31.010853+00:00"
-    },
-    {
-      "id": "amazon-10603921",
-      "seen_at": "2026-11-13T16:31:31.011245+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10603921/robotics-software-development-engineer-fauna",
-      "seen_at": "2026-11-13T16:31:31.011607+00:00"
-    },
-    {
-      "id": "amazon-10603911",
-      "seen_at": "2026-11-13T16:31:31.011969+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10603911/data-scientist-leo-customer-terminal",
-      "seen_at": "2026-11-13T16:31:31.012348+00:00"
-    },
-    {
       "id": "zapply-34406d962c15",
       "seen_at": "2026-11-13T17:01:26.191604+00:00"
     },
@@ -21381,7 +21341,7 @@
       "seen_at": "2026-12-13T15:03:03.452999+00:00"
     }
   ],
-  "last_run": "2026-12-13T16:33:37.211432+00:00",
+  "last_run": "2026-12-13T17:03:56.986242+00:00",
   "total_notified": 15152,
   "channels": {
     "pm-jobs": [
@@ -22261,16 +22221,6 @@
       "url:https://jobright.ai/jobs/info/6b1de16390b92e4d0cd59f01"
     ],
     "swe-ai-full-time": [
-      "zapply-55475e2ee69b",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031593",
-      "simplify-4bbbf732-35b2-45f5-9c77-3d3536bef7f0",
-      "url:https://go.vansh.nyc/1yI",
-      "simplify-e83b2b8a-4be2-4964-85be-319d2e951209",
-      "url:https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953",
-      "amazon-10603921",
-      "url:https://www.amazon.jobs/en/jobs/10603921/robotics-software-development-engineer-fauna",
-      "amazon-10603911",
-      "url:https://www.amazon.jobs/en/jobs/10603911/data-scientist-leo-customer-terminal",
       "zapply-34406d962c15",
       "url:https://zapply.jobs/l/d/phenom-cisco-2031593",
       "jobright-017b62337368",
