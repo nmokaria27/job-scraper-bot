@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-7952ac65-8a28-44c0-b1ba-f30b6266c1c6",
-      "seen_at": "2026-11-13T04:31:10.318751+00:00"
-    },
-    {
-      "id": "url:https://abnormal.ai/careers/jobs/8196352003",
-      "seen_at": "2026-11-13T04:31:10.319380+00:00"
-    },
-    {
       "id": "simplify-48575bc5-b3c7-42b6-b136-7df9d7bd0791",
       "seen_at": "2026-11-13T11:01:34.287168+00:00"
     },
@@ -21511,10 +21503,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c2bb9be37db81c2bc6d40",
       "seen_at": "2026-12-13T04:03:04.790113+00:00"
+    },
+    {
+      "id": "amazon-10627520",
+      "seen_at": "2026-12-13T11:02:53.845864+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627520/data-scientist-central-data-engineering-and-analytics-na-stores",
+      "seen_at": "2026-12-13T11:02:53.846220+00:00"
+    },
+    {
+      "id": "jobright-1c145d567d3d",
+      "seen_at": "2026-12-13T11:02:53.846513+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2bb15ce7b69084d9c9e3",
+      "seen_at": "2026-12-13T11:02:53.846776+00:00"
     }
   ],
-  "last_run": "2026-12-13T04:32:58.032857+00:00",
-  "total_notified": 15147,
+  "last_run": "2026-12-13T11:02:57.145709+00:00",
+  "total_notified": 15149,
   "channels": {
     "pm-jobs": [
       "zapply-08e1812ebde9",
@@ -22410,8 +22418,6 @@
       "url:https://jobright.ai/jobs/info/6b1de16390b92e4d0cd59f01"
     ],
     "swe-ai-full-time": [
-      "applyguy-7952ac65-8a28-44c0-b1ba-f30b6266c1c6",
-      "url:https://abnormal.ai/careers/jobs/8196352003",
       "simplify-48575bc5-b3c7-42b6-b136-7df9d7bd0791",
       "url:https://ats.rippling.com/empowerly/jobs/bf9b3e41-e94a-409e-8dc6-620f2cc0171b",
       "jobright-e19ce02db200",
@@ -26131,7 +26137,11 @@
       "jobright-e84b4009ef6b",
       "url:https://jobright.ai/jobs/info/6b1c2bb85ce7b69084d9c9e9",
       "jobright-6341e7aa4aee",
-      "url:https://jobright.ai/jobs/info/6b1c2bb9be37db81c2bc6d40"
+      "url:https://jobright.ai/jobs/info/6b1c2bb9be37db81c2bc6d40",
+      "amazon-10627520",
+      "url:https://www.amazon.jobs/en/jobs/10627520/data-scientist-central-data-engineering-and-analytics-na-stores",
+      "jobright-1c145d567d3d",
+      "url:https://jobright.ai/jobs/info/6b1c2bb15ce7b69084d9c9e3"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
