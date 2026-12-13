@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10603920",
-      "seen_at": "2026-11-13T00:31:13.477684+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10603920/software-dev-engineer-antenna-calibration-amazon-leo",
-      "seen_at": "2026-11-13T00:31:13.478416+00:00"
-    },
-    {
-      "id": "zapply-c96997326020",
-      "seen_at": "2026-11-13T00:31:13.479057+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-affirm-8181183003",
-      "seen_at": "2026-11-13T00:31:13.479939+00:00"
-    },
-    {
       "id": "amazon-10602771",
       "seen_at": "2026-11-13T01:01:54.919127+00:00"
     },
@@ -21583,10 +21567,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a29a802c07d4b6ae1c41fd7",
       "seen_at": "2026-12-13T00:03:28.972411+00:00"
+    },
+    {
+      "id": "jobright-6a71835f8796",
+      "seen_at": "2026-12-13T01:03:10.397089+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1c2b9b5ce7b69084d9c9db",
+      "seen_at": "2026-12-13T01:03:10.397520+00:00"
     }
   ],
-  "last_run": "2026-12-13T00:33:00.392442+00:00",
-  "total_notified": 15143,
+  "last_run": "2026-12-13T01:03:12.437687+00:00",
+  "total_notified": 15144,
   "channels": {
     "pm-jobs": [
       "zapply-66ad573327e1",
@@ -22482,10 +22474,6 @@
       "url:https://jobright.ai/jobs/info/6a29a802c07d4b6ae1c41fd7"
     ],
     "swe-ai-full-time": [
-      "amazon-10603920",
-      "url:https://www.amazon.jobs/en/jobs/10603920/software-dev-engineer-antenna-calibration-amazon-leo",
-      "zapply-c96997326020",
-      "url:https://zapply.jobs/l/d/greenhouse-affirm-8181183003",
       "amazon-10602771",
       "url:https://www.amazon.jobs/en/jobs/10602771/applied-scientist-sponsored-products-and-brands",
       "jobright-dbb31354e394",
@@ -26221,7 +26209,9 @@
       "jobright-928f1000a998",
       "url:https://jobright.ai/jobs/info/6b1c2be1ca2a1f46a5943719",
       "applyguy-956fe48b-e5e4-4e7d-8f59-ff759a06fa94",
-      "url:https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
+      "url:https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+      "jobright-6a71835f8796",
+      "url:https://jobright.ai/jobs/info/6b1c2b9b5ce7b69084d9c9db"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
