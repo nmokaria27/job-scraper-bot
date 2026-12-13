@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-8ba9caace428",
-      "seen_at": "2026-11-13T20:04:00.905578+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af747ac82422864006438f9",
-      "seen_at": "2026-11-13T20:04:00.906256+00:00"
-    },
-    {
-      "id": "jobright-8b7b5863d2f0",
-      "seen_at": "2026-11-13T20:04:00.906839+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7525941166cab7564a326",
-      "seen_at": "2026-11-13T20:04:00.907408+00:00"
-    },
-    {
-      "id": "amazon-10604833",
-      "seen_at": "2026-11-13T20:04:00.907887+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10604833/software-development-engineer-aws-transform-migrations",
-      "seen_at": "2026-11-13T20:04:00.908292+00:00"
-    },
-    {
       "id": "amazon-10604860",
       "seen_at": "2026-11-13T20:31:36.223542+00:00"
     },
@@ -21197,7 +21173,7 @@
       "seen_at": "2026-12-13T19:03:34.155172+00:00"
     }
   ],
-  "last_run": "2026-12-13T20:03:16.422678+00:00",
+  "last_run": "2026-12-13T20:34:24.141195+00:00",
   "total_notified": 15157,
   "channels": {
     "pm-jobs": [
@@ -22065,12 +22041,6 @@
       "url:https://jobright.ai/jobs/info/6a57d0aef7517b519ad5d48a"
     ],
     "swe-ai-full-time": [
-      "jobright-8ba9caace428",
-      "url:https://jobright.ai/jobs/info/6af747ac82422864006438f9",
-      "jobright-8b7b5863d2f0",
-      "url:https://jobright.ai/jobs/info/6af7525941166cab7564a326",
-      "amazon-10604833",
-      "url:https://www.amazon.jobs/en/jobs/10604833/software-development-engineer-aws-transform-migrations",
       "amazon-10604860",
       "url:https://www.amazon.jobs/en/jobs/10604860/software-development-engineer-agent-platforms-services",
       "amazon-10604881",
