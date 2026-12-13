@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0cc4fe0e4cfc",
-      "seen_at": "2026-11-13T16:01:50.685579+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abee88bd9621c5b283924b1",
-      "seen_at": "2026-11-13T16:01:50.685972+00:00"
-    },
-    {
-      "id": "zapply-c051756e527d",
-      "seen_at": "2026-11-13T16:01:52.227197+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801809",
-      "seen_at": "2026-11-13T16:01:52.227519+00:00"
-    },
-    {
       "id": "zapply-55475e2ee69b",
       "seen_at": "2026-11-13T16:31:31.008730+00:00"
     },
@@ -21397,12 +21381,10 @@
       "seen_at": "2026-12-13T15:03:03.452999+00:00"
     }
   ],
-  "last_run": "2026-12-13T16:02:57.531615+00:00",
+  "last_run": "2026-12-13T16:33:37.211432+00:00",
   "total_notified": 15152,
   "channels": {
     "pm-jobs": [
-      "zapply-c051756e527d",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801809",
       "zapply-dc90b4611a2e",
       "url:https://zapply.jobs/l/d/workday-nwis-nw-JR102237",
       "zapply-b5927fcdaf48",
@@ -22279,8 +22261,6 @@
       "url:https://jobright.ai/jobs/info/6b1de16390b92e4d0cd59f01"
     ],
     "swe-ai-full-time": [
-      "jobright-0cc4fe0e4cfc",
-      "url:https://jobright.ai/jobs/info/6abee88bd9621c5b283924b1",
       "zapply-55475e2ee69b",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031593",
       "simplify-4bbbf732-35b2-45f5-9c77-3d3536bef7f0",
