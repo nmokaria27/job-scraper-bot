@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-fireworks-b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
-      "seen_at": "2026-11-13T14:01:36.924891+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/fireworks/b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
-      "seen_at": "2026-11-13T14:01:36.925201+00:00"
-    },
-    {
       "id": "jobright-39cc8c9ae464",
       "seen_at": "2026-11-13T15:01:36.164373+00:00"
     },
@@ -21409,12 +21401,10 @@
       "seen_at": "2026-12-13T14:03:19.370991+00:00"
     }
   ],
-  "last_run": "2026-12-13T14:03:19.628825+00:00",
+  "last_run": "2026-12-13T14:32:51.862610+00:00",
   "total_notified": 15150,
   "channels": {
     "pm-jobs": [
-      "ashby-fireworks-b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
-      "url:https://jobs.ashbyhq.com/fireworks/b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
       "greenhouse-coreweave-4729321006",
       "zapply-c051756e527d",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801809",
