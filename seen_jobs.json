@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-34406d962c15",
-      "seen_at": "2026-11-13T17:01:26.191604+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/phenom-cisco-2031593",
-      "seen_at": "2026-11-13T17:01:26.192342+00:00"
-    },
-    {
-      "id": "jobright-017b62337368",
-      "seen_at": "2026-11-13T17:01:26.192990+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af72cb941166cab7564896b",
-      "seen_at": "2026-11-13T17:01:26.193505+00:00"
-    },
-    {
-      "id": "jobright-6ef0eec9a900",
-      "seen_at": "2026-11-13T17:01:26.193980+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af72b5bc7349029d7092cd1",
-      "seen_at": "2026-11-13T17:01:26.194419+00:00"
-    },
-    {
-      "id": "jobright-dce15e3b06b8",
-      "seen_at": "2026-11-13T17:01:26.194856+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af72b1141166cab756488d5",
-      "seen_at": "2026-11-13T17:01:26.195314+00:00"
-    },
-    {
-      "id": "jobright-0fc42ec2d029",
-      "seen_at": "2026-11-13T17:01:26.195741+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa1a9e00ffb3d4fea6b662a",
-      "seen_at": "2026-11-13T17:01:26.196187+00:00"
-    },
-    {
-      "id": "jobright-6cfbf9a07243",
-      "seen_at": "2026-11-13T17:01:26.196610+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af72d4a41166cab756489e3",
-      "seen_at": "2026-11-13T17:01:26.197033+00:00"
-    },
-    {
-      "id": "zapply-dc90b4611a2e",
-      "seen_at": "2026-11-13T17:01:28.140803+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nwis-nw-JR102237",
-      "seen_at": "2026-11-13T17:01:28.141502+00:00"
-    },
-    {
-      "id": "zapply-b5927fcdaf48",
-      "seen_at": "2026-11-13T17:01:28.142110+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-emerson-electric-26008597",
-      "seen_at": "2026-11-13T17:01:28.142596+00:00"
-    },
-    {
-      "id": "jobright-508607085869",
-      "seen_at": "2026-11-13T17:01:28.143083+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af72e94e3d8d612bf420b3b",
-      "seen_at": "2026-11-13T17:01:28.143489+00:00"
-    },
-    {
       "id": "greenhouse-airbnb-8386065",
       "seen_at": "2026-11-13T17:40:25.792734+00:00"
     },
@@ -21341,16 +21269,10 @@
       "seen_at": "2026-12-13T15:03:03.452999+00:00"
     }
   ],
-  "last_run": "2026-12-13T17:03:56.986242+00:00",
+  "last_run": "2026-12-13T17:32:49.363603+00:00",
   "total_notified": 15152,
   "channels": {
     "pm-jobs": [
-      "zapply-dc90b4611a2e",
-      "url:https://zapply.jobs/l/d/workday-nwis-nw-JR102237",
-      "zapply-b5927fcdaf48",
-      "url:https://zapply.jobs/l/d/oracle-emerson-electric-26008597",
-      "jobright-508607085869",
-      "url:https://jobright.ai/jobs/info/6af72e94e3d8d612bf420b3b",
       "zapply-c5df5e4bae91",
       "url:https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000387651",
       "zapply-11b285a443cd",
@@ -22221,18 +22143,6 @@
       "url:https://jobright.ai/jobs/info/6b1de16390b92e4d0cd59f01"
     ],
     "swe-ai-full-time": [
-      "zapply-34406d962c15",
-      "url:https://zapply.jobs/l/d/phenom-cisco-2031593",
-      "jobright-017b62337368",
-      "url:https://jobright.ai/jobs/info/6af72cb941166cab7564896b",
-      "jobright-6ef0eec9a900",
-      "url:https://jobright.ai/jobs/info/6af72b5bc7349029d7092cd1",
-      "jobright-dce15e3b06b8",
-      "url:https://jobright.ai/jobs/info/6af72b1141166cab756488d5",
-      "jobright-0fc42ec2d029",
-      "url:https://jobright.ai/jobs/info/6aa1a9e00ffb3d4fea6b662a",
-      "jobright-6cfbf9a07243",
-      "url:https://jobright.ai/jobs/info/6af72d4a41166cab756489e3",
       "greenhouse-airbnb-8386065",
       "url:https://careers.airbnb.com/positions/8386065",
       "jobright-3f18f2d17bd8",
