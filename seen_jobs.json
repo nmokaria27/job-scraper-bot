@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-xai-5290321007",
-      "seen_at": "2026-11-13T22:31:22.897058+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/xai/jobs/5290321007",
-      "seen_at": "2026-11-13T22:31:22.897571+00:00"
-    },
-    {
-      "id": "amazon-10605024",
-      "seen_at": "2026-11-13T22:31:22.898011+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10605024/software-development-engineer-pv-ads-gem",
-      "seen_at": "2026-11-13T22:31:22.898444+00:00"
-    },
-    {
-      "id": "amazon-10604970",
-      "seen_at": "2026-11-13T22:31:22.898867+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10604970/software-development-engineer-ml-prime-video-personalization-harmonia-optimizer",
-      "seen_at": "2026-11-13T22:31:22.899295+00:00"
-    },
-    {
-      "id": "zapply-a6b99c806295",
-      "seen_at": "2026-11-13T22:31:25.004620+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-stripe-8384438",
-      "seen_at": "2026-11-13T22:31:25.005078+00:00"
-    },
-    {
       "id": "jobright-0145e436169e",
       "seen_at": "2026-11-13T23:01:55.813919+00:00"
     },
@@ -20997,12 +20965,10 @@
       "seen_at": "2026-12-13T22:03:16.932155+00:00"
     }
   ],
-  "last_run": "2026-12-13T22:34:05.383524+00:00",
+  "last_run": "2026-12-13T23:03:19.848796+00:00",
   "total_notified": 15158,
   "channels": {
     "pm-jobs": [
-      "zapply-a6b99c806295",
-      "url:https://zapply.jobs/l/d/greenhouse-stripe-8384438",
       "jobright-399d242cd8bf",
       "url:https://jobright.ai/jobs/info/6af77e0f8242286400645f30",
       "jobright-ca5777c126a6",
@@ -21851,12 +21817,6 @@
       "url:https://jobright.ai/jobs/info/6a57d0aef7517b519ad5d48a"
     ],
     "swe-ai-full-time": [
-      "greenhouse-xai-5290321007",
-      "url:https://job-boards.greenhouse.io/xai/jobs/5290321007",
-      "amazon-10605024",
-      "url:https://www.amazon.jobs/en/jobs/10605024/software-development-engineer-pv-ads-gem",
-      "amazon-10604970",
-      "url:https://www.amazon.jobs/en/jobs/10604970/software-development-engineer-ml-prime-video-personalization-harmonia-optimizer",
       "jobright-0145e436169e",
       "url:https://jobright.ai/jobs/info/6af77a7f3ba46d7b6c1672ff",
       "jobright-ba479b3e8f29",
