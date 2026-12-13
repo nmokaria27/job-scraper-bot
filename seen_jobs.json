@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0145e436169e",
-      "seen_at": "2026-11-13T23:01:55.813919+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af77a7f3ba46d7b6c1672ff",
-      "seen_at": "2026-11-13T23:01:55.814520+00:00"
-    },
-    {
-      "id": "jobright-ba479b3e8f29",
-      "seen_at": "2026-11-13T23:01:55.814949+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af77b9c3ba46d7b6c167452",
-      "seen_at": "2026-11-13T23:01:55.815355+00:00"
-    },
-    {
-      "id": "jobright-2280672f6db8",
-      "seen_at": "2026-11-13T23:01:55.815752+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af777583ba46d7b6c1670b2",
-      "seen_at": "2026-11-13T23:01:55.816119+00:00"
-    },
-    {
-      "id": "jobright-399d242cd8bf",
-      "seen_at": "2026-11-13T23:01:57.283108+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af77e0f8242286400645f30",
-      "seen_at": "2026-11-13T23:01:57.283627+00:00"
-    },
-    {
-      "id": "greenhouse-twitch-8943553002",
-      "seen_at": "2026-11-13T23:28:58.427079+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/twitch/jobs/8943553002",
-      "seen_at": "2026-11-13T23:28:58.427651+00:00"
-    },
-    {
       "id": "simplify-2bfd33ca-a576-43cf-b83d-428a0f935f05",
       "seen_at": "2026-11-14T00:01:28.740594+00:00"
     },
@@ -20963,14 +20923,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1c2bc5f37a0e9d31bf639a",
       "seen_at": "2026-12-13T22:03:16.932155+00:00"
+    },
+    {
+      "id": "jobright-a176de245bad",
+      "seen_at": "2026-12-13T23:32:54.696675+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f",
+      "seen_at": "2026-12-13T23:32:54.696959+00:00"
     }
   ],
-  "last_run": "2026-12-13T23:03:19.848796+00:00",
-  "total_notified": 15158,
+  "last_run": "2026-12-13T23:32:57.228012+00:00",
+  "total_notified": 15159,
   "channels": {
     "pm-jobs": [
-      "jobright-399d242cd8bf",
-      "url:https://jobright.ai/jobs/info/6af77e0f8242286400645f30",
       "jobright-ca5777c126a6",
       "url:https://jobright.ai/jobs/info/6af781ac41166cab7564c569",
       "greenhouse-figure-8934109002",
@@ -21814,17 +21780,11 @@
       "jobright-282823de9230",
       "url:https://jobright.ai/jobs/info/6b1de16390b92e4d0cd59f01",
       "jobright-f13f6bf64a10",
-      "url:https://jobright.ai/jobs/info/6a57d0aef7517b519ad5d48a"
+      "url:https://jobright.ai/jobs/info/6a57d0aef7517b519ad5d48a",
+      "jobright-a176de245bad",
+      "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "jobright-0145e436169e",
-      "url:https://jobright.ai/jobs/info/6af77a7f3ba46d7b6c1672ff",
-      "jobright-ba479b3e8f29",
-      "url:https://jobright.ai/jobs/info/6af77b9c3ba46d7b6c167452",
-      "jobright-2280672f6db8",
-      "url:https://jobright.ai/jobs/info/6af777583ba46d7b6c1670b2",
-      "greenhouse-twitch-8943553002",
-      "url:https://job-boards.greenhouse.io/twitch/jobs/8943553002",
       "simplify-2bfd33ca-a576-43cf-b83d-428a0f935f05",
       "url:https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909",
       "simplify-7b85c271-3456-481c-8484-0221d6cce6cf",
