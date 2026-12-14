@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-8f2c309b-3922-4159-a877-86c8566fffee",
-      "seen_at": "2026-11-14T03:01:04.547996+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009",
-      "seen_at": "2026-11-14T03:01:04.548569+00:00"
-    },
-    {
-      "id": "jobright-b985541df87d",
-      "seen_at": "2026-11-14T03:01:04.549045+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7b2abd0eefb7d11b8f03f",
-      "seen_at": "2026-11-14T03:01:04.549509+00:00"
-    },
-    {
       "id": "simplify-233aa56b-8fb8-4dc8-b61a-61d8dfe5ce27",
       "seen_at": "2026-11-14T03:30:53.442089+00:00"
     },
@@ -20837,7 +20821,7 @@
       "seen_at": "2026-12-14T02:32:55.425689+00:00"
     }
   ],
-  "last_run": "2026-12-14T03:03:16.346624+00:00",
+  "last_run": "2026-12-14T03:33:36.069086+00:00",
   "total_notified": 15164,
   "channels": {
     "pm-jobs": [
@@ -21683,10 +21667,6 @@
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "simplify-8f2c309b-3922-4159-a877-86c8566fffee",
-      "url:https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009",
-      "jobright-b985541df87d",
-      "url:https://jobright.ai/jobs/info/6af7b2abd0eefb7d11b8f03f",
       "simplify-233aa56b-8fb8-4dc8-b61a-61d8dfe5ce27",
       "url:https://go.vansh.nyc/1zA",
       "jobright-ad763a1410ce",
