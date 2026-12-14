@@ -20963,10 +20963,122 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10628690/applied-scientist-grocery-in-store-technology",
       "seen_at": "2026-12-14T19:33:27.321141+00:00"
+    },
+    {
+      "id": "zapply-d4035c197a98",
+      "seen_at": "2026-12-14T20:03:41.577787+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R171900",
+      "seen_at": "2026-12-14T20:03:41.578196+00:00"
+    },
+    {
+      "id": "zapply-740c19b2f249",
+      "seen_at": "2026-12-14T20:03:41.578487+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210816010",
+      "seen_at": "2026-12-14T20:03:41.578796+00:00"
+    },
+    {
+      "id": "workday-adobe-R171900",
+      "seen_at": "2026-12-14T20:03:41.579081+00:00"
+    },
+    {
+      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-University-Graduate---Product-Manager_R171900",
+      "seen_at": "2026-12-14T20:03:41.579349+00:00"
+    },
+    {
+      "id": "ashby-ramp-8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "seen_at": "2026-12-14T20:03:43.073371+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "seen_at": "2026-12-14T20:03:43.073890+00:00"
+    },
+    {
+      "id": "jobright-3b44ac5dbae1",
+      "seen_at": "2026-12-14T20:03:43.074231+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7",
+      "seen_at": "2026-12-14T20:03:43.074563+00:00"
+    },
+    {
+      "id": "jobright-f4b095dea9ce",
+      "seen_at": "2026-12-14T20:03:43.074879+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a5f1217f3674a0545d2bb1b",
+      "seen_at": "2026-12-14T20:03:43.075177+00:00"
+    },
+    {
+      "id": "jobright-5571206b6450",
+      "seen_at": "2026-12-14T20:03:43.075481+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b202b650f54700d3388dabb",
+      "seen_at": "2026-12-14T20:03:43.075811+00:00"
+    },
+    {
+      "id": "jobright-33e0483287c2",
+      "seen_at": "2026-12-14T20:03:43.076128+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b202a50e8907145b65b567e",
+      "seen_at": "2026-12-14T20:03:43.076432+00:00"
+    },
+    {
+      "id": "jobright-c92a79e48275",
+      "seen_at": "2026-12-14T20:03:43.076754+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b202a40a3e8a71b2c7dedef",
+      "seen_at": "2026-12-14T20:03:43.077047+00:00"
+    },
+    {
+      "id": "amazon-10628697",
+      "seen_at": "2026-12-14T20:03:43.077357+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs",
+      "seen_at": "2026-12-14T20:03:43.077670+00:00"
+    },
+    {
+      "id": "amazon-10627529",
+      "seen_at": "2026-12-14T20:03:43.077970+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
+      "seen_at": "2026-12-14T20:03:43.078255+00:00"
+    },
+    {
+      "id": "zapply-5d326892b21e",
+      "seen_at": "2026-12-14T20:03:43.078575+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/pinpoint-wolve-616334",
+      "seen_at": "2026-12-14T20:03:43.078861+00:00"
+    },
+    {
+      "id": "jobright-7c0accfc8b70",
+      "seen_at": "2026-12-14T20:03:45.165064+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2030148c0267a494463017",
+      "seen_at": "2026-12-14T20:03:45.165470+00:00"
+    },
+    {
+      "id": "jobright-303385a2f642",
+      "seen_at": "2026-12-14T20:03:45.165807+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b202b5bb60c288f0739b888",
+      "seen_at": "2026-12-14T20:03:45.166082+00:00"
     }
   ],
-  "last_run": "2026-12-14T19:33:29.517922+00:00",
-  "total_notified": 15201,
+  "last_run": "2026-12-14T20:03:45.664428+00:00",
+  "total_notified": 15215,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -21816,7 +21928,13 @@
       "zapply-4d4f8656b599",
       "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R76808",
       "jobright-ce5d27b8b120",
-      "url:https://jobright.ai/jobs/info/6b2022f8cc9b43b09beb3e5c"
+      "url:https://jobright.ai/jobs/info/6b2022f8cc9b43b09beb3e5c",
+      "zapply-d4035c197a98",
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R171900",
+      "zapply-740c19b2f249",
+      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210816010",
+      "workday-adobe-R171900",
+      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-University-Graduate---Product-Manager_R171900"
     ],
     "swe-ai-full-time": [
       "jobright-c743511498fc",
@@ -25422,7 +25540,25 @@
       "ashby-applied-3ae58e77-49f7-4aef-b703-2bb5bda27b04",
       "url:https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04",
       "amazon-10628690",
-      "url:https://www.amazon.jobs/en/jobs/10628690/applied-scientist-grocery-in-store-technology"
+      "url:https://www.amazon.jobs/en/jobs/10628690/applied-scientist-grocery-in-store-technology",
+      "ashby-ramp-8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "url:https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "jobright-3b44ac5dbae1",
+      "url:https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7",
+      "jobright-f4b095dea9ce",
+      "url:https://jobright.ai/jobs/info/6a5f1217f3674a0545d2bb1b",
+      "jobright-5571206b6450",
+      "url:https://jobright.ai/jobs/info/6b202b650f54700d3388dabb",
+      "jobright-33e0483287c2",
+      "url:https://jobright.ai/jobs/info/6b202a50e8907145b65b567e",
+      "jobright-c92a79e48275",
+      "url:https://jobright.ai/jobs/info/6b202a40a3e8a71b2c7dedef",
+      "amazon-10628697",
+      "url:https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs",
+      "amazon-10627529",
+      "url:https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
+      "zapply-5d326892b21e",
+      "url:https://zapply.jobs/l/d/pinpoint-wolve-616334"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -26220,7 +26356,11 @@
       "jobright-7808fe36bb16",
       "url:https://jobright.ai/jobs/info/6b201c53b85f755e2216cfbd",
       "jobright-8d1462e1c21a",
-      "url:https://jobright.ai/jobs/info/6b201f88b60c288f0739b3d2"
+      "url:https://jobright.ai/jobs/info/6b201f88b60c288f0739b3d2",
+      "jobright-7c0accfc8b70",
+      "url:https://jobright.ai/jobs/info/6b2030148c0267a494463017",
+      "jobright-303385a2f642",
+      "url:https://jobright.ai/jobs/info/6b202b5bb60c288f0739b888"
     ]
   }
 }
