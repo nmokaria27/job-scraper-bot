@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0d8b36461a3d",
-      "seen_at": "2026-11-14T11:00:50.344755+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac29dd6d9621c5b2839ba98",
-      "seen_at": "2026-11-14T11:00:50.345330+00:00"
-    },
-    {
-      "id": "jobright-3747b940f5f6",
-      "seen_at": "2026-11-14T11:00:50.345877+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7ca9ecb5a5d4a77fc8761",
-      "seen_at": "2026-11-14T11:00:50.346327+00:00"
-    },
-    {
-      "id": "jobright-f459a693da4e",
-      "seen_at": "2026-11-14T11:00:50.346776+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7ca0916215fdeb90d3820",
-      "seen_at": "2026-11-14T11:00:50.347190+00:00"
-    },
-    {
-      "id": "jobright-a919a880c226",
-      "seen_at": "2026-11-14T11:00:50.347615+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7d14cd0eefb7d11b8f860",
-      "seen_at": "2026-11-14T11:00:50.348046+00:00"
-    },
-    {
-      "id": "jobright-a801210b3920",
-      "seen_at": "2026-11-14T11:00:50.348470+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7db67d0eefb7d11b8f9fe",
-      "seen_at": "2026-11-14T11:00:50.348910+00:00"
-    },
-    {
-      "id": "jobright-759d379497cf",
-      "seen_at": "2026-11-14T11:00:50.349332+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af781b741166cab7564c576",
-      "seen_at": "2026-11-14T11:00:50.349739+00:00"
-    },
-    {
-      "id": "gradtracker-49030b66708f",
-      "seen_at": "2026-11-14T11:00:50.350187+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446718593091",
-      "seen_at": "2026-11-14T11:00:50.350585+00:00"
-    },
-    {
-      "id": "jobright-0ad90ffb23cc",
-      "seen_at": "2026-11-14T11:00:52.046705+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7ee8342ae65e2c8f3a568",
-      "seen_at": "2026-11-14T11:00:52.047300+00:00"
-    },
-    {
-      "id": "jobright-3a925ff739d6",
-      "seen_at": "2026-11-14T11:00:52.047838+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af7e7f54ddfc50167b94b91",
-      "seen_at": "2026-11-14T11:00:52.048312+00:00"
-    },
-    {
       "id": "jobright-8405756c6a6a",
       "seen_at": "2026-11-14T12:00:51.067052+00:00"
     },
@@ -20813,14 +20741,10 @@
       "seen_at": "2026-12-14T11:03:56.173002+00:00"
     }
   ],
-  "last_run": "2026-12-14T11:03:57.195815+00:00",
+  "last_run": "2026-12-14T11:33:23.283563+00:00",
   "total_notified": 15165,
   "channels": {
     "pm-jobs": [
-      "jobright-0ad90ffb23cc",
-      "url:https://jobright.ai/jobs/info/6af7ee8342ae65e2c8f3a568",
-      "jobright-3a925ff739d6",
-      "url:https://jobright.ai/jobs/info/6af7e7f54ddfc50167b94b91",
       "jobright-bf65f6b2cd4d",
       "url:https://jobright.ai/jobs/info/6ac1138f8ff3fb9b3bc7d0ef",
       "workday-nvidia-JR2023537",
@@ -21659,20 +21583,6 @@
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "jobright-0d8b36461a3d",
-      "url:https://jobright.ai/jobs/info/6ac29dd6d9621c5b2839ba98",
-      "jobright-3747b940f5f6",
-      "url:https://jobright.ai/jobs/info/6af7ca9ecb5a5d4a77fc8761",
-      "jobright-f459a693da4e",
-      "url:https://jobright.ai/jobs/info/6af7ca0916215fdeb90d3820",
-      "jobright-a919a880c226",
-      "url:https://jobright.ai/jobs/info/6af7d14cd0eefb7d11b8f860",
-      "jobright-a801210b3920",
-      "url:https://jobright.ai/jobs/info/6af7db67d0eefb7d11b8f9fe",
-      "jobright-759d379497cf",
-      "url:https://jobright.ai/jobs/info/6af781b741166cab7564c576",
-      "gradtracker-49030b66708f",
-      "url:https://careers.qualcomm.com/careers/job/446718593091",
       "jobright-8405756c6a6a",
       "url:https://jobright.ai/jobs/info/6accb9893c831dc4086bf1b9",
       "jobright-5cced2661f37",
