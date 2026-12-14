@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0c1198b32d88",
-      "seen_at": "2026-11-14T02:01:01.834533+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adbfe85c5c64fa3d9cb256b",
-      "seen_at": "2026-11-14T02:01:01.835067+00:00"
-    },
-    {
       "id": "simplify-8f2c309b-3922-4159-a877-86c8566fffee",
       "seen_at": "2026-11-14T03:01:04.547996+00:00"
     },
@@ -20811,10 +20803,42 @@
     {
       "id": "url:https://careers.qualcomm.com/careers/job/446721046163",
       "seen_at": "2026-12-14T00:04:54.064933+00:00"
+    },
+    {
+      "id": "zapply-28197410519d",
+      "seen_at": "2026-12-14T02:32:55.424001+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/pinpoint-wolve-561847",
+      "seen_at": "2026-12-14T02:32:55.424332+00:00"
+    },
+    {
+      "id": "zapply-cf27d737a609",
+      "seen_at": "2026-12-14T02:32:55.424599+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/pinpoint-wolve-561857",
+      "seen_at": "2026-12-14T02:32:55.424849+00:00"
+    },
+    {
+      "id": "zapply-5acd95d54dd8",
+      "seen_at": "2026-12-14T02:32:55.425073+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/pinpoint-wolve-561870",
+      "seen_at": "2026-12-14T02:32:55.425281+00:00"
+    },
+    {
+      "id": "zapply-05ae309b46d3",
+      "seen_at": "2026-12-14T02:32:55.425483+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/rippling-edgehog-trading-0d6b0e5c-be84-4324-8ee3-b875504e01d8",
+      "seen_at": "2026-12-14T02:32:55.425689+00:00"
     }
   ],
-  "last_run": "2026-12-14T02:03:05.586322+00:00",
-  "total_notified": 15160,
+  "last_run": "2026-12-14T02:32:56.315850+00:00",
+  "total_notified": 15164,
   "channels": {
     "pm-jobs": [
       "jobright-0ad90ffb23cc",
@@ -21659,8 +21683,6 @@
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "jobright-0c1198b32d88",
-      "url:https://jobright.ai/jobs/info/6adbfe85c5c64fa3d9cb256b",
       "simplify-8f2c309b-3922-4159-a877-86c8566fffee",
       "url:https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009",
       "jobright-b985541df87d",
@@ -25254,7 +25276,15 @@
       "jobright-a3e035b4d030",
       "url:https://jobright.ai/jobs/info/6b1c2bc5f37a0e9d31bf639a",
       "gradtracker-64f27ad1af8c",
-      "url:https://careers.qualcomm.com/careers/job/446721046163"
+      "url:https://careers.qualcomm.com/careers/job/446721046163",
+      "zapply-28197410519d",
+      "url:https://zapply.jobs/l/d/pinpoint-wolve-561847",
+      "zapply-cf27d737a609",
+      "url:https://zapply.jobs/l/d/pinpoint-wolve-561857",
+      "zapply-5acd95d54dd8",
+      "url:https://zapply.jobs/l/d/pinpoint-wolve-561870",
+      "zapply-05ae309b46d3",
+      "url:https://zapply.jobs/l/d/rippling-edgehog-trading-0d6b0e5c-be84-4324-8ee3-b875504e01d8"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
