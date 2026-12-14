@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-c743511498fc",
-      "seen_at": "2026-11-14T21:01:08.678603+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a96f255e4e60e4b8da5ad8b",
-      "seen_at": "2026-11-14T21:01:08.679137+00:00"
-    },
-    {
       "id": "jobright-26ddfa0412d1",
       "seen_at": "2026-11-14T23:01:07.160227+00:00"
     },
@@ -21155,10 +21147,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2038640f54700d3388df9d",
       "seen_at": "2026-12-14T21:03:16.197081+00:00"
+    },
+    {
+      "id": "ashby-openai-e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "seen_at": "2026-12-14T21:33:00.148608+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "seen_at": "2026-12-14T21:33:00.148909+00:00"
+    },
+    {
+      "id": "zapply-aeda5dc87cea",
+      "seen_at": "2026-12-14T21:33:00.149138+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR371481",
+      "seen_at": "2026-12-14T21:33:00.149343+00:00"
+    },
+    {
+      "id": "simplify-0d1d4d4d-3e83-4b0d-8e62-6e88c7aa8a41",
+      "seen_at": "2026-12-14T21:33:00.149534+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/206",
+      "seen_at": "2026-12-14T21:33:00.149723+00:00"
+    },
+    {
+      "id": "amazon-10628810",
+      "seen_at": "2026-12-14T21:33:00.149894+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10628810/software-development-engineer-quick",
+      "seen_at": "2026-12-14T21:33:00.150061+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR371481",
+      "seen_at": "2026-12-14T21:33:00.150228+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1",
+      "seen_at": "2026-12-14T21:33:00.150391+00:00"
     }
   ],
-  "last_run": "2026-12-14T21:03:18.269443+00:00",
-  "total_notified": 15225,
+  "last_run": "2026-12-14T21:33:01.760080+00:00",
+  "total_notified": 15230,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -22019,8 +22051,6 @@
       "url:https://jobright.ai/jobs/info/6b2039a7b85f755e2216daae"
     ],
     "swe-ai-full-time": [
-      "jobright-c743511498fc",
-      "url:https://jobright.ai/jobs/info/6a96f255e4e60e4b8da5ad8b",
       "jobright-26ddfa0412d1",
       "url:https://jobright.ai/jobs/info/6af501f41b2c5dcbbcd66242",
       "zapply-b2bc10e6d07e",
@@ -25658,7 +25688,17 @@
       "jobright-d2d330cd4b26",
       "url:https://jobright.ai/jobs/info/6b20386f5db7d5b78193b2ec",
       "jobright-1fbe3950e204",
-      "url:https://jobright.ai/jobs/info/6b2038640f54700d3388df9d"
+      "url:https://jobright.ai/jobs/info/6b2038640f54700d3388df9d",
+      "ashby-openai-e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "url:https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
+      "zapply-aeda5dc87cea",
+      "url:https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR371481",
+      "simplify-0d1d4d4d-3e83-4b0d-8e62-6e88c7aa8a41",
+      "url:https://go.vansh.nyc/206",
+      "amazon-10628810",
+      "url:https://www.amazon.jobs/en/jobs/10628810/software-development-engineer-quick",
+      "workday-salesforce-JR371481",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
