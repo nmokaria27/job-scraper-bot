@@ -20851,10 +20851,66 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b200f4cb60c288f0739ade3",
       "seen_at": "2026-12-14T17:03:54.197969+00:00"
+    },
+    {
+      "id": "jobright-f161740f1851",
+      "seen_at": "2026-12-14T18:03:35.324106+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2010675db7d5b78193a42f",
+      "seen_at": "2026-12-14T18:03:35.324520+00:00"
+    },
+    {
+      "id": "jobright-3688bd7ff3fb",
+      "seen_at": "2026-12-14T18:03:36.898102+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b201657b85f755e2216cd18",
+      "seen_at": "2026-12-14T18:03:36.898552+00:00"
+    },
+    {
+      "id": "jobright-9afb666a7ae9",
+      "seen_at": "2026-12-14T18:03:36.898970+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b201516999440b862fda6b7",
+      "seen_at": "2026-12-14T18:03:36.899324+00:00"
+    },
+    {
+      "id": "jobright-33d3cc6296b0",
+      "seen_at": "2026-12-14T18:03:36.899682+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b20150a999440b862fda6ae",
+      "seen_at": "2026-12-14T18:03:36.900042+00:00"
+    },
+    {
+      "id": "jobright-9b3f9685506c",
+      "seen_at": "2026-12-14T18:03:36.900393+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adf9f2dc5c64fa3d9cbdb51",
+      "seen_at": "2026-12-14T18:03:36.900744+00:00"
+    },
+    {
+      "id": "jobright-731bcf94656f",
+      "seen_at": "2026-12-14T18:03:39.127529+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2014a0999440b862fda68b",
+      "seen_at": "2026-12-14T18:03:39.127985+00:00"
+    },
+    {
+      "id": "jobright-6ae18adc5a93",
+      "seen_at": "2026-12-14T18:03:39.128340+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b8d5eb035ba9030387878",
+      "seen_at": "2026-12-14T18:03:39.128660+00:00"
     }
   ],
-  "last_run": "2026-12-14T17:33:02.442745+00:00",
-  "total_notified": 15186,
+  "last_run": "2026-12-14T18:03:39.272090+00:00",
+  "total_notified": 15193,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -21698,7 +21754,9 @@
       "zapply-791f5b664f7f",
       "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71272",
       "jobright-f4a79e39f8f1",
-      "url:https://jobright.ai/jobs/info/6a69694b2a5c103624db494d"
+      "url:https://jobright.ai/jobs/info/6a69694b2a5c103624db494d",
+      "jobright-f161740f1851",
+      "url:https://jobright.ai/jobs/info/6b2010675db7d5b78193a42f"
     ],
     "swe-ai-full-time": [
       "jobright-86379d7a20a9",
@@ -25292,7 +25350,15 @@
       "jobright-aa2a28dca995",
       "url:https://jobright.ai/jobs/info/6b2007dde8907145b65b4b26",
       "jobright-4fe97a9c5237",
-      "url:https://jobright.ai/jobs/info/6b20083a0f54700d3388cebb"
+      "url:https://jobright.ai/jobs/info/6b20083a0f54700d3388cebb",
+      "jobright-3688bd7ff3fb",
+      "url:https://jobright.ai/jobs/info/6b201657b85f755e2216cd18",
+      "jobright-9afb666a7ae9",
+      "url:https://jobright.ai/jobs/info/6b201516999440b862fda6b7",
+      "jobright-33d3cc6296b0",
+      "url:https://jobright.ai/jobs/info/6b20150a999440b862fda6ae",
+      "jobright-9b3f9685506c",
+      "url:https://jobright.ai/jobs/info/6adf9f2dc5c64fa3d9cbdb51"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -26080,7 +26146,11 @@
       "jobright-3816f6d3b194",
       "url:https://jobright.ai/jobs/info/6b135cfc1d0a5ca530b435a5",
       "jobright-32917aded7a7",
-      "url:https://jobright.ai/jobs/info/6b200f4cb60c288f0739ade3"
+      "url:https://jobright.ai/jobs/info/6b200f4cb60c288f0739ade3",
+      "jobright-731bcf94656f",
+      "url:https://jobright.ai/jobs/info/6b2014a0999440b862fda68b",
+      "jobright-6ae18adc5a93",
+      "url:https://jobright.ai/jobs/info/6b1b8d5eb035ba9030387878"
     ]
   }
 }
