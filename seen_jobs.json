@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-17655aa4-584e-4622-b4b0-8b989c753d72",
-      "seen_at": "2026-11-14T00:31:03.442229+00:00"
-    },
-    {
-      "id": "url:https://h2oai.applytojob.com/apply/QwA3SV58KB/Software-Engineer",
-      "seen_at": "2026-11-14T00:31:03.442779+00:00"
-    },
-    {
-      "id": "simplify-838a6e30-daf6-4038-a486-3294d8f1e0e7",
-      "seen_at": "2026-11-14T00:31:03.443178+00:00"
-    },
-    {
-      "id": "url:https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer",
-      "seen_at": "2026-11-14T00:31:03.443558+00:00"
-    },
-    {
-      "id": "simplify-3919470c-29fa-4c86-9b38-aa884575cf81",
-      "seen_at": "2026-11-14T00:31:03.443926+00:00"
-    },
-    {
-      "id": "url:https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267/apply",
-      "seen_at": "2026-11-14T00:31:03.444318+00:00"
-    },
-    {
-      "id": "simplify-60443d5f-10a6-4d96-9efa-936fda22a717",
-      "seen_at": "2026-11-14T00:31:03.444724+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1zo",
-      "seen_at": "2026-11-14T00:31:03.445078+00:00"
-    },
-    {
       "id": "jobright-e29de351552b",
       "seen_at": "2026-11-14T01:01:00.903118+00:00"
     },
@@ -20909,7 +20877,7 @@
       "seen_at": "2026-12-14T00:04:54.064933+00:00"
     }
   ],
-  "last_run": "2026-12-14T00:34:51.279093+00:00",
+  "last_run": "2026-12-14T01:04:53.969785+00:00",
   "total_notified": 15160,
   "channels": {
     "pm-jobs": [
@@ -21759,14 +21727,6 @@
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "simplify-17655aa4-584e-4622-b4b0-8b989c753d72",
-      "url:https://h2oai.applytojob.com/apply/QwA3SV58KB/Software-Engineer",
-      "simplify-838a6e30-daf6-4038-a486-3294d8f1e0e7",
-      "url:https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer",
-      "simplify-3919470c-29fa-4c86-9b38-aa884575cf81",
-      "url:https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267/apply",
-      "simplify-60443d5f-10a6-4d96-9efa-936fda22a717",
-      "url:https://go.vansh.nyc/1zo",
       "jobright-e29de351552b",
       "url:https://jobright.ai/jobs/info/6af79df9d0eefb7d11b8e7a3",
       "jobright-95141a1eefc3",
