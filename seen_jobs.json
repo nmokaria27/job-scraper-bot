@@ -20731,10 +20731,82 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71280",
       "seen_at": "2026-12-14T15:35:03.231336+00:00"
+    },
+    {
+      "id": "zapply-791f5b664f7f",
+      "seen_at": "2026-12-14T16:04:51.950441+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71272",
+      "seen_at": "2026-12-14T16:04:51.950853+00:00"
+    },
+    {
+      "id": "greenhouse-figma-6283943004",
+      "seen_at": "2026-12-14T16:04:53.417339+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/figma/jobs/6283943004",
+      "seen_at": "2026-12-14T16:04:53.417788+00:00"
+    },
+    {
+      "id": "simplify-c5f54655-ad43-4e21-b90b-6c282fd9edeb",
+      "seen_at": "2026-12-14T16:04:53.418197+00:00"
+    },
+    {
+      "id": "url:https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124",
+      "seen_at": "2026-12-14T16:04:53.418583+00:00"
+    },
+    {
+      "id": "amazon-10628227",
+      "seen_at": "2026-12-14T16:04:53.418923+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10628227/jr-software-development-engineer-atlanta-ga-jr-developer-program",
+      "seen_at": "2026-12-14T16:04:53.419275+00:00"
+    },
+    {
+      "id": "jobright-30d9a786802f",
+      "seen_at": "2026-12-14T16:04:56.398542+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1fff9dcc9b43b09beb33ed",
+      "seen_at": "2026-12-14T16:04:56.399003+00:00"
+    },
+    {
+      "id": "jobright-90e8d2708b74",
+      "seen_at": "2026-12-14T16:04:56.399403+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1fff950f54700d3388cccb",
+      "seen_at": "2026-12-14T16:04:56.399769+00:00"
+    },
+    {
+      "id": "jobright-f1ec0251faa9",
+      "seen_at": "2026-12-14T16:04:56.400118+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1fff85999440b862fda168",
+      "seen_at": "2026-12-14T16:04:56.400435+00:00"
+    },
+    {
+      "id": "jobright-290c81ff92c6",
+      "seen_at": "2026-12-14T16:04:56.400743+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1fff78999440b862fda163",
+      "seen_at": "2026-12-14T16:04:56.401042+00:00"
+    },
+    {
+      "id": "jobright-3816f6d3b194",
+      "seen_at": "2026-12-14T16:04:56.401352+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b135cfc1d0a5ca530b435a5",
+      "seen_at": "2026-12-14T16:04:56.401652+00:00"
     }
   ],
-  "last_run": "2026-12-14T15:35:04.811256+00:00",
-  "total_notified": 15169,
+  "last_run": "2026-12-14T16:04:56.690099+00:00",
+  "total_notified": 15178,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -21574,7 +21646,9 @@
       "jobright-a176de245bad",
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f",
       "zapply-078a319bccf0",
-      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71280"
+      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71280",
+      "zapply-791f5b664f7f",
+      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71272"
     ],
     "swe-ai-full-time": [
       "ashby-openai-73875295-889e-4373-b20f-654e85c66ba4",
@@ -25154,7 +25228,13 @@
       "jobright-62342a0ffefe",
       "url:https://jobright.ai/jobs/info/6a7360498dc3d52d8ed9ef94",
       "jobright-42abb1e9f68a",
-      "url:https://jobright.ai/jobs/info/6b1fe40722255db1d5b290ec"
+      "url:https://jobright.ai/jobs/info/6b1fe40722255db1d5b290ec",
+      "greenhouse-figma-6283943004",
+      "url:https://boards.greenhouse.io/figma/jobs/6283943004",
+      "simplify-c5f54655-ad43-4e21-b90b-6c282fd9edeb",
+      "url:https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124",
+      "amazon-10628227",
+      "url:https://www.amazon.jobs/en/jobs/10628227/jr-software-development-engineer-atlanta-ga-jr-developer-program"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -25930,7 +26010,17 @@
       "zapply-4f51ebf1a3ce",
       "url:https://zapply.jobs/l/d/lever-veeva-58d761c5-a879-41b9-bb80-b499fcdee304",
       "jobright-6bd413e4aa82",
-      "url:https://jobright.ai/jobs/info/6ac02386d9621c5b28396987"
+      "url:https://jobright.ai/jobs/info/6ac02386d9621c5b28396987",
+      "jobright-30d9a786802f",
+      "url:https://jobright.ai/jobs/info/6b1fff9dcc9b43b09beb33ed",
+      "jobright-90e8d2708b74",
+      "url:https://jobright.ai/jobs/info/6b1fff950f54700d3388cccb",
+      "jobright-f1ec0251faa9",
+      "url:https://jobright.ai/jobs/info/6b1fff85999440b862fda168",
+      "jobright-290c81ff92c6",
+      "url:https://jobright.ai/jobs/info/6b1fff78999440b862fda163",
+      "jobright-3816f6d3b194",
+      "url:https://jobright.ai/jobs/info/6b135cfc1d0a5ca530b435a5"
     ]
   }
 }
