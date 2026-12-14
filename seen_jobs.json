@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-06c0317120fe",
-      "seen_at": "2026-11-14T01:31:02.736467+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-abb-external-career-page-JR00050116",
-      "seen_at": "2026-11-14T01:31:02.736998+00:00"
-    },
-    {
-      "id": "ashby-baseten-bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0",
-      "seen_at": "2026-11-14T01:31:02.737427+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0",
-      "seen_at": "2026-11-14T01:31:02.737781+00:00"
-    },
-    {
-      "id": "amazon-10605142",
-      "seen_at": "2026-11-14T01:31:02.738145+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10605142/software-development-engineer-aws",
-      "seen_at": "2026-11-14T01:31:02.738517+00:00"
-    },
-    {
       "id": "jobright-0c1198b32d88",
       "seen_at": "2026-11-14T02:01:01.834533+00:00"
     },
@@ -20837,7 +20813,7 @@
       "seen_at": "2026-12-14T00:04:54.064933+00:00"
     }
   ],
-  "last_run": "2026-12-14T01:34:32.472309+00:00",
+  "last_run": "2026-12-14T01:50:23.469269+00:00",
   "total_notified": 15160,
   "channels": {
     "pm-jobs": [
@@ -21683,12 +21659,6 @@
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "zapply-06c0317120fe",
-      "url:https://zapply.jobs/l/d/workday-abb-external-career-page-JR00050116",
-      "ashby-baseten-bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0",
-      "url:https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0",
-      "amazon-10605142",
-      "url:https://www.amazon.jobs/en/jobs/10605142/software-development-engineer-aws",
       "jobright-0c1198b32d88",
       "url:https://jobright.ai/jobs/info/6adbfe85c5c64fa3d9cb256b",
       "simplify-8f2c309b-3922-4159-a877-86c8566fffee",
