@@ -20723,10 +20723,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1fe40722255db1d5b290ec",
       "seen_at": "2026-12-14T15:04:44.726577+00:00"
+    },
+    {
+      "id": "zapply-078a319bccf0",
+      "seen_at": "2026-12-14T15:35:03.230931+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71280",
+      "seen_at": "2026-12-14T15:35:03.231336+00:00"
     }
   ],
-  "last_run": "2026-12-14T15:04:45.903752+00:00",
-  "total_notified": 15168,
+  "last_run": "2026-12-14T15:35:04.811256+00:00",
+  "total_notified": 15169,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -21564,7 +21572,9 @@
       "jobright-f13f6bf64a10",
       "url:https://jobright.ai/jobs/info/6a57d0aef7517b519ad5d48a",
       "jobright-a176de245bad",
-      "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
+      "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f",
+      "zapply-078a319bccf0",
+      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71280"
     ],
     "swe-ai-full-time": [
       "ashby-openai-73875295-889e-4373-b20f-654e85c66ba4",
