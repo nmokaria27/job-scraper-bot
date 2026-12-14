@@ -21075,10 +21075,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b202b5bb60c288f0739b888",
       "seen_at": "2026-12-14T20:03:45.166082+00:00"
+    },
+    {
+      "id": "amazon-10628748",
+      "seen_at": "2026-12-14T20:32:55.466861+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna",
+      "seen_at": "2026-12-14T20:32:55.467168+00:00"
+    },
+    {
+      "id": "amazon-10628145",
+      "seen_at": "2026-12-14T20:32:55.467426+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota",
+      "seen_at": "2026-12-14T20:32:55.467644+00:00"
+    },
+    {
+      "id": "amazon-10628771",
+      "seen_at": "2026-12-14T20:32:55.467844+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail",
+      "seen_at": "2026-12-14T20:32:55.468032+00:00"
     }
   ],
-  "last_run": "2026-12-14T20:03:45.664428+00:00",
-  "total_notified": 15215,
+  "last_run": "2026-12-14T20:32:57.172060+00:00",
+  "total_notified": 15218,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -25558,7 +25582,13 @@
       "amazon-10627529",
       "url:https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
       "zapply-5d326892b21e",
-      "url:https://zapply.jobs/l/d/pinpoint-wolve-616334"
+      "url:https://zapply.jobs/l/d/pinpoint-wolve-616334",
+      "amazon-10628748",
+      "url:https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna",
+      "amazon-10628145",
+      "url:https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota",
+      "amazon-10628771",
+      "url:https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
