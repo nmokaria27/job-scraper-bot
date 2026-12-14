@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-2bfd33ca-a576-43cf-b83d-428a0f935f05",
-      "seen_at": "2026-11-14T00:01:28.740594+00:00"
-    },
-    {
-      "id": "url:https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909",
-      "seen_at": "2026-11-14T00:01:28.741112+00:00"
-    },
-    {
-      "id": "simplify-7b85c271-3456-481c-8484-0221d6cce6cf",
-      "seen_at": "2026-11-14T00:01:28.741546+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/textnowinc/jobs/4504529009",
-      "seen_at": "2026-11-14T00:01:28.741963+00:00"
-    },
-    {
-      "id": "amazon-10605103",
-      "seen_at": "2026-11-14T00:01:28.742335+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10605103/data-scientist-cloudtune",
-      "seen_at": "2026-11-14T00:01:28.742710+00:00"
-    },
-    {
-      "id": "jobright-ca5777c126a6",
-      "seen_at": "2026-11-14T00:01:30.484439+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af781ac41166cab7564c569",
-      "seen_at": "2026-11-14T00:01:30.484919+00:00"
-    },
-    {
       "id": "simplify-17655aa4-584e-4622-b4b0-8b989c753d72",
       "seen_at": "2026-11-14T00:31:03.442229+00:00"
     },
@@ -20941,12 +20909,10 @@
       "seen_at": "2026-12-14T00:04:54.064933+00:00"
     }
   ],
-  "last_run": "2026-12-14T00:04:54.946741+00:00",
+  "last_run": "2026-12-14T00:34:51.279093+00:00",
   "total_notified": 15160,
   "channels": {
     "pm-jobs": [
-      "jobright-ca5777c126a6",
-      "url:https://jobright.ai/jobs/info/6af781ac41166cab7564c569",
       "greenhouse-figure-8934109002",
       "url:https://job-boards.greenhouse.io/figure/jobs/8934109002",
       "jobright-d593fb0dd067",
@@ -21793,12 +21759,6 @@
       "url:https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f"
     ],
     "swe-ai-full-time": [
-      "simplify-2bfd33ca-a576-43cf-b83d-428a0f935f05",
-      "url:https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909",
-      "simplify-7b85c271-3456-481c-8484-0221d6cce6cf",
-      "url:https://job-boards.greenhouse.io/textnowinc/jobs/4504529009",
-      "amazon-10605103",
-      "url:https://www.amazon.jobs/en/jobs/10605103/data-scientist-cloudtune",
       "simplify-17655aa4-584e-4622-b4b0-8b989c753d72",
       "url:https://h2oai.applytojob.com/apply/QwA3SV58KB/Software-Engineer",
       "simplify-838a6e30-daf6-4038-a486-3294d8f1e0e7",
