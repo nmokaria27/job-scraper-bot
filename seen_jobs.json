@@ -21715,10 +21715,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b215ac51622c669628f9655",
       "seen_at": "2026-12-15T17:04:36.462053+00:00"
+    },
+    {
+      "id": "zapply-6b83cab9a08e",
+      "seen_at": "2026-12-15T17:34:14.539778+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-synnex-tdsynnexcareers-R58385",
+      "seen_at": "2026-12-15T17:34:14.540188+00:00"
+    },
+    {
+      "id": "amazon-10629794",
+      "seen_at": "2026-12-15T17:34:16.199802+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629794/applied-scientist-amazon-robotics",
+      "seen_at": "2026-12-15T17:34:16.200257+00:00"
+    },
+    {
+      "id": "amazon-10629667",
+      "seen_at": "2026-12-15T17:34:16.200626+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629667/applied-scientist-device-team-aws-center-for-quantum-computing",
+      "seen_at": "2026-12-15T17:34:16.200948+00:00"
     }
   ],
-  "last_run": "2026-12-15T17:04:36.637473+00:00",
-  "total_notified": 15315,
+  "last_run": "2026-12-15T17:34:18.685343+00:00",
+  "total_notified": 15318,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -22594,7 +22618,9 @@
       "zapply-d56625caa505",
       "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000125312",
       "jobright-67145f54eea1",
-      "url:https://jobright.ai/jobs/info/6ae90737a2a252e21942c1a0"
+      "url:https://jobright.ai/jobs/info/6ae90737a2a252e21942c1a0",
+      "zapply-6b83cab9a08e",
+      "url:https://zapply.jobs/l/d/workday-synnex-tdsynnexcareers-R58385"
     ],
     "swe-ai-full-time": [
       "jobright-8e679e27a841",
@@ -26346,7 +26372,11 @@
       "simplify-8326d54d-17a2-4729-8fad-9e2f326727ae",
       "url:https://go.vansh.nyc/21n",
       "amazon-10629606",
-      "url:https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program"
+      "url:https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+      "amazon-10629794",
+      "url:https://www.amazon.jobs/en/jobs/10629794/applied-scientist-amazon-robotics",
+      "amazon-10629667",
+      "url:https://www.amazon.jobs/en/jobs/10629667/applied-scientist-device-team-aws-center-for-quantum-computing"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
