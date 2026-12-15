@@ -21339,10 +21339,66 @@
     {
       "id": "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106",
       "seen_at": "2026-12-15T00:03:09.609135+00:00"
+    },
+    {
+      "id": "zapply-28932bb05855",
+      "seen_at": "2026-12-15T00:33:05.123820+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017858",
+      "seen_at": "2026-12-15T00:33:05.124076+00:00"
+    },
+    {
+      "id": "simplify-7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
+      "seen_at": "2026-12-15T00:33:06.547544+00:00"
+    },
+    {
+      "id": "url:https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail",
+      "seen_at": "2026-12-15T00:33:06.547931+00:00"
+    },
+    {
+      "id": "simplify-e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
+      "seen_at": "2026-12-15T00:33:06.548163+00:00"
+    },
+    {
+      "id": "url:https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1",
+      "seen_at": "2026-12-15T00:33:06.548376+00:00"
+    },
+    {
+      "id": "simplify-e69c889d-a0a2-48cf-a8c1-bd7aba306288",
+      "seen_at": "2026-12-15T00:33:06.548571+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/93417524359504582",
+      "seen_at": "2026-12-15T00:33:06.548765+00:00"
+    },
+    {
+      "id": "simplify-12705155-87ca-432c-9fe4-0b638ab57b73",
+      "seen_at": "2026-12-15T00:33:06.548941+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/20B",
+      "seen_at": "2026-12-15T00:33:06.549112+00:00"
+    },
+    {
+      "id": "simplify-b42047f7-23eb-4bdc-bab9-356e7d25acbb",
+      "seen_at": "2026-12-15T00:33:06.549281+00:00"
+    },
+    {
+      "id": "url:https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7",
+      "seen_at": "2026-12-15T00:33:06.549448+00:00"
+    },
+    {
+      "id": "amazon-10627376",
+      "seen_at": "2026-12-15T00:33:06.549617+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite",
+      "seen_at": "2026-12-15T00:33:06.549793+00:00"
     }
   ],
-  "last_run": "2026-12-15T00:03:11.317517+00:00",
-  "total_notified": 15251,
+  "last_run": "2026-12-15T00:33:09.242808+00:00",
+  "total_notified": 15258,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -22206,7 +22262,9 @@
       "jobright-2324fe9ed4ca",
       "url:https://jobright.ai/jobs/info/6b1f4ef44818b9566e31dbc6",
       "zapply-d7cae36ba733",
-      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047779"
+      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047779",
+      "zapply-28932bb05855",
+      "url:https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017858"
     ],
     "swe-ai-full-time": [
       "workday-nvidia-JR2026129",
@@ -25882,7 +25940,19 @@
       "jobright-effdbc1649f1",
       "url:https://jobright.ai/jobs/info/6b206a24cc9b43b09beb56ea",
       "applyguy-1b16e98f-8241-4803-b604-c635656efb43",
-      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106"
+      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106",
+      "simplify-7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
+      "url:https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail",
+      "simplify-e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596",
+      "url:https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1",
+      "simplify-e69c889d-a0a2-48cf-a8c1-bd7aba306288",
+      "url:https://www.google.com/about/careers/applications/jobs/results/93417524359504582",
+      "simplify-12705155-87ca-432c-9fe4-0b638ab57b73",
+      "url:https://go.vansh.nyc/20B",
+      "simplify-b42047f7-23eb-4bdc-bab9-356e7d25acbb",
+      "url:https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7",
+      "amazon-10627376",
+      "url:https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
