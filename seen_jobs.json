@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-f535c7479f9f",
-      "seen_at": "2026-11-15T01:01:24.045533+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af8ef641465de0d45f83711",
-      "seen_at": "2026-11-15T01:01:24.045986+00:00"
-    },
-    {
-      "id": "ashby-perplexity-10a51134-6741-40ec-8cca-a8ac1534673b",
-      "seen_at": "2026-11-15T01:17:36.834583+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/Perplexity/10a51134-6741-40ec-8cca-a8ac1534673b",
-      "seen_at": "2026-11-15T01:17:36.835102+00:00"
-    },
-    {
       "id": "simplify-1c056340-a057-4f3e-a0c6-a22b4280495c",
       "seen_at": "2026-11-15T01:31:07.171563+00:00"
     },
@@ -21429,7 +21413,7 @@
       "seen_at": "2026-12-15T01:03:12.907029+00:00"
     }
   ],
-  "last_run": "2026-12-15T01:03:15.473521+00:00",
+  "last_run": "2026-12-15T01:33:00.754511+00:00",
   "total_notified": 15263,
   "channels": {
     "pm-jobs": [
@@ -22299,10 +22283,6 @@
       "url:https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017858"
     ],
     "swe-ai-full-time": [
-      "jobright-f535c7479f9f",
-      "url:https://jobright.ai/jobs/info/6af8ef641465de0d45f83711",
-      "ashby-perplexity-10a51134-6741-40ec-8cca-a8ac1534673b",
-      "url:https://jobs.ashbyhq.com/Perplexity/10a51134-6741-40ec-8cca-a8ac1534673b",
       "simplify-1c056340-a057-4f3e-a0c6-a22b4280495c",
       "url:https://go.vansh.nyc/1zO",
       "jobright-ffcee497c3c4",
