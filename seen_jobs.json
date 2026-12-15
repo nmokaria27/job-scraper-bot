@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-c64419e1d33c",
-      "seen_at": "2026-11-15T16:31:12.904184+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-140671157203280582",
-      "seen_at": "2026-11-15T16:31:12.904668+00:00"
-    },
-    {
-      "id": "zapply-e079d4fa1248",
-      "seen_at": "2026-11-15T16:31:12.905015+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-106288580346684102",
-      "seen_at": "2026-11-15T16:31:12.905316+00:00"
-    },
-    {
-      "id": "zapply-a9b970a275df",
-      "seen_at": "2026-11-15T16:31:12.905669+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-92324973799973574",
-      "seen_at": "2026-11-15T16:31:12.906044+00:00"
-    },
-    {
       "id": "jobright-8e679e27a841",
       "seen_at": "2026-11-15T18:01:11.022752+00:00"
     },
@@ -21699,18 +21675,52 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
       "seen_at": "2026-12-15T16:33:15.449020+00:00"
+    },
+    {
+      "id": "jobright-67145f54eea1",
+      "seen_at": "2026-12-15T17:04:31.760652+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae90737a2a252e21942c1a0",
+      "seen_at": "2026-12-15T17:04:31.761097+00:00"
+    },
+    {
+      "id": "simplify-d51ac7ba-1adb-449b-b643-897fb4096769",
+      "seen_at": "2026-12-15T17:04:33.369721+00:00"
+    },
+    {
+      "id": "url:https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737",
+      "seen_at": "2026-12-15T17:04:33.370204+00:00"
+    },
+    {
+      "id": "simplify-8326d54d-17a2-4729-8fad-9e2f326727ae",
+      "seen_at": "2026-12-15T17:04:33.370539+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/21n",
+      "seen_at": "2026-12-15T17:04:33.370887+00:00"
+    },
+    {
+      "id": "amazon-10629606",
+      "seen_at": "2026-12-15T17:04:33.371215+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+      "seen_at": "2026-12-15T17:04:33.371524+00:00"
+    },
+    {
+      "id": "jobright-56fe01deb6dc",
+      "seen_at": "2026-12-15T17:04:36.461619+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b215ac51622c669628f9655",
+      "seen_at": "2026-12-15T17:04:36.462053+00:00"
     }
   ],
-  "last_run": "2026-12-15T16:33:18.195287+00:00",
-  "total_notified": 15310,
+  "last_run": "2026-12-15T17:04:36.637473+00:00",
+  "total_notified": 15315,
   "channels": {
     "pm-jobs": [
-      "zapply-c64419e1d33c",
-      "url:https://zapply.jobs/l/d/google-140671157203280582",
-      "zapply-e079d4fa1248",
-      "url:https://zapply.jobs/l/d/google-106288580346684102",
-      "zapply-a9b970a275df",
-      "url:https://zapply.jobs/l/d/google-92324973799973574",
       "zapply-a67f2b4b2664",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2027352",
       "zapply-a47a765ffbaf",
@@ -22582,7 +22592,9 @@
       "zapply-f4733c21fac0",
       "url:https://zapply.jobs/l/d/google-120882500187628230",
       "zapply-d56625caa505",
-      "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000125312"
+      "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000125312",
+      "jobright-67145f54eea1",
+      "url:https://jobright.ai/jobs/info/6ae90737a2a252e21942c1a0"
     ],
     "swe-ai-full-time": [
       "jobright-8e679e27a841",
@@ -26328,7 +26340,13 @@
       "simplify-0e681e89-b9ed-4e19-9f6f-acbece0337cc",
       "url:https://actfore.bamboohr.com/careers/58",
       "amazon-10629546",
-      "url:https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program"
+      "url:https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
+      "simplify-d51ac7ba-1adb-449b-b643-897fb4096769",
+      "url:https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737",
+      "simplify-8326d54d-17a2-4729-8fad-9e2f326727ae",
+      "url:https://go.vansh.nyc/21n",
+      "amazon-10629606",
+      "url:https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27140,7 +27158,9 @@
       "jobright-abc6aa149422",
       "url:https://jobright.ai/jobs/info/6b2057f80f54700d3388eacc",
       "jobright-9689e8475cf8",
-      "url:https://jobright.ai/jobs/info/6b20688de336e7f922a2ceaa"
+      "url:https://jobright.ai/jobs/info/6b20688de336e7f922a2ceaa",
+      "jobright-56fe01deb6dc",
+      "url:https://jobright.ai/jobs/info/6b215ac51622c669628f9655"
     ]
   }
 }
