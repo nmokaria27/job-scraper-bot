@@ -21851,10 +21851,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b216e111622c669628fa34c",
       "seen_at": "2026-12-15T19:04:03.102391+00:00"
+    },
+    {
+      "id": "amazon-10630115",
+      "seen_at": "2026-12-15T19:33:01.493173+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630115/product-manager-amazon-leo",
+      "seen_at": "2026-12-15T19:33:01.493469+00:00"
+    },
+    {
+      "id": "amazon-10630152",
+      "seen_at": "2026-12-15T19:33:03.169463+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630152/software-development-engineer-global-operations-ai",
+      "seen_at": "2026-12-15T19:33:03.169811+00:00"
     }
   ],
-  "last_run": "2026-12-15T19:04:03.540962+00:00",
-  "total_notified": 15333,
+  "last_run": "2026-12-15T19:33:06.500979+00:00",
+  "total_notified": 15335,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -22736,7 +22752,9 @@
       "zapply-a23b64f16d45",
       "url:https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0098734",
       "zapply-bdf5246003eb",
-      "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26014311"
+      "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26014311",
+      "amazon-10630115",
+      "url:https://www.amazon.jobs/en/jobs/10630115/product-manager-amazon-leo"
     ],
     "swe-ai-full-time": [
       "jobright-5709fbf399ea",
@@ -26512,7 +26530,9 @@
       "jobright-707189b02c90",
       "url:https://jobright.ai/jobs/info/6b210135cc9b43b09beb734e",
       "jobright-8d307c8fc6a9",
-      "url:https://jobright.ai/jobs/info/6b217080f16ddea9fb4bec28"
+      "url:https://jobright.ai/jobs/info/6b217080f16ddea9fb4bec28",
+      "amazon-10630152",
+      "url:https://www.amazon.jobs/en/jobs/10630152/software-development-engineer-global-operations-ai"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
