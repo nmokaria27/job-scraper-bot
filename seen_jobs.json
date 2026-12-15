@@ -22003,10 +22003,58 @@
     {
       "id": "url:https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582",
       "seen_at": "2026-12-15T20:33:39.445228+00:00"
+    },
+    {
+      "id": "amazon-10630157",
+      "seen_at": "2026-12-15T21:03:52.006794+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630157/product-manager-amazon-leo",
+      "seen_at": "2026-12-15T21:03:52.007235+00:00"
+    },
+    {
+      "id": "zapply-21ba8f906609",
+      "seen_at": "2026-12-15T21:03:53.794917+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-nwis-nw-01677525",
+      "seen_at": "2026-12-15T21:03:53.795402+00:00"
+    },
+    {
+      "id": "jobright-010911e3ab3a",
+      "seen_at": "2026-12-15T21:03:53.795730+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a4733e08204a812e98cb25a",
+      "seen_at": "2026-12-15T21:03:53.796037+00:00"
+    },
+    {
+      "id": "jobright-9fbb543b8185",
+      "seen_at": "2026-12-15T21:03:53.796380+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ac304b20e027c0f3b3a5c48",
+      "seen_at": "2026-12-15T21:03:53.796685+00:00"
+    },
+    {
+      "id": "jobright-e7251fa112c2",
+      "seen_at": "2026-12-15T21:03:53.796995+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b218c337f1a1669054d0caa",
+      "seen_at": "2026-12-15T21:03:53.797317+00:00"
+    },
+    {
+      "id": "jobright-6dc65d3ea024",
+      "seen_at": "2026-12-15T21:03:57.709373+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b218d3e7f1a1669054d0d3c",
+      "seen_at": "2026-12-15T21:03:57.709760+00:00"
     }
   ],
-  "last_run": "2026-12-15T20:33:42.381907+00:00",
-  "total_notified": 15353,
+  "last_run": "2026-12-15T21:03:57.913821+00:00",
+  "total_notified": 15359,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -22894,7 +22942,9 @@
       "jobright-4d5fc25d3e03",
       "url:https://jobright.ai/jobs/info/6b21876d3313803f2057e3bd",
       "simplify-12ecfd1e-df07-4e24-8a9d-5eb1aa2a836d",
-      "url:https://austincapitalbank.applytojob.com/apply/TFRMWgN97t/Product-Manager"
+      "url:https://austincapitalbank.applytojob.com/apply/TFRMWgN97t/Product-Manager",
+      "amazon-10630157",
+      "url:https://www.amazon.jobs/en/jobs/10630157/product-manager-amazon-leo"
     ],
     "swe-ai-full-time": [
       "simplify-f74568a9-19a0-4465-b8c9-13309d11b990",
@@ -26696,7 +26746,15 @@
       "simplify-80572814-4c6d-4de3-8ca5-d7d664d027e5",
       "url:https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
       "simplify-5f4c313d-46fd-4741-b65c-70dbde4a0693",
-      "url:https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582"
+      "url:https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582",
+      "zapply-21ba8f906609",
+      "url:https://zapply.jobs/l/d/workday-nwis-nw-01677525",
+      "jobright-010911e3ab3a",
+      "url:https://jobright.ai/jobs/info/6a4733e08204a812e98cb25a",
+      "jobright-9fbb543b8185",
+      "url:https://jobright.ai/jobs/info/6ac304b20e027c0f3b3a5c48",
+      "jobright-e7251fa112c2",
+      "url:https://jobright.ai/jobs/info/6b218c337f1a1669054d0caa"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27520,7 +27578,9 @@
       "jobright-4f79872fee13",
       "url:https://jobright.ai/jobs/info/6b2182967f1a1669054d018d",
       "jobright-fcb0684e42b4",
-      "url:https://jobright.ai/jobs/info/6b21888af16ddea9fb4bff2d"
+      "url:https://jobright.ai/jobs/info/6b21888af16ddea9fb4bff2d",
+      "jobright-6dc65d3ea024",
+      "url:https://jobright.ai/jobs/info/6b218d3e7f1a1669054d0d3c"
     ]
   }
 }
