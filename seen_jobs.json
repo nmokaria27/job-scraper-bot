@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-ffcee497c3c4",
-      "seen_at": "2026-11-15T03:01:49.129637+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac14c8cd9621c5b28398f04",
-      "seen_at": "2026-11-15T03:01:49.130206+00:00"
-    },
-    {
-      "id": "jobright-252eee4244bf",
-      "seen_at": "2026-11-15T03:01:49.130668+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6acfaba7c9f40bec907fd659",
-      "seen_at": "2026-11-15T03:01:49.131124+00:00"
-    },
-    {
       "id": "jobright-ed1a81b9f4db",
       "seen_at": "2026-11-15T11:01:06.590192+00:00"
     },
@@ -21483,10 +21467,58 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b20688de336e7f922a2ceaa",
       "seen_at": "2026-12-15T03:05:03.287409+00:00"
+    },
+    {
+      "id": "simplify-95ed956b-cce6-4ac7-92e6-4710d56abf6d",
+      "seen_at": "2026-12-15T03:34:57.061148+00:00"
+    },
+    {
+      "id": "url:https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533",
+      "seen_at": "2026-12-15T03:34:57.061648+00:00"
+    },
+    {
+      "id": "simplify-749aab2d-ad04-40a1-a340-417ea0780a0b",
+      "seen_at": "2026-12-15T03:34:57.062108+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/20Y",
+      "seen_at": "2026-12-15T03:34:57.062467+00:00"
+    },
+    {
+      "id": "simplify-e951f35f-b0c7-4246-8558-4195a603fe16",
+      "seen_at": "2026-12-15T03:34:57.062841+00:00"
+    },
+    {
+      "id": "url:https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633",
+      "seen_at": "2026-12-15T03:34:57.063191+00:00"
+    },
+    {
+      "id": "simplify-4b60950a-bfc6-486f-aeb2-81d33f8bc2a6",
+      "seen_at": "2026-12-15T03:34:57.063541+00:00"
+    },
+    {
+      "id": "url:https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000",
+      "seen_at": "2026-12-15T03:34:57.063893+00:00"
+    },
+    {
+      "id": "simplify-99862a1c-0ee4-48da-b1f2-cedb287f4aa1",
+      "seen_at": "2026-12-15T03:34:57.064234+00:00"
+    },
+    {
+      "id": "url:https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100",
+      "seen_at": "2026-12-15T03:34:57.064567+00:00"
+    },
+    {
+      "id": "lever-palantir-8ed92b23-7e85-4659-84fb-87229d35632c",
+      "seen_at": "2026-12-15T03:34:57.064919+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+      "seen_at": "2026-12-15T03:34:57.065263+00:00"
     }
   ],
-  "last_run": "2026-12-15T03:05:03.564616+00:00",
-  "total_notified": 15273,
+  "last_run": "2026-12-15T03:34:59.255881+00:00",
+  "total_notified": 15279,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -22357,10 +22389,6 @@
       "url:https://jobright.ai/jobs/info/6b2071664ae9a950287bd71f"
     ],
     "swe-ai-full-time": [
-      "jobright-ffcee497c3c4",
-      "url:https://jobright.ai/jobs/info/6ac14c8cd9621c5b28398f04",
-      "jobright-252eee4244bf",
-      "url:https://jobright.ai/jobs/info/6acfaba7c9f40bec907fd659",
       "jobright-ed1a81b9f4db",
       "url:https://jobright.ai/jobs/info/6af77cf1e3d8d612bf424156",
       "jobright-5ee96f1fd675",
@@ -26058,7 +26086,19 @@
       "jobright-4fd3e2cd685b",
       "url:https://jobright.ai/jobs/info/6b207f71b85f755e2216f116",
       "ashby-openai-e9551d67-d247-483f-8e5b-1d6002ce9f3a",
-      "url:https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a"
+      "url:https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+      "simplify-95ed956b-cce6-4ac7-92e6-4710d56abf6d",
+      "url:https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533",
+      "simplify-749aab2d-ad04-40a1-a340-417ea0780a0b",
+      "url:https://go.vansh.nyc/20Y",
+      "simplify-e951f35f-b0c7-4246-8558-4195a603fe16",
+      "url:https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633",
+      "simplify-4b60950a-bfc6-486f-aeb2-81d33f8bc2a6",
+      "url:https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000",
+      "simplify-99862a1c-0ee4-48da-b1f2-cedb287f4aa1",
+      "url:https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100",
+      "lever-palantir-8ed92b23-7e85-4659-84fb-87229d35632c",
+      "url:https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
