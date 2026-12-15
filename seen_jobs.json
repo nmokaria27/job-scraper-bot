@@ -21635,10 +21635,58 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10629327/embedded-software-engineer-amazon-leo",
       "seen_at": "2026-12-15T15:33:12.264385+00:00"
+    },
+    {
+      "id": "zapply-d56625caa505",
+      "seen_at": "2026-12-15T16:03:23.390601+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000125312",
+      "seen_at": "2026-12-15T16:03:23.390993+00:00"
+    },
+    {
+      "id": "simplify-20d7fcf9-c84a-4f61-a2e0-6c847a06cd33",
+      "seen_at": "2026-12-15T16:03:25.165201+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3",
+      "seen_at": "2026-12-15T16:03:25.165638+00:00"
+    },
+    {
+      "id": "simplify-cebacf2d-c315-44ec-bc51-8dc5ba91dbbe",
+      "seen_at": "2026-12-15T16:03:25.166008+00:00"
+    },
+    {
+      "id": "url:https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail",
+      "seen_at": "2026-12-15T16:03:25.166367+00:00"
+    },
+    {
+      "id": "jobright-54e638715d71",
+      "seen_at": "2026-12-15T16:03:25.166743+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae8dc15061d6d7ff3d7ddd2",
+      "seen_at": "2026-12-15T16:03:25.167110+00:00"
+    },
+    {
+      "id": "jobright-7fcc8cfc44f8",
+      "seen_at": "2026-12-15T16:03:25.167476+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a74b2f4bb6ca93ae560b521",
+      "seen_at": "2026-12-15T16:03:25.167826+00:00"
+    },
+    {
+      "id": "amazon-10629426",
+      "seen_at": "2026-12-15T16:03:25.168184+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629426/applied-scientist-center-for-quantum-computing-cqc",
+      "seen_at": "2026-12-15T16:03:25.168533+00:00"
     }
   ],
-  "last_run": "2026-12-15T15:33:14.751713+00:00",
-  "total_notified": 15302,
+  "last_run": "2026-12-15T16:03:28.507328+00:00",
+  "total_notified": 15308,
   "channels": {
     "pm-jobs": [
       "zapply-c64419e1d33c",
@@ -22516,7 +22564,9 @@
       "zapply-d68b40d44d0f",
       "url:https://zapply.jobs/l/d/google-82527136564290246",
       "zapply-f4733c21fac0",
-      "url:https://zapply.jobs/l/d/google-120882500187628230"
+      "url:https://zapply.jobs/l/d/google-120882500187628230",
+      "zapply-d56625caa505",
+      "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000125312"
     ],
     "swe-ai-full-time": [
       "jobright-8e679e27a841",
@@ -26248,7 +26298,17 @@
       "amazon-10629331",
       "url:https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform",
       "gradtracker-235822e14e52",
-      "url:https://www.amazon.jobs/en/jobs/10629327/embedded-software-engineer-amazon-leo"
+      "url:https://www.amazon.jobs/en/jobs/10629327/embedded-software-engineer-amazon-leo",
+      "simplify-20d7fcf9-c84a-4f61-a2e0-6c847a06cd33",
+      "url:https://ats.rippling.com/walden-robotics/jobs/79d3b808-9763-4028-880e-30b5487af9d3",
+      "simplify-cebacf2d-c315-44ec-bc51-8dc5ba91dbbe",
+      "url:https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail",
+      "jobright-54e638715d71",
+      "url:https://jobright.ai/jobs/info/6ae8dc15061d6d7ff3d7ddd2",
+      "jobright-7fcc8cfc44f8",
+      "url:https://jobright.ai/jobs/info/6a74b2f4bb6ca93ae560b521",
+      "amazon-10629426",
+      "url:https://www.amazon.jobs/en/jobs/10629426/applied-scientist-center-for-quantum-computing-cqc"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
