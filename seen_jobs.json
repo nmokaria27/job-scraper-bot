@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-8e679e27a841",
-      "seen_at": "2026-11-15T18:01:11.022752+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a5fde616e0c3c7c7d3d9a52",
-      "seen_at": "2026-11-15T18:01:11.023428+00:00"
-    },
-    {
       "id": "jobright-5709fbf399ea",
       "seen_at": "2026-11-15T20:01:10.125426+00:00"
     },
@@ -21789,7 +21781,7 @@
       "seen_at": "2026-12-15T18:03:24.453510+00:00"
     }
   ],
-  "last_run": "2026-12-15T18:03:24.612933+00:00",
+  "last_run": "2026-12-15T18:33:16.876261+00:00",
   "total_notified": 15324,
   "channels": {
     "pm-jobs": [
@@ -22673,8 +22665,6 @@
       "url:https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0098734"
     ],
     "swe-ai-full-time": [
-      "jobright-8e679e27a841",
-      "url:https://jobright.ai/jobs/info/6a5fde616e0c3c7c7d3d9a52",
       "jobright-5709fbf399ea",
       "url:https://jobright.ai/jobs/info/6a6ce063ca1f933846601306",
       "simplify-f74568a9-19a0-4465-b8c9-13309d11b990",
