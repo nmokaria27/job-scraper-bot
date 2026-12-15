@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-nvidia-JR2023537",
-      "seen_at": "2026-11-15T14:31:05.054271+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Product-Management-and-Configuration-Engineer_JR2023537",
-      "seen_at": "2026-11-15T14:31:05.054761+00:00"
-    },
-    {
       "id": "zapply-c64419e1d33c",
       "seen_at": "2026-11-15T16:31:12.904184+00:00"
     },
@@ -21611,14 +21603,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a2d8018fc0644749054c588",
       "seen_at": "2026-12-15T14:03:41.955718+00:00"
+    },
+    {
+      "id": "greenhouse-dropbox-8415561",
+      "seen_at": "2026-12-15T15:03:23.004217+00:00"
+    },
+    {
+      "id": "url:https://jobs.dropbox.com/listing/8415561",
+      "seen_at": "2026-12-15T15:03:23.004554+00:00"
+    },
+    {
+      "id": "amazon-10629323",
+      "seen_at": "2026-12-15T15:03:23.004851+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw",
+      "seen_at": "2026-12-15T15:03:23.005109+00:00"
+    },
+    {
+      "id": "amazon-10629331",
+      "seen_at": "2026-12-15T15:03:23.005363+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform",
+      "seen_at": "2026-12-15T15:03:23.005598+00:00"
     }
   ],
-  "last_run": "2026-12-15T14:33:31.582658+00:00",
-  "total_notified": 15298,
+  "last_run": "2026-12-15T15:03:26.513739+00:00",
+  "total_notified": 15301,
   "channels": {
     "pm-jobs": [
-      "workday-nvidia-JR2023537",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Product-Management-and-Configuration-Engineer_JR2023537",
       "zapply-c64419e1d33c",
       "url:https://zapply.jobs/l/d/google-140671157203280582",
       "zapply-e079d4fa1248",
@@ -26218,7 +26232,13 @@
       "simplify-b668116e-acb7-48b8-b11d-76ed8165d869",
       "url:https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application",
       "jobright-2d06236ba9c3",
-      "url:https://jobright.ai/jobs/info/6a2d8018fc0644749054c588"
+      "url:https://jobright.ai/jobs/info/6a2d8018fc0644749054c588",
+      "greenhouse-dropbox-8415561",
+      "url:https://jobs.dropbox.com/listing/8415561",
+      "amazon-10629323",
+      "url:https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw",
+      "amazon-10629331",
+      "url:https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
