@@ -21779,10 +21779,82 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10629830/financial-analyst-na-amzl-central-finance",
       "seen_at": "2026-12-15T18:03:24.453510+00:00"
+    },
+    {
+      "id": "zapply-bdf5246003eb",
+      "seen_at": "2026-12-15T19:03:58.048859+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26014311",
+      "seen_at": "2026-12-15T19:03:58.049254+00:00"
+    },
+    {
+      "id": "ashby-openai-f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "seen_at": "2026-12-15T19:03:59.657954+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "seen_at": "2026-12-15T19:03:59.658418+00:00"
+    },
+    {
+      "id": "jobright-5060160e6c02",
+      "seen_at": "2026-12-15T19:03:59.658762+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2174e03313803f2057d69d",
+      "seen_at": "2026-12-15T19:03:59.659085+00:00"
+    },
+    {
+      "id": "jobright-c3b944fde834",
+      "seen_at": "2026-12-15T19:03:59.659438+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2170e67f1a1669054cf526",
+      "seen_at": "2026-12-15T19:03:59.659791+00:00"
+    },
+    {
+      "id": "amazon-10630095",
+      "seen_at": "2026-12-15T19:03:59.660116+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630095/software-development-engineer-ai-ml",
+      "seen_at": "2026-12-15T19:03:59.660435+00:00"
+    },
+    {
+      "id": "jobright-0d2d6ef89d2e",
+      "seen_at": "2026-12-15T19:03:59.660744+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2170e83313803f2057d332",
+      "seen_at": "2026-12-15T19:03:59.661045+00:00"
+    },
+    {
+      "id": "jobright-707189b02c90",
+      "seen_at": "2026-12-15T19:03:59.661376+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b210135cc9b43b09beb734e",
+      "seen_at": "2026-12-15T19:03:59.661694+00:00"
+    },
+    {
+      "id": "jobright-8d307c8fc6a9",
+      "seen_at": "2026-12-15T19:03:59.662013+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b217080f16ddea9fb4bec28",
+      "seen_at": "2026-12-15T19:03:59.662337+00:00"
+    },
+    {
+      "id": "jobright-a62556a81eaa",
+      "seen_at": "2026-12-15T19:04:03.101965+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b216e111622c669628fa34c",
+      "seen_at": "2026-12-15T19:04:03.102391+00:00"
     }
   ],
-  "last_run": "2026-12-15T18:33:16.876261+00:00",
-  "total_notified": 15324,
+  "last_run": "2026-12-15T19:04:03.540962+00:00",
+  "total_notified": 15333,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -22662,7 +22734,9 @@
       "zapply-6b83cab9a08e",
       "url:https://zapply.jobs/l/d/workday-synnex-tdsynnexcareers-R58385",
       "zapply-a23b64f16d45",
-      "url:https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0098734"
+      "url:https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0098734",
+      "zapply-bdf5246003eb",
+      "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26014311"
     ],
     "swe-ai-full-time": [
       "jobright-5709fbf399ea",
@@ -26424,7 +26498,21 @@
       "jobright-5113cae9a532",
       "url:https://jobright.ai/jobs/info/6b216abbf16ddea9fb4be4a1",
       "jobright-a4385db6a6b8",
-      "url:https://jobright.ai/jobs/info/6b215fe7232bf49fe2e70d63"
+      "url:https://jobright.ai/jobs/info/6b215fe7232bf49fe2e70d63",
+      "ashby-openai-f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "url:https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "jobright-5060160e6c02",
+      "url:https://jobright.ai/jobs/info/6b2174e03313803f2057d69d",
+      "jobright-c3b944fde834",
+      "url:https://jobright.ai/jobs/info/6b2170e67f1a1669054cf526",
+      "amazon-10630095",
+      "url:https://www.amazon.jobs/en/jobs/10630095/software-development-engineer-ai-ml",
+      "jobright-0d2d6ef89d2e",
+      "url:https://jobright.ai/jobs/info/6b2170e83313803f2057d332",
+      "jobright-707189b02c90",
+      "url:https://jobright.ai/jobs/info/6b210135cc9b43b09beb734e",
+      "jobright-8d307c8fc6a9",
+      "url:https://jobright.ai/jobs/info/6b217080f16ddea9fb4bec28"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27240,7 +27328,9 @@
       "jobright-56fe01deb6dc",
       "url:https://jobright.ai/jobs/info/6b215ac51622c669628f9655",
       "amazon-10629830",
-      "url:https://www.amazon.jobs/en/jobs/10629830/financial-analyst-na-amzl-central-finance"
+      "url:https://www.amazon.jobs/en/jobs/10629830/financial-analyst-na-amzl-central-finance",
+      "jobright-a62556a81eaa",
+      "url:https://jobright.ai/jobs/info/6b216e111622c669628fa34c"
     ]
   }
 }
