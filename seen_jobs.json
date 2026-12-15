@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-b2bc10e6d07e",
-      "seen_at": "2026-11-14T23:31:02.712363+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-twitch-8943553002",
-      "seen_at": "2026-11-14T23:31:02.712776+00:00"
-    },
-    {
       "id": "workday-nvidia-JR2026129",
       "seen_at": "2026-11-15T00:31:09.742395+00:00"
     },
@@ -21307,10 +21299,50 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173579",
       "seen_at": "2026-12-14T23:32:52.503298+00:00"
+    },
+    {
+      "id": "greenhouse-robinhood-8477674",
+      "seen_at": "2026-12-15T00:03:09.607262+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8477674",
+      "seen_at": "2026-12-15T00:03:09.607556+00:00"
+    },
+    {
+      "id": "jobright-45027fea3a8e",
+      "seen_at": "2026-12-15T00:03:09.607807+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b20679bcc9b43b09beb5601",
+      "seen_at": "2026-12-15T00:03:09.608025+00:00"
+    },
+    {
+      "id": "jobright-8e6307d0ee7b",
+      "seen_at": "2026-12-15T00:03:09.608231+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2067760f54700d3388efef",
+      "seen_at": "2026-12-15T00:03:09.608420+00:00"
+    },
+    {
+      "id": "jobright-effdbc1649f1",
+      "seen_at": "2026-12-15T00:03:09.608605+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b206a24cc9b43b09beb56ea",
+      "seen_at": "2026-12-15T00:03:09.608781+00:00"
+    },
+    {
+      "id": "applyguy-1b16e98f-8241-4803-b604-c635656efb43",
+      "seen_at": "2026-12-15T00:03:09.608968+00:00"
+    },
+    {
+      "id": "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106",
+      "seen_at": "2026-12-15T00:03:09.609135+00:00"
     }
   ],
-  "last_run": "2026-12-14T23:32:54.757665+00:00",
-  "total_notified": 15246,
+  "last_run": "2026-12-15T00:03:11.317517+00:00",
+  "total_notified": 15251,
   "channels": {
     "pm-jobs": [
       "jobright-bf65f6b2cd4d",
@@ -22177,8 +22209,6 @@
       "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047779"
     ],
     "swe-ai-full-time": [
-      "zapply-b2bc10e6d07e",
-      "url:https://zapply.jobs/l/d/greenhouse-twitch-8943553002",
       "workday-nvidia-JR2026129",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Framework-Communications-Engineer---New-College-Grad-2026_JR2026129-1",
       "jobright-f535c7479f9f",
@@ -25842,7 +25872,17 @@
       "jobright-f6d63ceff9b7",
       "url:https://jobright.ai/jobs/info/6b2058c3b60c288f0739c8be",
       "zapply-7fd1e3985f83",
-      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173579"
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173579",
+      "greenhouse-robinhood-8477674",
+      "url:https://boards.greenhouse.io/robinhood/jobs/8477674",
+      "jobright-45027fea3a8e",
+      "url:https://jobright.ai/jobs/info/6b20679bcc9b43b09beb5601",
+      "jobright-8e6307d0ee7b",
+      "url:https://jobright.ai/jobs/info/6b2067760f54700d3388efef",
+      "jobright-effdbc1649f1",
+      "url:https://jobright.ai/jobs/info/6b206a24cc9b43b09beb56ea",
+      "applyguy-1b16e98f-8241-4803-b604-c635656efb43",
+      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Jr-Software-Developer-Engineer_R0178106"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
