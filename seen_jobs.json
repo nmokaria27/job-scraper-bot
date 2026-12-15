@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-f74568a9-19a0-4465-b8c9-13309d11b990",
-      "seen_at": "2026-11-15T21:31:03.772697+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1zZ",
-      "seen_at": "2026-11-15T21:31:03.773138+00:00"
-    },
-    {
-      "id": "amazon-10604856",
-      "seen_at": "2026-11-15T21:31:03.773480+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10604856/software-development-engineer-agentic-ai-velocity-labs",
-      "seen_at": "2026-11-15T21:31:03.773777+00:00"
-    },
-    {
-      "id": "simplify-11e2ec03-8f65-4c19-b392-e9d523c3e8ef",
-      "seen_at": "2026-11-15T21:31:03.774074+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1A0",
-      "seen_at": "2026-11-15T21:31:03.774343+00:00"
-    },
-    {
       "id": "jobright-36afa6c1108c",
       "seen_at": "2026-11-16T00:31:22.801544+00:00"
     },
@@ -22059,10 +22035,82 @@
     {
       "id": "url:https://go.vansh.nyc/21F",
       "seen_at": "2026-12-15T21:33:05.781731+00:00"
+    },
+    {
+      "id": "zapply-6313a53a9802",
+      "seen_at": "2026-12-15T22:03:15.762135+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2022366",
+      "seen_at": "2026-12-15T22:03:15.762437+00:00"
+    },
+    {
+      "id": "jobright-26e264056065",
+      "seen_at": "2026-12-15T22:03:15.762715+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21a3f77f1a1669054d1b0c",
+      "seen_at": "2026-12-15T22:03:15.762986+00:00"
+    },
+    {
+      "id": "jobright-0d85337064c7",
+      "seen_at": "2026-12-15T22:03:17.595922+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a534f5d8576ec69c014f57f",
+      "seen_at": "2026-12-15T22:03:17.596259+00:00"
+    },
+    {
+      "id": "applyguy-4b5c1160-fd64-4325-bf80-4083e8ce761a",
+      "seen_at": "2026-12-15T22:03:17.596566+00:00"
+    },
+    {
+      "id": "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244",
+      "seen_at": "2026-12-15T22:03:17.596841+00:00"
+    },
+    {
+      "id": "workday-nvidia-JR2017083",
+      "seen_at": "2026-12-15T22:03:17.597120+00:00"
+    },
+    {
+      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083",
+      "seen_at": "2026-12-15T22:03:17.597359+00:00"
+    },
+    {
+      "id": "jobright-03e389707e3c",
+      "seen_at": "2026-12-15T22:03:17.597613+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b219db47f1a1669054d1729",
+      "seen_at": "2026-12-15T22:03:17.597871+00:00"
+    },
+    {
+      "id": "jobright-8c4587400704",
+      "seen_at": "2026-12-15T22:03:17.598110+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21a017232bf49fe2e73e3f",
+      "seen_at": "2026-12-15T22:03:17.598338+00:00"
+    },
+    {
+      "id": "jobright-fd53fc48fa5b",
+      "seen_at": "2026-12-15T22:03:24.036600+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21a4427f1a1669054d1b62",
+      "seen_at": "2026-12-15T22:03:24.036912+00:00"
+    },
+    {
+      "id": "jobright-be98b431cf9e",
+      "seen_at": "2026-12-15T22:03:24.037191+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2199d6f16ddea9fb4c0bdc",
+      "seen_at": "2026-12-15T22:03:24.037431+00:00"
     }
   ],
-  "last_run": "2026-12-15T21:33:07.889382+00:00",
-  "total_notified": 15360,
+  "last_run": "2026-12-15T22:03:24.781586+00:00",
+  "total_notified": 15369,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -22952,15 +23000,13 @@
       "simplify-12ecfd1e-df07-4e24-8a9d-5eb1aa2a836d",
       "url:https://austincapitalbank.applytojob.com/apply/TFRMWgN97t/Product-Manager",
       "amazon-10630157",
-      "url:https://www.amazon.jobs/en/jobs/10630157/product-manager-amazon-leo"
+      "url:https://www.amazon.jobs/en/jobs/10630157/product-manager-amazon-leo",
+      "zapply-6313a53a9802",
+      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2022366",
+      "jobright-26e264056065",
+      "url:https://jobright.ai/jobs/info/6b21a3f77f1a1669054d1b0c"
     ],
     "swe-ai-full-time": [
-      "simplify-f74568a9-19a0-4465-b8c9-13309d11b990",
-      "url:https://go.vansh.nyc/1zZ",
-      "amazon-10604856",
-      "url:https://www.amazon.jobs/en/jobs/10604856/software-development-engineer-agentic-ai-velocity-labs",
-      "simplify-11e2ec03-8f65-4c19-b392-e9d523c3e8ef",
-      "url:https://go.vansh.nyc/1A0",
       "jobright-36afa6c1108c",
       "url:https://jobright.ai/jobs/info/6af79ecfc7349029d7097ba0",
       "greenhouse-xai-5295932007",
@@ -26764,7 +26810,17 @@
       "jobright-e7251fa112c2",
       "url:https://jobright.ai/jobs/info/6b218c337f1a1669054d0caa",
       "simplify-23003d87-ae58-4b2b-88f1-b77014568d0d",
-      "url:https://go.vansh.nyc/21F"
+      "url:https://go.vansh.nyc/21F",
+      "jobright-0d85337064c7",
+      "url:https://jobright.ai/jobs/info/6a534f5d8576ec69c014f57f",
+      "applyguy-4b5c1160-fd64-4325-bf80-4083e8ce761a",
+      "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735244",
+      "workday-nvidia-JR2017083",
+      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083",
+      "jobright-03e389707e3c",
+      "url:https://jobright.ai/jobs/info/6b219db47f1a1669054d1729",
+      "jobright-8c4587400704",
+      "url:https://jobright.ai/jobs/info/6b21a017232bf49fe2e73e3f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27590,7 +27646,11 @@
       "jobright-fcb0684e42b4",
       "url:https://jobright.ai/jobs/info/6b21888af16ddea9fb4bff2d",
       "jobright-6dc65d3ea024",
-      "url:https://jobright.ai/jobs/info/6b218d3e7f1a1669054d0d3c"
+      "url:https://jobright.ai/jobs/info/6b218d3e7f1a1669054d0d3c",
+      "jobright-fd53fc48fa5b",
+      "url:https://jobright.ai/jobs/info/6b21a4427f1a1669054d1b62",
+      "jobright-be98b431cf9e",
+      "url:https://jobright.ai/jobs/info/6b2199d6f16ddea9fb4c0bdc"
     ]
   }
 }
