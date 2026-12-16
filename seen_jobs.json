@@ -22411,10 +22411,34 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce",
       "seen_at": "2026-12-16T02:33:01.485234+00:00"
+    },
+    {
+      "id": "amazon-10630503",
+      "seen_at": "2026-12-16T03:03:13.833040+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630503/technical-program-manager-global-systems-integration",
+      "seen_at": "2026-12-16T03:03:13.833285+00:00"
+    },
+    {
+      "id": "simplify-185cc5fc-d8d0-48d4-a243-58dd6784f750",
+      "seen_at": "2026-12-16T03:03:15.381260+00:00"
+    },
+    {
+      "id": "url:https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+      "seen_at": "2026-12-16T03:03:15.381567+00:00"
+    },
+    {
+      "id": "jobright-9e5830cdab34",
+      "seen_at": "2026-12-16T03:03:15.381798+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21deb2f16ddea9fb4c36f5",
+      "seen_at": "2026-12-16T03:03:15.382014+00:00"
     }
   ],
-  "last_run": "2026-12-16T02:33:03.766159+00:00",
-  "total_notified": 15408,
+  "last_run": "2026-12-16T03:03:18.334756+00:00",
+  "total_notified": 15411,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -23316,7 +23340,9 @@
       "zapply-e86ad8707bf0",
       "url:https://zapply.jobs/l/d/apple-200699962",
       "amazon-10630493",
-      "url:https://www.amazon.jobs/en/jobs/10630493/technical-program-manager-aws-availability-product-team"
+      "url:https://www.amazon.jobs/en/jobs/10630493/technical-program-manager-aws-availability-product-team",
+      "amazon-10630503",
+      "url:https://www.amazon.jobs/en/jobs/10630503/technical-program-manager-global-systems-integration"
     ],
     "swe-ai-full-time": [
       "greenhouse-xai-5295932007",
@@ -27194,7 +27220,11 @@
       "jobright-d5e4cd64ba4d",
       "url:https://jobright.ai/jobs/info/6b21d01e3313803f2058162a",
       "amazon-10630497",
-      "url:https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce"
+      "url:https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce",
+      "simplify-185cc5fc-d8d0-48d4-a243-58dd6784f750",
+      "url:https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+      "jobright-9e5830cdab34",
+      "url:https://jobright.ai/jobs/info/6b21deb2f16ddea9fb4c36f5"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
