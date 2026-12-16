@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-82b65891ac72",
-      "seen_at": "2026-11-16T19:01:30.139595+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac993146355f8776ff196ac",
-      "seen_at": "2026-11-16T19:01:30.139920+00:00"
-    },
-    {
-      "id": "jobright-20a9c6b22440",
-      "seen_at": "2026-11-16T19:01:30.140183+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb3e355305ed998d91b832",
-      "seen_at": "2026-11-16T19:01:30.140433+00:00"
-    },
-    {
-      "id": "amazon-10604721",
-      "seen_at": "2026-11-16T19:01:30.140662+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10604721/software-dev-engineer-amazon-ai-at-work",
-      "seen_at": "2026-11-16T19:01:30.140868+00:00"
-    },
-    {
-      "id": "greenhouse-robinhood-8385931",
-      "seen_at": "2026-11-16T19:01:30.141067+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8385931",
-      "seen_at": "2026-11-16T19:01:30.141251+00:00"
-    },
-    {
-      "id": "jobright-c69aa24133b8",
-      "seen_at": "2026-11-16T19:01:30.141450+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb3eec7f9ead6668ea002f",
-      "seen_at": "2026-11-16T19:01:30.141635+00:00"
-    },
-    {
-      "id": "jobright-715bbc338e44",
-      "seen_at": "2026-11-16T19:01:35.563496+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa96b6f28e24cb38513a512",
-      "seen_at": "2026-11-16T19:01:35.563756+00:00"
-    },
-    {
       "id": "jobright-7921dae8d1a0",
       "seen_at": "2026-11-16T20:01:31.481427+00:00"
     },
@@ -22547,14 +22499,20 @@
     {
       "id": "url:https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602",
       "seen_at": "2026-12-16T19:03:39.926455+00:00"
+    },
+    {
+      "id": "gradtracker-7efd776a5f1a",
+      "seen_at": "2026-12-16T19:33:44.724351+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team",
+      "seen_at": "2026-12-16T19:33:44.724659+00:00"
     }
   ],
-  "last_run": "2026-12-16T19:03:45.641502+00:00",
-  "total_notified": 15459,
+  "last_run": "2026-12-16T19:33:48.426758+00:00",
+  "total_notified": 15460,
   "channels": {
     "pm-jobs": [
-      "jobright-715bbc338e44",
-      "url:https://jobright.ai/jobs/info/6aa96b6f28e24cb38513a512",
       "zapply-a862db9254c8",
       "url:https://zapply.jobs/l/d/workday-jj-jj-R-102895",
       "zapply-237cb1712d81",
@@ -23449,16 +23407,6 @@
       "url:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103087"
     ],
     "swe-ai-full-time": [
-      "jobright-82b65891ac72",
-      "url:https://jobright.ai/jobs/info/6ac993146355f8776ff196ac",
-      "jobright-20a9c6b22440",
-      "url:https://jobright.ai/jobs/info/6afb3e355305ed998d91b832",
-      "amazon-10604721",
-      "url:https://www.amazon.jobs/en/jobs/10604721/software-dev-engineer-amazon-ai-at-work",
-      "greenhouse-robinhood-8385931",
-      "url:https://boards.greenhouse.io/robinhood/jobs/8385931",
-      "jobright-c69aa24133b8",
-      "url:https://jobright.ai/jobs/info/6afb3eec7f9ead6668ea002f",
       "jobright-7921dae8d1a0",
       "url:https://jobright.ai/jobs/info/6afb3931484fef921e04908b",
       "amazon-10606504",
@@ -27356,7 +27304,9 @@
       "jobright-84562da06a9c",
       "url:https://jobright.ai/jobs/info/6ad90a3a950ef68d5184d6e4",
       "applyguy-193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
-      "url:https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602"
+      "url:https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602",
+      "gradtracker-7efd776a5f1a",
+      "url:https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
