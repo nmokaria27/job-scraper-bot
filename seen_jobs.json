@@ -22259,10 +22259,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b21bd33232bf49fe2e75148",
       "seen_at": "2026-12-16T00:03:27.903104+00:00"
+    },
+    {
+      "id": "simplify-f41dd550-f235-4648-9c05-2b8594a6430f",
+      "seen_at": "2026-12-16T00:33:33.938483+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
+      "seen_at": "2026-12-16T00:33:33.938770+00:00"
+    },
+    {
+      "id": "simplify-3c222153-1f4b-4b61-8f0a-736ee05f66d1",
+      "seen_at": "2026-12-16T00:33:33.939001+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/21U",
+      "seen_at": "2026-12-16T00:33:33.939231+00:00"
+    },
+    {
+      "id": "simplify-ed6aec39-22be-415b-9bd0-3e1d27c07473",
+      "seen_at": "2026-12-16T00:33:33.939440+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/spacex/jobs/8987261002",
+      "seen_at": "2026-12-16T00:33:33.939636+00:00"
+    },
+    {
+      "id": "applyguy-7fd6d372-5666-4714-ad4a-a1b42d2a3e0a",
+      "seen_at": "2026-12-16T00:33:33.939823+00:00"
+    },
+    {
+      "id": "url:https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
+      "seen_at": "2026-12-16T00:33:33.940006+00:00"
     }
   ],
-  "last_run": "2026-12-16T00:03:28.288318+00:00",
-  "total_notified": 15388,
+  "last_run": "2026-12-16T00:33:38.796821+00:00",
+  "total_notified": 15392,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -27008,7 +27040,15 @@
       "jobright-e77174f9fdc8",
       "url:https://jobright.ai/jobs/info/6b21b709232bf49fe2e74d84",
       "applyguy-e3f3f719-146b-419e-a2e2-56b0ab7d0998",
-      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710"
+      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710",
+      "simplify-f41dd550-f235-4648-9c05-2b8594a6430f",
+      "url:https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
+      "simplify-3c222153-1f4b-4b61-8f0a-736ee05f66d1",
+      "url:https://go.vansh.nyc/21U",
+      "simplify-ed6aec39-22be-415b-9bd0-3e1d27c07473",
+      "url:https://boards.greenhouse.io/spacex/jobs/8987261002",
+      "applyguy-7fd6d372-5666-4714-ad4a-a1b42d2a3e0a",
+      "url:https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
