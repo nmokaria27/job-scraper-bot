@@ -22355,10 +22355,58 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630479/software-development-engineer",
       "seen_at": "2026-12-16T01:33:09.969561+00:00"
+    },
+    {
+      "id": "amazon-10630493",
+      "seen_at": "2026-12-16T02:03:34.307132+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630493/technical-program-manager-aws-availability-product-team",
+      "seen_at": "2026-12-16T02:03:34.307580+00:00"
+    },
+    {
+      "id": "jobright-89eaab383a40",
+      "seen_at": "2026-12-16T02:03:36.360827+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21dbb07f1a1669054d3d3a",
+      "seen_at": "2026-12-16T02:03:36.361402+00:00"
+    },
+    {
+      "id": "jobright-2f24f2e18ed7",
+      "seen_at": "2026-12-16T02:03:36.361828+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21c5a37f1a1669054d333d",
+      "seen_at": "2026-12-16T02:03:36.362235+00:00"
+    },
+    {
+      "id": "jobright-275e602a4fcc",
+      "seen_at": "2026-12-16T02:03:36.362623+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aee206be0c9de7b05f8a91d",
+      "seen_at": "2026-12-16T02:03:36.363003+00:00"
+    },
+    {
+      "id": "jobright-d5e4cd64ba4d",
+      "seen_at": "2026-12-16T02:03:36.363382+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21d01e3313803f2058162a",
+      "seen_at": "2026-12-16T02:03:36.363748+00:00"
+    },
+    {
+      "id": "jobright-f34707e3803d",
+      "seen_at": "2026-12-16T02:03:40.125069+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b319a1cfd1407e7fe1512",
+      "seen_at": "2026-12-16T02:03:40.125513+00:00"
     }
   ],
-  "last_run": "2026-12-16T01:33:12.747910+00:00",
-  "total_notified": 15401,
+  "last_run": "2026-12-16T02:03:40.387090+00:00",
+  "total_notified": 15407,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -23258,7 +23306,9 @@
       "zapply-e973e1770a1c",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3170369",
       "zapply-e86ad8707bf0",
-      "url:https://zapply.jobs/l/d/apple-200699962"
+      "url:https://zapply.jobs/l/d/apple-200699962",
+      "amazon-10630493",
+      "url:https://www.amazon.jobs/en/jobs/10630493/technical-program-manager-aws-availability-product-team"
     ],
     "swe-ai-full-time": [
       "greenhouse-xai-5295932007",
@@ -27126,7 +27176,15 @@
       "ashby-fireworks-3f4238b8-150d-47ea-9a4e-d024f435460d",
       "url:https://jobs.ashbyhq.com/fireworks/3f4238b8-150d-47ea-9a4e-d024f435460d",
       "amazon-10630479",
-      "url:https://www.amazon.jobs/en/jobs/10630479/software-development-engineer"
+      "url:https://www.amazon.jobs/en/jobs/10630479/software-development-engineer",
+      "jobright-89eaab383a40",
+      "url:https://jobright.ai/jobs/info/6b21dbb07f1a1669054d3d3a",
+      "jobright-2f24f2e18ed7",
+      "url:https://jobright.ai/jobs/info/6b21c5a37f1a1669054d333d",
+      "jobright-275e602a4fcc",
+      "url:https://jobright.ai/jobs/info/6aee206be0c9de7b05f8a91d",
+      "jobright-d5e4cd64ba4d",
+      "url:https://jobright.ai/jobs/info/6b21d01e3313803f2058162a"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27960,7 +28018,9 @@
       "jobright-9fde0f70626b",
       "url:https://jobright.ai/jobs/info/6b21bd33232bf49fe2e75148",
       "jobright-0d3b1a1c41bb",
-      "url:https://jobright.ai/jobs/info/6b21c4a73313803f20580fab"
+      "url:https://jobright.ai/jobs/info/6b21c4a73313803f20580fab",
+      "jobright-f34707e3803d",
+      "url:https://jobright.ai/jobs/info/6b1b319a1cfd1407e7fe1512"
     ]
   }
 }
