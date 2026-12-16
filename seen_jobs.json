@@ -22491,10 +22491,66 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630862/human-robot-interaction-applied-scientist-fauna",
       "seen_at": "2026-12-16T18:33:10.487012+00:00"
+    },
+    {
+      "id": "greenhouse-lyft-8986952002",
+      "seen_at": "2026-12-16T19:03:39.923042+00:00"
+    },
+    {
+      "id": "url:https://app.careerpuck.com/job-board/lyft/job/8986952002",
+      "seen_at": "2026-12-16T19:03:39.923402+00:00"
+    },
+    {
+      "id": "zapply-b8cc679cbb8f",
+      "seen_at": "2026-12-16T19:03:39.923706+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-quora-cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "seen_at": "2026-12-16T19:03:39.924012+00:00"
+    },
+    {
+      "id": "jobright-77c33dfb16c0",
+      "seen_at": "2026-12-16T19:03:39.924271+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a88d06d4afae74a0834db41",
+      "seen_at": "2026-12-16T19:03:39.924549+00:00"
+    },
+    {
+      "id": "jobright-9cc671b63a74",
+      "seen_at": "2026-12-16T19:03:39.924802+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22bc3cd650a1260a4261b5",
+      "seen_at": "2026-12-16T19:03:39.925036+00:00"
+    },
+    {
+      "id": "jobright-628075a07d62",
+      "seen_at": "2026-12-16T19:03:39.925271+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af208c962fb9f5fcd892fe7",
+      "seen_at": "2026-12-16T19:03:39.925511+00:00"
+    },
+    {
+      "id": "jobright-84562da06a9c",
+      "seen_at": "2026-12-16T19:03:39.925745+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad90a3a950ef68d5184d6e4",
+      "seen_at": "2026-12-16T19:03:39.925983+00:00"
+    },
+    {
+      "id": "applyguy-193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
+      "seen_at": "2026-12-16T19:03:39.926223+00:00"
+    },
+    {
+      "id": "url:https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602",
+      "seen_at": "2026-12-16T19:03:39.926455+00:00"
     }
   ],
-  "last_run": "2026-12-16T18:33:15.289272+00:00",
-  "total_notified": 15452,
+  "last_run": "2026-12-16T19:03:45.641502+00:00",
+  "total_notified": 15459,
   "channels": {
     "pm-jobs": [
       "jobright-715bbc338e44",
@@ -27286,7 +27342,21 @@
       "workday-nvidia-JR2031609",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Platform-Engineering_JR2031609",
       "amazon-10630862",
-      "url:https://www.amazon.jobs/en/jobs/10630862/human-robot-interaction-applied-scientist-fauna"
+      "url:https://www.amazon.jobs/en/jobs/10630862/human-robot-interaction-applied-scientist-fauna",
+      "greenhouse-lyft-8986952002",
+      "url:https://app.careerpuck.com/job-board/lyft/job/8986952002",
+      "zapply-b8cc679cbb8f",
+      "url:https://zapply.jobs/l/d/ashby-quora-cf34f80e-fe5c-454d-bc9a-4c59993ffda0",
+      "jobright-77c33dfb16c0",
+      "url:https://jobright.ai/jobs/info/6a88d06d4afae74a0834db41",
+      "jobright-9cc671b63a74",
+      "url:https://jobright.ai/jobs/info/6b22bc3cd650a1260a4261b5",
+      "jobright-628075a07d62",
+      "url:https://jobright.ai/jobs/info/6af208c962fb9f5fcd892fe7",
+      "jobright-84562da06a9c",
+      "url:https://jobright.ai/jobs/info/6ad90a3a950ef68d5184d6e4",
+      "applyguy-193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
+      "url:https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
