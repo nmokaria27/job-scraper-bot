@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0916be576273",
-      "seen_at": "2026-11-16T22:01:30.489786+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb6342317abe715a264202",
-      "seen_at": "2026-11-16T22:01:30.490187+00:00"
-    },
-    {
-      "id": "jobright-14e2b23789c1",
-      "seen_at": "2026-11-16T22:01:30.490553+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb64887d1820d918c29f27",
-      "seen_at": "2026-11-16T22:01:30.490861+00:00"
-    },
-    {
-      "id": "jobright-4fc4ddaeb71c",
-      "seen_at": "2026-11-16T22:01:30.491157+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb5e13484fef921e04ada3",
-      "seen_at": "2026-11-16T22:01:30.491447+00:00"
-    },
-    {
-      "id": "jobright-6a5e20aa3076",
-      "seen_at": "2026-11-16T22:01:30.491731+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4",
-      "seen_at": "2026-11-16T22:01:30.492011+00:00"
-    },
-    {
-      "id": "jobright-40e42b129da4",
-      "seen_at": "2026-11-16T22:01:30.492309+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb5dfb04af1c9f075c724d",
-      "seen_at": "2026-11-16T22:01:30.492579+00:00"
-    },
-    {
-      "id": "zapply-52486e3d6a32",
-      "seen_at": "2026-11-16T22:01:35.590540+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-marvell-marvellcareers-2605261",
-      "seen_at": "2026-11-16T22:01:35.590864+00:00"
-    },
-    {
       "id": "amazon-10606680",
       "seen_at": "2026-11-16T22:31:14.562578+00:00"
     },
@@ -22595,14 +22547,44 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b22ec49d650a1260a428e8d",
       "seen_at": "2026-12-16T22:03:15.389893+00:00"
+    },
+    {
+      "id": "ashby-decagon-617d7ddb-0732-4f1e-9c2a-b9d8d368ea31",
+      "seen_at": "2026-12-16T22:33:43.875842+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31",
+      "seen_at": "2026-12-16T22:33:43.876271+00:00"
+    },
+    {
+      "id": "gradtracker-d2276496aa76",
+      "seen_at": "2026-12-16T22:33:46.049285+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
+      "seen_at": "2026-12-16T22:33:46.049774+00:00"
+    },
+    {
+      "id": "amazon-10631326",
+      "seen_at": "2026-12-16T22:33:46.050138+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631326/applied-scientist",
+      "seen_at": "2026-12-16T22:33:46.050470+00:00"
+    },
+    {
+      "id": "zapply-a05f56d7e1f8",
+      "seen_at": "2026-12-16T22:33:52.708015+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002009",
+      "seen_at": "2026-12-16T22:33:52.708412+00:00"
     }
   ],
-  "last_run": "2026-12-16T22:03:19.883250+00:00",
-  "total_notified": 15488,
+  "last_run": "2026-12-16T22:33:52.901540+00:00",
+  "total_notified": 15492,
   "channels": {
     "pm-jobs": [
-      "zapply-52486e3d6a32",
-      "url:https://zapply.jobs/l/d/workday-marvell-marvellcareers-2605261",
       "zapply-bef9575f1afe",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3169058",
       "jobright-e2bcb18e04b3",
@@ -23502,19 +23484,11 @@
       "jobright-d2b602490038",
       "url:https://jobright.ai/jobs/info/6b22f194a6f00505d4e646ee",
       "jobright-cfbf83d91a94",
-      "url:https://jobright.ai/jobs/info/6b22ec49d650a1260a428e8d"
+      "url:https://jobright.ai/jobs/info/6b22ec49d650a1260a428e8d",
+      "ashby-decagon-617d7ddb-0732-4f1e-9c2a-b9d8d368ea31",
+      "url:https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31"
     ],
     "swe-ai-full-time": [
-      "jobright-0916be576273",
-      "url:https://jobright.ai/jobs/info/6afb6342317abe715a264202",
-      "jobright-14e2b23789c1",
-      "url:https://jobright.ai/jobs/info/6afb64887d1820d918c29f27",
-      "jobright-4fc4ddaeb71c",
-      "url:https://jobright.ai/jobs/info/6afb5e13484fef921e04ada3",
-      "jobright-6a5e20aa3076",
-      "url:https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4",
-      "jobright-40e42b129da4",
-      "url:https://jobright.ai/jobs/info/6afb5dfb04af1c9f075c724d",
       "amazon-10606680",
       "url:https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team",
       "jobright-4df5c1dd8c71",
@@ -27412,7 +27386,11 @@
       "jobright-33e9fa0638d8",
       "url:https://jobright.ai/jobs/info/6b1af15f62673928271bb09f",
       "zapply-ba7da3c3ca88",
-      "url:https://zapply.jobs/l/d/apple-200700410"
+      "url:https://zapply.jobs/l/d/apple-200700410",
+      "gradtracker-d2276496aa76",
+      "url:https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
+      "amazon-10631326",
+      "url:https://www.amazon.jobs/en/jobs/10631326/applied-scientist"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28260,7 +28238,9 @@
       "jobright-e4933a8a2471",
       "url:https://jobright.ai/jobs/info/6b0488da21f0a1e0c849c05d",
       "jobright-1a74d8db240d",
-      "url:https://jobright.ai/jobs/info/6b22d6b8d650a1260a427670"
+      "url:https://jobright.ai/jobs/info/6b22d6b8d650a1260a427670",
+      "zapply-a05f56d7e1f8",
+      "url:https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002009"
     ]
   }
 }
