@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-aaf6727b8bed",
-      "seen_at": "2026-11-16T21:31:26.398088+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529869",
-      "seen_at": "2026-11-16T21:31:26.398603+00:00"
-    },
-    {
-      "id": "simplify-df09cecc-0472-4247-9c6a-5d0d8fa0fc47",
-      "seen_at": "2026-11-16T21:31:26.399024+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Ar",
-      "seen_at": "2026-11-16T21:31:26.399456+00:00"
-    },
-    {
-      "id": "zapply-55c40cc556aa",
-      "seen_at": "2026-11-16T21:31:31.675891+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-aptiv-aptiv-careers-J000703071",
-      "seen_at": "2026-11-16T21:31:31.676378+00:00"
-    },
-    {
-      "id": "zapply-4a090aad2163",
-      "seen_at": "2026-11-16T21:31:31.676772+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807783",
-      "seen_at": "2026-11-16T21:31:31.677167+00:00"
-    },
-    {
       "id": "jobright-0916be576273",
       "seen_at": "2026-11-16T22:01:30.489786+00:00"
     },
@@ -22611,16 +22579,28 @@
     {
       "id": "url:https://zapply.jobs/l/d/apple-200700410",
       "seen_at": "2026-12-16T21:33:14.454155+00:00"
+    },
+    {
+      "id": "jobright-d2b602490038",
+      "seen_at": "2026-12-16T22:03:15.389047+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22f194a6f00505d4e646ee",
+      "seen_at": "2026-12-16T22:03:15.389356+00:00"
+    },
+    {
+      "id": "jobright-cfbf83d91a94",
+      "seen_at": "2026-12-16T22:03:15.389648+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22ec49d650a1260a428e8d",
+      "seen_at": "2026-12-16T22:03:15.389893+00:00"
     }
   ],
-  "last_run": "2026-12-16T21:33:18.681354+00:00",
-  "total_notified": 15486,
+  "last_run": "2026-12-16T22:03:19.883250+00:00",
+  "total_notified": 15488,
   "channels": {
     "pm-jobs": [
-      "zapply-55c40cc556aa",
-      "url:https://zapply.jobs/l/d/workday-aptiv-aptiv-careers-J000703071",
-      "zapply-4a090aad2163",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807783",
       "zapply-52486e3d6a32",
       "url:https://zapply.jobs/l/d/workday-marvell-marvellcareers-2605261",
       "zapply-bef9575f1afe",
@@ -23518,13 +23498,13 @@
       "zapply-a3380c30be3f",
       "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1214043",
       "greenhouse-lyft-8982324002",
-      "url:https://app.careerpuck.com/job-board/lyft/job/8982324002"
+      "url:https://app.careerpuck.com/job-board/lyft/job/8982324002",
+      "jobright-d2b602490038",
+      "url:https://jobright.ai/jobs/info/6b22f194a6f00505d4e646ee",
+      "jobright-cfbf83d91a94",
+      "url:https://jobright.ai/jobs/info/6b22ec49d650a1260a428e8d"
     ],
     "swe-ai-full-time": [
-      "zapply-aaf6727b8bed",
-      "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529869",
-      "simplify-df09cecc-0472-4247-9c6a-5d0d8fa0fc47",
-      "url:https://go.vansh.nyc/1Ar",
       "jobright-0916be576273",
       "url:https://jobright.ai/jobs/info/6afb6342317abe715a264202",
       "jobright-14e2b23789c1",
