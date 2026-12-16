@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-4df5c1dd8c71",
-      "seen_at": "2026-11-16T23:01:19.052593+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb6f29be8589f0b74bdc60",
-      "seen_at": "2026-11-16T23:01:19.053128+00:00"
-    },
-    {
-      "id": "jobright-7e006c63c58b",
-      "seen_at": "2026-11-16T23:01:19.053592+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb687a317abe715a26455f",
-      "seen_at": "2026-11-16T23:01:19.054010+00:00"
-    },
-    {
-      "id": "jobright-e2bcb18e04b3",
-      "seen_at": "2026-11-16T23:01:24.763620+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a5908d5c8e3a473cb8a4916",
-      "seen_at": "2026-11-16T23:01:24.764091+00:00"
-    },
-    {
-      "id": "jobright-108e130f3cb2",
-      "seen_at": "2026-11-16T23:01:24.764474+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb6f8306c0aac84dd95a6d",
-      "seen_at": "2026-11-16T23:01:24.764857+00:00"
-    },
-    {
       "id": "greenhouse-roblox-8384186",
       "seen_at": "2026-11-16T23:31:30.935722+00:00"
     },
@@ -22643,16 +22611,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6abbf36ba9a644f96568915f",
       "seen_at": "2026-12-16T23:03:46.955490+00:00"
+    },
+    {
+      "id": "zapply-3b0b9c192e02",
+      "seen_at": "2026-12-16T23:33:22.704989+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360026",
+      "seen_at": "2026-12-16T23:33:22.705429+00:00"
+    },
+    {
+      "id": "jobright-0c0bc244a4b5",
+      "seen_at": "2026-12-16T23:33:22.705728+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22f76f1088b4cc18e45dee",
+      "seen_at": "2026-12-16T23:33:22.706023+00:00"
+    },
+    {
+      "id": "amazon-10631549",
+      "seen_at": "2026-12-16T23:33:24.588309+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo",
+      "seen_at": "2026-12-16T23:33:24.588893+00:00"
     }
   ],
-  "last_run": "2026-12-16T23:03:47.529850+00:00",
-  "total_notified": 15502,
+  "last_run": "2026-12-16T23:33:30.312196+00:00",
+  "total_notified": 15505,
   "channels": {
     "pm-jobs": [
-      "jobright-e2bcb18e04b3",
-      "url:https://jobright.ai/jobs/info/6a5908d5c8e3a473cb8a4916",
-      "jobright-108e130f3cb2",
-      "url:https://jobright.ai/jobs/info/6afb6f8306c0aac84dd95a6d",
       "jobright-6fa0cf3071b8",
       "url:https://jobright.ai/jobs/info/6afb8d77c5917ce34b5dc329",
       "zapply-9c7eb73b1c6b",
@@ -23552,13 +23540,13 @@
       "jobright-838beb13f1b1",
       "url:https://jobright.ai/jobs/info/6b22fdeed650a1260a429a8d",
       "jobright-00ce4972eec7",
-      "url:https://jobright.ai/jobs/info/6b22ffa6714c4b0694cf10b2"
+      "url:https://jobright.ai/jobs/info/6b22ffa6714c4b0694cf10b2",
+      "zapply-3b0b9c192e02",
+      "url:https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360026",
+      "jobright-0c0bc244a4b5",
+      "url:https://jobright.ai/jobs/info/6b22f76f1088b4cc18e45dee"
     ],
     "swe-ai-full-time": [
-      "jobright-4df5c1dd8c71",
-      "url:https://jobright.ai/jobs/info/6afb6f29be8589f0b74bdc60",
-      "jobright-7e006c63c58b",
-      "url:https://jobright.ai/jobs/info/6afb687a317abe715a26455f",
       "greenhouse-roblox-8384186",
       "url:https://careers.roblox.com/jobs/8384186",
       "greenhouse-nuro-8341046",
@@ -27468,7 +27456,9 @@
       "amazon-10631516",
       "url:https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick",
       "amazon-10631504",
-      "url:https://www.amazon.jobs/en/jobs/10631504/applied-scientist-wwos-tech"
+      "url:https://www.amazon.jobs/en/jobs/10631504/applied-scientist-wwos-tech",
+      "amazon-10631549",
+      "url:https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
