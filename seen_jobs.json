@@ -22331,10 +22331,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b21c4a73313803f20580fab",
       "seen_at": "2026-12-16T01:03:27.319584+00:00"
+    },
+    {
+      "id": "zapply-e86ad8707bf0",
+      "seen_at": "2026-12-16T01:33:08.195968+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/apple-200699962",
+      "seen_at": "2026-12-16T01:33:08.196270+00:00"
+    },
+    {
+      "id": "ashby-fireworks-3f4238b8-150d-47ea-9a4e-d024f435460d",
+      "seen_at": "2026-12-16T01:33:09.968653+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/fireworks/3f4238b8-150d-47ea-9a4e-d024f435460d",
+      "seen_at": "2026-12-16T01:33:09.969006+00:00"
+    },
+    {
+      "id": "amazon-10630479",
+      "seen_at": "2026-12-16T01:33:09.969297+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630479/software-development-engineer",
+      "seen_at": "2026-12-16T01:33:09.969561+00:00"
     }
   ],
-  "last_run": "2026-12-16T01:03:27.494701+00:00",
-  "total_notified": 15398,
+  "last_run": "2026-12-16T01:33:12.747910+00:00",
+  "total_notified": 15401,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -23232,7 +23256,9 @@
       "zapply-8375820985b4",
       "url:https://zapply.jobs/l/d/workday-peak6group-apexfintechsolutions-JR105495",
       "zapply-e973e1770a1c",
-      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3170369"
+      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3170369",
+      "zapply-e86ad8707bf0",
+      "url:https://zapply.jobs/l/d/apple-200699962"
     ],
     "swe-ai-full-time": [
       "greenhouse-xai-5295932007",
@@ -27096,7 +27122,11 @@
       "jobright-abb2fdf56265",
       "url:https://jobright.ai/jobs/info/6b21cc9e3e9ec7da8310e708",
       "jobright-8f15831c55a4",
-      "url:https://jobright.ai/jobs/info/6b21cc9b3e9ec7da8310e704"
+      "url:https://jobright.ai/jobs/info/6b21cc9b3e9ec7da8310e704",
+      "ashby-fireworks-3f4238b8-150d-47ea-9a4e-d024f435460d",
+      "url:https://jobs.ashbyhq.com/fireworks/3f4238b8-150d-47ea-9a4e-d024f435460d",
+      "amazon-10630479",
+      "url:https://www.amazon.jobs/en/jobs/10630479/software-development-engineer"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
