@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10606680",
-      "seen_at": "2026-11-16T22:31:14.562578+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team",
-      "seen_at": "2026-11-16T22:31:14.562980+00:00"
-    },
-    {
-      "id": "zapply-bef9575f1afe",
-      "seen_at": "2026-11-16T22:31:20.001441+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3169058",
-      "seen_at": "2026-11-16T22:31:20.001763+00:00"
-    },
-    {
       "id": "jobright-4df5c1dd8c71",
       "seen_at": "2026-11-16T23:01:19.052593+00:00"
     },
@@ -22579,14 +22563,92 @@
     {
       "id": "url:https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002009",
       "seen_at": "2026-12-16T22:33:52.708412+00:00"
+    },
+    {
+      "id": "jobright-838beb13f1b1",
+      "seen_at": "2026-12-16T23:03:39.444001+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22fdeed650a1260a429a8d",
+      "seen_at": "2026-12-16T23:03:39.444334+00:00"
+    },
+    {
+      "id": "jobright-00ce4972eec7",
+      "seen_at": "2026-12-16T23:03:39.444635+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22ffa6714c4b0694cf10b2",
+      "seen_at": "2026-12-16T23:03:39.444891+00:00"
+    },
+    {
+      "id": "greenhouse-roblox-8431246",
+      "seen_at": "2026-12-16T23:03:41.727607+00:00"
+    },
+    {
+      "id": "url:https://careers.roblox.com/jobs/8431246",
+      "seen_at": "2026-12-16T23:03:41.727947+00:00"
+    },
+    {
+      "id": "zapply-660f348a946e",
+      "seen_at": "2026-12-16T23:03:41.728264+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/ashby-1x-0ac33259-1b12-447c-95a3-d2d0c6b1a996",
+      "seen_at": "2026-12-16T23:03:41.728536+00:00"
+    },
+    {
+      "id": "jobright-ae9feb92988e",
+      "seen_at": "2026-12-16T23:03:41.728811+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b230219714c4b0694cf11ea",
+      "seen_at": "2026-12-16T23:03:41.729056+00:00"
+    },
+    {
+      "id": "jobright-e551a852cb53",
+      "seen_at": "2026-12-16T23:03:41.729327+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22f8e2d650a1260a42980f",
+      "seen_at": "2026-12-16T23:03:41.729562+00:00"
+    },
+    {
+      "id": "jobright-5358e745dc4d",
+      "seen_at": "2026-12-16T23:03:41.729838+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22f84e93b485be543435a8",
+      "seen_at": "2026-12-16T23:03:41.730077+00:00"
+    },
+    {
+      "id": "amazon-10631516",
+      "seen_at": "2026-12-16T23:03:41.730346+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick",
+      "seen_at": "2026-12-16T23:03:41.730585+00:00"
+    },
+    {
+      "id": "amazon-10631504",
+      "seen_at": "2026-12-16T23:03:41.730824+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631504/applied-scientist-wwos-tech",
+      "seen_at": "2026-12-16T23:03:41.731073+00:00"
+    },
+    {
+      "id": "jobright-7306b67c0439",
+      "seen_at": "2026-12-16T23:03:46.955116+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6abbf36ba9a644f96568915f",
+      "seen_at": "2026-12-16T23:03:46.955490+00:00"
     }
   ],
-  "last_run": "2026-12-16T22:33:52.901540+00:00",
-  "total_notified": 15492,
+  "last_run": "2026-12-16T23:03:47.529850+00:00",
+  "total_notified": 15502,
   "channels": {
     "pm-jobs": [
-      "zapply-bef9575f1afe",
-      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3169058",
       "jobright-e2bcb18e04b3",
       "url:https://jobright.ai/jobs/info/6a5908d5c8e3a473cb8a4916",
       "jobright-108e130f3cb2",
@@ -23486,11 +23548,13 @@
       "jobright-cfbf83d91a94",
       "url:https://jobright.ai/jobs/info/6b22ec49d650a1260a428e8d",
       "ashby-decagon-617d7ddb-0732-4f1e-9c2a-b9d8d368ea31",
-      "url:https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31"
+      "url:https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31",
+      "jobright-838beb13f1b1",
+      "url:https://jobright.ai/jobs/info/6b22fdeed650a1260a429a8d",
+      "jobright-00ce4972eec7",
+      "url:https://jobright.ai/jobs/info/6b22ffa6714c4b0694cf10b2"
     ],
     "swe-ai-full-time": [
-      "amazon-10606680",
-      "url:https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team",
       "jobright-4df5c1dd8c71",
       "url:https://jobright.ai/jobs/info/6afb6f29be8589f0b74bdc60",
       "jobright-7e006c63c58b",
@@ -27390,7 +27454,21 @@
       "gradtracker-d2276496aa76",
       "url:https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
       "amazon-10631326",
-      "url:https://www.amazon.jobs/en/jobs/10631326/applied-scientist"
+      "url:https://www.amazon.jobs/en/jobs/10631326/applied-scientist",
+      "greenhouse-roblox-8431246",
+      "url:https://careers.roblox.com/jobs/8431246",
+      "zapply-660f348a946e",
+      "url:https://zapply.jobs/l/d/ashby-1x-0ac33259-1b12-447c-95a3-d2d0c6b1a996",
+      "jobright-ae9feb92988e",
+      "url:https://jobright.ai/jobs/info/6b230219714c4b0694cf11ea",
+      "jobright-e551a852cb53",
+      "url:https://jobright.ai/jobs/info/6b22f8e2d650a1260a42980f",
+      "jobright-5358e745dc4d",
+      "url:https://jobright.ai/jobs/info/6b22f84e93b485be543435a8",
+      "amazon-10631516",
+      "url:https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick",
+      "amazon-10631504",
+      "url:https://www.amazon.jobs/en/jobs/10631504/applied-scientist-wwos-tech"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28240,7 +28318,9 @@
       "jobright-1a74d8db240d",
       "url:https://jobright.ai/jobs/info/6b22d6b8d650a1260a427670",
       "zapply-a05f56d7e1f8",
-      "url:https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002009"
+      "url:https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002009",
+      "jobright-7306b67c0439",
+      "url:https://jobright.ai/jobs/info/6abbf36ba9a644f96568915f"
     ]
   }
 }
