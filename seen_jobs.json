@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-d6dba8924b0a",
-      "seen_at": "2026-11-16T20:31:17.158133+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030323",
-      "seen_at": "2026-11-16T20:31:17.158630+00:00"
-    },
-    {
-      "id": "greenhouse-verkada-5296748007",
-      "seen_at": "2026-11-16T20:31:17.159069+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/verkada/jobs/5296748007",
-      "seen_at": "2026-11-16T20:31:17.159457+00:00"
-    },
-    {
       "id": "jobright-7d2488098aca",
       "seen_at": "2026-11-16T21:01:33.238593+00:00"
     },
@@ -22603,10 +22587,66 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience",
       "seen_at": "2026-12-16T20:34:47.507485+00:00"
+    },
+    {
+      "id": "simplify-874b9b4a-9169-4fed-bdb7-adc74277c155",
+      "seen_at": "2026-12-16T21:03:46.248363+00:00"
+    },
+    {
+      "id": "url:https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail",
+      "seen_at": "2026-12-16T21:03:46.248746+00:00"
+    },
+    {
+      "id": "zapply-e6020fd0104e",
+      "seen_at": "2026-12-16T21:03:46.249128+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-dell-technologies-303397",
+      "seen_at": "2026-12-16T21:03:46.249462+00:00"
+    },
+    {
+      "id": "ashby-benchling-036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "seen_at": "2026-12-16T21:03:48.297673+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "seen_at": "2026-12-16T21:03:48.298161+00:00"
+    },
+    {
+      "id": "zapply-57ec3b9aa581",
+      "seen_at": "2026-12-16T21:03:48.298578+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-goldman-sachs-191547",
+      "seen_at": "2026-12-16T21:03:48.298986+00:00"
+    },
+    {
+      "id": "jobright-eb337de1f557",
+      "seen_at": "2026-12-16T21:03:48.299368+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22dec5714c4b0694cefdbe",
+      "seen_at": "2026-12-16T21:03:48.299740+00:00"
+    },
+    {
+      "id": "jobright-086567d0933b",
+      "seen_at": "2026-12-16T21:03:48.300128+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22db2d665b591caac3d871",
+      "seen_at": "2026-12-16T21:03:48.300490+00:00"
+    },
+    {
+      "id": "jobright-33e9fa0638d8",
+      "seen_at": "2026-12-16T21:03:48.300870+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1af15f62673928271bb09f",
+      "seen_at": "2026-12-16T21:03:48.301228+00:00"
     }
   ],
-  "last_run": "2026-12-16T20:34:53.343026+00:00",
-  "total_notified": 15476,
+  "last_run": "2026-12-16T21:03:54.120263+00:00",
+  "total_notified": 15483,
   "channels": {
     "pm-jobs": [
       "zapply-a862db9254c8",
@@ -23506,13 +23546,13 @@
       "zapply-35411f456eee",
       "url:https://zapply.jobs/l/d/workday-ptc-ptc-JR113119",
       "zapply-156a1e3f3850",
-      "url:https://zapply.jobs/l/d/workday-philips-jobs-and-careers-597201"
+      "url:https://zapply.jobs/l/d/workday-philips-jobs-and-careers-597201",
+      "simplify-874b9b4a-9169-4fed-bdb7-adc74277c155",
+      "url:https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail",
+      "zapply-e6020fd0104e",
+      "url:https://zapply.jobs/l/d/oracle-dell-technologies-303397"
     ],
     "swe-ai-full-time": [
-      "zapply-d6dba8924b0a",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030323",
-      "greenhouse-verkada-5296748007",
-      "url:https://job-boards.greenhouse.io/verkada/jobs/5296748007",
       "jobright-7d2488098aca",
       "url:https://jobright.ai/jobs/info/6afb59f37d1820d918c293d3",
       "jobright-5786452b1427",
@@ -27422,7 +27462,17 @@
       "zapply-18fa7ce413f6",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031505",
       "amazon-10630963",
-      "url:https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience"
+      "url:https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience",
+      "ashby-benchling-036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "url:https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a",
+      "zapply-57ec3b9aa581",
+      "url:https://zapply.jobs/l/d/oracle-goldman-sachs-191547",
+      "jobright-eb337de1f557",
+      "url:https://jobright.ai/jobs/info/6b22dec5714c4b0694cefdbe",
+      "jobright-086567d0933b",
+      "url:https://jobright.ai/jobs/info/6b22db2d665b591caac3d871",
+      "jobright-33e9fa0638d8",
+      "url:https://jobright.ai/jobs/info/6b1af15f62673928271bb09f"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
