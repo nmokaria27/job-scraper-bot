@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-142d21e35e93",
-      "seen_at": "2026-11-16T16:31:14.126432+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-avav-avav-8655",
-      "seen_at": "2026-11-16T16:31:14.127013+00:00"
-    },
-    {
-      "id": "zapply-8b6d83e2d09e",
-      "seen_at": "2026-11-16T16:31:17.862519+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2018963",
-      "seen_at": "2026-11-16T16:31:17.863084+00:00"
-    },
-    {
       "id": "jobright-063bd395acde",
       "seen_at": "2026-11-16T17:01:44.211141+00:00"
     },
@@ -22507,14 +22491,52 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot",
       "seen_at": "2026-12-16T16:33:31.683573+00:00"
+    },
+    {
+      "id": "greenhouse-vercel-6288853004",
+      "seen_at": "2026-12-16T17:04:01.509810+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+      "seen_at": "2026-12-16T17:04:01.510540+00:00"
+    },
+    {
+      "id": "jobright-17ce0d0386e0",
+      "seen_at": "2026-12-16T17:04:01.511103+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22a85a1088b4cc18e4207e",
+      "seen_at": "2026-12-16T17:04:01.511630+00:00"
+    },
+    {
+      "id": "jobright-c6759265f276",
+      "seen_at": "2026-12-16T17:04:01.512148+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22a700d650a1260a42575e",
+      "seen_at": "2026-12-16T17:04:01.512657+00:00"
+    },
+    {
+      "id": "jobright-afacd85d58d4",
+      "seen_at": "2026-12-16T17:04:01.513167+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22a335d650a1260a4255e8",
+      "seen_at": "2026-12-16T17:04:01.513681+00:00"
+    },
+    {
+      "id": "amazon-10630957",
+      "seen_at": "2026-12-16T17:04:01.514190+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630957/software-development-engineer-information-grounding-services",
+      "seen_at": "2026-12-16T17:04:01.514685+00:00"
     }
   ],
-  "last_run": "2026-12-16T16:33:37.191226+00:00",
-  "total_notified": 15437,
+  "last_run": "2026-12-16T17:04:05.514092+00:00",
+  "total_notified": 15442,
   "channels": {
     "pm-jobs": [
-      "zapply-8b6d83e2d09e",
-      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2018963",
       "zapply-0d51415bf6dc",
       "url:https://zapply.jobs/l/d/oracle-nokia-41980",
       "jobright-fc94faf4fa25",
@@ -23417,8 +23439,6 @@
       "url:https://zapply.jobs/l/d/google-125973801664946886"
     ],
     "swe-ai-full-time": [
-      "zapply-142d21e35e93",
-      "url:https://zapply.jobs/l/d/workday-avav-avav-8655",
       "jobright-063bd395acde",
       "url:https://jobright.ai/jobs/info/6a91e328a27a2d3c9848a81e",
       "zapply-a0ed16cf4a5a",
@@ -27308,7 +27328,17 @@
       "greenhouse-doordashusa-8494049",
       "url:https://job-boards.greenhouse.io/doordashusa/jobs/8494049",
       "amazon-10630913",
-      "url:https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot"
+      "url:https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot",
+      "greenhouse-vercel-6288853004",
+      "url:https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+      "jobright-17ce0d0386e0",
+      "url:https://jobright.ai/jobs/info/6b22a85a1088b4cc18e4207e",
+      "jobright-c6759265f276",
+      "url:https://jobright.ai/jobs/info/6b22a700d650a1260a42575e",
+      "jobright-afacd85d58d4",
+      "url:https://jobright.ai/jobs/info/6b22a335d650a1260a4255e8",
+      "amazon-10630957",
+      "url:https://www.amazon.jobs/en/jobs/10630957/software-development-engineer-information-grounding-services"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
