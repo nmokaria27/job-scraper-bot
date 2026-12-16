@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-36afa6c1108c",
-      "seen_at": "2026-11-16T00:31:22.801544+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af79ecfc7349029d7097ba0",
-      "seen_at": "2026-11-16T00:31:22.801916+00:00"
-    },
-    {
       "id": "greenhouse-xai-5295932007",
       "seen_at": "2026-11-16T04:31:07.711943+00:00"
     },
@@ -22291,10 +22283,58 @@
     {
       "id": "url:https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
       "seen_at": "2026-12-16T00:33:33.940006+00:00"
+    },
+    {
+      "id": "zapply-e973e1770a1c",
+      "seen_at": "2026-12-16T01:03:20.977821+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3170369",
+      "seen_at": "2026-12-16T01:03:20.978255+00:00"
+    },
+    {
+      "id": "greenhouse-coinbase-8401028",
+      "seen_at": "2026-12-16T01:03:22.784741+00:00"
+    },
+    {
+      "id": "url:https://www.coinbase.com/careers/positions/8401028",
+      "seen_at": "2026-12-16T01:03:22.785167+00:00"
+    },
+    {
+      "id": "amazon-10630464",
+      "seen_at": "2026-12-16T01:03:22.785581+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+      "seen_at": "2026-12-16T01:03:22.785955+00:00"
+    },
+    {
+      "id": "jobright-abb2fdf56265",
+      "seen_at": "2026-12-16T01:03:22.786321+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21cc9e3e9ec7da8310e708",
+      "seen_at": "2026-12-16T01:03:22.786698+00:00"
+    },
+    {
+      "id": "jobright-8f15831c55a4",
+      "seen_at": "2026-12-16T01:03:22.787058+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21cc9b3e9ec7da8310e704",
+      "seen_at": "2026-12-16T01:03:22.787410+00:00"
+    },
+    {
+      "id": "jobright-0d3b1a1c41bb",
+      "seen_at": "2026-12-16T01:03:27.319146+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21c4a73313803f20580fab",
+      "seen_at": "2026-12-16T01:03:27.319584+00:00"
     }
   ],
-  "last_run": "2026-12-16T00:33:38.796821+00:00",
-  "total_notified": 15392,
+  "last_run": "2026-12-16T01:03:27.494701+00:00",
+  "total_notified": 15398,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -23190,11 +23230,11 @@
       "jobright-26e264056065",
       "url:https://jobright.ai/jobs/info/6b21a3f77f1a1669054d1b0c",
       "zapply-8375820985b4",
-      "url:https://zapply.jobs/l/d/workday-peak6group-apexfintechsolutions-JR105495"
+      "url:https://zapply.jobs/l/d/workday-peak6group-apexfintechsolutions-JR105495",
+      "zapply-e973e1770a1c",
+      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3170369"
     ],
     "swe-ai-full-time": [
-      "jobright-36afa6c1108c",
-      "url:https://jobright.ai/jobs/info/6af79ecfc7349029d7097ba0",
       "greenhouse-xai-5295932007",
       "url:https://job-boards.greenhouse.io/xai/jobs/5295932007",
       "simplify-6bbdf60e-d9e3-4db2-ae28-9e16027401bc",
@@ -27048,7 +27088,15 @@
       "simplify-ed6aec39-22be-415b-9bd0-3e1d27c07473",
       "url:https://boards.greenhouse.io/spacex/jobs/8987261002",
       "applyguy-7fd6d372-5666-4714-ad4a-a1b42d2a3e0a",
-      "url:https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1"
+      "url:https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
+      "greenhouse-coinbase-8401028",
+      "url:https://www.coinbase.com/careers/positions/8401028",
+      "amazon-10630464",
+      "url:https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+      "jobright-abb2fdf56265",
+      "url:https://jobright.ai/jobs/info/6b21cc9e3e9ec7da8310e708",
+      "jobright-8f15831c55a4",
+      "url:https://jobright.ai/jobs/info/6b21cc9b3e9ec7da8310e704"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -27880,7 +27928,9 @@
       "jobright-be98b431cf9e",
       "url:https://jobright.ai/jobs/info/6b2199d6f16ddea9fb4c0bdc",
       "jobright-9fde0f70626b",
-      "url:https://jobright.ai/jobs/info/6b21bd33232bf49fe2e75148"
+      "url:https://jobright.ai/jobs/info/6b21bd33232bf49fe2e75148",
+      "jobright-0d3b1a1c41bb",
+      "url:https://jobright.ai/jobs/info/6b21c4a73313803f20580fab"
     ]
   }
 }
