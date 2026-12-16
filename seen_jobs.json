@@ -22443,10 +22443,34 @@
     {
       "id": "url:https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application",
       "seen_at": "2026-12-16T03:33:04.433754+00:00"
+    },
+    {
+      "id": "amazon-10630498",
+      "seen_at": "2026-12-16T04:03:24.240612+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce",
+      "seen_at": "2026-12-16T04:03:24.241049+00:00"
+    },
+    {
+      "id": "jobright-6580f52a5da2",
+      "seen_at": "2026-12-16T04:03:24.241431+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21f2631622c669628ff970",
+      "seen_at": "2026-12-16T04:03:24.241793+00:00"
+    },
+    {
+      "id": "jobright-603303954d0b",
+      "seen_at": "2026-12-16T04:03:24.242131+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b21e8d83e9ec7da8310f4dd",
+      "seen_at": "2026-12-16T04:03:24.242456+00:00"
     }
   ],
-  "last_run": "2026-12-16T03:33:08.833258+00:00",
-  "total_notified": 15412,
+  "last_run": "2026-12-16T04:03:27.777267+00:00",
+  "total_notified": 15415,
   "channels": {
     "pm-jobs": [
       "zapply-a67f2b4b2664",
@@ -27234,7 +27258,13 @@
       "simplify-185cc5fc-d8d0-48d4-a243-58dd6784f750",
       "url:https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
       "jobright-9e5830cdab34",
-      "url:https://jobright.ai/jobs/info/6b21deb2f16ddea9fb4c36f5"
+      "url:https://jobright.ai/jobs/info/6b21deb2f16ddea9fb4c36f5",
+      "amazon-10630498",
+      "url:https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce",
+      "jobright-6580f52a5da2",
+      "url:https://jobright.ai/jobs/info/6b21f2631622c669628ff970",
+      "jobright-603303954d0b",
+      "url:https://jobright.ai/jobs/info/6b21e8d83e9ec7da8310f4dd"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
