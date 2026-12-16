@@ -22507,10 +22507,90 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team",
       "seen_at": "2026-12-16T19:33:44.724659+00:00"
+    },
+    {
+      "id": "zapply-89634262decf",
+      "seen_at": "2026-12-16T19:56:16.256636+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/apple-200697703",
+      "seen_at": "2026-12-16T19:56:16.256950+00:00"
+    },
+    {
+      "id": "simplify-dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
+      "seen_at": "2026-12-16T19:56:17.999297+00:00"
+    },
+    {
+      "id": "url:https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply",
+      "seen_at": "2026-12-16T19:56:17.999693+00:00"
+    },
+    {
+      "id": "simplify-48fba231-cbc8-4ed6-a486-fcb0bc4972ec",
+      "seen_at": "2026-12-16T19:56:17.999996+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/22R",
+      "seen_at": "2026-12-16T19:56:18.000266+00:00"
+    },
+    {
+      "id": "simplify-0382be13-ec9a-4047-baf2-2978cbe7e73b",
+      "seen_at": "2026-12-16T19:56:18.000558+00:00"
+    },
+    {
+      "id": "url:https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer",
+      "seen_at": "2026-12-16T19:56:18.000808+00:00"
+    },
+    {
+      "id": "jobright-36f12bf28e51",
+      "seen_at": "2026-12-16T19:56:18.001064+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22d45f1088b4cc18e43d49",
+      "seen_at": "2026-12-16T19:56:18.001328+00:00"
+    },
+    {
+      "id": "jobright-f2c0e10bb1e6",
+      "seen_at": "2026-12-16T19:56:18.001582+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22ce671088b4cc18e43a68",
+      "seen_at": "2026-12-16T19:56:18.001822+00:00"
+    },
+    {
+      "id": "workday-nvidia-JR2031792",
+      "seen_at": "2026-12-16T19:56:18.002064+00:00"
+    },
+    {
+      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+      "seen_at": "2026-12-16T19:56:18.002291+00:00"
+    },
+    {
+      "id": "jobright-f76cdb93f2ee",
+      "seen_at": "2026-12-16T19:56:18.002526+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22d883665b591caac3d3c4",
+      "seen_at": "2026-12-16T19:56:18.002776+00:00"
+    },
+    {
+      "id": "jobright-e4933a8a2471",
+      "seen_at": "2026-12-16T19:56:22.927553+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b0488da21f0a1e0c849c05d",
+      "seen_at": "2026-12-16T19:56:22.927851+00:00"
+    },
+    {
+      "id": "jobright-1a74d8db240d",
+      "seen_at": "2026-12-16T19:56:22.928131+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b22d6b8d650a1260a427670",
+      "seen_at": "2026-12-16T19:56:22.928389+00:00"
     }
   ],
-  "last_run": "2026-12-16T19:33:48.426758+00:00",
-  "total_notified": 15460,
+  "last_run": "2026-12-16T19:56:23.162482+00:00",
+  "total_notified": 15470,
   "channels": {
     "pm-jobs": [
       "zapply-a862db9254c8",
@@ -23404,7 +23484,9 @@
       "jobright-185820e7d26a",
       "url:https://jobright.ai/jobs/info/6aa9925e6d0edc2d91b0a341",
       "zapply-05c3940eff9d",
-      "url:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103087"
+      "url:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103087",
+      "zapply-89634262decf",
+      "url:https://zapply.jobs/l/d/apple-200697703"
     ],
     "swe-ai-full-time": [
       "jobright-7921dae8d1a0",
@@ -27306,7 +27388,21 @@
       "applyguy-193e4a80-cfe5-405f-93dd-d9b6b2ee8035",
       "url:https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602",
       "gradtracker-7efd776a5f1a",
-      "url:https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team"
+      "url:https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team",
+      "simplify-dcf2b5e7-2e15-4480-bba2-7ceb8bf1d018",
+      "url:https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply",
+      "simplify-48fba231-cbc8-4ed6-a486-fcb0bc4972ec",
+      "url:https://go.vansh.nyc/22R",
+      "simplify-0382be13-ec9a-4047-baf2-2978cbe7e73b",
+      "url:https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer",
+      "jobright-36f12bf28e51",
+      "url:https://jobright.ai/jobs/info/6b22d45f1088b4cc18e43d49",
+      "jobright-f2c0e10bb1e6",
+      "url:https://jobright.ai/jobs/info/6b22ce671088b4cc18e43a68",
+      "workday-nvidia-JR2031792",
+      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+      "jobright-f76cdb93f2ee",
+      "url:https://jobright.ai/jobs/info/6b22d883665b591caac3d3c4"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28150,7 +28246,11 @@
       "jobright-84b7709196a6",
       "url:https://jobright.ai/jobs/info/6adb0a879e3e874dbfb9de65",
       "jobright-b5cfd5d63a5e",
-      "url:https://jobright.ai/jobs/info/6ae963d92b0b1eb5805b27f2"
+      "url:https://jobright.ai/jobs/info/6ae963d92b0b1eb5805b27f2",
+      "jobright-e4933a8a2471",
+      "url:https://jobright.ai/jobs/info/6b0488da21f0a1e0c849c05d",
+      "jobright-1a74d8db240d",
+      "url:https://jobright.ai/jobs/info/6b22d6b8d650a1260a427670"
     ]
   }
 }
