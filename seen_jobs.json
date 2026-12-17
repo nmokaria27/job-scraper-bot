@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-52fa687ea468",
-      "seen_at": "2026-11-17T22:31:10.746513+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-bmo-external-R260023733",
-      "seen_at": "2026-11-17T22:31:10.747025+00:00"
-    },
-    {
-      "id": "zapply-02c9971664cc",
-      "seen_at": "2026-11-17T22:31:10.747524+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26014035",
-      "seen_at": "2026-11-17T22:31:10.747989+00:00"
-    },
-    {
-      "id": "zapply-ca892811f976",
-      "seen_at": "2026-11-17T22:31:14.691308+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-transunion-transunion-19042670",
-      "seen_at": "2026-11-17T22:31:14.691770+00:00"
-    },
-    {
-      "id": "zapply-8e69ce513c00",
-      "seen_at": "2026-11-17T22:31:14.692233+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23262",
-      "seen_at": "2026-11-17T22:31:14.692613+00:00"
-    },
-    {
-      "id": "zapply-a65a3f019db1",
-      "seen_at": "2026-11-17T22:31:14.693016+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-emerson-electric-26013621",
-      "seen_at": "2026-11-17T22:31:14.693410+00:00"
-    },
-    {
-      "id": "zapply-c4362d435e78",
-      "seen_at": "2026-11-17T22:31:14.693796+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-invesco-ivz-R-16105",
-      "seen_at": "2026-11-17T22:31:14.694183+00:00"
-    },
-    {
       "id": "gradtracker-212c796d4c61",
       "seen_at": "2026-11-17T23:01:37.193162+00:00"
     },
@@ -22903,20 +22855,68 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization",
       "seen_at": "2026-12-17T22:34:02.119346+00:00"
+    },
+    {
+      "id": "zapply-f60720ceff0d",
+      "seen_at": "2026-12-17T23:03:10.469131+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-gm-financial-261431",
+      "seen_at": "2026-12-17T23:03:10.469653+00:00"
+    },
+    {
+      "id": "jobright-2c0bc857846c",
+      "seen_at": "2026-12-17T23:03:10.470081+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b245414d32cd76f641e7ebf",
+      "seen_at": "2026-12-17T23:03:10.470458+00:00"
+    },
+    {
+      "id": "jobright-fb9dd49f9dd4",
+      "seen_at": "2026-12-17T23:03:10.470869+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b244cb34f423626a864e322",
+      "seen_at": "2026-12-17T23:03:10.471239+00:00"
+    },
+    {
+      "id": "jobright-23f5e8397584",
+      "seen_at": "2026-12-17T23:03:10.471630+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2449e14f423626a864e012",
+      "seen_at": "2026-12-17T23:03:10.472004+00:00"
+    },
+    {
+      "id": "jobright-fe17c04ca66a",
+      "seen_at": "2026-12-17T23:03:15.052002+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b244b6c426e365208325a52",
+      "seen_at": "2026-12-17T23:03:15.052442+00:00"
+    },
+    {
+      "id": "jobright-60131c4edefc",
+      "seen_at": "2026-12-17T23:03:15.052825+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2448ef155d4348d2e2da41",
+      "seen_at": "2026-12-17T23:03:15.053170+00:00"
+    },
+    {
+      "id": "jobright-8e3b1d1901df",
+      "seen_at": "2026-12-17T23:03:15.053517+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2455d4e1324869ae9ff25c",
+      "seen_at": "2026-12-17T23:03:15.053869+00:00"
     }
   ],
-  "last_run": "2026-12-17T22:34:04.795883+00:00",
-  "total_notified": 15640,
+  "last_run": "2026-12-17T23:03:15.374796+00:00",
+  "total_notified": 15647,
   "channels": {
     "pm-jobs": [
-      "zapply-ca892811f976",
-      "url:https://zapply.jobs/l/d/workday-transunion-transunion-19042670",
-      "zapply-8e69ce513c00",
-      "url:https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23262",
-      "zapply-a65a3f019db1",
-      "url:https://zapply.jobs/l/d/oracle-emerson-electric-26013621",
-      "zapply-c4362d435e78",
-      "url:https://zapply.jobs/l/d/workday-invesco-ivz-R-16105",
       "jobright-c94010b54824",
       "url:https://jobright.ai/jobs/info/6afcc1fbd86c15318a38df26",
       "jobright-9b398e8ad291",
@@ -23831,10 +23831,6 @@
       "url:https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000054660"
     ],
     "swe-ai-full-time": [
-      "zapply-52fa687ea468",
-      "url:https://zapply.jobs/l/d/workday-bmo-external-R260023733",
-      "zapply-02c9971664cc",
-      "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26014035",
       "gradtracker-212c796d4c61",
       "url:https://www.amazon.jobs/en/jobs/10607536/software-development-engineer",
       "jobright-67cd1e8f403c",
@@ -27763,7 +27759,15 @@
       "zapply-1afc6542e272",
       "url:https://zapply.jobs/l/d/greenhouse-stubhubinc-5059525101",
       "amazon-10629030",
-      "url:https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization"
+      "url:https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization",
+      "zapply-f60720ceff0d",
+      "url:https://zapply.jobs/l/d/oracle-gm-financial-261431",
+      "jobright-2c0bc857846c",
+      "url:https://jobright.ai/jobs/info/6b245414d32cd76f641e7ebf",
+      "jobright-fb9dd49f9dd4",
+      "url:https://jobright.ai/jobs/info/6b244cb34f423626a864e322",
+      "jobright-23f5e8397584",
+      "url:https://jobright.ai/jobs/info/6b2449e14f423626a864e012"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28645,7 +28649,13 @@
       "jobright-41382e4a2129",
       "url:https://jobright.ai/jobs/info/6b23fb91155d4348d2e2aee5",
       "jobright-a9ae040cba1d",
-      "url:https://jobright.ai/jobs/info/6b2435dae1324869ae9fe0d3"
+      "url:https://jobright.ai/jobs/info/6b2435dae1324869ae9fe0d3",
+      "jobright-fe17c04ca66a",
+      "url:https://jobright.ai/jobs/info/6b244b6c426e365208325a52",
+      "jobright-60131c4edefc",
+      "url:https://jobright.ai/jobs/info/6b2448ef155d4348d2e2da41",
+      "jobright-8e3b1d1901df",
+      "url:https://jobright.ai/jobs/info/6b2455d4e1324869ae9ff25c"
     ]
   }
 }
