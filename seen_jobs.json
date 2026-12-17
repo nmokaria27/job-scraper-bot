@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-9eb74dce1189",
-      "seen_at": "2026-11-17T18:01:45.326142+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afc7e3f07bef169f5001934",
-      "seen_at": "2026-11-17T18:01:45.326606+00:00"
-    },
-    {
-      "id": "gradtracker-a8a4026ed039",
-      "seen_at": "2026-11-17T18:01:45.327075+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607008/data-engineer-applied-ai-solutions",
-      "seen_at": "2026-11-17T18:01:45.327470+00:00"
-    },
-    {
-      "id": "greenhouse-roblox-8386848",
-      "seen_at": "2026-11-17T18:01:45.327930+00:00"
-    },
-    {
-      "id": "url:https://careers.roblox.com/jobs/8386848",
-      "seen_at": "2026-11-17T18:01:45.328306+00:00"
-    },
-    {
-      "id": "ashby-ramp-3cfbf693-58e3-423f-87a8-a93dbd0839b0",
-      "seen_at": "2026-11-17T18:01:45.328691+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0",
-      "seen_at": "2026-11-17T18:01:45.329042+00:00"
-    },
-    {
-      "id": "jobright-ec067145e89b",
-      "seen_at": "2026-11-17T18:01:50.906880+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a1e8eaab61b2c65b37abf2f",
-      "seen_at": "2026-11-17T18:01:50.907291+00:00"
-    },
-    {
       "id": "amazon-10607218",
       "seen_at": "2026-11-17T18:31:39.066139+00:00"
     },
@@ -22779,14 +22739,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b23fb91155d4348d2e2aee5",
       "seen_at": "2026-12-17T18:03:39.022208+00:00"
+    },
+    {
+      "id": "amazon-10632165",
+      "seen_at": "2026-12-17T18:33:16.305707+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632165/applied-scientist-center-for-quantum-computing",
+      "seen_at": "2026-12-17T18:33:16.306038+00:00"
+    },
+    {
+      "id": "amazon-10632153",
+      "seen_at": "2026-12-17T18:33:16.306322+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632153/member-of-technical-staff-science-frontier-ai-robotics-far",
+      "seen_at": "2026-12-17T18:33:16.306558+00:00"
     }
   ],
-  "last_run": "2026-12-17T18:03:39.765280+00:00",
-  "total_notified": 15592,
+  "last_run": "2026-12-17T18:33:19.230773+00:00",
+  "total_notified": 15594,
   "channels": {
     "pm-jobs": [
-      "jobright-ec067145e89b",
-      "url:https://jobright.ai/jobs/info/6a1e8eaab61b2c65b37abf2f",
       "greenhouse-affirm-8075412003",
       "url:https://job-boards.greenhouse.io/affirm/jobs/8075412003",
       "jobright-389f74dec683",
@@ -23695,14 +23669,6 @@
       "url:https://jobright.ai/jobs/info/6b240b8c426e36520832337f"
     ],
     "swe-ai-full-time": [
-      "jobright-9eb74dce1189",
-      "url:https://jobright.ai/jobs/info/6afc7e3f07bef169f5001934",
-      "gradtracker-a8a4026ed039",
-      "url:https://www.amazon.jobs/en/jobs/10607008/data-engineer-applied-ai-solutions",
-      "greenhouse-roblox-8386848",
-      "url:https://careers.roblox.com/jobs/8386848",
-      "ashby-ramp-3cfbf693-58e3-423f-87a8-a93dbd0839b0",
-      "url:https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0",
       "amazon-10607218",
       "url:https://www.amazon.jobs/en/jobs/10607218/software-development-engineer-virtsat-team",
       "jobright-a8f472513b44",
@@ -27610,7 +27576,11 @@
       "amazon-10632116",
       "url:https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs",
       "workday-capitalone-R1005289",
-      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1"
+      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
+      "amazon-10632165",
+      "url:https://www.amazon.jobs/en/jobs/10632165/applied-scientist-center-for-quantum-computing",
+      "amazon-10632153",
+      "url:https://www.amazon.jobs/en/jobs/10632153/member-of-technical-staff-science-frontier-ai-robotics-far"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
