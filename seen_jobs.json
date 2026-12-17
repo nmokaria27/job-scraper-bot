@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10607515",
-      "seen_at": "2026-11-17T20:31:26.774111+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607515/software-development-engineer-sponsored-products",
-      "seen_at": "2026-11-17T20:31:26.774518+00:00"
-    },
-    {
       "id": "jobright-9d723fde6e25",
       "seen_at": "2026-11-17T21:01:21.419303+00:00"
     },
@@ -22803,10 +22795,82 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
       "seen_at": "2026-12-17T20:33:26.360006+00:00"
+    },
+    {
+      "id": "zapply-52f49eaff45b",
+      "seen_at": "2026-12-17T20:47:37.094863+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047821",
+      "seen_at": "2026-12-17T20:47:37.095245+00:00"
+    },
+    {
+      "id": "jobright-870303c5a2c7",
+      "seen_at": "2026-12-17T20:47:37.095547+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aea38064f991d64376cbd3b",
+      "seen_at": "2026-12-17T20:47:37.095812+00:00"
+    },
+    {
+      "id": "greenhouse-jumptrading-8499282",
+      "seen_at": "2026-12-17T20:47:39.487495+00:00"
+    },
+    {
+      "id": "url:https://www.jumptrading.com/hr/job",
+      "seen_at": "2026-12-17T20:47:39.487843+00:00"
+    },
+    {
+      "id": "ashby-plaid-c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+      "seen_at": "2026-12-17T20:47:39.488158+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+      "seen_at": "2026-12-17T20:47:39.488439+00:00"
+    },
+    {
+      "id": "zapply-9e22660b1800",
+      "seen_at": "2026-12-17T20:47:39.488715+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173591",
+      "seen_at": "2026-12-17T20:47:39.488971+00:00"
+    },
+    {
+      "id": "jobright-275a87a89c3c",
+      "seen_at": "2026-12-17T20:47:39.489258+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b24386679cb96bfd8bf15bc",
+      "seen_at": "2026-12-17T20:47:39.489514+00:00"
+    },
+    {
+      "id": "jobright-90d36d2903f0",
+      "seen_at": "2026-12-17T20:47:39.489782+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b243825155d4348d2e2d245",
+      "seen_at": "2026-12-17T20:47:39.490048+00:00"
+    },
+    {
+      "id": "jobright-8e192c92034f",
+      "seen_at": "2026-12-17T20:47:39.490315+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b24303879cb96bfd8bf124e",
+      "seen_at": "2026-12-17T20:47:39.490559+00:00"
+    },
+    {
+      "id": "jobright-a9ae040cba1d",
+      "seen_at": "2026-12-17T20:47:44.198613+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2435dae1324869ae9fe0d3",
+      "seen_at": "2026-12-17T20:47:44.198930+00:00"
     }
   ],
-  "last_run": "2026-12-17T20:33:30.697274+00:00",
-  "total_notified": 15620,
+  "last_run": "2026-12-17T20:47:44.680759+00:00",
+  "total_notified": 15629,
   "channels": {
     "pm-jobs": [
       "zapply-ca892811f976",
@@ -23718,11 +23782,13 @@
       "zapply-393042ec6323",
       "url:https://zapply.jobs/l/d/greenhouse-samsara-8439071",
       "simplify-d6d265ee-40e8-4c6a-9ef5-bc9a75927b7f",
-      "url:https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871"
+      "url:https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871",
+      "zapply-52f49eaff45b",
+      "url:https://zapply.jobs/l/d/workday-snapchat-snap-R0047821",
+      "jobright-870303c5a2c7",
+      "url:https://jobright.ai/jobs/info/6aea38064f991d64376cbd3b"
     ],
     "swe-ai-full-time": [
-      "amazon-10607515",
-      "url:https://www.amazon.jobs/en/jobs/10607515/software-development-engineer-sponsored-products",
       "jobright-9d723fde6e25",
       "url:https://jobright.ai/jobs/info/6afc9de7e0cdcfc91142dda1",
       "greenhouse-toast-8359240",
@@ -27640,7 +27706,19 @@
       "amazon-10632516",
       "url:https://www.amazon.jobs/en/jobs/10632516/software-development-engineer-amazon-quick",
       "amazon-10632514",
-      "url:https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws"
+      "url:https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
+      "greenhouse-jumptrading-8499282",
+      "url:https://www.jumptrading.com/hr/job",
+      "ashby-plaid-c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+      "url:https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+      "zapply-9e22660b1800",
+      "url:https://zapply.jobs/l/d/workday-adobe-external-experienced-R173591",
+      "jobright-275a87a89c3c",
+      "url:https://jobright.ai/jobs/info/6b24386679cb96bfd8bf15bc",
+      "jobright-90d36d2903f0",
+      "url:https://jobright.ai/jobs/info/6b243825155d4348d2e2d245",
+      "jobright-8e192c92034f",
+      "url:https://jobright.ai/jobs/info/6b24303879cb96bfd8bf124e"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28520,7 +28598,9 @@
       "jobright-5a7496871f11",
       "url:https://jobright.ai/jobs/info/6b240a0079cb96bfd8bef968",
       "jobright-41382e4a2129",
-      "url:https://jobright.ai/jobs/info/6b23fb91155d4348d2e2aee5"
+      "url:https://jobright.ai/jobs/info/6b23fb91155d4348d2e2aee5",
+      "jobright-a9ae040cba1d",
+      "url:https://jobright.ai/jobs/info/6b2435dae1324869ae9fe0d3"
     ]
   }
 }
