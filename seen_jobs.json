@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-salesforce-JR367393",
-      "seen_at": "2026-11-17T16:31:35.605605+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineer_JR367393",
-      "seen_at": "2026-11-17T16:31:35.606161+00:00"
-    },
-    {
       "id": "jobright-bd13f282b244",
       "seen_at": "2026-11-17T17:01:37.325427+00:00"
     },
@@ -22691,10 +22683,66 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b23e9ef79cb96bfd8beec12",
       "seen_at": "2026-12-17T16:03:20.984616+00:00"
+    },
+    {
+      "id": "simplify-81fd4aa4-8dc3-46fd-986a-9b247deedee5",
+      "seen_at": "2026-12-17T17:03:24.431234+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+      "seen_at": "2026-12-17T17:03:24.431756+00:00"
+    },
+    {
+      "id": "jobright-beaf846a716c",
+      "seen_at": "2026-12-17T17:03:24.432253+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b23fc9a426e365208322c7f",
+      "seen_at": "2026-12-17T17:03:24.432697+00:00"
+    },
+    {
+      "id": "jobright-fcdc20d78f91",
+      "seen_at": "2026-12-17T17:03:24.433057+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b23fba9e1324869ae9fbd74",
+      "seen_at": "2026-12-17T17:03:24.433416+00:00"
+    },
+    {
+      "id": "jobright-10f95b38ee4d",
+      "seen_at": "2026-12-17T17:03:24.433788+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b23faeed32cd76f641e4c25",
+      "seen_at": "2026-12-17T17:03:24.434151+00:00"
+    },
+    {
+      "id": "jobright-4ddb576cfae3",
+      "seen_at": "2026-12-17T17:03:24.434517+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b23fae679cb96bfd8bef2c6",
+      "seen_at": "2026-12-17T17:03:24.434866+00:00"
+    },
+    {
+      "id": "applyguy-8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb",
+      "seen_at": "2026-12-17T17:03:24.435246+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+      "seen_at": "2026-12-17T17:03:24.435593+00:00"
+    },
+    {
+      "id": "jobright-1f82578f5b6e",
+      "seen_at": "2026-12-17T17:03:28.447470+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b23ff6b426e365208322d8f",
+      "seen_at": "2026-12-17T17:03:28.447985+00:00"
     }
   ],
-  "last_run": "2026-12-17T16:31:36.567348+00:00",
-  "total_notified": 15571,
+  "last_run": "2026-12-17T17:03:28.708056+00:00",
+  "total_notified": 15578,
   "channels": {
     "pm-jobs": [
       "jobright-cc6da30a2922",
@@ -23609,8 +23657,6 @@
       "url:https://zapply.jobs/l/d/oracle-ford-motor-company-73744"
     ],
     "swe-ai-full-time": [
-      "workday-salesforce-JR367393",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineer_JR367393",
       "jobright-bd13f282b244",
       "url:https://jobright.ai/jobs/info/6acfe928c9f40bec907fed4a",
       "jobright-61eac1f626e7",
@@ -27510,7 +27556,19 @@
       "jobright-77da896eb315",
       "url:https://jobright.ai/jobs/info/6b23eb97e1324869ae9fb789",
       "jobright-d92d359f2474",
-      "url:https://jobright.ai/jobs/info/6b23e9ef79cb96bfd8beec12"
+      "url:https://jobright.ai/jobs/info/6b23e9ef79cb96bfd8beec12",
+      "simplify-81fd4aa4-8dc3-46fd-986a-9b247deedee5",
+      "url:https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+      "jobright-beaf846a716c",
+      "url:https://jobright.ai/jobs/info/6b23fc9a426e365208322c7f",
+      "jobright-fcdc20d78f91",
+      "url:https://jobright.ai/jobs/info/6b23fba9e1324869ae9fbd74",
+      "jobright-10f95b38ee4d",
+      "url:https://jobright.ai/jobs/info/6b23faeed32cd76f641e4c25",
+      "jobright-4ddb576cfae3",
+      "url:https://jobright.ai/jobs/info/6b23fae679cb96bfd8bef2c6",
+      "applyguy-8128f5ab-e2b6-4b94-af52-60ffc2f7dbdb",
+      "url:https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28380,7 +28438,9 @@
       "jobright-49940965e974",
       "url:https://jobright.ai/jobs/info/6b05d6c0707ad7f35053b0d9",
       "jobright-3f8048626989",
-      "url:https://jobright.ai/jobs/info/6a3ffe861afc66714d3c98b6"
+      "url:https://jobright.ai/jobs/info/6a3ffe861afc66714d3c98b6",
+      "jobright-1f82578f5b6e",
+      "url:https://jobright.ai/jobs/info/6b23ff6b426e365208322d8f"
     ]
   }
 }
