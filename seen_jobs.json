@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10607218",
-      "seen_at": "2026-11-17T18:31:39.066139+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607218/software-development-engineer-virtsat-team",
-      "seen_at": "2026-11-17T18:31:39.066673+00:00"
-    },
-    {
-      "id": "greenhouse-affirm-8075412003",
-      "seen_at": "2026-11-17T18:31:42.707178+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/affirm/jobs/8075412003",
-      "seen_at": "2026-11-17T18:31:42.707651+00:00"
-    },
-    {
       "id": "jobright-a8f472513b44",
       "seen_at": "2026-11-17T19:01:26.913755+00:00"
     },
@@ -22755,14 +22739,68 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632153/member-of-technical-staff-science-frontier-ai-robotics-far",
       "seen_at": "2026-12-17T18:33:16.306558+00:00"
+    },
+    {
+      "id": "zapply-017c8e229ac3",
+      "seen_at": "2026-12-17T19:03:27.508707+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-vertiv-20285979",
+      "seen_at": "2026-12-17T19:03:27.509054+00:00"
+    },
+    {
+      "id": "jobright-f63497ff440c",
+      "seen_at": "2026-12-17T19:03:27.509345+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b241790d32cd76f641e5ee7",
+      "seen_at": "2026-12-17T19:03:27.509596+00:00"
+    },
+    {
+      "id": "zapply-d238f34f1b10",
+      "seen_at": "2026-12-17T19:03:29.224925+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/oracle-honeywell-aerospace-131499",
+      "seen_at": "2026-12-17T19:03:29.225273+00:00"
+    },
+    {
+      "id": "jobright-9537d235ddc5",
+      "seen_at": "2026-12-17T19:03:29.225575+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b241873155d4348d2e2c248",
+      "seen_at": "2026-12-17T19:03:29.225848+00:00"
+    },
+    {
+      "id": "jobright-08dcd7a22cf4",
+      "seen_at": "2026-12-17T19:03:29.226125+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2410f5426e3652083237ff",
+      "seen_at": "2026-12-17T19:03:29.226365+00:00"
+    },
+    {
+      "id": "jobright-c0bb528d7ff4",
+      "seen_at": "2026-12-17T19:03:29.226612+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b241aa3426e365208323f80",
+      "seen_at": "2026-12-17T19:03:29.226844+00:00"
+    },
+    {
+      "id": "amazon-10632127",
+      "seen_at": "2026-12-17T19:03:29.227088+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632127/software-development-engineer-adc2s",
+      "seen_at": "2026-12-17T19:03:29.227309+00:00"
     }
   ],
-  "last_run": "2026-12-17T18:33:19.230773+00:00",
-  "total_notified": 15594,
+  "last_run": "2026-12-17T19:03:33.020157+00:00",
+  "total_notified": 15601,
   "channels": {
     "pm-jobs": [
-      "greenhouse-affirm-8075412003",
-      "url:https://job-boards.greenhouse.io/affirm/jobs/8075412003",
       "jobright-389f74dec683",
       "url:https://jobright.ai/jobs/info/6a0ad6e26186f46859892bff",
       "ashby-langchain-86ba410e-2625-41e4-b430-3f0d7c7477a5",
@@ -23666,11 +23704,13 @@
       "zapply-51698c2371a0",
       "url:https://zapply.jobs/l/d/oracle-ford-motor-company-73744",
       "jobright-97ec6908ce73",
-      "url:https://jobright.ai/jobs/info/6b240b8c426e36520832337f"
+      "url:https://jobright.ai/jobs/info/6b240b8c426e36520832337f",
+      "zapply-017c8e229ac3",
+      "url:https://zapply.jobs/l/d/oracle-vertiv-20285979",
+      "jobright-f63497ff440c",
+      "url:https://jobright.ai/jobs/info/6b241790d32cd76f641e5ee7"
     ],
     "swe-ai-full-time": [
-      "amazon-10607218",
-      "url:https://www.amazon.jobs/en/jobs/10607218/software-development-engineer-virtsat-team",
       "jobright-a8f472513b44",
       "url:https://jobright.ai/jobs/info/6ac51f440e027c0f3b3acf1e",
       "jobright-fd3feb0ed41d",
@@ -27580,7 +27620,17 @@
       "amazon-10632165",
       "url:https://www.amazon.jobs/en/jobs/10632165/applied-scientist-center-for-quantum-computing",
       "amazon-10632153",
-      "url:https://www.amazon.jobs/en/jobs/10632153/member-of-technical-staff-science-frontier-ai-robotics-far"
+      "url:https://www.amazon.jobs/en/jobs/10632153/member-of-technical-staff-science-frontier-ai-robotics-far",
+      "zapply-d238f34f1b10",
+      "url:https://zapply.jobs/l/d/oracle-honeywell-aerospace-131499",
+      "jobright-9537d235ddc5",
+      "url:https://jobright.ai/jobs/info/6b241873155d4348d2e2c248",
+      "jobright-08dcd7a22cf4",
+      "url:https://jobright.ai/jobs/info/6b2410f5426e3652083237ff",
+      "jobright-c0bb528d7ff4",
+      "url:https://jobright.ai/jobs/info/6b241aa3426e365208323f80",
+      "amazon-10632127",
+      "url:https://www.amazon.jobs/en/jobs/10632127/software-development-engineer-adc2s"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
