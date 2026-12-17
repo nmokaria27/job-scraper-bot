@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-87b2d56ae563",
-      "seen_at": "2026-11-17T20:01:21.972562+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afc9489bc723850cf8355b9",
-      "seen_at": "2026-11-17T20:01:21.973075+00:00"
-    },
-    {
-      "id": "jobright-a53557a3ceb9",
-      "seen_at": "2026-11-17T20:01:21.973571+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a96fa2c246d697dcee02555",
-      "seen_at": "2026-11-17T20:01:21.974005+00:00"
-    },
-    {
-      "id": "ashby-benchling-6183438d-1ff6-4389-aff9-a0128ff3a407",
-      "seen_at": "2026-11-17T20:01:21.974440+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407",
-      "seen_at": "2026-11-17T20:01:21.974834+00:00"
-    },
-    {
-      "id": "jobright-970a44e54306",
-      "seen_at": "2026-11-17T20:01:21.975298+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afc924893c0a36328a8cca9",
-      "seen_at": "2026-11-17T20:01:21.975713+00:00"
-    },
-    {
-      "id": "ashby-benchling-7b1ffaaf-2374-4b09-8495-899cc4847862",
-      "seen_at": "2026-11-17T20:01:21.976124+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/benchling/7b1ffaaf-2374-4b09-8495-899cc4847862",
-      "seen_at": "2026-11-17T20:01:21.976539+00:00"
-    },
-    {
-      "id": "jobright-047f0f797384",
-      "seen_at": "2026-11-17T20:01:25.616757+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a1d59496b135014dbc95dc8",
-      "seen_at": "2026-11-17T20:01:25.617194+00:00"
-    },
-    {
       "id": "amazon-10607515",
       "seen_at": "2026-11-17T20:31:26.774111+00:00"
     },
@@ -22803,14 +22755,60 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing",
       "seen_at": "2026-12-17T20:03:27.707653+00:00"
+    },
+    {
+      "id": "simplify-d6d265ee-40e8-4c6a-9ef5-bc9a75927b7f",
+      "seen_at": "2026-12-17T20:33:24.061764+00:00"
+    },
+    {
+      "id": "url:https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871",
+      "seen_at": "2026-12-17T20:33:24.062288+00:00"
+    },
+    {
+      "id": "simplify-1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
+      "seen_at": "2026-12-17T20:33:26.356647+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/evio/jobs/4765515005",
+      "seen_at": "2026-12-17T20:33:26.357260+00:00"
+    },
+    {
+      "id": "applyguy-9135478d-7902-4989-8082-136442404d7f",
+      "seen_at": "2026-12-17T20:33:26.357648+00:00"
+    },
+    {
+      "id": "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4349407",
+      "seen_at": "2026-12-17T20:33:26.358012+00:00"
+    },
+    {
+      "id": "amazon-10632520",
+      "seen_at": "2026-12-17T20:33:26.358372+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632520/software-development-engineer-amazon-quick-suite",
+      "seen_at": "2026-12-17T20:33:26.358698+00:00"
+    },
+    {
+      "id": "amazon-10632516",
+      "seen_at": "2026-12-17T20:33:26.359043+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632516/software-development-engineer-amazon-quick",
+      "seen_at": "2026-12-17T20:33:26.359358+00:00"
+    },
+    {
+      "id": "amazon-10632514",
+      "seen_at": "2026-12-17T20:33:26.359671+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
+      "seen_at": "2026-12-17T20:33:26.360006+00:00"
     }
   ],
-  "last_run": "2026-12-17T20:03:31.681388+00:00",
-  "total_notified": 15614,
+  "last_run": "2026-12-17T20:33:30.697274+00:00",
+  "total_notified": 15620,
   "channels": {
     "pm-jobs": [
-      "jobright-047f0f797384",
-      "url:https://jobright.ai/jobs/info/6a1d59496b135014dbc95dc8",
       "zapply-ca892811f976",
       "url:https://zapply.jobs/l/d/workday-transunion-transunion-19042670",
       "zapply-8e69ce513c00",
@@ -23718,19 +23716,11 @@
       "zapply-304b295b8ce8",
       "url:https://zapply.jobs/l/d/workday-allstate-allstate-careers-R37347",
       "zapply-393042ec6323",
-      "url:https://zapply.jobs/l/d/greenhouse-samsara-8439071"
+      "url:https://zapply.jobs/l/d/greenhouse-samsara-8439071",
+      "simplify-d6d265ee-40e8-4c6a-9ef5-bc9a75927b7f",
+      "url:https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871"
     ],
     "swe-ai-full-time": [
-      "jobright-87b2d56ae563",
-      "url:https://jobright.ai/jobs/info/6afc9489bc723850cf8355b9",
-      "jobright-a53557a3ceb9",
-      "url:https://jobright.ai/jobs/info/6a96fa2c246d697dcee02555",
-      "ashby-benchling-6183438d-1ff6-4389-aff9-a0128ff3a407",
-      "url:https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407",
-      "jobright-970a44e54306",
-      "url:https://jobright.ai/jobs/info/6afc924893c0a36328a8cca9",
-      "ashby-benchling-7b1ffaaf-2374-4b09-8495-899cc4847862",
-      "url:https://jobs.ashbyhq.com/benchling/7b1ffaaf-2374-4b09-8495-899cc4847862",
       "amazon-10607515",
       "url:https://www.amazon.jobs/en/jobs/10607515/software-development-engineer-sponsored-products",
       "jobright-9d723fde6e25",
@@ -27640,7 +27630,17 @@
       "amazon-10632481",
       "url:https://www.amazon.jobs/en/jobs/10632481/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
       "amazon-10632475",
-      "url:https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing"
+      "url:https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing",
+      "simplify-1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
+      "url:https://job-boards.greenhouse.io/evio/jobs/4765515005",
+      "applyguy-9135478d-7902-4989-8082-136442404d7f",
+      "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4349407",
+      "amazon-10632520",
+      "url:https://www.amazon.jobs/en/jobs/10632520/software-development-engineer-amazon-quick-suite",
+      "amazon-10632516",
+      "url:https://www.amazon.jobs/en/jobs/10632516/software-development-engineer-amazon-quick",
+      "amazon-10632514",
+      "url:https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
