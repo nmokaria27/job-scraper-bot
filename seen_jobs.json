@@ -22627,10 +22627,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b23b218d32cd76f641e3a49",
       "seen_at": "2026-12-17T12:04:36.303437+00:00"
+    },
+    {
+      "id": "jobright-043134a83450",
+      "seen_at": "2026-12-17T13:03:58.625884+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aeab18d913589212b1f8803",
+      "seen_at": "2026-12-17T13:03:58.626350+00:00"
+    },
+    {
+      "id": "jobright-b20c0a55ad4e",
+      "seen_at": "2026-12-17T13:03:58.626766+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aea20634f991d64376cae92",
+      "seen_at": "2026-12-17T13:03:58.627124+00:00"
     }
   ],
-  "last_run": "2026-12-17T12:33:12.469086+00:00",
-  "total_notified": 15551,
+  "last_run": "2026-12-17T13:04:01.603224+00:00",
+  "total_notified": 15553,
   "channels": {
     "pm-jobs": [
       "jobright-1d2573f2f7e8",
@@ -27436,7 +27452,11 @@
       "simplify-db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
       "url:https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
       "simplify-d967f19b-0706-4b8f-9399-4cd99dbb163b",
-      "url:https://lifeattiktok.com/search/7720069798315804933"
+      "url:https://lifeattiktok.com/search/7720069798315804933",
+      "jobright-043134a83450",
+      "url:https://jobright.ai/jobs/info/6aeab18d913589212b1f8803",
+      "jobright-b20c0a55ad4e",
+      "url:https://jobright.ai/jobs/info/6aea20634f991d64376cae92"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
