@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-333b9ad5-4fc1-4f10-98d9-51e89662d322",
-      "seen_at": "2026-11-17T00:31:20.691376+00:00"
-    },
-    {
-      "id": "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969",
-      "seen_at": "2026-11-17T00:31:20.691755+00:00"
-    },
-    {
-      "id": "simplify-1efbbe00-3419-4e1e-8db8-ae31e660ddbc",
-      "seen_at": "2026-11-17T00:31:20.692087+00:00"
-    },
-    {
-      "id": "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960",
-      "seen_at": "2026-11-17T00:31:20.692394+00:00"
-    },
-    {
-      "id": "simplify-240c8b54-b581-4a55-8ff5-c992035db71d",
-      "seen_at": "2026-11-17T00:31:20.692677+00:00"
-    },
-    {
-      "id": "url:https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply",
-      "seen_at": "2026-11-17T00:31:20.692947+00:00"
-    },
-    {
       "id": "jobright-a6168d307e84",
       "seen_at": "2026-11-17T01:01:26.018581+00:00"
     },
@@ -22675,10 +22651,42 @@
     {
       "id": "url:https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail",
       "seen_at": "2026-12-17T00:33:21.446494+00:00"
+    },
+    {
+      "id": "amazon-10631590",
+      "seen_at": "2026-12-17T01:03:07.284480+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra",
+      "seen_at": "2026-12-17T01:03:07.284979+00:00"
+    },
+    {
+      "id": "amazon-10631452",
+      "seen_at": "2026-12-17T01:03:07.285423+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631452/software-development-engineer-alexa-personal-agents",
+      "seen_at": "2026-12-17T01:03:07.285793+00:00"
+    },
+    {
+      "id": "simplify-57641c09-7636-4c07-a841-ee3f1368f862",
+      "seen_at": "2026-12-17T01:03:07.286178+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply",
+      "seen_at": "2026-12-17T01:03:07.286546+00:00"
+    },
+    {
+      "id": "jobright-07512d986d48",
+      "seen_at": "2026-12-17T01:03:07.286896+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b230d2d1088b4cc18e469ad",
+      "seen_at": "2026-12-17T01:03:07.287261+00:00"
     }
   ],
-  "last_run": "2026-12-17T00:33:26.118969+00:00",
-  "total_notified": 15519,
+  "last_run": "2026-12-17T01:03:10.083899+00:00",
+  "total_notified": 15523,
   "channels": {
     "pm-jobs": [
       "jobright-6fa0cf3071b8",
@@ -23589,12 +23597,6 @@
       "url:https://jobright.ai/jobs/info/6b230bf493b485be54343fbc"
     ],
     "swe-ai-full-time": [
-      "simplify-333b9ad5-4fc1-4f10-98d9-51e89662d322",
-      "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969",
-      "simplify-1efbbe00-3419-4e1e-8db8-ae31e660ddbc",
-      "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960",
-      "simplify-240c8b54-b581-4a55-8ff5-c992035db71d",
-      "url:https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply",
       "jobright-a6168d307e84",
       "url:https://jobright.ai/jobs/info/6afb9108c96cba79575c05af",
       "jobright-534789782b2e",
@@ -27508,7 +27510,15 @@
       "simplify-9f703ad6-b751-4ff2-be04-d920f0df3fa2",
       "url:https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ",
       "simplify-a851d90e-5032-4be5-8103-3e3ee49bb2ab",
-      "url:https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail"
+      "url:https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail",
+      "amazon-10631590",
+      "url:https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra",
+      "amazon-10631452",
+      "url:https://www.amazon.jobs/en/jobs/10631452/software-development-engineer-alexa-personal-agents",
+      "simplify-57641c09-7636-4c07-a841-ee3f1368f862",
+      "url:https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply",
+      "jobright-07512d986d48",
+      "url:https://jobright.ai/jobs/info/6b230d2d1088b4cc18e469ad"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
