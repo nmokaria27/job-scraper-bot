@@ -22871,10 +22871,34 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632585/system-development-engineer-ots-delivery-software-engineering",
       "seen_at": "2026-12-17T21:33:26.667520+00:00"
+    },
+    {
+      "id": "zapply-97a3f51b36ba",
+      "seen_at": "2026-12-17T22:03:29.036509+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/greenhouse-twitch-8986193002",
+      "seen_at": "2026-12-17T22:03:29.036980+00:00"
+    },
+    {
+      "id": "jobright-5ba934e354b9",
+      "seen_at": "2026-12-17T22:03:29.037434+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2447aa79cb96bfd8bf1cdf",
+      "seen_at": "2026-12-17T22:03:29.037844+00:00"
+    },
+    {
+      "id": "jobright-4a4e9301162b",
+      "seen_at": "2026-12-17T22:03:29.038230+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b243da84f423626a864d81b",
+      "seen_at": "2026-12-17T22:03:29.038615+00:00"
     }
   ],
-  "last_run": "2026-12-17T21:33:30.716737+00:00",
-  "total_notified": 15633,
+  "last_run": "2026-12-17T22:03:33.410825+00:00",
+  "total_notified": 15636,
   "channels": {
     "pm-jobs": [
       "zapply-ca892811f976",
@@ -27723,7 +27747,13 @@
       "greenhouse-twitch-8986120002",
       "url:https://job-boards.greenhouse.io/twitch/jobs/8986120002",
       "amazon-10632585",
-      "url:https://www.amazon.jobs/en/jobs/10632585/system-development-engineer-ots-delivery-software-engineering"
+      "url:https://www.amazon.jobs/en/jobs/10632585/system-development-engineer-ots-delivery-software-engineering",
+      "zapply-97a3f51b36ba",
+      "url:https://zapply.jobs/l/d/greenhouse-twitch-8986193002",
+      "jobright-5ba934e354b9",
+      "url:https://jobright.ai/jobs/info/6b2447aa79cb96bfd8bf1cdf",
+      "jobright-4a4e9301162b",
+      "url:https://jobright.ai/jobs/info/6b243da84f423626a864d81b"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
