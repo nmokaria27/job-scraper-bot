@@ -22635,10 +22635,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b23923a155d4348d2e29740",
       "seen_at": "2026-12-17T11:03:33.715772+00:00"
+    },
+    {
+      "id": "jobright-a51eab7c48e8",
+      "seen_at": "2026-12-17T12:04:30.412986+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b231041665b591caac3f9a4",
+      "seen_at": "2026-12-17T12:04:30.413447+00:00"
+    },
+    {
+      "id": "simplify-db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
+      "seen_at": "2026-12-17T12:04:32.664182+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+      "seen_at": "2026-12-17T12:04:32.664685+00:00"
+    },
+    {
+      "id": "simplify-d967f19b-0706-4b8f-9399-4cd99dbb163b",
+      "seen_at": "2026-12-17T12:04:32.665185+00:00"
+    },
+    {
+      "id": "url:https://lifeattiktok.com/search/7720069798315804933",
+      "seen_at": "2026-12-17T12:04:32.665575+00:00"
+    },
+    {
+      "id": "jobright-61b1a1dffc2b",
+      "seen_at": "2026-12-17T12:04:36.302939+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b23b218d32cd76f641e3a49",
+      "seen_at": "2026-12-17T12:04:36.303437+00:00"
     }
   ],
-  "last_run": "2026-12-17T11:33:37.761158+00:00",
-  "total_notified": 15547,
+  "last_run": "2026-12-17T12:04:37.162432+00:00",
+  "total_notified": 15551,
   "channels": {
     "pm-jobs": [
       "zapply-b061084c3f48",
@@ -23542,7 +23574,9 @@
       "jobright-c0892546b177",
       "url:https://jobright.ai/jobs/info/6b23143d93b485be5434460b",
       "zapply-ddd18b83156d",
-      "url:https://zapply.jobs/l/d/google-87340399038735046"
+      "url:https://zapply.jobs/l/d/google-87340399038735046",
+      "jobright-a51eab7c48e8",
+      "url:https://jobright.ai/jobs/info/6b231041665b591caac3f9a4"
     ],
     "swe-ai-full-time": [
       "jobright-71112acf68f6",
@@ -27448,7 +27482,11 @@
       "jobright-bf61030fcbe9",
       "url:https://jobright.ai/jobs/info/6b2353f8155d4348d2e28bf5",
       "gradtracker-0cd8aa065032",
-      "url:https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+      "url:https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+      "simplify-db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
+      "url:https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+      "simplify-d967f19b-0706-4b8f-9399-4cd99dbb163b",
+      "url:https://lifeattiktok.com/search/7720069798315804933"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28310,7 +28348,9 @@
       "jobright-d6aa817b6707",
       "url:https://jobright.ai/jobs/info/6b17cfcef28a70c909493ce7",
       "jobright-0e61b05f25f2",
-      "url:https://jobright.ai/jobs/info/6b23923a155d4348d2e29740"
+      "url:https://jobright.ai/jobs/info/6b23923a155d4348d2e29740",
+      "jobright-61b1a1dffc2b",
+      "url:https://jobright.ai/jobs/info/6b23b218d32cd76f641e3a49"
     ]
   }
 }
