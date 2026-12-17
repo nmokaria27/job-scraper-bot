@@ -22651,10 +22651,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aa854b4930bff471a2a68a4",
       "seen_at": "2026-12-17T03:33:21.006096+00:00"
+    },
+    {
+      "id": "jobright-b5cd429a23e4",
+      "seen_at": "2026-12-17T04:03:19.208805+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aadbe686956574eac8b76dc",
+      "seen_at": "2026-12-17T04:03:19.209163+00:00"
+    },
+    {
+      "id": "jobright-d6aa817b6707",
+      "seen_at": "2026-12-17T04:03:22.918295+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b17cfcef28a70c909493ce7",
+      "seen_at": "2026-12-17T04:03:22.918603+00:00"
     }
   ],
-  "last_run": "2026-12-17T03:33:25.499606+00:00",
-  "total_notified": 15537,
+  "last_run": "2026-12-17T04:03:23.411649+00:00",
+  "total_notified": 15539,
   "channels": {
     "pm-jobs": [
       "zapply-55754848f68c",
@@ -27472,7 +27488,9 @@
       "simplify-31e0d081-3906-480a-a65e-2cf895b3d906",
       "url:https://jobs.apple.com/en-us/details/200700448",
       "jobright-c38a10b08da8",
-      "url:https://jobright.ai/jobs/info/6aa854b4930bff471a2a68a4"
+      "url:https://jobright.ai/jobs/info/6aa854b4930bff471a2a68a4",
+      "jobright-b5cd429a23e4",
+      "url:https://jobright.ai/jobs/info/6aadbe686956574eac8b76dc"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28330,7 +28348,9 @@
       "jobright-7d4192184393",
       "url:https://jobright.ai/jobs/info/6b230bfb665b591caac3f6bb",
       "jobright-be2ad36dc8be",
-      "url:https://jobright.ai/jobs/info/67996cbc6b412c4f9afd4f7f"
+      "url:https://jobright.ai/jobs/info/67996cbc6b412c4f9afd4f7f",
+      "jobright-d6aa817b6707",
+      "url:https://jobright.ai/jobs/info/6b17cfcef28a70c909493ce7"
     ]
   }
 }
