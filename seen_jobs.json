@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-9c7eb73b1c6b",
-      "seen_at": "2026-11-17T01:31:20.734850+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-intrinsicrobotics-6214763004",
-      "seen_at": "2026-11-17T01:31:20.735470+00:00"
-    },
-    {
       "id": "jobright-2e646ed09121",
       "seen_at": "2026-11-17T02:01:21.712975+00:00"
     },
@@ -22619,14 +22611,60 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b230d2d1088b4cc18e469ad",
       "seen_at": "2026-12-17T01:03:07.287261+00:00"
+    },
+    {
+      "id": "zapply-93ebdd24a274",
+      "seen_at": "2026-12-17T02:03:13.897758+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214043",
+      "seen_at": "2026-12-17T02:03:13.898238+00:00"
+    },
+    {
+      "id": "jobright-904997ceb24a",
+      "seen_at": "2026-12-17T02:03:15.543410+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b232b2fa6f00505d4e66803",
+      "seen_at": "2026-12-17T02:03:15.543878+00:00"
+    },
+    {
+      "id": "jobright-7a63ff74f23d",
+      "seen_at": "2026-12-17T02:03:15.544249+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b231d771088b4cc18e47549",
+      "seen_at": "2026-12-17T02:03:15.544570+00:00"
+    },
+    {
+      "id": "jobright-ed970327ae3f",
+      "seen_at": "2026-12-17T02:03:21.181640+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b232e6a1088b4cc18e47ce4",
+      "seen_at": "2026-12-17T02:03:21.182042+00:00"
+    },
+    {
+      "id": "jobright-7d4192184393",
+      "seen_at": "2026-12-17T02:03:21.182373+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b230bfb665b591caac3f6bb",
+      "seen_at": "2026-12-17T02:03:21.182675+00:00"
+    },
+    {
+      "id": "jobright-be2ad36dc8be",
+      "seen_at": "2026-12-17T02:03:21.182970+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/67996cbc6b412c4f9afd4f7f",
+      "seen_at": "2026-12-17T02:03:21.183264+00:00"
     }
   ],
-  "last_run": "2026-12-17T01:33:02.003097+00:00",
-  "total_notified": 15523,
+  "last_run": "2026-12-17T02:03:21.493941+00:00",
+  "total_notified": 15529,
   "channels": {
     "pm-jobs": [
-      "zapply-9c7eb73b1c6b",
-      "url:https://zapply.jobs/l/d/greenhouse-intrinsicrobotics-6214763004",
       "zapply-98fe1aa7a9f7",
       "url:https://zapply.jobs/l/d/sr-BoschGroup-744000161951863",
       "jobright-838d0148359b",
@@ -23528,7 +23566,9 @@
       "jobright-0c0bc244a4b5",
       "url:https://jobright.ai/jobs/info/6b22f76f1088b4cc18e45dee",
       "jobright-b1b940b71885",
-      "url:https://jobright.ai/jobs/info/6b230bf493b485be54343fbc"
+      "url:https://jobright.ai/jobs/info/6b230bf493b485be54343fbc",
+      "zapply-93ebdd24a274",
+      "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214043"
     ],
     "swe-ai-full-time": [
       "jobright-2e646ed09121",
@@ -27438,7 +27478,11 @@
       "simplify-57641c09-7636-4c07-a841-ee3f1368f862",
       "url:https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply",
       "jobright-07512d986d48",
-      "url:https://jobright.ai/jobs/info/6b230d2d1088b4cc18e469ad"
+      "url:https://jobright.ai/jobs/info/6b230d2d1088b4cc18e469ad",
+      "jobright-904997ceb24a",
+      "url:https://jobright.ai/jobs/info/6b232b2fa6f00505d4e66803",
+      "jobright-7a63ff74f23d",
+      "url:https://jobright.ai/jobs/info/6b231d771088b4cc18e47549"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28290,7 +28334,13 @@
       "zapply-a05f56d7e1f8",
       "url:https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002009",
       "jobright-7306b67c0439",
-      "url:https://jobright.ai/jobs/info/6abbf36ba9a644f96568915f"
+      "url:https://jobright.ai/jobs/info/6abbf36ba9a644f96568915f",
+      "jobright-ed970327ae3f",
+      "url:https://jobright.ai/jobs/info/6b232e6a1088b4cc18e47ce4",
+      "jobright-7d4192184393",
+      "url:https://jobright.ai/jobs/info/6b230bfb665b591caac3f6bb",
+      "jobright-be2ad36dc8be",
+      "url:https://jobright.ai/jobs/info/67996cbc6b412c4f9afd4f7f"
     ]
   }
 }
