@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-point72-8945315002",
-      "seen_at": "2026-11-17T14:01:23.985026+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/point72/jobs/8945315002",
-      "seen_at": "2026-11-17T14:01:23.985598+00:00"
-    },
-    {
-      "id": "jobright-1d2573f2f7e8",
-      "seen_at": "2026-11-17T14:01:28.935208+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afc3da47df9c4ceafeb8ddb",
-      "seen_at": "2026-11-17T14:01:28.935741+00:00"
-    },
-    {
       "id": "jobright-c9d094674526",
       "seen_at": "2026-11-17T16:01:18.598276+00:00"
     },
@@ -22627,14 +22611,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aeafba8fbe13dfb53defa64",
       "seen_at": "2026-12-17T14:03:48.118885+00:00"
+    },
+    {
+      "id": "zapply-b4b0e0fe99c9",
+      "seen_at": "2026-12-17T14:33:33.100164+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031696",
+      "seen_at": "2026-12-17T14:33:33.100637+00:00"
+    },
+    {
+      "id": "lever-palantir-3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "seen_at": "2026-12-17T14:33:34.653172+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "seen_at": "2026-12-17T14:33:34.653696+00:00"
     }
   ],
-  "last_run": "2026-12-17T14:03:50.521854+00:00",
-  "total_notified": 15555,
+  "last_run": "2026-12-17T14:33:36.753420+00:00",
+  "total_notified": 15557,
   "channels": {
     "pm-jobs": [
-      "jobright-1d2573f2f7e8",
-      "url:https://jobright.ai/jobs/info/6afc3da47df9c4ceafeb8ddb",
       "jobright-cc6da30a2922",
       "url:https://jobright.ai/jobs/info/6a0ad6e8a203b1052e44f280",
       "jobright-b8bd7f65ddc1",
@@ -23534,11 +23532,11 @@
       "zapply-ddd18b83156d",
       "url:https://zapply.jobs/l/d/google-87340399038735046",
       "jobright-a51eab7c48e8",
-      "url:https://jobright.ai/jobs/info/6b231041665b591caac3f9a4"
+      "url:https://jobright.ai/jobs/info/6b231041665b591caac3f9a4",
+      "zapply-b4b0e0fe99c9",
+      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031696"
     ],
     "swe-ai-full-time": [
-      "greenhouse-point72-8945315002",
-      "url:https://boards.greenhouse.io/point72/jobs/8945315002",
       "jobright-c9d094674526",
       "url:https://jobright.ai/jobs/info/6afc68b640b855eb290ca945",
       "jobright-50a26f3d55be",
@@ -27436,7 +27434,9 @@
       "jobright-b763ef8e881b",
       "url:https://jobright.ai/jobs/info/6a7a5113a26ccc369f83dc9e",
       "jobright-872db7737b6b",
-      "url:https://jobright.ai/jobs/info/6aeafba8fbe13dfb53defa64"
+      "url:https://jobright.ai/jobs/info/6aeafba8fbe13dfb53defa64",
+      "lever-palantir-3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "url:https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
