@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-roblox-8384186",
-      "seen_at": "2026-11-16T23:31:30.935722+00:00"
-    },
-    {
-      "id": "url:https://careers.roblox.com/jobs/8384186",
-      "seen_at": "2026-11-16T23:31:30.936084+00:00"
-    },
-    {
-      "id": "greenhouse-nuro-8341046",
-      "seen_at": "2026-11-16T23:31:30.936441+00:00"
-    },
-    {
-      "id": "url:https://nuro.ai/careersitem",
-      "seen_at": "2026-11-16T23:31:30.936736+00:00"
-    },
-    {
       "id": "jobright-f8bcbb3c72bf",
       "seen_at": "2026-11-17T00:01:14.956510+00:00"
     },
@@ -22635,10 +22619,82 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo",
       "seen_at": "2026-12-16T23:33:24.588893+00:00"
+    },
+    {
+      "id": "jobright-b1b940b71885",
+      "seen_at": "2026-12-17T00:03:37.643357+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b230bf493b485be54343fbc",
+      "seen_at": "2026-12-17T00:03:37.643700+00:00"
+    },
+    {
+      "id": "simplify-39667119-9873-4056-9ab6-55558bf51c54",
+      "seen_at": "2026-12-17T00:03:39.351388+00:00"
+    },
+    {
+      "id": "url:https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
+      "seen_at": "2026-12-17T00:03:39.351765+00:00"
+    },
+    {
+      "id": "simplify-8fef5219-fbc2-4356-9873-1dbf7abe7b3b",
+      "seen_at": "2026-12-17T00:03:39.352079+00:00"
+    },
+    {
+      "id": "url:https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800",
+      "seen_at": "2026-12-17T00:03:39.352355+00:00"
+    },
+    {
+      "id": "simplify-e6a310fe-76df-4b00-bd8a-f5d1e0ce9406",
+      "seen_at": "2026-12-17T00:03:39.352613+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/238",
+      "seen_at": "2026-12-17T00:03:39.352892+00:00"
+    },
+    {
+      "id": "jobright-470241d1a2f6",
+      "seen_at": "2026-12-17T00:03:39.353162+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b230f061088b4cc18e46b35",
+      "seen_at": "2026-12-17T00:03:39.353422+00:00"
+    },
+    {
+      "id": "jobright-ddc3e758113b",
+      "seen_at": "2026-12-17T00:03:39.353679+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b230bcfa6f00505d4e655f3",
+      "seen_at": "2026-12-17T00:03:39.353934+00:00"
+    },
+    {
+      "id": "amazon-10631569",
+      "seen_at": "2026-12-17T00:03:39.354183+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631569/applied-scientist-spx-ai-lab",
+      "seen_at": "2026-12-17T00:03:39.354419+00:00"
+    },
+    {
+      "id": "amazon-10631567",
+      "seen_at": "2026-12-17T00:03:39.354657+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631567/data-scientist",
+      "seen_at": "2026-12-17T00:03:39.354912+00:00"
+    },
+    {
+      "id": "amazon-10631568",
+      "seen_at": "2026-12-17T00:03:39.355143+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631568/data-scientist-spx-ai-lab-spx-science",
+      "seen_at": "2026-12-17T00:03:39.355403+00:00"
     }
   ],
-  "last_run": "2026-12-16T23:33:30.312196+00:00",
-  "total_notified": 15505,
+  "last_run": "2026-12-17T00:03:43.756039+00:00",
+  "total_notified": 15514,
   "channels": {
     "pm-jobs": [
       "jobright-6fa0cf3071b8",
@@ -23544,13 +23600,11 @@
       "zapply-3b0b9c192e02",
       "url:https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360026",
       "jobright-0c0bc244a4b5",
-      "url:https://jobright.ai/jobs/info/6b22f76f1088b4cc18e45dee"
+      "url:https://jobright.ai/jobs/info/6b22f76f1088b4cc18e45dee",
+      "jobright-b1b940b71885",
+      "url:https://jobright.ai/jobs/info/6b230bf493b485be54343fbc"
     ],
     "swe-ai-full-time": [
-      "greenhouse-roblox-8384186",
-      "url:https://careers.roblox.com/jobs/8384186",
-      "greenhouse-nuro-8341046",
-      "url:https://nuro.ai/careersitem",
       "jobright-f8bcbb3c72bf",
       "url:https://jobright.ai/jobs/info/6abdc8bdd9621c5b2838db4e",
       "zapply-277a01505823",
@@ -27458,7 +27512,23 @@
       "amazon-10631504",
       "url:https://www.amazon.jobs/en/jobs/10631504/applied-scientist-wwos-tech",
       "amazon-10631549",
-      "url:https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo"
+      "url:https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo",
+      "simplify-39667119-9873-4056-9ab6-55558bf51c54",
+      "url:https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
+      "simplify-8fef5219-fbc2-4356-9873-1dbf7abe7b3b",
+      "url:https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800",
+      "simplify-e6a310fe-76df-4b00-bd8a-f5d1e0ce9406",
+      "url:https://go.vansh.nyc/238",
+      "jobright-470241d1a2f6",
+      "url:https://jobright.ai/jobs/info/6b230f061088b4cc18e46b35",
+      "jobright-ddc3e758113b",
+      "url:https://jobright.ai/jobs/info/6b230bcfa6f00505d4e655f3",
+      "amazon-10631569",
+      "url:https://www.amazon.jobs/en/jobs/10631569/applied-scientist-spx-ai-lab",
+      "amazon-10631567",
+      "url:https://www.amazon.jobs/en/jobs/10631567/data-scientist",
+      "amazon-10631568",
+      "url:https://www.amazon.jobs/en/jobs/10631568/data-scientist-spx-ai-lab-spx-science"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
