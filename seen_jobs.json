@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-a43da94c9cbb",
-      "seen_at": "2026-11-18T20:31:15.988411+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a427c5aa5e15b1068379168",
-      "seen_at": "2026-11-18T20:31:15.989002+00:00"
-    },
-    {
-      "id": "jobright-02ca78cd1ce6",
-      "seen_at": "2026-11-18T20:31:15.989570+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86",
-      "seen_at": "2026-11-18T20:31:15.989997+00:00"
-    },
-    {
       "id": "jobright-b5215ebb990d",
       "seen_at": "2026-11-18T21:01:39.858694+00:00"
     },
@@ -22859,10 +22843,42 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632690/data-scientist-reactive-transfers",
       "seen_at": "2026-12-18T20:33:21.083084+00:00"
+    },
+    {
+      "id": "zapply-422576e653f7",
+      "seen_at": "2026-12-18T20:49:16.220119+00:00"
+    },
+    {
+      "id": "url:https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Technical-Product-Owner----US-Insurance-Technology_JR26110936",
+      "seen_at": "2026-12-18T20:49:16.220555+00:00"
+    },
+    {
+      "id": "workday-capitalone-R1007945",
+      "seen_at": "2026-12-18T20:49:16.221002+00:00"
+    },
+    {
+      "id": "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Product-Manager---FP-A_R1007945-1",
+      "seen_at": "2026-12-18T20:49:16.221349+00:00"
+    },
+    {
+      "id": "jobright-dc40d15b8189",
+      "seen_at": "2026-12-18T20:49:18.283575+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc2",
+      "seen_at": "2026-12-18T20:49:18.284083+00:00"
+    },
+    {
+      "id": "jobright-0726bbba797f",
+      "seen_at": "2026-12-18T20:49:22.621932+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2580d7095adb918528598f",
+      "seen_at": "2026-12-18T20:49:22.622352+00:00"
     }
   ],
-  "last_run": "2026-12-18T20:33:25.543133+00:00",
-  "total_notified": 15746,
+  "last_run": "2026-12-18T20:49:22.882807+00:00",
+  "total_notified": 15750,
   "channels": {
     "pm-jobs": [
       "jobright-b4a08dd7f6bf",
@@ -23758,13 +23774,13 @@
       "zapply-2f094f2e7c07",
       "url:https://bostonscientific.eightfold.ai/careers/job/563602814145923",
       "zapply-a35b4830fbf1",
-      "url:https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Digital-Product-Owner_JR26091062-1"
+      "url:https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Digital-Product-Owner_JR26091062-1",
+      "zapply-422576e653f7",
+      "url:https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Technical-Product-Owner----US-Insurance-Technology_JR26110936",
+      "workday-capitalone-R1007945",
+      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Product-Manager---FP-A_R1007945-1"
     ],
     "swe-ai-full-time": [
-      "jobright-a43da94c9cbb",
-      "url:https://jobright.ai/jobs/info/6a427c5aa5e15b1068379168",
-      "jobright-02ca78cd1ce6",
-      "url:https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86",
       "jobright-b5215ebb990d",
       "url:https://jobright.ai/jobs/info/6afdfab18cffea7c97c8ef9c",
       "jobright-3ede0b1d5da0",
@@ -27689,7 +27705,9 @@
       "simplify-7cf39dca-4da5-4076-93e9-afea6cc3271c",
       "url:https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273",
       "amazon-10632690",
-      "url:https://www.amazon.jobs/en/jobs/10632690/data-scientist-reactive-transfers"
+      "url:https://www.amazon.jobs/en/jobs/10632690/data-scientist-reactive-transfers",
+      "jobright-dc40d15b8189",
+      "url:https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc2"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28591,7 +28609,9 @@
       "jobright-29e78bbb57cd",
       "url:https://jobright.ai/jobs/info/6aee1133caf8e660b87da501",
       "jobright-7866dba209bd",
-      "url:https://jobright.ai/jobs/info/6b2568db8c05d77f41264af2"
+      "url:https://jobright.ai/jobs/info/6b2568db8c05d77f41264af2",
+      "jobright-0726bbba797f",
+      "url:https://jobright.ai/jobs/info/6b2580d7095adb918528598f"
     ]
   }
 }
