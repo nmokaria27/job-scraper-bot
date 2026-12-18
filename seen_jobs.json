@@ -22743,10 +22743,34 @@
     {
       "id": "url:https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
       "seen_at": "2026-12-18T12:33:04.609832+00:00"
+    },
+    {
+      "id": "jobright-c15b8ede9ce8",
+      "seen_at": "2026-12-18T13:03:43.375373+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b250e0714df4cb6e63c2374",
+      "seen_at": "2026-12-18T13:03:43.376034+00:00"
+    },
+    {
+      "id": "jobright-13f9a2cf684c",
+      "seen_at": "2026-12-18T13:03:43.376434+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b250df9095adb9185282e97",
+      "seen_at": "2026-12-18T13:03:43.376824+00:00"
+    },
+    {
+      "id": "jobright-d0cf952bbd4d",
+      "seen_at": "2026-12-18T13:03:47.274448+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b250c2b6b78cb6383702eff",
+      "seen_at": "2026-12-18T13:03:47.275004+00:00"
     }
   ],
-  "last_run": "2026-12-18T12:33:07.165041+00:00",
-  "total_notified": 15693,
+  "last_run": "2026-12-18T13:03:47.493465+00:00",
+  "total_notified": 15696,
   "channels": {
     "pm-jobs": [
       "ashby-harvey-ca7b2332-c32f-4d68-b8d6-16ce3de9efb9",
@@ -27551,7 +27575,11 @@
       "jobright-a53557a3ceb9",
       "url:https://jobright.ai/jobs/info/6a96fa2c246d697dcee02555",
       "greenhouse-gitlab-8973357002",
-      "url:https://job-boards.greenhouse.io/gitlab/jobs/8973357002"
+      "url:https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+      "jobright-c15b8ede9ce8",
+      "url:https://jobright.ai/jobs/info/6b250e0714df4cb6e63c2374",
+      "jobright-13f9a2cf684c",
+      "url:https://jobright.ai/jobs/info/6b250df9095adb9185282e97"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28445,7 +28473,9 @@
       "jobright-444a38f901b0",
       "url:https://jobright.ai/jobs/info/6b23266293b485be54344ed3",
       "jobright-7f2adf6daa67",
-      "url:https://jobright.ai/jobs/info/6b24cc23dede5efba584d316"
+      "url:https://jobright.ai/jobs/info/6b24cc23dede5efba584d316",
+      "jobright-d0cf952bbd4d",
+      "url:https://jobright.ai/jobs/info/6b250c2b6b78cb6383702eff"
     ]
   }
 }
