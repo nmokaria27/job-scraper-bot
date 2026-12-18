@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-230459b87618",
-      "seen_at": "2026-11-18T17:31:41.259400+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446722197459",
-      "seen_at": "2026-11-18T17:31:41.259735+00:00"
-    },
-    {
-      "id": "ashby-snowflake-196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
-      "seen_at": "2026-11-18T17:31:41.260034+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/snowflake/196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
-      "seen_at": "2026-11-18T17:31:41.260279+00:00"
-    },
-    {
-      "id": "zapply-db4b0b8dcf68",
-      "seen_at": "2026-11-18T17:31:45.825627+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090562",
-      "seen_at": "2026-11-18T17:31:45.825989+00:00"
-    },
-    {
-      "id": "ashby-openai-2893060b-3795-4780-b538-48bb7d52254b",
-      "seen_at": "2026-11-18T17:31:45.826255+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b",
-      "seen_at": "2026-11-18T17:31:45.826486+00:00"
-    },
-    {
       "id": "jobright-fae29832abb3",
       "seen_at": "2026-11-18T18:01:57.553910+00:00"
     },
@@ -22759,16 +22727,60 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna",
       "seen_at": "2026-12-18T17:33:35.002183+00:00"
+    },
+    {
+      "id": "simplify-7145fbf9-6ba1-4643-a7a0-42bda22baee9",
+      "seen_at": "2026-12-18T18:03:35.765928+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/24X",
+      "seen_at": "2026-12-18T18:03:35.766434+00:00"
+    },
+    {
+      "id": "greenhouse-anthropic-5446014008",
+      "seen_at": "2026-12-18T18:03:35.766787+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "seen_at": "2026-12-18T18:03:35.767102+00:00"
+    },
+    {
+      "id": "zapply-5cb20b803444",
+      "seen_at": "2026-12-18T18:03:35.767451+00:00"
+    },
+    {
+      "id": "url:https://www.esri.com/careers/5330537007",
+      "seen_at": "2026-12-18T18:03:35.767774+00:00"
+    },
+    {
+      "id": "jobright-9f2b6d68bf74",
+      "seen_at": "2026-12-18T18:03:35.768096+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b256236095adb91852845e7",
+      "seen_at": "2026-12-18T18:03:35.768438+00:00"
+    },
+    {
+      "id": "jobright-5066e7d6957c",
+      "seen_at": "2026-12-18T18:03:39.995306+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2562b3095adb91852846a7",
+      "seen_at": "2026-12-18T18:03:39.995737+00:00"
+    },
+    {
+      "id": "jobright-29e78bbb57cd",
+      "seen_at": "2026-12-18T18:03:39.996054+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aee1133caf8e660b87da501",
+      "seen_at": "2026-12-18T18:03:39.996374+00:00"
     }
   ],
-  "last_run": "2026-12-18T17:33:37.950542+00:00",
-  "total_notified": 15713,
+  "last_run": "2026-12-18T18:03:40.293874+00:00",
+  "total_notified": 15719,
   "channels": {
     "pm-jobs": [
-      "zapply-db4b0b8dcf68",
-      "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090562",
-      "ashby-openai-2893060b-3795-4780-b538-48bb7d52254b",
-      "url:https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b",
       "jobright-8fa262c6a061",
       "url:https://jobright.ai/jobs/info/6a10bbee69bd827926af02be",
       "jobright-6c4a3cb3e051",
@@ -23669,10 +23681,6 @@
       "url:https://jobright.ai/jobs/info/6b25486a6b78cb6383703d95"
     ],
     "swe-ai-full-time": [
-      "gradtracker-230459b87618",
-      "url:https://careers.qualcomm.com/careers/job/446722197459",
-      "ashby-snowflake-196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
-      "url:https://jobs.ashbyhq.com/snowflake/196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
       "jobright-fae29832abb3",
       "url:https://jobright.ai/jobs/info/6afdd06bf170d82b3966e2eb",
       "jobright-1df227f86d58",
@@ -27569,7 +27577,15 @@
       "simplify-aa91644f-df92-404e-bcf8-6e69cab52a4f",
       "url:https://go.vansh.nyc/24R",
       "amazon-10633441",
-      "url:https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna"
+      "url:https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna",
+      "simplify-7145fbf9-6ba1-4643-a7a0-42bda22baee9",
+      "url:https://go.vansh.nyc/24X",
+      "greenhouse-anthropic-5446014008",
+      "url:https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "zapply-5cb20b803444",
+      "url:https://www.esri.com/careers/5330537007",
+      "jobright-9f2b6d68bf74",
+      "url:https://jobright.ai/jobs/info/6b256236095adb91852845e7"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28465,7 +28481,11 @@
       "jobright-7f2adf6daa67",
       "url:https://jobright.ai/jobs/info/6b24cc23dede5efba584d316",
       "jobright-d0cf952bbd4d",
-      "url:https://jobright.ai/jobs/info/6b250c2b6b78cb6383702eff"
+      "url:https://jobright.ai/jobs/info/6b250c2b6b78cb6383702eff",
+      "jobright-5066e7d6957c",
+      "url:https://jobright.ai/jobs/info/6b2562b3095adb91852846a7",
+      "jobright-29e78bbb57cd",
+      "url:https://jobright.ai/jobs/info/6aee1133caf8e660b87da501"
     ]
   }
 }
