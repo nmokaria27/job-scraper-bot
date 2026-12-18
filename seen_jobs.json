@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-53061784-9cc7-43c4-bc64-91bf5f781748",
-      "seen_at": "2026-11-18T01:01:28.990515+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1BW",
-      "seen_at": "2026-11-18T01:01:28.991095+00:00"
-    },
-    {
-      "id": "jobright-1ca6bfb4f81b",
-      "seen_at": "2026-11-18T01:01:28.991626+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afce2f2d163750294927e49",
-      "seen_at": "2026-11-18T01:01:28.992070+00:00"
-    },
-    {
-      "id": "applyguy-fe846b19-54fa-445b-90af-9fbdad78f706",
-      "seen_at": "2026-11-18T01:01:28.992588+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/relativity/jobs/8949325002",
-      "seen_at": "2026-11-18T01:01:28.993018+00:00"
-    },
-    {
-      "id": "jobright-fd96e2c52425",
-      "seen_at": "2026-11-18T01:01:28.993569+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af3fba9fee40b4fffbdd532",
-      "seen_at": "2026-11-18T01:01:28.994078+00:00"
-    },
-    {
-      "id": "jobright-63c5780a78cd",
-      "seen_at": "2026-11-18T01:01:28.994583+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcd8a194232f5ac42d2a58",
-      "seen_at": "2026-11-18T01:01:28.995023+00:00"
-    },
-    {
       "id": "applyguy-c1059658-3f02-4f07-a877-5489ea1cd3ec",
       "seen_at": "2026-11-18T01:31:33.903862+00:00"
     },
@@ -22743,10 +22703,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b243aab426e365208324fb7",
       "seen_at": "2026-12-18T01:04:38.473157+00:00"
+    },
+    {
+      "id": "zapply-9ddb9b695e8b",
+      "seen_at": "2026-12-18T01:35:02.904648+00:00"
+    },
+    {
+      "id": "url:https://zapply.jobs/l/d/sr-Intuitive-744000167774564",
+      "seen_at": "2026-12-18T01:35:02.904932+00:00"
+    },
+    {
+      "id": "amazon-10632736",
+      "seen_at": "2026-12-18T01:35:04.511540+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations",
+      "seen_at": "2026-12-18T01:35:04.511924+00:00"
+    },
+    {
+      "id": "amazon-10632743",
+      "seen_at": "2026-12-18T01:35:04.512177+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform",
+      "seen_at": "2026-12-18T01:35:04.512401+00:00"
     }
   ],
-  "last_run": "2026-12-18T01:04:38.743467+00:00",
-  "total_notified": 15661,
+  "last_run": "2026-12-18T01:35:06.274814+00:00",
+  "total_notified": 15664,
   "channels": {
     "pm-jobs": [
       "zapply-6f4b5e56051c",
@@ -23650,19 +23634,11 @@
       "workday-nvidia-JR2031571",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Analyst_JR2031571",
       "simplify-771325e9-7e0e-480f-8d22-8393bf7df182",
-      "url:https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42"
+      "url:https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42",
+      "zapply-9ddb9b695e8b",
+      "url:https://zapply.jobs/l/d/sr-Intuitive-744000167774564"
     ],
     "swe-ai-full-time": [
-      "simplify-53061784-9cc7-43c4-bc64-91bf5f781748",
-      "url:https://go.vansh.nyc/1BW",
-      "jobright-1ca6bfb4f81b",
-      "url:https://jobright.ai/jobs/info/6afce2f2d163750294927e49",
-      "applyguy-fe846b19-54fa-445b-90af-9fbdad78f706",
-      "url:https://boards.greenhouse.io/relativity/jobs/8949325002",
-      "jobright-fd96e2c52425",
-      "url:https://jobright.ai/jobs/info/6af3fba9fee40b4fffbdd532",
-      "jobright-63c5780a78cd",
-      "url:https://jobright.ai/jobs/info/6afcd8a194232f5ac42d2a58",
       "applyguy-c1059658-3f02-4f07-a877-5489ea1cd3ec",
       "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4673458",
       "amazon-10607764",
@@ -27555,7 +27531,11 @@
       "amazon-10631606",
       "url:https://www.amazon.jobs/en/jobs/10631606/software-development-engineer",
       "jobright-e151d56c8302",
-      "url:https://jobright.ai/jobs/info/6b247181e1324869ae9fff49"
+      "url:https://jobright.ai/jobs/info/6b247181e1324869ae9fff49",
+      "amazon-10632736",
+      "url:https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations",
+      "amazon-10632743",
+      "url:https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
