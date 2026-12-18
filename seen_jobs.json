@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-b5215ebb990d",
-      "seen_at": "2026-11-18T21:01:39.858694+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afdfab18cffea7c97c8ef9c",
-      "seen_at": "2026-11-18T21:01:39.859299+00:00"
-    },
-    {
-      "id": "jobright-3ede0b1d5da0",
-      "seen_at": "2026-11-18T21:01:39.859789+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afdf963758942b6422b620a",
-      "seen_at": "2026-11-18T21:01:39.860224+00:00"
-    },
-    {
       "id": "jobright-7101228d0c60",
       "seen_at": "2026-11-18T21:31:16.209947+00:00"
     },
@@ -22907,10 +22891,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b258425b389ac6326ac18df",
       "seen_at": "2026-12-18T21:03:33.265329+00:00"
+    },
+    {
+      "id": "zapply-c3be4166f46a",
+      "seen_at": "2026-12-18T21:33:35.054661+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo",
+      "seen_at": "2026-12-18T21:33:35.054963+00:00"
+    },
+    {
+      "id": "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
+      "seen_at": "2026-12-18T21:33:36.631128+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+      "seen_at": "2026-12-18T21:33:36.631422+00:00"
+    },
+    {
+      "id": "amazon-10632618",
+      "seen_at": "2026-12-18T21:33:36.632113+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632618/applied-scientist-robotics-ai-motor-fauna",
+      "seen_at": "2026-12-18T21:33:36.632312+00:00"
     }
   ],
-  "last_run": "2026-12-18T21:03:33.427924+00:00",
-  "total_notified": 15754,
+  "last_run": "2026-12-18T21:33:39.925762+00:00",
+  "total_notified": 15758,
   "channels": {
     "pm-jobs": [
       "jobright-b4a08dd7f6bf",
@@ -23810,13 +23818,11 @@
       "zapply-422576e653f7",
       "url:https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Technical-Product-Owner----US-Insurance-Technology_JR26110936",
       "workday-capitalone-R1007945",
-      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Product-Manager---FP-A_R1007945-1"
+      "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Product-Manager---FP-A_R1007945-1",
+      "zapply-c3be4166f46a",
+      "url:https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo"
     ],
     "swe-ai-full-time": [
-      "jobright-b5215ebb990d",
-      "url:https://jobright.ai/jobs/info/6afdfab18cffea7c97c8ef9c",
-      "jobright-3ede0b1d5da0",
-      "url:https://jobright.ai/jobs/info/6afdf963758942b6422b620a",
       "jobright-7101228d0c60",
       "url:https://jobright.ai/jobs/info/6ad667ca3dc655658d8e5b09",
       "amazon-10608286",
@@ -27745,7 +27751,13 @@
       "amazon-10633686",
       "url:https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
       "amazon-10633691",
-      "url:https://www.amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program"
+      "url:https://www.amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program",
+      "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
+      "url:https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+      "zapply-c3be4166f46a",
+      "url:https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo",
+      "amazon-10632618",
+      "url:https://www.amazon.jobs/en/jobs/10632618/applied-scientist-robotics-ai-motor-fauna"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
