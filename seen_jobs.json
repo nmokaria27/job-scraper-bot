@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-55290bbbbab7",
-      "seen_at": "2026-11-18T03:01:28.149755+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
-      "seen_at": "2026-11-18T03:01:28.150289+00:00"
-    },
-    {
-      "id": "gradtracker-7e433bba92d2",
-      "seen_at": "2026-11-18T03:01:28.150746+00:00"
-    },
-    {
-      "id": "url:https://jobs.smartrecruiters.com/servicenow/744000162190099",
-      "seen_at": "2026-11-18T03:01:28.151161+00:00"
-    },
-    {
-      "id": "jobright-6fd9f9255eca",
-      "seen_at": "2026-11-18T03:01:28.151549+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae66c18c3139b475b5bcab8",
-      "seen_at": "2026-11-18T03:01:28.151956+00:00"
-    },
-    {
-      "id": "gradtracker-be166754e724",
-      "seen_at": "2026-11-18T03:01:28.152330+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446722119778",
-      "seen_at": "2026-11-18T03:01:28.152695+00:00"
-    },
-    {
-      "id": "amazon-10607713",
-      "seen_at": "2026-11-18T03:01:28.153098+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607713/software-development-engineer-devices-software-services",
-      "seen_at": "2026-11-18T03:01:28.153452+00:00"
-    },
-    {
-      "id": "simplify-304f32e2-fcf6-4a65-9220-0d88ea6a8440",
-      "seen_at": "2026-11-18T03:01:33.372016+00:00"
-    },
-    {
-      "id": "url:https://lifeattiktok.com/search/7704910847553931573",
-      "seen_at": "2026-11-18T03:01:33.372443+00:00"
-    },
-    {
-      "id": "jobright-ee6c83fbf845",
-      "seen_at": "2026-11-18T03:01:33.372871+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcf27494232f5ac42d3831",
-      "seen_at": "2026-11-18T03:01:33.373232+00:00"
-    },
-    {
-      "id": "simplify-2ebe6dc0-7a17-40c2-a840-c58c312185d9",
-      "seen_at": "2026-11-18T03:07:26.145291+00:00"
-    },
-    {
-      "id": "url:https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
-      "seen_at": "2026-11-18T03:07:26.145639+00:00"
-    },
-    {
       "id": "jobright-e6693e1262f4",
       "seen_at": "2026-11-18T04:01:29.767156+00:00"
     },
@@ -22713,14 +22649,10 @@
       "seen_at": "2026-12-18T03:04:13.670286+00:00"
     }
   ],
-  "last_run": "2026-12-18T03:04:13.884633+00:00",
+  "last_run": "2026-12-18T03:34:07.902793+00:00",
   "total_notified": 15671,
   "channels": {
     "pm-jobs": [
-      "simplify-304f32e2-fcf6-4a65-9220-0d88ea6a8440",
-      "url:https://lifeattiktok.com/search/7704910847553931573",
-      "jobright-ee6c83fbf845",
-      "url:https://jobright.ai/jobs/info/6afcf27494232f5ac42d3831",
       "jobright-e64ac38f8a67",
       "url:https://jobright.ai/jobs/info/6a9afa5e90a313642c657d6b",
       "simplify-7c1a957b-fae2-4bff-91ab-f5acaa6c86e0",
@@ -23619,18 +23551,6 @@
       "url:https://zapply.jobs/l/d/sr-Intuitive-744000167774564"
     ],
     "swe-ai-full-time": [
-      "jobright-55290bbbbab7",
-      "url:https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
-      "gradtracker-7e433bba92d2",
-      "url:https://jobs.smartrecruiters.com/servicenow/744000162190099",
-      "jobright-6fd9f9255eca",
-      "url:https://jobright.ai/jobs/info/6ae66c18c3139b475b5bcab8",
-      "gradtracker-be166754e724",
-      "url:https://careers.qualcomm.com/careers/job/446722119778",
-      "amazon-10607713",
-      "url:https://www.amazon.jobs/en/jobs/10607713/software-development-engineer-devices-software-services",
-      "simplify-2ebe6dc0-7a17-40c2-a840-c58c312185d9",
-      "url:https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
       "jobright-e6693e1262f4",
       "url:https://jobright.ai/jobs/info/6afd06c656aa9772e7d5615f",
       "jobright-416c28b4a0f9",
