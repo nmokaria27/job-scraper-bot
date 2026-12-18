@@ -22875,10 +22875,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2580d7095adb918528598f",
       "seen_at": "2026-12-18T20:49:22.622352+00:00"
+    },
+    {
+      "id": "amazon-10633694",
+      "seen_at": "2026-12-18T21:03:28.510316+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program",
+      "seen_at": "2026-12-18T21:03:28.510788+00:00"
+    },
+    {
+      "id": "amazon-10633686",
+      "seen_at": "2026-12-18T21:03:28.511187+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
+      "seen_at": "2026-12-18T21:03:28.511552+00:00"
+    },
+    {
+      "id": "amazon-10633691",
+      "seen_at": "2026-12-18T21:03:28.511919+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program",
+      "seen_at": "2026-12-18T21:03:28.512297+00:00"
+    },
+    {
+      "id": "jobright-6052c9e245a9",
+      "seen_at": "2026-12-18T21:03:33.264805+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b258425b389ac6326ac18df",
+      "seen_at": "2026-12-18T21:03:33.265329+00:00"
     }
   ],
-  "last_run": "2026-12-18T20:49:22.882807+00:00",
-  "total_notified": 15750,
+  "last_run": "2026-12-18T21:03:33.427924+00:00",
+  "total_notified": 15754,
   "channels": {
     "pm-jobs": [
       "jobright-b4a08dd7f6bf",
@@ -27707,7 +27739,13 @@
       "amazon-10632690",
       "url:https://www.amazon.jobs/en/jobs/10632690/data-scientist-reactive-transfers",
       "jobright-dc40d15b8189",
-      "url:https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc2"
+      "url:https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc2",
+      "amazon-10633694",
+      "url:https://www.amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program",
+      "amazon-10633686",
+      "url:https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
+      "amazon-10633691",
+      "url:https://www.amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28611,7 +28649,9 @@
       "jobright-7866dba209bd",
       "url:https://jobright.ai/jobs/info/6b2568db8c05d77f41264af2",
       "jobright-0726bbba797f",
-      "url:https://jobright.ai/jobs/info/6b2580d7095adb918528598f"
+      "url:https://jobright.ai/jobs/info/6b2580d7095adb918528598f",
+      "jobright-6052c9e245a9",
+      "url:https://jobright.ai/jobs/info/6b258425b389ac6326ac18df"
     ]
   }
 }
