@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-2af7779e-b297-4394-bbe3-140e1763ffb4",
-      "seen_at": "2026-11-18T16:01:45.766782+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Cc",
-      "seen_at": "2026-11-18T16:01:45.767308+00:00"
-    },
-    {
-      "id": "jobright-ef4a0399cfcd",
-      "seen_at": "2026-11-18T16:01:45.767712+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae66c23eab1f967309838e1",
-      "seen_at": "2026-11-18T16:01:45.768057+00:00"
-    },
-    {
       "id": "simplify-3731ea17-7b7f-45a8-9f5e-995882d14ed6",
       "seen_at": "2026-11-18T16:31:12.926116+00:00"
     },
@@ -22775,10 +22759,26 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632154/robotics-data-engineer-frontier-ai-robotics-far",
       "seen_at": "2026-12-18T15:33:38.157976+00:00"
+    },
+    {
+      "id": "simplify-7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
+      "seen_at": "2026-12-18T16:14:01.017086+00:00"
+    },
+    {
+      "id": "url:https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+      "seen_at": "2026-12-18T16:14:01.017617+00:00"
+    },
+    {
+      "id": "jobright-ef4a0399cfcd",
+      "seen_at": "2026-12-18T16:14:01.017988+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae66c23eab1f967309838e1",
+      "seen_at": "2026-12-18T16:14:01.018321+00:00"
     }
   ],
-  "last_run": "2026-12-18T16:03:22.751916+00:00",
-  "total_notified": 15706,
+  "last_run": "2026-12-18T16:14:04.339641+00:00",
+  "total_notified": 15708,
   "channels": {
     "pm-jobs": [
       "zapply-e26290795c76",
@@ -23683,10 +23683,6 @@
       "url:https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Irvine-California-United-States-of-America/Associate-Product-Manager---Carotid-Portfolio--Onsite-in-Irvine--CA-_R82250-1"
     ],
     "swe-ai-full-time": [
-      "simplify-2af7779e-b297-4394-bbe3-140e1763ffb4",
-      "url:https://go.vansh.nyc/1Cc",
-      "jobright-ef4a0399cfcd",
-      "url:https://jobright.ai/jobs/info/6ae66c23eab1f967309838e1",
       "simplify-3731ea17-7b7f-45a8-9f5e-995882d14ed6",
       "url:https://job-boards.greenhouse.io/adyen/jobs/8068230",
       "amazon-10607584",
@@ -27589,7 +27585,11 @@
       "jobright-34230eaa270b",
       "url:https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc0",
       "gradtracker-4924e67581f4",
-      "url:https://www.amazon.jobs/en/jobs/10632154/robotics-data-engineer-frontier-ai-robotics-far"
+      "url:https://www.amazon.jobs/en/jobs/10632154/robotics-data-engineer-frontier-ai-robotics-far",
+      "simplify-7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
+      "url:https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+      "jobright-ef4a0399cfcd",
+      "url:https://jobright.ai/jobs/info/6ae66c23eab1f967309838e1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
