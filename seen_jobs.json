@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-77df927df945",
-      "seen_at": "2026-11-18T19:31:45.495241+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2603917",
-      "seen_at": "2026-11-18T19:31:45.495786+00:00"
-    },
-    {
       "id": "jobright-062bd84913e7",
       "seen_at": "2026-11-18T20:01:41.484999+00:00"
     },
@@ -22779,14 +22771,76 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs",
       "seen_at": "2026-12-18T19:33:52.614664+00:00"
+    },
+    {
+      "id": "greenhouse-roblox-8448356",
+      "seen_at": "2026-12-18T20:03:31.555524+00:00"
+    },
+    {
+      "id": "url:https://careers.roblox.com/jobs/8448356",
+      "seen_at": "2026-12-18T20:03:31.556064+00:00"
+    },
+    {
+      "id": "zapply-7ad6e1cc7d28",
+      "seen_at": "2026-12-18T20:03:31.556409+00:00"
+    },
+    {
+      "id": "url:https://fiserv.wd5.myworkdayjobs.com/ext/job/Remote-Georgia/Software-Development-Engineering---Advisor-I_R-10408946",
+      "seen_at": "2026-12-18T20:03:31.556730+00:00"
+    },
+    {
+      "id": "simplify-d31ecdc9-7b95-47ca-b2b0-be65fe847a81",
+      "seen_at": "2026-12-18T20:03:31.557113+00:00"
+    },
+    {
+      "id": "url:https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093",
+      "seen_at": "2026-12-18T20:03:31.557435+00:00"
+    },
+    {
+      "id": "zapply-56efea79fbb9",
+      "seen_at": "2026-12-18T20:03:31.557758+00:00"
+    },
+    {
+      "id": "url:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170575",
+      "seen_at": "2026-12-18T20:03:31.558116+00:00"
+    },
+    {
+      "id": "simplify-0f779852-50d8-443a-920f-c846effd5992",
+      "seen_at": "2026-12-18T20:03:31.558459+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application",
+      "seen_at": "2026-12-18T20:03:31.558795+00:00"
+    },
+    {
+      "id": "simplify-f1b92e7a-4183-4969-b4c5-088f45b88f2a",
+      "seen_at": "2026-12-18T20:03:31.559127+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/254",
+      "seen_at": "2026-12-18T20:03:31.559441+00:00"
+    },
+    {
+      "id": "jobright-6e2975154f64",
+      "seen_at": "2026-12-18T20:03:31.559796+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2572108adab3bec56093c8",
+      "seen_at": "2026-12-18T20:03:31.560124+00:00"
+    },
+    {
+      "id": "amazon-10633637",
+      "seen_at": "2026-12-18T20:03:31.560458+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai",
+      "seen_at": "2026-12-18T20:03:31.560802+00:00"
     }
   ],
-  "last_run": "2026-12-18T19:33:57.598942+00:00",
-  "total_notified": 15734,
+  "last_run": "2026-12-18T20:03:36.465446+00:00",
+  "total_notified": 15742,
   "channels": {
     "pm-jobs": [
-      "zapply-77df927df945",
-      "url:https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2603917",
       "jobright-062bd84913e7",
       "url:https://jobright.ai/jobs/info/6afde4fa0324c008a17e24b1",
       "jobright-b4a08dd7f6bf",
@@ -27589,7 +27643,23 @@
       "greenhouse-roblox-8469704",
       "url:https://careers.roblox.com/jobs/8469704",
       "gradtracker-bdbc7d59f120",
-      "url:https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs"
+      "url:https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs",
+      "greenhouse-roblox-8448356",
+      "url:https://careers.roblox.com/jobs/8448356",
+      "zapply-7ad6e1cc7d28",
+      "url:https://fiserv.wd5.myworkdayjobs.com/ext/job/Remote-Georgia/Software-Development-Engineering---Advisor-I_R-10408946",
+      "simplify-d31ecdc9-7b95-47ca-b2b0-be65fe847a81",
+      "url:https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093",
+      "zapply-56efea79fbb9",
+      "url:https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170575",
+      "simplify-0f779852-50d8-443a-920f-c846effd5992",
+      "url:https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application",
+      "simplify-f1b92e7a-4183-4969-b4c5-088f45b88f2a",
+      "url:https://go.vansh.nyc/254",
+      "jobright-6e2975154f64",
+      "url:https://jobright.ai/jobs/info/6b2572108adab3bec56093c8",
+      "amazon-10633637",
+      "url:https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
