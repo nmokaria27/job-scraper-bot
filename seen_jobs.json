@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-c1059658-3f02-4f07-a877-5489ea1cd3ec",
-      "seen_at": "2026-11-18T01:31:33.903862+00:00"
-    },
-    {
-      "id": "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4673458",
-      "seen_at": "2026-11-18T01:31:33.904577+00:00"
-    },
-    {
-      "id": "amazon-10607764",
-      "seen_at": "2026-11-18T01:31:33.905201+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
-      "seen_at": "2026-11-18T01:31:33.905757+00:00"
-    },
-    {
-      "id": "zapply-6f4b5e56051c",
-      "seen_at": "2026-11-18T01:31:39.584928+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-oracle-345609",
-      "seen_at": "2026-11-18T01:31:39.585576+00:00"
-    },
-    {
       "id": "jobright-0932f98c0c6c",
       "seen_at": "2026-11-18T02:01:23.309833+00:00"
     },
@@ -22727,14 +22703,36 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform",
       "seen_at": "2026-12-18T01:35:04.512401+00:00"
+    },
+    {
+      "id": "jobright-bc34ee5f05cf",
+      "seen_at": "2026-12-18T02:03:13.699627+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6abea6128ff3fb9b3bc74df5",
+      "seen_at": "2026-12-18T02:03:13.700110+00:00"
+    },
+    {
+      "id": "jobright-f106421445af",
+      "seen_at": "2026-12-18T02:03:13.700562+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae66c18eab1f967309838d1",
+      "seen_at": "2026-12-18T02:03:13.700954+00:00"
+    },
+    {
+      "id": "jobright-5980982a760b",
+      "seen_at": "2026-12-18T02:03:13.701330+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b246ad84f423626a864f0d6",
+      "seen_at": "2026-12-18T02:03:13.701690+00:00"
     }
   ],
-  "last_run": "2026-12-18T01:35:06.274814+00:00",
-  "total_notified": 15664,
+  "last_run": "2026-12-18T02:03:16.686192+00:00",
+  "total_notified": 15667,
   "channels": {
     "pm-jobs": [
-      "zapply-6f4b5e56051c",
-      "url:https://zapply.jobs/l/d/oracle-oracle-345609",
       "zapply-3deaf1e55552",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031557",
       "simplify-304f32e2-fcf6-4a65-9220-0d88ea6a8440",
@@ -23639,10 +23637,6 @@
       "url:https://zapply.jobs/l/d/sr-Intuitive-744000167774564"
     ],
     "swe-ai-full-time": [
-      "applyguy-c1059658-3f02-4f07-a877-5489ea1cd3ec",
-      "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4673458",
-      "amazon-10607764",
-      "url:https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
       "jobright-0932f98c0c6c",
       "url:https://jobright.ai/jobs/info/6afcceb4d86c15318a38e707",
       "ashby-benchling-c97e5668-29ee-4810-b7cc-35331ac123f5",
@@ -27535,7 +27529,13 @@
       "amazon-10632736",
       "url:https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations",
       "amazon-10632743",
-      "url:https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform"
+      "url:https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform",
+      "jobright-bc34ee5f05cf",
+      "url:https://jobright.ai/jobs/info/6abea6128ff3fb9b3bc74df5",
+      "jobright-f106421445af",
+      "url:https://jobright.ai/jobs/info/6ae66c18eab1f967309838d1",
+      "jobright-5980982a760b",
+      "url:https://jobright.ai/jobs/info/6b246ad84f423626a864f0d6"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
