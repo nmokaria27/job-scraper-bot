@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-062bd84913e7",
-      "seen_at": "2026-11-18T20:01:41.484999+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afde4fa0324c008a17e24b1",
-      "seen_at": "2026-11-18T20:01:41.485292+00:00"
-    },
-    {
       "id": "jobright-a43da94c9cbb",
       "seen_at": "2026-11-18T20:31:15.988411+00:00"
     },
@@ -22835,14 +22827,44 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai",
       "seen_at": "2026-12-18T20:03:31.560802+00:00"
+    },
+    {
+      "id": "simplify-1d71b87e-8aa8-479a-8a4c-0dc1f66f875f",
+      "seen_at": "2026-12-18T20:33:21.080425+00:00"
+    },
+    {
+      "id": "url:https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917",
+      "seen_at": "2026-12-18T20:33:21.080970+00:00"
+    },
+    {
+      "id": "simplify-2c6ebb74-af21-4b8c-873d-315033101b39",
+      "seen_at": "2026-12-18T20:33:21.081346+00:00"
+    },
+    {
+      "id": "url:https://jackhenry.avature.net/careers/JobDetail/17794",
+      "seen_at": "2026-12-18T20:33:21.081676+00:00"
+    },
+    {
+      "id": "simplify-7cf39dca-4da5-4076-93e9-afea6cc3271c",
+      "seen_at": "2026-12-18T20:33:21.082068+00:00"
+    },
+    {
+      "id": "url:https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273",
+      "seen_at": "2026-12-18T20:33:21.082405+00:00"
+    },
+    {
+      "id": "amazon-10632690",
+      "seen_at": "2026-12-18T20:33:21.082739+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10632690/data-scientist-reactive-transfers",
+      "seen_at": "2026-12-18T20:33:21.083084+00:00"
     }
   ],
-  "last_run": "2026-12-18T20:03:36.465446+00:00",
-  "total_notified": 15742,
+  "last_run": "2026-12-18T20:33:25.543133+00:00",
+  "total_notified": 15746,
   "channels": {
     "pm-jobs": [
-      "jobright-062bd84913e7",
-      "url:https://jobright.ai/jobs/info/6afde4fa0324c008a17e24b1",
       "jobright-b4a08dd7f6bf",
       "url:https://jobright.ai/jobs/info/6afe0d76f170d82b39670d96",
       "jobright-035132d3adad",
@@ -27659,7 +27681,15 @@
       "jobright-6e2975154f64",
       "url:https://jobright.ai/jobs/info/6b2572108adab3bec56093c8",
       "amazon-10633637",
-      "url:https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai"
+      "url:https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai",
+      "simplify-1d71b87e-8aa8-479a-8a4c-0dc1f66f875f",
+      "url:https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917",
+      "simplify-2c6ebb74-af21-4b8c-873d-315033101b39",
+      "url:https://jackhenry.avature.net/careers/JobDetail/17794",
+      "simplify-7cf39dca-4da5-4076-93e9-afea6cc3271c",
+      "url:https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273",
+      "amazon-10632690",
+      "url:https://www.amazon.jobs/en/jobs/10632690/data-scientist-reactive-transfers"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
