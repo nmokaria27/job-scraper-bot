@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0932f98c0c6c",
-      "seen_at": "2026-11-18T02:01:23.309833+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcceb4d86c15318a38e707",
-      "seen_at": "2026-11-18T02:01:23.310270+00:00"
-    },
-    {
-      "id": "ashby-benchling-c97e5668-29ee-4810-b7cc-35331ac123f5",
-      "seen_at": "2026-11-18T02:01:23.310627+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/benchling/c97e5668-29ee-4810-b7cc-35331ac123f5",
-      "seen_at": "2026-11-18T02:01:23.310932+00:00"
-    },
-    {
-      "id": "jobright-13ba0f9fee29",
-      "seen_at": "2026-11-18T02:01:23.311291+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcec7994232f5ac42d3546",
-      "seen_at": "2026-11-18T02:01:23.311607+00:00"
-    },
-    {
-      "id": "jobright-45a298107cc4",
-      "seen_at": "2026-11-18T02:01:23.311908+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcea0094232f5ac42d3301",
-      "seen_at": "2026-11-18T02:01:23.312197+00:00"
-    },
-    {
-      "id": "zapply-3deaf1e55552",
-      "seen_at": "2026-11-18T02:01:26.665582+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031557",
-      "seen_at": "2026-11-18T02:01:26.665913+00:00"
-    },
-    {
       "id": "simplify-9a12e36f-50b3-4517-ac49-7756fc90877d",
       "seen_at": "2026-11-18T02:31:09.772874+00:00"
     },
@@ -22729,12 +22689,10 @@
       "seen_at": "2026-12-18T02:03:13.701690+00:00"
     }
   ],
-  "last_run": "2026-12-18T02:03:16.686192+00:00",
+  "last_run": "2026-12-18T02:33:06.833507+00:00",
   "total_notified": 15667,
   "channels": {
     "pm-jobs": [
-      "zapply-3deaf1e55552",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031557",
       "simplify-304f32e2-fcf6-4a65-9220-0d88ea6a8440",
       "url:https://lifeattiktok.com/search/7704910847553931573",
       "jobright-ee6c83fbf845",
@@ -23637,14 +23595,6 @@
       "url:https://zapply.jobs/l/d/sr-Intuitive-744000167774564"
     ],
     "swe-ai-full-time": [
-      "jobright-0932f98c0c6c",
-      "url:https://jobright.ai/jobs/info/6afcceb4d86c15318a38e707",
-      "ashby-benchling-c97e5668-29ee-4810-b7cc-35331ac123f5",
-      "url:https://jobs.ashbyhq.com/benchling/c97e5668-29ee-4810-b7cc-35331ac123f5",
-      "jobright-13ba0f9fee29",
-      "url:https://jobright.ai/jobs/info/6afcec7994232f5ac42d3546",
-      "jobright-45a298107cc4",
-      "url:https://jobright.ai/jobs/info/6afcea0094232f5ac42d3301",
       "simplify-9a12e36f-50b3-4517-ac49-7756fc90877d",
       "url:https://go.vansh.nyc/1C2",
       "jobright-55290bbbbab7",
