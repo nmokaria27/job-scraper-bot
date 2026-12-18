@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-910b83bb4a80",
-      "seen_at": "2026-11-18T17:01:33.407882+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afdbc92758942b6422b3737",
-      "seen_at": "2026-11-18T17:01:33.408263+00:00"
-    },
-    {
-      "id": "jobright-79c935275c07",
-      "seen_at": "2026-11-18T17:01:33.408642+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae15cd1de23f466ec8be7e5",
-      "seen_at": "2026-11-18T17:01:33.408957+00:00"
-    },
-    {
-      "id": "amazon-10608182",
-      "seen_at": "2026-11-18T17:01:33.409267+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10608182/software-development-engineer-workshop-studio",
-      "seen_at": "2026-11-18T17:01:33.409570+00:00"
-    },
-    {
-      "id": "zapply-e26290795c76",
-      "seen_at": "2026-11-18T17:01:38.072292+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-ptc-ptc-JR112814",
-      "seen_at": "2026-11-18T17:01:38.072658+00:00"
-    },
-    {
       "id": "gradtracker-230459b87618",
       "seen_at": "2026-11-18T17:31:41.259400+00:00"
     },
@@ -22775,14 +22743,28 @@
     {
       "id": "url:https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938",
       "seen_at": "2026-12-18T17:03:41.834228+00:00"
+    },
+    {
+      "id": "simplify-aa91644f-df92-404e-bcf8-6e69cab52a4f",
+      "seen_at": "2026-12-18T17:33:35.001414+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/24R",
+      "seen_at": "2026-12-18T17:33:35.001716+00:00"
+    },
+    {
+      "id": "amazon-10633441",
+      "seen_at": "2026-12-18T17:33:35.001959+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna",
+      "seen_at": "2026-12-18T17:33:35.002183+00:00"
     }
   ],
-  "last_run": "2026-12-18T17:03:45.184079+00:00",
-  "total_notified": 15711,
+  "last_run": "2026-12-18T17:33:37.950542+00:00",
+  "total_notified": 15713,
   "channels": {
     "pm-jobs": [
-      "zapply-e26290795c76",
-      "url:https://zapply.jobs/l/d/workday-ptc-ptc-JR112814",
       "zapply-db4b0b8dcf68",
       "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26090562",
       "ashby-openai-2893060b-3795-4780-b538-48bb7d52254b",
@@ -23687,12 +23669,6 @@
       "url:https://jobright.ai/jobs/info/6b25486a6b78cb6383703d95"
     ],
     "swe-ai-full-time": [
-      "jobright-910b83bb4a80",
-      "url:https://jobright.ai/jobs/info/6afdbc92758942b6422b3737",
-      "jobright-79c935275c07",
-      "url:https://jobright.ai/jobs/info/6ae15cd1de23f466ec8be7e5",
-      "amazon-10608182",
-      "url:https://www.amazon.jobs/en/jobs/10608182/software-development-engineer-workshop-studio",
       "gradtracker-230459b87618",
       "url:https://careers.qualcomm.com/careers/job/446722197459",
       "ashby-snowflake-196f1cca-6ee6-4023-b2e7-9f8ba18d1dae",
@@ -27589,7 +27565,11 @@
       "jobright-ef4a0399cfcd",
       "url:https://jobright.ai/jobs/info/6ae66c23eab1f967309838e1",
       "ashby-perplexity-0449ca60-747a-4791-8c9b-75cd372c5938",
-      "url:https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938"
+      "url:https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938",
+      "simplify-aa91644f-df92-404e-bcf8-6e69cab52a4f",
+      "url:https://go.vansh.nyc/24R",
+      "amazon-10633441",
+      "url:https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
