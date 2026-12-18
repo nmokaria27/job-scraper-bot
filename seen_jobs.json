@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-51e1f557cb0e",
-      "seen_at": "2026-11-18T22:01:16.227337+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af825ea42ae65e2c8f3b2fa",
-      "seen_at": "2026-11-18T22:01:16.227737+00:00"
-    },
-    {
-      "id": "amazon-10607759",
-      "seen_at": "2026-11-18T22:01:16.228118+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607759/software-development-engineer-luna-sips",
-      "seen_at": "2026-11-18T22:01:16.228430+00:00"
-    },
-    {
-      "id": "jobright-5976081adc7b",
-      "seen_at": "2026-11-18T22:01:16.228732+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe0c3f0cde47528ec11429",
-      "seen_at": "2026-11-18T22:01:16.229036+00:00"
-    },
-    {
-      "id": "jobright-b4a08dd7f6bf",
-      "seen_at": "2026-11-18T22:01:20.766454+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe0d76f170d82b39670d96",
-      "seen_at": "2026-11-18T22:01:20.766789+00:00"
-    },
-    {
-      "id": "jobright-035132d3adad",
-      "seen_at": "2026-11-18T22:01:20.767131+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe0b04758942b6422b6c60",
-      "seen_at": "2026-11-18T22:01:20.767412+00:00"
-    },
-    {
       "id": "gradtracker-9cffbd68f3b5",
       "seen_at": "2026-11-18T22:31:12.587103+00:00"
     },
@@ -22971,16 +22931,44 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af745683ba46d7b6c164e79",
       "seen_at": "2026-12-18T22:03:45.305123+00:00"
+    },
+    {
+      "id": "simplify-62a86797-fe45-4e0d-bed6-7ebc173e1481",
+      "seen_at": "2026-12-18T22:33:08.059342+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/25d",
+      "seen_at": "2026-12-18T22:33:08.059634+00:00"
+    },
+    {
+      "id": "applyguy-2043ebd5-89b6-4a0f-9d43-9d3badb9a24f",
+      "seen_at": "2026-12-18T22:33:08.059894+00:00"
+    },
+    {
+      "id": "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1",
+      "seen_at": "2026-12-18T22:33:08.060116+00:00"
+    },
+    {
+      "id": "applyguy-397e29bb-893d-401b-901d-0944e52dd5dc",
+      "seen_at": "2026-12-18T22:33:08.060322+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a",
+      "seen_at": "2026-12-18T22:33:08.060517+00:00"
+    },
+    {
+      "id": "jobright-4e3d977243e3",
+      "seen_at": "2026-12-18T22:33:12.412006+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b259b2db389ac6326ac2340",
+      "seen_at": "2026-12-18T22:33:12.412259+00:00"
     }
   ],
-  "last_run": "2026-12-18T22:03:45.970958+00:00",
-  "total_notified": 15769,
+  "last_run": "2026-12-18T22:33:12.828625+00:00",
+  "total_notified": 15773,
   "channels": {
     "pm-jobs": [
-      "jobright-b4a08dd7f6bf",
-      "url:https://jobright.ai/jobs/info/6afe0d76f170d82b39670d96",
-      "jobright-035132d3adad",
-      "url:https://jobright.ai/jobs/info/6afe0b04758942b6422b6c60",
       "zapply-32d1534e62eb",
       "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210801725",
       "jobright-f4151239eb63",
@@ -23879,12 +23867,6 @@
       "url:https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo"
     ],
     "swe-ai-full-time": [
-      "jobright-51e1f557cb0e",
-      "url:https://jobright.ai/jobs/info/6af825ea42ae65e2c8f3b2fa",
-      "amazon-10607759",
-      "url:https://www.amazon.jobs/en/jobs/10607759/software-development-engineer-luna-sips",
-      "jobright-5976081adc7b",
-      "url:https://jobright.ai/jobs/info/6afe0c3f0cde47528ec11429",
       "gradtracker-9cffbd68f3b5",
       "url:https://jobs.smartrecruiters.com/servicenow/744000162380039",
       "amazon-10608802",
@@ -27825,7 +27807,13 @@
       "amazon-10633738",
       "url:https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
       "amazon-10633727",
-      "url:https://www.amazon.jobs/en/jobs/10633727/software-development-engineer-apache-flink-engineer-amazon-managed-service-for-apache-flink"
+      "url:https://www.amazon.jobs/en/jobs/10633727/software-development-engineer-apache-flink-engineer-amazon-managed-service-for-apache-flink",
+      "simplify-62a86797-fe45-4e0d-bed6-7ebc173e1481",
+      "url:https://go.vansh.nyc/25d",
+      "applyguy-2043ebd5-89b6-4a0f-9d43-9d3badb9a24f",
+      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1",
+      "applyguy-397e29bb-893d-401b-901d-0944e52dd5dc",
+      "url:https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28733,7 +28721,9 @@
       "jobright-6052c9e245a9",
       "url:https://jobright.ai/jobs/info/6b258425b389ac6326ac18df",
       "jobright-b11e7d1571e2",
-      "url:https://jobright.ai/jobs/info/6af745683ba46d7b6c164e79"
+      "url:https://jobright.ai/jobs/info/6af745683ba46d7b6c164e79",
+      "jobright-4e3d977243e3",
+      "url:https://jobright.ai/jobs/info/6b259b2db389ac6326ac2340"
     ]
   }
 }
