@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-openai-a9a5a979-06a5-49af-95f3-7c537e3105c0",
-      "seen_at": "2026-11-18T18:31:31.612046+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0",
-      "seen_at": "2026-11-18T18:31:31.612414+00:00"
-    },
-    {
-      "id": "ashby-benchling-baa78673-4c25-4d61-8888-2eac4c63d8c5",
-      "seen_at": "2026-11-18T18:31:31.612754+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5",
-      "seen_at": "2026-11-18T18:31:31.613014+00:00"
-    },
-    {
       "id": "jobright-40c5394ddb37",
       "seen_at": "2026-11-18T19:01:39.208707+00:00"
     },
@@ -22711,10 +22695,86 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training",
       "seen_at": "2026-12-18T18:33:36.642056+00:00"
+    },
+    {
+      "id": "greenhouse-toast-8494905",
+      "seen_at": "2026-12-18T19:03:21.911443+00:00"
+    },
+    {
+      "id": "zapply-2f094f2e7c07",
+      "seen_at": "2026-12-18T19:03:21.912185+00:00"
+    },
+    {
+      "id": "url:https://bostonscientific.eightfold.ai/careers/job/563602814145923",
+      "seen_at": "2026-12-18T19:03:21.912513+00:00"
+    },
+    {
+      "id": "zapply-2e7adfbc2257",
+      "seen_at": "2026-12-18T19:03:23.979612+00:00"
+    },
+    {
+      "id": "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Alpharetta-Georgia-US/AI-Researcher_2028324",
+      "seen_at": "2026-12-18T19:03:23.980039+00:00"
+    },
+    {
+      "id": "zapply-9af07f4b6985",
+      "seen_at": "2026-12-18T19:03:23.980444+00:00"
+    },
+    {
+      "id": "url:https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129",
+      "seen_at": "2026-12-18T19:03:23.980798+00:00"
+    },
+    {
+      "id": "jobright-d37e5d462a55",
+      "seen_at": "2026-12-18T19:03:23.981165+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a874239d34f700f87fc463e",
+      "seen_at": "2026-12-18T19:03:23.981520+00:00"
+    },
+    {
+      "id": "jobright-a13a963ca27a",
+      "seen_at": "2026-12-18T19:03:23.981862+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab2ac211e4847ddae915a5b",
+      "seen_at": "2026-12-18T19:03:23.982198+00:00"
+    },
+    {
+      "id": "jobright-e122bdbb38e0",
+      "seen_at": "2026-12-18T19:03:23.982564+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b256c50095adb9185284d0e",
+      "seen_at": "2026-12-18T19:03:23.982890+00:00"
+    },
+    {
+      "id": "jobright-d9c614051a19",
+      "seen_at": "2026-12-18T19:03:23.983203+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aec91f6a2661405dc2c4306",
+      "seen_at": "2026-12-18T19:03:23.983515+00:00"
+    },
+    {
+      "id": "amazon-10633535",
+      "seen_at": "2026-12-18T19:03:23.983813+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633535/applied-scientist-agi-information-w-k-services",
+      "seen_at": "2026-12-18T19:03:23.984149+00:00"
+    },
+    {
+      "id": "jobright-7866dba209bd",
+      "seen_at": "2026-12-18T19:03:28.432789+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2568db8c05d77f41264af2",
+      "seen_at": "2026-12-18T19:03:28.433177+00:00"
     }
   ],
-  "last_run": "2026-12-18T18:33:38.899982+00:00",
-  "total_notified": 15720,
+  "last_run": "2026-12-18T19:03:29.271858+00:00",
+  "total_notified": 15730,
   "channels": {
     "pm-jobs": [
       "zapply-77df927df945",
@@ -23608,13 +23668,13 @@
       "workday-salesforce-JR350150",
       "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Manager--Software-Engineering---Telemetry-Platform_JR350150",
       "jobright-3e6dd235c8cf",
-      "url:https://jobright.ai/jobs/info/6b25486a6b78cb6383703d95"
+      "url:https://jobright.ai/jobs/info/6b25486a6b78cb6383703d95",
+      "greenhouse-toast-8494905",
+      "url:https://careers.toasttab.com/jobs",
+      "zapply-2f094f2e7c07",
+      "url:https://bostonscientific.eightfold.ai/careers/job/563602814145923"
     ],
     "swe-ai-full-time": [
-      "ashby-openai-a9a5a979-06a5-49af-95f3-7c537e3105c0",
-      "url:https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0",
-      "ashby-benchling-baa78673-4c25-4d61-8888-2eac4c63d8c5",
-      "url:https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5",
       "jobright-40c5394ddb37",
       "url:https://jobright.ai/jobs/info/6afdd9dbf3e7976cc610959f",
       "jobright-b604be983462",
@@ -27505,7 +27565,21 @@
       "jobright-9f2b6d68bf74",
       "url:https://jobright.ai/jobs/info/6b256236095adb91852845e7",
       "amazon-10633341",
-      "url:https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training"
+      "url:https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training",
+      "zapply-2e7adfbc2257",
+      "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Alpharetta-Georgia-US/AI-Researcher_2028324",
+      "zapply-9af07f4b6985",
+      "url:https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129",
+      "jobright-d37e5d462a55",
+      "url:https://jobright.ai/jobs/info/6a874239d34f700f87fc463e",
+      "jobright-a13a963ca27a",
+      "url:https://jobright.ai/jobs/info/6ab2ac211e4847ddae915a5b",
+      "jobright-e122bdbb38e0",
+      "url:https://jobright.ai/jobs/info/6b256c50095adb9185284d0e",
+      "jobright-d9c614051a19",
+      "url:https://jobright.ai/jobs/info/6aec91f6a2661405dc2c4306",
+      "amazon-10633535",
+      "url:https://www.amazon.jobs/en/jobs/10633535/applied-scientist-agi-information-w-k-services"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28405,7 +28479,9 @@
       "jobright-5066e7d6957c",
       "url:https://jobright.ai/jobs/info/6b2562b3095adb91852846a7",
       "jobright-29e78bbb57cd",
-      "url:https://jobright.ai/jobs/info/6aee1133caf8e660b87da501"
+      "url:https://jobright.ai/jobs/info/6aee1133caf8e660b87da501",
+      "jobright-7866dba209bd",
+      "url:https://jobright.ai/jobs/info/6b2568db8c05d77f41264af2"
     ]
   }
 }
