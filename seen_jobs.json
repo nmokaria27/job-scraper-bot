@@ -22727,10 +22727,26 @@
     {
       "id": "url:https://apply.workable.com/infleqtion/j/DA0D4B3975/apply",
       "seen_at": "2026-12-18T11:33:13.633762+00:00"
+    },
+    {
+      "id": "simplify-0112e571-6500-4aa8-b0c3-ce2bcdd18ffd",
+      "seen_at": "2026-12-18T12:03:46.440027+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017",
+      "seen_at": "2026-12-18T12:03:46.440546+00:00"
+    },
+    {
+      "id": "jobright-a53557a3ceb9",
+      "seen_at": "2026-12-18T12:03:46.440946+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a96fa2c246d697dcee02555",
+      "seen_at": "2026-12-18T12:03:46.441289+00:00"
     }
   ],
-  "last_run": "2026-12-18T11:33:16.763971+00:00",
-  "total_notified": 15690,
+  "last_run": "2026-12-18T12:03:50.786211+00:00",
+  "total_notified": 15692,
   "channels": {
     "pm-jobs": [
       "ashby-harvey-ca7b2332-c32f-4d68-b8d6-16ce3de9efb9",
@@ -27531,7 +27547,11 @@
       "zapply-9bc8a0ae0452",
       "url:https://joinbytedance.com/search/7709968441256888629",
       "simplify-bb55aa15-90d7-497a-83d8-fddc9ff59c54",
-      "url:https://apply.workable.com/infleqtion/j/DA0D4B3975/apply"
+      "url:https://apply.workable.com/infleqtion/j/DA0D4B3975/apply",
+      "simplify-0112e571-6500-4aa8-b0c3-ce2bcdd18ffd",
+      "url:https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017",
+      "jobright-a53557a3ceb9",
+      "url:https://jobright.ai/jobs/info/6a96fa2c246d697dcee02555"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
