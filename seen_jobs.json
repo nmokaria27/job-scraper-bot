@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-e54b6d5d-2a32-48df-8f91-85d6fa8182cd",
-      "seen_at": "2026-11-19T12:33:05.576637+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1CK",
-      "seen_at": "2026-11-19T12:33:05.577030+00:00"
-    },
-    {
-      "id": "simplify-ff92a6e1-0d75-4015-a823-2ec340b82cef",
-      "seen_at": "2026-11-19T12:33:05.577383+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1CL",
-      "seen_at": "2026-11-19T12:33:05.577695+00:00"
-    },
-    {
-      "id": "jobright-7a2aa2acfb8b",
-      "seen_at": "2026-11-19T12:33:09.490435+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adfe40b065c4e77efafc9d6",
-      "seen_at": "2026-11-19T12:33:09.490769+00:00"
-    },
-    {
       "id": "ashby-supabase-463d8cd7-3092-44eb-b80e-8d21008e569e",
       "seen_at": "2026-11-19T13:03:26.267869+00:00"
     },
@@ -22731,10 +22707,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aecc39ca9ea762a04091c26",
       "seen_at": "2026-12-19T12:03:54.800561+00:00"
+    },
+    {
+      "id": "jobright-890955ac4057",
+      "seen_at": "2026-12-19T13:03:12.381778+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b266a29b389ac6326ac5695",
+      "seen_at": "2026-12-19T13:03:12.382268+00:00"
+    },
+    {
+      "id": "jobright-de40a7e50819",
+      "seen_at": "2026-12-19T13:03:13.973499+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aecc40dab48a7079381e219",
+      "seen_at": "2026-12-19T13:03:13.974093+00:00"
     }
   ],
-  "last_run": "2026-12-19T12:33:18.175037+00:00",
-  "total_notified": 15819,
+  "last_run": "2026-12-19T13:03:17.423132+00:00",
+  "total_notified": 15821,
   "channels": {
     "pm-jobs": [
       "zapply-cc1e4dfb0a52",
@@ -23618,13 +23610,11 @@
       "jobright-d571422073ef",
       "url:https://jobright.ai/jobs/info/6b25d63fb389ac6326ac4026",
       "jobright-06bd228ca074",
-      "url:https://jobright.ai/jobs/info/6b25d623095adb918528847e"
+      "url:https://jobright.ai/jobs/info/6b25d623095adb918528847e",
+      "jobright-890955ac4057",
+      "url:https://jobright.ai/jobs/info/6b266a29b389ac6326ac5695"
     ],
     "swe-ai-full-time": [
-      "simplify-e54b6d5d-2a32-48df-8f91-85d6fa8182cd",
-      "url:https://go.vansh.nyc/1CK",
-      "simplify-ff92a6e1-0d75-4015-a823-2ec340b82cef",
-      "url:https://go.vansh.nyc/1CL",
       "ashby-supabase-463d8cd7-3092-44eb-b80e-8d21008e569e",
       "url:https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
       "jobright-0a5e8bcd28e4",
@@ -27559,11 +27549,11 @@
       "jobright-934be6edb3f3",
       "url:https://jobright.ai/jobs/info/6b2609206b78cb6383708fea",
       "jobright-7470654e4583",
-      "url:https://jobright.ai/jobs/info/6aecc39ca9ea762a04091c26"
+      "url:https://jobright.ai/jobs/info/6aecc39ca9ea762a04091c26",
+      "jobright-de40a7e50819",
+      "url:https://jobright.ai/jobs/info/6aecc40dab48a7079381e219"
     ],
     "beauty-finance": [
-      "jobright-7a2aa2acfb8b",
-      "url:https://jobright.ai/jobs/info/6adfe40b065c4e77efafc9d6",
       "jobright-c196aa92a3d6",
       "url:https://jobright.ai/jobs/info/6ac56f944ac55253f5d76a66",
       "jobright-658e5192533d",
