@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10609666",
-      "seen_at": "2026-11-19T19:03:29.318525+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10609666/software-development-engineer-neuron-developer-experiences-team",
-      "seen_at": "2026-11-19T19:03:29.319092+00:00"
-    },
-    {
       "id": "jobright-5c5601d51fdb",
       "seen_at": "2026-11-19T20:03:29.245928+00:00"
     },
@@ -22317,7 +22309,7 @@
       "seen_at": "2026-12-19T19:02:54.037397+00:00"
     }
   ],
-  "last_run": "2026-12-19T19:02:57.050864+00:00",
+  "last_run": "2026-12-19T19:18:45.340120+00:00",
   "total_notified": 15824,
   "channels": {
     "pm-jobs": [
@@ -23171,8 +23163,6 @@
       "url:https://jobright.ai/jobs/info/6b266a29b389ac6326ac5695"
     ],
     "swe-ai-full-time": [
-      "amazon-10609666",
-      "url:https://www.amazon.jobs/en/jobs/10609666/software-development-engineer-neuron-developer-experiences-team",
       "jobright-a6391eca0cf9",
       "url:https://jobright.ai/jobs/info/6a8de08225fc4e7ae3dbe4ea",
       "amazon-10607407",
