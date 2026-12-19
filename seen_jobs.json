@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10608848",
-      "seen_at": "2026-11-18T23:31:10.965548+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
-      "seen_at": "2026-11-18T23:31:10.965893+00:00"
-    },
-    {
-      "id": "ashby-suno-1735f9af-fbce-4f6c-9fbe-ac42eca09009",
-      "seen_at": "2026-11-18T23:31:15.757871+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/suno/1735f9af-fbce-4f6c-9fbe-ac42eca09009",
-      "seen_at": "2026-11-18T23:31:15.758143+00:00"
-    },
-    {
       "id": "jobright-6c61d9c1c517",
       "seen_at": "2026-11-19T00:01:17.320769+00:00"
     },
@@ -22955,14 +22939,76 @@
     {
       "id": "url:https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea",
       "seen_at": "2026-12-18T23:34:25.416386+00:00"
+    },
+    {
+      "id": "greenhouse-block-5516018008",
+      "seen_at": "2026-12-19T00:03:32.571479+00:00"
+    },
+    {
+      "id": "url:http://block.xyz/careers/jobs/5516018008",
+      "seen_at": "2026-12-19T00:03:32.571835+00:00"
+    },
+    {
+      "id": "greenhouse-block-5514415008",
+      "seen_at": "2026-12-19T00:03:32.572137+00:00"
+    },
+    {
+      "id": "url:http://block.xyz/careers/jobs/5514415008",
+      "seen_at": "2026-12-19T00:03:32.572410+00:00"
+    },
+    {
+      "id": "jobright-3fda49969846",
+      "seen_at": "2026-12-19T00:03:32.572697+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25af68095adb9185287092",
+      "seen_at": "2026-12-19T00:03:32.572964+00:00"
+    },
+    {
+      "id": "jobright-72eb283c424e",
+      "seen_at": "2026-12-19T00:03:32.573221+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25acb46b78cb63837070ec",
+      "seen_at": "2026-12-19T00:03:32.573476+00:00"
+    },
+    {
+      "id": "jobright-4906c1aed886",
+      "seen_at": "2026-12-19T00:03:32.573722+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2538f114df4cb6e63c2c97",
+      "seen_at": "2026-12-19T00:03:32.573956+00:00"
+    },
+    {
+      "id": "gradtracker-d580009c53b1",
+      "seen_at": "2026-12-19T00:03:32.574194+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10629328/software-development-engineer-amazon-leo-embedded-platform-sw",
+      "seen_at": "2026-12-19T00:03:32.574414+00:00"
+    },
+    {
+      "id": "gradtracker-f74853052456",
+      "seen_at": "2026-12-19T00:03:32.574660+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633568/embedded-software-engineer-device-os",
+      "seen_at": "2026-12-19T00:03:32.574876+00:00"
+    },
+    {
+      "id": "gradtracker-d58c52aa00ad",
+      "seen_at": "2026-12-19T00:03:32.575092+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633790/software-development-engineer-clos-fabric-engineering",
+      "seen_at": "2026-12-19T00:03:32.575306+00:00"
     }
   ],
-  "last_run": "2026-12-18T23:34:27.766990+00:00",
-  "total_notified": 15778,
+  "last_run": "2026-12-19T00:03:37.184279+00:00",
+  "total_notified": 15786,
   "channels": {
     "pm-jobs": [
-      "ashby-suno-1735f9af-fbce-4f6c-9fbe-ac42eca09009",
-      "url:https://jobs.ashbyhq.com/suno/1735f9af-fbce-4f6c-9fbe-ac42eca09009",
       "zapply-0f9ea2b690ce",
       "url:https://zapply.jobs/l/d/amd-92671",
       "ashby-openai-89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -23855,8 +23901,6 @@
       "url:https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo"
     ],
     "swe-ai-full-time": [
-      "amazon-10608848",
-      "url:https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
       "jobright-6c61d9c1c517",
       "url:https://jobright.ai/jobs/info/6afe1a4a0cde47528ec11c6b",
       "jobright-f48b7f4e19c5",
@@ -27803,7 +27847,23 @@
       "ashby-benchling-d82e6d15-38c5-401c-b5fb-62eee2567005",
       "url:https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
       "applyguy-70efd270-5f37-4cd9-a0a3-42bedd0ac848",
-      "url:https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea"
+      "url:https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea",
+      "greenhouse-block-5516018008",
+      "url:http://block.xyz/careers/jobs/5516018008",
+      "greenhouse-block-5514415008",
+      "url:http://block.xyz/careers/jobs/5514415008",
+      "jobright-3fda49969846",
+      "url:https://jobright.ai/jobs/info/6b25af68095adb9185287092",
+      "jobright-72eb283c424e",
+      "url:https://jobright.ai/jobs/info/6b25acb46b78cb63837070ec",
+      "jobright-4906c1aed886",
+      "url:https://jobright.ai/jobs/info/6b2538f114df4cb6e63c2c97",
+      "gradtracker-d580009c53b1",
+      "url:https://www.amazon.jobs/en/jobs/10629328/software-development-engineer-amazon-leo-embedded-platform-sw",
+      "gradtracker-f74853052456",
+      "url:https://www.amazon.jobs/en/jobs/10633568/embedded-software-engineer-device-os",
+      "gradtracker-d58c52aa00ad",
+      "url:https://www.amazon.jobs/en/jobs/10633790/software-development-engineer-clos-fabric-engineering"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
