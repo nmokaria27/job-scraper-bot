@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-ee694b219354",
-      "seen_at": "2026-11-19T02:31:12.591726+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ad6aebe67bec1d0d9c71531",
-      "seen_at": "2026-11-19T02:31:12.592247+00:00"
-    },
-    {
-      "id": "gradtracker-a430165c53dc",
-      "seen_at": "2026-11-19T02:31:12.592738+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446722201254",
-      "seen_at": "2026-11-19T02:31:12.593195+00:00"
-    },
-    {
-      "id": "gradtracker-346939072830",
-      "seen_at": "2026-11-19T02:31:12.593613+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446722197774",
-      "seen_at": "2026-11-19T02:31:12.594021+00:00"
-    },
-    {
       "id": "jobright-f9a99bfe9f10",
       "seen_at": "2026-11-19T03:01:12.452366+00:00"
     },
@@ -22971,10 +22947,74 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b25b537095adb9185287424",
       "seen_at": "2026-12-19T01:34:52.449127+00:00"
+    },
+    {
+      "id": "simplify-4098c53a-e532-4b0e-beda-8182820ed8c8",
+      "seen_at": "2026-12-19T03:03:08.198690+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application",
+      "seen_at": "2026-12-19T03:03:08.198928+00:00"
+    },
+    {
+      "id": "jobright-d571422073ef",
+      "seen_at": "2026-12-19T03:03:08.199150+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25d63fb389ac6326ac4026",
+      "seen_at": "2026-12-19T03:03:08.199351+00:00"
+    },
+    {
+      "id": "jobright-06bd228ca074",
+      "seen_at": "2026-12-19T03:03:08.199559+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25d623095adb918528847e",
+      "seen_at": "2026-12-19T03:03:08.199743+00:00"
+    },
+    {
+      "id": "simplify-fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
+      "seen_at": "2026-12-19T03:03:09.766677+00:00"
+    },
+    {
+      "id": "url:https://jobs.apple.com/en-us/details/200700499",
+      "seen_at": "2026-12-19T03:03:09.766924+00:00"
+    },
+    {
+      "id": "amazon-10633909",
+      "seen_at": "2026-12-19T03:03:09.767157+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure",
+      "seen_at": "2026-12-19T03:03:09.767371+00:00"
+    },
+    {
+      "id": "amazon-10633914",
+      "seen_at": "2026-12-19T03:03:09.767578+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi",
+      "seen_at": "2026-12-19T03:03:09.767778+00:00"
+    },
+    {
+      "id": "jobright-cbd346014526",
+      "seen_at": "2026-12-19T03:03:09.767966+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25d4f814df4cb6e63c79eb",
+      "seen_at": "2026-12-19T03:03:09.768147+00:00"
+    },
+    {
+      "id": "jobright-3da145354055",
+      "seen_at": "2026-12-19T03:03:09.768325+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25d06014df4cb6e63c7729",
+      "seen_at": "2026-12-19T03:03:09.768496+00:00"
     }
   ],
-  "last_run": "2026-12-19T02:33:29.765203+00:00",
-  "total_notified": 15802,
+  "last_run": "2026-12-19T03:03:14.195175+00:00",
+  "total_notified": 15810,
   "channels": {
     "pm-jobs": [
       "jobright-961f3a2607b1",
@@ -23866,15 +23906,15 @@
       "zapply-81c474867120",
       "url:https://bostonscientific.eightfold.ai/careers/job/563602814140746",
       "jobright-fc6a5a5b9942",
-      "url:https://jobright.ai/jobs/info/6b25c0568adab3bec560c0b7"
+      "url:https://jobright.ai/jobs/info/6b25c0568adab3bec560c0b7",
+      "simplify-4098c53a-e532-4b0e-beda-8182820ed8c8",
+      "url:https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application",
+      "jobright-d571422073ef",
+      "url:https://jobright.ai/jobs/info/6b25d63fb389ac6326ac4026",
+      "jobright-06bd228ca074",
+      "url:https://jobright.ai/jobs/info/6b25d623095adb918528847e"
     ],
     "swe-ai-full-time": [
-      "jobright-ee694b219354",
-      "url:https://jobright.ai/jobs/info/6ad6aebe67bec1d0d9c71531",
-      "gradtracker-a430165c53dc",
-      "url:https://careers.qualcomm.com/careers/job/446722201254",
-      "gradtracker-346939072830",
-      "url:https://careers.qualcomm.com/careers/job/446722197774",
       "jobright-f9a99bfe9f10",
       "url:https://jobright.ai/jobs/info/6afe48478cffea7c97c91d8d",
       "jobright-c2b4520573cc",
@@ -27821,7 +27861,17 @@
       "jobright-29f1ee154e83",
       "url:https://jobright.ai/jobs/info/6b25beee8adab3bec560bfea",
       "zapply-144bb1c1c8bb",
-      "url:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Engineering---Distributed-Agentic-AI-Systems_3159497-1"
+      "url:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Engineering---Distributed-Agentic-AI-Systems_3159497-1",
+      "simplify-fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
+      "url:https://jobs.apple.com/en-us/details/200700499",
+      "amazon-10633909",
+      "url:https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure",
+      "amazon-10633914",
+      "url:https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi",
+      "jobright-cbd346014526",
+      "url:https://jobright.ai/jobs/info/6b25d4f814df4cb6e63c79eb",
+      "jobright-3da145354055",
+      "url:https://jobright.ai/jobs/info/6b25d06014df4cb6e63c7729"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
