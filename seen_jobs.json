@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-445c12da69d9",
-      "seen_at": "2026-11-19T17:03:59.291084+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aff136eb88323bd981bb25a",
-      "seen_at": "2026-11-19T17:03:59.291661+00:00"
-    },
-    {
-      "id": "jobright-74bdf434ffae",
-      "seen_at": "2026-11-19T17:03:59.292058+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aff0e21b88323bd981bb0df",
-      "seen_at": "2026-11-19T17:03:59.292454+00:00"
-    },
-    {
-      "id": "jobright-7be8491240a1",
-      "seen_at": "2026-11-19T17:03:59.292821+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afdd8e20cde47528ec0f0b4",
-      "seen_at": "2026-11-19T17:03:59.293201+00:00"
-    },
-    {
       "id": "zapply-3a13bedb4b02",
       "seen_at": "2026-11-19T17:32:50.522427+00:00"
     },
@@ -22557,7 +22533,7 @@
       "seen_at": "2026-12-19T14:03:20.540740+00:00"
     }
   ],
-  "last_run": "2026-12-19T17:03:07.138225+00:00",
+  "last_run": "2026-12-19T17:33:27.351439+00:00",
   "total_notified": 15822,
   "channels": {
     "pm-jobs": [
@@ -23433,12 +23409,6 @@
       "url:https://jobright.ai/jobs/info/6b266a29b389ac6326ac5695"
     ],
     "swe-ai-full-time": [
-      "jobright-445c12da69d9",
-      "url:https://jobright.ai/jobs/info/6aff136eb88323bd981bb25a",
-      "jobright-74bdf434ffae",
-      "url:https://jobright.ai/jobs/info/6aff0e21b88323bd981bb0df",
-      "jobright-7be8491240a1",
-      "url:https://jobright.ai/jobs/info/6afdd8e20cde47528ec0f0b4",
       "ashby-supabase-2184cfbd-927e-4d3c-b34a-f2301d3e8281",
       "url:https://jobs.ashbyhq.com/supabase/2184cfbd-927e-4d3c-b34a-f2301d3e8281",
       "ashby-openai-145f2801-4c59-4e90-a847-32085d20511c",
