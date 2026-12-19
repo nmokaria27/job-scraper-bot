@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-4f0b2f250765",
-      "seen_at": "2026-11-19T01:01:15.813513+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe320b758942b6422b86f5",
-      "seen_at": "2026-11-19T01:01:15.814101+00:00"
-    },
-    {
-      "id": "jobright-fa0609629c64",
-      "seen_at": "2026-11-19T01:28:33.016089+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa824353a9f0a4fe6f177f4",
-      "seen_at": "2026-11-19T01:28:33.016478+00:00"
-    },
-    {
-      "id": "amazon-10607724",
-      "seen_at": "2026-11-19T01:28:33.016834+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607724/software-engineer-commerce",
-      "seen_at": "2026-11-19T01:28:33.017149+00:00"
-    },
-    {
-      "id": "greenhouse-twitch-8950920002",
-      "seen_at": "2026-11-19T01:28:33.017435+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/twitch/jobs/8950920002",
-      "seen_at": "2026-11-19T01:28:33.017704+00:00"
-    },
-    {
-      "id": "greenhouse-twitch-8949339002",
-      "seen_at": "2026-11-19T01:28:33.017977+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/twitch/jobs/8949339002",
-      "seen_at": "2026-11-19T01:28:33.018229+00:00"
-    },
-    {
       "id": "amazon-10607758",
       "seen_at": "2026-11-19T02:01:27.225086+00:00"
     },
@@ -23035,10 +22995,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b25beee8adab3bec560bfea",
       "seen_at": "2026-12-19T01:03:42.524737+00:00"
+    },
+    {
+      "id": "zapply-144bb1c1c8bb",
+      "seen_at": "2026-12-19T01:34:48.981777+00:00"
+    },
+    {
+      "id": "url:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Engineering---Distributed-Agentic-AI-Systems_3159497-1",
+      "seen_at": "2026-12-19T01:34:48.982297+00:00"
+    },
+    {
+      "id": "jobright-639d458b419b",
+      "seen_at": "2026-12-19T01:34:52.448637+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b25b537095adb9185287424",
+      "seen_at": "2026-12-19T01:34:52.449127+00:00"
     }
   ],
-  "last_run": "2026-12-19T01:03:44.221459+00:00",
-  "total_notified": 15800,
+  "last_run": "2026-12-19T01:34:52.744461+00:00",
+  "total_notified": 15802,
   "channels": {
     "pm-jobs": [
       "jobright-961f3a2607b1",
@@ -23933,16 +23909,6 @@
       "url:https://jobright.ai/jobs/info/6b25c0568adab3bec560c0b7"
     ],
     "swe-ai-full-time": [
-      "jobright-4f0b2f250765",
-      "url:https://jobright.ai/jobs/info/6afe320b758942b6422b86f5",
-      "jobright-fa0609629c64",
-      "url:https://jobright.ai/jobs/info/6aa824353a9f0a4fe6f177f4",
-      "amazon-10607724",
-      "url:https://www.amazon.jobs/en/jobs/10607724/software-engineer-commerce",
-      "greenhouse-twitch-8950920002",
-      "url:https://job-boards.greenhouse.io/twitch/jobs/8950920002",
-      "greenhouse-twitch-8949339002",
-      "url:https://job-boards.greenhouse.io/twitch/jobs/8949339002",
       "amazon-10607758",
       "url:https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce",
       "jobright-9fb675da965d",
@@ -27903,7 +27869,9 @@
       "simplify-6d445ea5-0a02-4b52-b2d3-23d835b3c077",
       "url:https://careers.nintendo.com",
       "jobright-29f1ee154e83",
-      "url:https://jobright.ai/jobs/info/6b25beee8adab3bec560bfea"
+      "url:https://jobright.ai/jobs/info/6b25beee8adab3bec560bfea",
+      "zapply-144bb1c1c8bb",
+      "url:https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Engineering---Distributed-Agentic-AI-Systems_3159497-1"
     ],
     "beauty-finance": [
       "jobright-6068615809b2",
@@ -28813,7 +28781,9 @@
       "jobright-b11e7d1571e2",
       "url:https://jobright.ai/jobs/info/6af745683ba46d7b6c164e79",
       "jobright-4e3d977243e3",
-      "url:https://jobright.ai/jobs/info/6b259b2db389ac6326ac2340"
+      "url:https://jobright.ai/jobs/info/6b259b2db389ac6326ac2340",
+      "jobright-639d458b419b",
+      "url:https://jobright.ai/jobs/info/6b25b537095adb9185287424"
     ]
   }
 }
