@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-cc1e4dfb0a52",
-      "seen_at": "2026-11-19T14:03:41.781048+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26013994",
-      "seen_at": "2026-11-19T14:03:41.781341+00:00"
-    },
-    {
-      "id": "zapply-d3fa0e4e96b1",
-      "seen_at": "2026-11-19T14:03:41.781590+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000138741",
-      "seen_at": "2026-11-19T14:03:41.781818+00:00"
-    },
-    {
-      "id": "zapply-b7e0df70d76c",
-      "seen_at": "2026-11-19T14:03:43.248912+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2606083",
-      "seen_at": "2026-11-19T14:03:43.249278+00:00"
-    },
-    {
       "id": "workday-nvidia-JR2028112",
       "seen_at": "2026-11-19T14:33:07.029665+00:00"
     },
@@ -22701,14 +22677,10 @@
       "seen_at": "2026-12-19T14:03:20.540740+00:00"
     }
   ],
-  "last_run": "2026-12-19T14:03:23.697294+00:00",
+  "last_run": "2026-12-19T14:33:18.273946+00:00",
   "total_notified": 15822,
   "channels": {
     "pm-jobs": [
-      "zapply-cc1e4dfb0a52",
-      "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26013994",
-      "zapply-d3fa0e4e96b1",
-      "url:https://zapply.jobs/l/d/workday-barclays-external-career-site-barclays-JR-0000138741",
       "jobright-5b57e2e69558",
       "url:https://jobright.ai/jobs/info/6a8cabbacde3717f9e9be8d9",
       "simplify-976fab88-afe9-480e-a47e-a7c75c416b28",
@@ -23591,8 +23563,6 @@
       "url:https://jobright.ai/jobs/info/6b266a29b389ac6326ac5695"
     ],
     "swe-ai-full-time": [
-      "zapply-b7e0df70d76c",
-      "url:https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2606083",
       "workday-nvidia-JR2028112",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Software-Developer_JR2028112",
       "ashby-baseten-fddec35f-9dbc-4344-b1df-b8ff6e05472a",
