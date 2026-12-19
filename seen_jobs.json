@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-5b57e2e69558",
-      "seen_at": "2026-11-19T15:03:11.288262+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a8cabbacde3717f9e9be8d9",
-      "seen_at": "2026-11-19T15:03:11.288612+00:00"
-    },
-    {
-      "id": "jobright-658e5192533d",
-      "seen_at": "2026-11-19T15:03:18.005925+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a6e2f7e41b41d325296b0e5",
-      "seen_at": "2026-11-19T15:03:18.006289+00:00"
-    },
-    {
       "id": "simplify-976fab88-afe9-480e-a47e-a7c75c416b28",
       "seen_at": "2026-11-19T16:03:38.879640+00:00"
     },
@@ -22669,12 +22653,10 @@
       "seen_at": "2026-12-19T14:03:20.540740+00:00"
     }
   ],
-  "last_run": "2026-12-19T15:03:41.382949+00:00",
+  "last_run": "2026-12-19T15:29:05.733519+00:00",
   "total_notified": 15822,
   "channels": {
     "pm-jobs": [
-      "jobright-5b57e2e69558",
-      "url:https://jobright.ai/jobs/info/6a8cabbacde3717f9e9be8d9",
       "simplify-976fab88-afe9-480e-a47e-a7c75c416b28",
       "url:https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016885",
       "jobright-b3c8ca197b25",
@@ -27486,8 +27468,6 @@
       "url:https://jobright.ai/jobs/info/6b2678fa6b78cb6383709e12"
     ],
     "beauty-finance": [
-      "jobright-658e5192533d",
-      "url:https://jobright.ai/jobs/info/6a6e2f7e41b41d325296b0e5",
       "jobright-e0b031ee00de",
       "url:https://jobright.ai/jobs/info/6a54f2232084cd792b4751f6",
       "jobright-ac37aa040a6d",
