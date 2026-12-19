@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-substack-c9b64abb-ff7d-441b-834d-8d17285bce32",
-      "seen_at": "2026-11-19T21:32:58.492948+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/substack/c9b64abb-ff7d-441b-834d-8d17285bce32",
-      "seen_at": "2026-11-19T21:32:58.493440+00:00"
-    },
-    {
-      "id": "amazon-10609809",
-      "seen_at": "2026-11-19T21:32:58.493914+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10609809/software-dev-engineer-amazon-leo",
-      "seen_at": "2026-11-19T21:32:58.494345+00:00"
-    },
-    {
-      "id": "amazon-10609827",
-      "seen_at": "2026-11-19T21:32:58.494785+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10609827/data-scientist-amazon-robotics-ar-sortation",
-      "seen_at": "2026-11-19T21:32:58.495206+00:00"
-    },
-    {
       "id": "ashby-decagon-da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
       "seen_at": "2026-11-19T22:03:12.466979+00:00"
     },
@@ -22157,7 +22133,7 @@
       "seen_at": "2026-12-19T21:02:53.663462+00:00"
     }
   ],
-  "last_run": "2026-12-19T21:32:50.974228+00:00",
+  "last_run": "2026-12-19T22:04:35.000370+00:00",
   "total_notified": 15826,
   "channels": {
     "pm-jobs": [
@@ -23009,12 +22985,6 @@
       "url:https://jobright.ai/jobs/info/6b26d367b389ac6326ac6245"
     ],
     "swe-ai-full-time": [
-      "ashby-substack-c9b64abb-ff7d-441b-834d-8d17285bce32",
-      "url:https://jobs.ashbyhq.com/substack/c9b64abb-ff7d-441b-834d-8d17285bce32",
-      "amazon-10609809",
-      "url:https://www.amazon.jobs/en/jobs/10609809/software-dev-engineer-amazon-leo",
-      "amazon-10609827",
-      "url:https://www.amazon.jobs/en/jobs/10609827/data-scientist-amazon-robotics-ar-sortation",
       "ashby-decagon-da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
       "url:https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
       "jobright-d3c5c58e65d4",
