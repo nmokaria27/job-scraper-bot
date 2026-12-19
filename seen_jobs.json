@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10607758",
-      "seen_at": "2026-11-19T02:01:27.225086+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce",
-      "seen_at": "2026-11-19T02:01:27.225402+00:00"
-    },
-    {
-      "id": "jobright-9fb675da965d",
-      "seen_at": "2026-11-19T02:01:27.225680+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe3e78f3e7976cc610d588",
-      "seen_at": "2026-11-19T02:01:27.225939+00:00"
-    },
-    {
-      "id": "jobright-ea9fcf8b21f7",
-      "seen_at": "2026-11-19T02:01:27.226204+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe3918758942b6422b8943",
-      "seen_at": "2026-11-19T02:01:27.226438+00:00"
-    },
-    {
-      "id": "jobright-9a0241ceb952",
-      "seen_at": "2026-11-19T02:01:27.226674+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe3e330cde47528ec132b7",
-      "seen_at": "2026-11-19T02:01:27.226894+00:00"
-    },
-    {
-      "id": "jobright-04333c2295ab",
-      "seen_at": "2026-11-19T02:01:27.227145+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe2a96f170d82b396721b6",
-      "seen_at": "2026-11-19T02:01:27.227354+00:00"
-    },
-    {
       "id": "jobright-ee694b219354",
       "seen_at": "2026-11-19T02:31:12.591726+00:00"
     },
@@ -23013,7 +22973,7 @@
       "seen_at": "2026-12-19T01:34:52.449127+00:00"
     }
   ],
-  "last_run": "2026-12-19T02:04:17.819381+00:00",
+  "last_run": "2026-12-19T02:33:29.765203+00:00",
   "total_notified": 15802,
   "channels": {
     "pm-jobs": [
@@ -23909,16 +23869,6 @@
       "url:https://jobright.ai/jobs/info/6b25c0568adab3bec560c0b7"
     ],
     "swe-ai-full-time": [
-      "amazon-10607758",
-      "url:https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce",
-      "jobright-9fb675da965d",
-      "url:https://jobright.ai/jobs/info/6afe3e78f3e7976cc610d588",
-      "jobright-ea9fcf8b21f7",
-      "url:https://jobright.ai/jobs/info/6afe3918758942b6422b8943",
-      "jobright-9a0241ceb952",
-      "url:https://jobright.ai/jobs/info/6afe3e330cde47528ec132b7",
-      "jobright-04333c2295ab",
-      "url:https://jobright.ai/jobs/info/6afe2a96f170d82b396721b6",
       "jobright-ee694b219354",
       "url:https://jobright.ai/jobs/info/6ad6aebe67bec1d0d9c71531",
       "gradtracker-a430165c53dc",
