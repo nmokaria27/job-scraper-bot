@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-43fa7ccae27b",
-      "seen_at": "2026-11-19T12:03:19.377781+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-oracle-350969",
-      "seen_at": "2026-11-19T12:03:19.378131+00:00"
-    },
-    {
-      "id": "zapply-9b3a70652e54",
-      "seen_at": "2026-11-19T12:03:19.378446+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-oracle-350968",
-      "seen_at": "2026-11-19T12:03:19.378758+00:00"
-    },
-    {
       "id": "simplify-e54b6d5d-2a32-48df-8f91-85d6fa8182cd",
       "seen_at": "2026-11-19T12:33:05.576637+00:00"
     },
@@ -22749,14 +22733,10 @@
       "seen_at": "2026-12-19T12:03:54.800561+00:00"
     }
   ],
-  "last_run": "2026-12-19T12:03:57.210246+00:00",
+  "last_run": "2026-12-19T12:33:18.175037+00:00",
   "total_notified": 15819,
   "channels": {
     "pm-jobs": [
-      "zapply-43fa7ccae27b",
-      "url:https://zapply.jobs/l/d/oracle-oracle-350969",
-      "zapply-9b3a70652e54",
-      "url:https://zapply.jobs/l/d/oracle-oracle-350968",
       "zapply-cc1e4dfb0a52",
       "url:https://zapply.jobs/l/d/workday-cigna-cignacareers-26013994",
       "zapply-d3fa0e4e96b1",
