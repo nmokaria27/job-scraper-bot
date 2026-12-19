@@ -1,94 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-989e31519a0c",
-      "seen_at": "2026-11-19T11:03:29.520136+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R75723",
-      "seen_at": "2026-11-19T11:03:29.520611+00:00"
-    },
-    {
-      "id": "jobright-38af2528f7e4",
-      "seen_at": "2026-11-19T11:03:29.520960+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afeb8e397dcc4fc8dca6d3c",
-      "seen_at": "2026-11-19T11:03:29.521281+00:00"
-    },
-    {
-      "id": "zapply-2b51bd514fce",
-      "seen_at": "2026-11-19T11:03:29.521637+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-125251200260940486",
-      "seen_at": "2026-11-19T11:03:29.521961+00:00"
-    },
-    {
-      "id": "greenhouse-cloudflare-8398779",
-      "seen_at": "2026-11-19T11:03:31.203617+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/cloudflare/jobs/8398779",
-      "seen_at": "2026-11-19T11:03:31.204030+00:00"
-    },
-    {
-      "id": "jobright-64316b031b8a",
-      "seen_at": "2026-11-19T11:03:31.204421+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe48a30cde47528ec13775",
-      "seen_at": "2026-11-19T11:03:31.204812+00:00"
-    },
-    {
-      "id": "gradtracker-c28e81994cf2",
-      "seen_at": "2026-11-19T11:03:31.205189+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10598937/software-development-engineer-aws-opensearch-opensearch-platform-team",
-      "seen_at": "2026-11-19T11:03:31.205564+00:00"
-    },
-    {
-      "id": "jobright-ac201fe3dad9",
-      "seen_at": "2026-11-19T11:03:31.205922+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe1ef1f3e7976cc610c143",
-      "seen_at": "2026-11-19T11:03:31.206276+00:00"
-    },
-    {
-      "id": "jobright-31f6d691683a",
-      "seen_at": "2026-11-19T11:03:31.206659+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe0cc4f3e7976cc610b734",
-      "seen_at": "2026-11-19T11:03:31.207017+00:00"
-    },
-    {
-      "id": "applyguy-10d9e5b3-78ca-4963-a9e9-0f988e62e888",
-      "seen_at": "2026-11-19T11:03:31.207384+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7",
-      "seen_at": "2026-11-19T11:03:31.207772+00:00"
-    },
-    {
-      "id": "jobright-bff90f6ab4a3",
-      "seen_at": "2026-11-19T11:03:33.873508+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af776b63ba46d7b6c16702b",
-      "seen_at": "2026-11-19T11:03:33.873957+00:00"
-    },
-    {
-      "id": "jobright-ba1560a772c9",
-      "seen_at": "2026-11-19T11:03:33.874285+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afd9a74cc8c7a4631ddee9d",
-      "seen_at": "2026-11-19T11:03:33.874622+00:00"
-    },
-    {
       "id": "jobright-94f0031f06b8",
       "seen_at": "2026-11-19T11:33:02.155606+00:00"
     },
@@ -22837,16 +22749,10 @@
       "seen_at": "2026-12-19T11:03:10.413118+00:00"
     }
   ],
-  "last_run": "2026-12-19T11:03:10.887457+00:00",
+  "last_run": "2026-12-19T11:33:03.682075+00:00",
   "total_notified": 15818,
   "channels": {
     "pm-jobs": [
-      "zapply-989e31519a0c",
-      "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R75723",
-      "jobright-38af2528f7e4",
-      "url:https://jobright.ai/jobs/info/6afeb8e397dcc4fc8dca6d3c",
-      "zapply-2b51bd514fce",
-      "url:https://zapply.jobs/l/d/google-125251200260940486",
       "zapply-43fa7ccae27b",
       "url:https://zapply.jobs/l/d/oracle-oracle-350969",
       "zapply-9b3a70652e54",
@@ -23735,18 +23641,6 @@
       "url:https://jobright.ai/jobs/info/6b25d623095adb918528847e"
     ],
     "swe-ai-full-time": [
-      "greenhouse-cloudflare-8398779",
-      "url:https://boards.greenhouse.io/cloudflare/jobs/8398779",
-      "jobright-64316b031b8a",
-      "url:https://jobright.ai/jobs/info/6afe48a30cde47528ec13775",
-      "gradtracker-c28e81994cf2",
-      "url:https://www.amazon.jobs/en/jobs/10598937/software-development-engineer-aws-opensearch-opensearch-platform-team",
-      "jobright-ac201fe3dad9",
-      "url:https://jobright.ai/jobs/info/6afe1ef1f3e7976cc610c143",
-      "jobright-31f6d691683a",
-      "url:https://jobright.ai/jobs/info/6afe0cc4f3e7976cc610b734",
-      "applyguy-10d9e5b3-78ca-4963-a9e9-0f988e62e888",
-      "url:https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7",
       "simplify-e54b6d5d-2a32-48df-8f91-85d6fa8182cd",
       "url:https://go.vansh.nyc/1CK",
       "simplify-ff92a6e1-0d75-4015-a823-2ec340b82cef",
@@ -27686,10 +27580,6 @@
       "url:https://jobright.ai/jobs/info/6b2609206b78cb6383708fea"
     ],
     "beauty-finance": [
-      "jobright-bff90f6ab4a3",
-      "url:https://jobright.ai/jobs/info/6af776b63ba46d7b6c16702b",
-      "jobright-ba1560a772c9",
-      "url:https://jobright.ai/jobs/info/6afd9a74cc8c7a4631ddee9d",
       "jobright-94f0031f06b8",
       "url:https://jobright.ai/jobs/info/6ad5f30052aa6152bb6900ae",
       "jobright-7a2aa2acfb8b",
