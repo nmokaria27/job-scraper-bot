@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-b8558ce16521",
-      "seen_at": "2026-11-20T03:02:55.458624+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aff98e81126e09fee091a25",
-      "seen_at": "2026-11-20T03:02:55.458919+00:00"
-    },
-    {
-      "id": "jobright-c6af2a90adf6",
-      "seen_at": "2026-11-20T03:02:55.459175+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aff98726f4ca73dfeb45caf",
-      "seen_at": "2026-11-20T03:02:55.459402+00:00"
-    },
-    {
-      "id": "jobright-4829fbd5cc88",
-      "seen_at": "2026-11-20T03:02:57.031352+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac7dcd944d6e65604a04ccc",
-      "seen_at": "2026-11-20T03:02:57.031716+00:00"
-    },
-    {
-      "id": "jobright-4929a6c146cb",
-      "seen_at": "2026-11-20T03:02:57.031983+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aff42d772b9be368529015b",
-      "seen_at": "2026-11-20T03:02:57.032225+00:00"
-    },
-    {
-      "id": "jobright-1f3333897dc9",
-      "seen_at": "2026-11-20T03:03:12.728054+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb683b04af1c9f075c7b10",
-      "seen_at": "2026-11-20T03:03:12.728338+00:00"
-    },
-    {
-      "id": "jobright-3d2a141da4ca",
-      "seen_at": "2026-11-20T03:03:12.728601+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afe2436758942b6422b7af4",
-      "seen_at": "2026-11-20T03:03:12.728824+00:00"
-    },
-    {
       "id": "simplify-a8001fb2-9680-4964-8743-9e22282fe768",
       "seen_at": "2026-11-20T03:33:08.102037+00:00"
     },
@@ -21883,16 +21835,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b27141714df4cb6e63ca8c7",
       "seen_at": "2026-12-20T01:04:23.023261+00:00"
+    },
+    {
+      "id": "simplify-5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
+      "seen_at": "2026-12-20T03:34:34.389851+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application",
+      "seen_at": "2026-12-20T03:34:34.390308+00:00"
     }
   ],
-  "last_run": "2026-12-20T03:04:30.878729+00:00",
-  "total_notified": 15831,
+  "last_run": "2026-12-20T03:34:35.044427+00:00",
+  "total_notified": 15832,
   "channels": {
     "pm-jobs": [
-      "jobright-b8558ce16521",
-      "url:https://jobright.ai/jobs/info/6aff98e81126e09fee091a25",
-      "jobright-c6af2a90adf6",
-      "url:https://jobright.ai/jobs/info/6aff98726f4ca73dfeb45caf",
       "jobright-b3350ec3aa07",
       "url:https://jobright.ai/jobs/info/6affb132b47661ae4a62ea79",
       "zapply-c8cc59bc364d",
@@ -22733,10 +22689,6 @@
       "url:https://jobright.ai/jobs/info/6b26f23714df4cb6e63ca234"
     ],
     "swe-ai-full-time": [
-      "jobright-4829fbd5cc88",
-      "url:https://jobright.ai/jobs/info/6ac7dcd944d6e65604a04ccc",
-      "jobright-4929a6c146cb",
-      "url:https://jobright.ai/jobs/info/6aff42d772b9be368529015b",
       "simplify-a8001fb2-9680-4964-8743-9e22282fe768",
       "url:https://ataengineering.applytojob.com/apply/ivXsyvzO4I/Engineering-Software-Programmer",
       "amazon-10610060",
@@ -26523,13 +26475,11 @@
       "jobright-870f7664632a",
       "url:https://jobright.ai/jobs/info/6b27142a8adab3bec560f48b",
       "jobright-028eb81bf863",
-      "url:https://jobright.ai/jobs/info/6b27141714df4cb6e63ca8c7"
+      "url:https://jobright.ai/jobs/info/6b27141714df4cb6e63ca8c7",
+      "simplify-5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
+      "url:https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application"
     ],
     "beauty-finance": [
-      "jobright-1f3333897dc9",
-      "url:https://jobright.ai/jobs/info/6afb683b04af1c9f075c7b10",
-      "jobright-3d2a141da4ca",
-      "url:https://jobright.ai/jobs/info/6afe2436758942b6422b7af4",
       "jobright-8bc4848e512e",
       "url:https://jobright.ai/jobs/info/6adfbe629a8c91d5c3588cac",
       "jobright-0d64f6a03763",
