@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-figma-6266479004",
-      "seen_at": "2026-11-20T23:03:07.853022+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/figma/jobs/6266479004",
-      "seen_at": "2026-11-20T23:03:07.853359+00:00"
-    },
-    {
-      "id": "jobright-5a5c15de4eb8",
-      "seen_at": "2026-11-20T23:03:07.853684+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00ae3089d8ca1e8495864f",
-      "seen_at": "2026-11-20T23:03:07.853995+00:00"
-    },
-    {
-      "id": "jobright-f48399813f4e",
-      "seen_at": "2026-11-20T23:03:10.053990+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00be60dfa58e4c244de203",
-      "seen_at": "2026-11-20T23:03:10.054398+00:00"
-    },
-    {
-      "id": "jobright-df310ed5381a",
-      "seen_at": "2026-11-20T23:03:10.054760+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00b68edfa58e4c244dddee",
-      "seen_at": "2026-11-20T23:03:10.055091+00:00"
-    },
-    {
-      "id": "jobright-82f8bdb9e742",
-      "seen_at": "2026-11-20T23:03:10.055423+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00b317e0dc9619592836f8",
-      "seen_at": "2026-11-20T23:03:10.055725+00:00"
-    },
-    {
-      "id": "jobright-ae2de0787bce",
-      "seen_at": "2026-11-20T23:03:10.056031+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00ae293a9a0230ab02988e",
-      "seen_at": "2026-11-20T23:03:10.056318+00:00"
-    },
-    {
-      "id": "jobright-8ab693f070eb",
-      "seen_at": "2026-11-20T23:03:10.056619+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ad92836950ef68d5184eb4f",
-      "seen_at": "2026-11-20T23:03:10.056907+00:00"
-    },
-    {
-      "id": "jobright-8f57cdecd0dd",
-      "seen_at": "2026-11-20T23:03:14.186872+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00b822dfa58e4c244dde88",
-      "seen_at": "2026-11-20T23:03:14.187194+00:00"
-    },
-    {
-      "id": "jobright-15ab72b766e4",
-      "seen_at": "2026-11-20T23:03:14.187505+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00b5053a9a0230ab029f12",
-      "seen_at": "2026-11-20T23:03:14.187776+00:00"
-    },
-    {
       "id": "zapply-a89c626467f4",
       "seen_at": "2026-11-20T23:32:48.847273+00:00"
     },
@@ -21085,14 +21013,10 @@
       "seen_at": "2026-12-20T22:05:07.487072+00:00"
     }
   ],
-  "last_run": "2026-12-20T23:04:17.242380+00:00",
+  "last_run": "2026-12-20T23:29:32.138945+00:00",
   "total_notified": 15851,
   "channels": {
     "pm-jobs": [
-      "greenhouse-figma-6266479004",
-      "url:https://boards.greenhouse.io/figma/jobs/6266479004",
-      "jobright-5a5c15de4eb8",
-      "url:https://jobright.ai/jobs/info/6b00ae3089d8ca1e8495864f",
       "jobright-f1f59f9511fc",
       "url:https://jobright.ai/jobs/info/6b00c93ed1fe3bc162e3edff",
       "jobright-2342c1fd4710",
@@ -21885,16 +21809,6 @@
       "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
     ],
     "swe-ai-full-time": [
-      "jobright-f48399813f4e",
-      "url:https://jobright.ai/jobs/info/6b00be60dfa58e4c244de203",
-      "jobright-df310ed5381a",
-      "url:https://jobright.ai/jobs/info/6b00b68edfa58e4c244dddee",
-      "jobright-82f8bdb9e742",
-      "url:https://jobright.ai/jobs/info/6b00b317e0dc9619592836f8",
-      "jobright-ae2de0787bce",
-      "url:https://jobright.ai/jobs/info/6b00ae293a9a0230ab02988e",
-      "jobright-8ab693f070eb",
-      "url:https://jobright.ai/jobs/info/6ad92836950ef68d5184eb4f",
       "zapply-a89c626467f4",
       "url:https://zapply.jobs/l/d/workday-baxter-baxter-JR-212825",
       "zapply-7f8041a83d3f",
@@ -25558,10 +25472,6 @@
       "url:https://jobright.ai/jobs/info/6b28395414df4cb6e63cce35"
     ],
     "beauty-finance": [
-      "jobright-8f57cdecd0dd",
-      "url:https://jobright.ai/jobs/info/6b00b822dfa58e4c244dde88",
-      "jobright-15ab72b766e4",
-      "url:https://jobright.ai/jobs/info/6b00b5053a9a0230ab029f12",
       "jobright-cd963bfa0ce8",
       "url:https://jobright.ai/jobs/info/6ae394bbeab1f967309755a4",
       "jobright-da7ede3e9619",
