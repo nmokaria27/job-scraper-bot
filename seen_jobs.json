@@ -21803,10 +21803,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b27392c8c05d77f4126b34d",
       "seen_at": "2026-12-20T04:04:26.328716+00:00"
+    },
+    {
+      "id": "simplify-d743ca31-82e2-43c4-9983-a68597688fd5",
+      "seen_at": "2026-12-20T11:03:05.057209+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/26f",
+      "seen_at": "2026-12-20T11:03:05.057653+00:00"
+    },
+    {
+      "id": "jobright-ceb9399712af",
+      "seen_at": "2026-12-20T11:03:05.058048+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab26a8d30340229a322d998",
+      "seen_at": "2026-12-20T11:03:05.058425+00:00"
     }
   ],
-  "last_run": "2026-12-20T04:34:17.995439+00:00",
-  "total_notified": 15833,
+  "last_run": "2026-12-20T11:03:06.042439+00:00",
+  "total_notified": 15835,
   "channels": {
     "pm-jobs": [
       "zapply-c8cc59bc364d",
@@ -26429,7 +26445,11 @@
       "simplify-5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
       "url:https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application",
       "jobright-631553ffbbac",
-      "url:https://jobright.ai/jobs/info/6b27392c8c05d77f4126b34d"
+      "url:https://jobright.ai/jobs/info/6b27392c8c05d77f4126b34d",
+      "simplify-d743ca31-82e2-43c4-9983-a68597688fd5",
+      "url:https://go.vansh.nyc/26f",
+      "jobright-ceb9399712af",
+      "url:https://jobright.ai/jobs/info/6ab26a8d30340229a322d998"
     ],
     "beauty-finance": [
       "jobright-0d64f6a03763",
