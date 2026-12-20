@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-0351cd26-0a2e-4a50-933f-7bf8ca4775ad",
-      "seen_at": "2026-11-20T12:32:56.765010+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Eq",
-      "seen_at": "2026-11-20T12:32:56.765319+00:00"
-    },
-    {
-      "id": "amazon-10610150",
-      "seen_at": "2026-11-20T12:32:56.765583+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10610150/research-scientist-special-projects",
-      "seen_at": "2026-11-20T12:32:56.765834+00:00"
-    },
-    {
       "id": "jobright-bb6ca45f5d1f",
       "seen_at": "2026-11-20T13:03:27.439890+00:00"
     },
@@ -21597,7 +21581,7 @@
       "seen_at": "2026-12-20T12:02:55.221689+00:00"
     }
   ],
-  "last_run": "2026-12-20T12:32:53.277552+00:00",
+  "last_run": "2026-12-20T13:03:03.360157+00:00",
   "total_notified": 15836,
   "channels": {
     "pm-jobs": [
@@ -22431,10 +22415,6 @@
       "url:https://jobright.ai/jobs/info/6b26f23714df4cb6e63ca234"
     ],
     "swe-ai-full-time": [
-      "simplify-0351cd26-0a2e-4a50-933f-7bf8ca4775ad",
-      "url:https://go.vansh.nyc/1Eq",
-      "amazon-10610150",
-      "url:https://www.amazon.jobs/en/jobs/10610150/research-scientist-special-projects",
       "jobright-bb6ca45f5d1f",
       "url:https://jobright.ai/jobs/info/6a50e4340cdd7f5d975ccd85",
       "jobright-6f7c3450d5a2",
