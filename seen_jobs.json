@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-openai-43d75302-2eef-46b6-b991-611e705f9fb1",
-      "seen_at": "2026-11-20T02:32:52.423427+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1",
-      "seen_at": "2026-11-20T02:32:52.424069+00:00"
-    },
-    {
       "id": "jobright-b8558ce16521",
       "seen_at": "2026-11-20T03:02:55.458624+00:00"
     },
@@ -21893,12 +21885,10 @@
       "seen_at": "2026-12-20T01:04:23.023261+00:00"
     }
   ],
-  "last_run": "2026-12-20T02:34:04.061162+00:00",
+  "last_run": "2026-12-20T03:04:30.878729+00:00",
   "total_notified": 15831,
   "channels": {
     "pm-jobs": [
-      "ashby-openai-43d75302-2eef-46b6-b991-611e705f9fb1",
-      "url:https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1",
       "jobright-b8558ce16521",
       "url:https://jobright.ai/jobs/info/6aff98e81126e09fee091a25",
       "jobright-c6af2a90adf6",
