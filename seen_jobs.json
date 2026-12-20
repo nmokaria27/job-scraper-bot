@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-2df46bf2a453",
-      "seen_at": "2026-11-20T17:33:11.679721+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-cummins-2436136",
-      "seen_at": "2026-11-20T17:33:11.680246+00:00"
-    },
-    {
-      "id": "gradtracker-7a1b43d32b14",
-      "seen_at": "2026-11-20T17:33:13.964114+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10610327/data-engineer-i",
-      "seen_at": "2026-11-20T17:33:13.964671+00:00"
-    },
-    {
       "id": "zapply-25bbdb1748ea",
       "seen_at": "2026-11-20T18:03:40.250100+00:00"
     },
@@ -21491,14 +21475,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf",
       "seen_at": "2026-12-20T17:03:40.630431+00:00"
+    },
+    {
+      "id": "jobright-09b7aef4537a",
+      "seen_at": "2026-12-20T18:03:22.141793+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aee2925c7498922fe0c90cc",
+      "seen_at": "2026-12-20T18:03:22.142382+00:00"
     }
   ],
-  "last_run": "2026-12-20T17:32:58.592699+00:00",
-  "total_notified": 15845,
+  "last_run": "2026-12-20T18:03:22.833629+00:00",
+  "total_notified": 15846,
   "channels": {
     "pm-jobs": [
-      "zapply-2df46bf2a453",
-      "url:https://zapply.jobs/l/d/oracle-cummins-2436136",
       "zapply-25bbdb1748ea",
       "url:https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206936",
       "zapply-981284de70c4",
@@ -22323,8 +22313,6 @@
       "url:https://jobright.ai/jobs/info/6b27efa4b389ac6326ac888d"
     ],
     "swe-ai-full-time": [
-      "gradtracker-7a1b43d32b14",
-      "url:https://www.amazon.jobs/en/jobs/10610327/data-engineer-i",
       "zapply-73e9df151f7c",
       "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523382",
       "zapply-ce274e0070d9",
@@ -26051,7 +26039,9 @@
       "jobright-cfb10e293c70",
       "url:https://jobright.ai/jobs/info/6b27d3ccb389ac6326ac7fdb",
       "jobright-4f1add6bb8c3",
-      "url:https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf"
+      "url:https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf",
+      "jobright-09b7aef4537a",
+      "url:https://jobright.ai/jobs/info/6aee2925c7498922fe0c90cc"
     ],
     "beauty-finance": [
       "jobright-0d2d6b44534a",
