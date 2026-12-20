@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-b68300b5a58b",
-      "seen_at": "2026-11-20T20:32:58.203603+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2133701",
-      "seen_at": "2026-11-20T20:32:58.203926+00:00"
-    },
-    {
-      "id": "greenhouse-zscaler-5283494007",
-      "seen_at": "2026-11-20T20:32:59.953987+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-      "seen_at": "2026-11-20T20:32:59.954301+00:00"
-    },
-    {
       "id": "jobright-8b576dcb069c",
       "seen_at": "2026-11-20T21:02:58.292271+00:00"
     },
@@ -21269,12 +21253,10 @@
       "seen_at": "2026-12-20T20:01:56.432418+00:00"
     }
   ],
-  "last_run": "2026-12-20T20:34:29.915969+00:00",
+  "last_run": "2026-12-20T21:04:28.894801+00:00",
   "total_notified": 15849,
   "channels": {
     "pm-jobs": [
-      "zapply-b68300b5a58b",
-      "url:https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2133701",
       "jobright-8b576dcb069c",
       "url:https://jobright.ai/jobs/info/6b009d9bdfa58e4c244dce50",
       "jobright-ea78216b0433",
@@ -22079,8 +22061,6 @@
       "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
     ],
     "swe-ai-full-time": [
-      "greenhouse-zscaler-5283494007",
-      "url:https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
       "ashby-handshake-52be2db3-794d-466e-b3be-cae5d1ab5232",
       "url:https://jobs.ashbyhq.com/handshake/52be2db3-794d-466e-b3be-cae5d1ab5232",
       "workday-nvidia-JR2027337",
