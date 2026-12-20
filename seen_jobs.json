@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-b29d1a1f-b5aa-42c5-8cf8-5cab6d3fee8b",
-      "seen_at": "2026-11-20T00:33:02.049030+00:00"
-    },
-    {
-      "id": "url:https://centurum.applytojob.com/apply/NGHTfEGLMN/Data-Scientist-I-SATCOM",
-      "seen_at": "2026-11-20T00:33:02.049551+00:00"
-    },
-    {
-      "id": "simplify-b31a4a0a-6189-4a4f-acc5-ae743252b7a5",
-      "seen_at": "2026-11-20T00:33:02.049998+00:00"
-    },
-    {
-      "id": "url:https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer",
-      "seen_at": "2026-11-20T00:33:02.050401+00:00"
-    },
-    {
       "id": "greenhouse-airbnb-8231431",
       "seen_at": "2026-11-20T01:03:28.289925+00:00"
     },
@@ -21955,10 +21939,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aff68c1b47661ae4a62c6a0",
       "seen_at": "2026-12-19T23:34:00.300407+00:00"
+    },
+    {
+      "id": "amazon-10631671",
+      "seen_at": "2026-12-20T01:04:23.021939+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10631671/research-scientist-i",
+      "seen_at": "2026-12-20T01:04:23.022264+00:00"
+    },
+    {
+      "id": "jobright-870f7664632a",
+      "seen_at": "2026-12-20T01:04:23.022532+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b27142a8adab3bec560f48b",
+      "seen_at": "2026-12-20T01:04:23.022797+00:00"
+    },
+    {
+      "id": "jobright-028eb81bf863",
+      "seen_at": "2026-12-20T01:04:23.023038+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b27141714df4cb6e63ca8c7",
+      "seen_at": "2026-12-20T01:04:23.023261+00:00"
     }
   ],
-  "last_run": "2026-12-20T00:34:17.085460+00:00",
-  "total_notified": 15828,
+  "last_run": "2026-12-20T01:04:24.089312+00:00",
+  "total_notified": 15831,
   "channels": {
     "pm-jobs": [
       "greenhouse-airbnb-8231431",
@@ -22811,10 +22819,6 @@
       "url:https://jobright.ai/jobs/info/6b26f23714df4cb6e63ca234"
     ],
     "swe-ai-full-time": [
-      "simplify-b29d1a1f-b5aa-42c5-8cf8-5cab6d3fee8b",
-      "url:https://centurum.applytojob.com/apply/NGHTfEGLMN/Data-Scientist-I-SATCOM",
-      "simplify-b31a4a0a-6189-4a4f-acc5-ae743252b7a5",
-      "url:https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer",
       "jobright-0b978faf5a70",
       "url:https://jobright.ai/jobs/info/6aff7dbc865dbcc3f26fd390",
       "jobright-e17a0e0cc4d5",
@@ -26611,7 +26615,13 @@
       "jobright-c3a85a829b50",
       "url:https://jobright.ai/jobs/info/6b259262095adb91852861b0",
       "jobright-9f27a7df2668",
-      "url:https://jobright.ai/jobs/info/6aff68c1b47661ae4a62c6a0"
+      "url:https://jobright.ai/jobs/info/6aff68c1b47661ae4a62c6a0",
+      "amazon-10631671",
+      "url:https://www.amazon.jobs/en/jobs/10631671/research-scientist-i",
+      "jobright-870f7664632a",
+      "url:https://jobright.ai/jobs/info/6b27142a8adab3bec560f48b",
+      "jobright-028eb81bf863",
+      "url:https://jobright.ai/jobs/info/6b27141714df4cb6e63ca8c7"
     ],
     "beauty-finance": [
       "jobright-a946c55d223d",
