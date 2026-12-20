@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-25bbdb1748ea",
-      "seen_at": "2026-11-20T18:03:40.250100+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206936",
-      "seen_at": "2026-11-20T18:03:40.250594+00:00"
-    },
-    {
-      "id": "zapply-981284de70c4",
-      "seen_at": "2026-11-20T18:03:40.250953+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1319102",
-      "seen_at": "2026-11-20T18:03:40.251287+00:00"
-    },
-    {
-      "id": "zapply-73e9df151f7c",
-      "seen_at": "2026-11-20T18:03:42.074182+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523382",
-      "seen_at": "2026-11-20T18:03:42.074727+00:00"
-    },
-    {
-      "id": "zapply-ce274e0070d9",
-      "seen_at": "2026-11-20T18:03:42.075116+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-oracle-350824",
-      "seen_at": "2026-11-20T18:03:42.075495+00:00"
-    },
-    {
-      "id": "jobright-5849b6e49f10",
-      "seen_at": "2026-11-20T18:03:42.075901+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac7f97e0e573df8adc755e6",
-      "seen_at": "2026-11-20T18:03:42.076267+00:00"
-    },
-    {
-      "id": "jobright-0d2d6b44534a",
-      "seen_at": "2026-11-20T18:03:45.081570+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b006a8dd1fe3bc162e3b5af",
-      "seen_at": "2026-11-20T18:03:45.082019+00:00"
-    },
-    {
-      "id": "jobright-c435797d4dcc",
-      "seen_at": "2026-11-20T18:03:45.082367+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa9924910b1cd4f416068c5",
-      "seen_at": "2026-11-20T18:03:45.082719+00:00"
-    },
-    {
       "id": "zapply-5a0c02a211bb",
       "seen_at": "2026-11-20T18:32:58.944173+00:00"
     },
@@ -21485,14 +21429,10 @@
       "seen_at": "2026-12-20T18:03:22.142382+00:00"
     }
   ],
-  "last_run": "2026-12-20T18:03:22.833629+00:00",
+  "last_run": "2026-12-20T18:33:27.167755+00:00",
   "total_notified": 15846,
   "channels": {
     "pm-jobs": [
-      "zapply-25bbdb1748ea",
-      "url:https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206936",
-      "zapply-981284de70c4",
-      "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1319102",
       "zapply-11b74ca6c414",
       "url:https://zapply.jobs/l/d/workday-philips-jobs-and-careers-595332",
       "zapply-0f8e0e0d3fec",
@@ -22313,12 +22253,6 @@
       "url:https://jobright.ai/jobs/info/6b27efa4b389ac6326ac888d"
     ],
     "swe-ai-full-time": [
-      "zapply-73e9df151f7c",
-      "url:https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523382",
-      "zapply-ce274e0070d9",
-      "url:https://zapply.jobs/l/d/oracle-oracle-350824",
-      "jobright-5849b6e49f10",
-      "url:https://jobright.ai/jobs/info/6ac7f97e0e573df8adc755e6",
       "zapply-5a0c02a211bb",
       "url:https://zapply.jobs/l/d/oracle-berkshire-hathaway-energy-10006112",
       "amazon-10610482",
@@ -26044,10 +25978,6 @@
       "url:https://jobright.ai/jobs/info/6aee2925c7498922fe0c90cc"
     ],
     "beauty-finance": [
-      "jobright-0d2d6b44534a",
-      "url:https://jobright.ai/jobs/info/6b006a8dd1fe3bc162e3b5af",
-      "jobright-c435797d4dcc",
-      "url:https://jobright.ai/jobs/info/6aa9924910b1cd4f416068c5",
       "jobright-b674ce35906d",
       "url:https://jobright.ai/jobs/info/6aa7eee7a77a53f5a1576757",
       "jobright-986d17379df9",
