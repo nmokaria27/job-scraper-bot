@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-b3350ec3aa07",
-      "seen_at": "2026-11-20T04:02:56.951031+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6affb132b47661ae4a62ea79",
-      "seen_at": "2026-11-20T04:02:56.951509+00:00"
-    },
-    {
-      "id": "amazon-10610060",
-      "seen_at": "2026-11-20T04:02:58.853909+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10610060/data-scientist-na-operations",
-      "seen_at": "2026-11-20T04:02:58.854487+00:00"
-    },
-    {
-      "id": "jobright-ee55c12845a2",
-      "seen_at": "2026-11-20T04:02:58.854988+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6affb27772b9be3685293ce2",
-      "seen_at": "2026-11-20T04:02:58.855471+00:00"
-    },
-    {
-      "id": "jobright-b8912bb1bf71",
-      "seen_at": "2026-11-20T04:02:58.855895+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6affb003b47661ae4a62ea2a",
-      "seen_at": "2026-11-20T04:02:58.856320+00:00"
-    },
-    {
-      "id": "jobright-8bc4848e512e",
-      "seen_at": "2026-11-20T04:03:15.280999+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adfbe629a8c91d5c3588cac",
-      "seen_at": "2026-11-20T04:03:15.281454+00:00"
-    },
-    {
       "id": "zapply-c8cc59bc364d",
       "seen_at": "2026-11-20T11:03:21.816892+00:00"
     },
@@ -21845,12 +21805,10 @@
       "seen_at": "2026-12-20T04:04:26.328716+00:00"
     }
   ],
-  "last_run": "2026-12-20T04:04:27.219190+00:00",
+  "last_run": "2026-12-20T04:34:17.995439+00:00",
   "total_notified": 15833,
   "channels": {
     "pm-jobs": [
-      "jobright-b3350ec3aa07",
-      "url:https://jobright.ai/jobs/info/6affb132b47661ae4a62ea79",
       "zapply-c8cc59bc364d",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030157",
       "workday-nvidia-JR2030157",
@@ -22689,12 +22647,6 @@
       "url:https://jobright.ai/jobs/info/6b26f23714df4cb6e63ca234"
     ],
     "swe-ai-full-time": [
-      "amazon-10610060",
-      "url:https://www.amazon.jobs/en/jobs/10610060/data-scientist-na-operations",
-      "jobright-ee55c12845a2",
-      "url:https://jobright.ai/jobs/info/6affb27772b9be3685293ce2",
-      "jobright-b8912bb1bf71",
-      "url:https://jobright.ai/jobs/info/6affb003b47661ae4a62ea2a",
       "simplify-b84e71f0-da1d-40e1-809e-312f13a0dd2c",
       "url:https://workforcenow.adp.com/job",
       "simplify-67b563de-9d90-4f4b-b20e-2f5948926ed5",
@@ -26480,8 +26432,6 @@
       "url:https://jobright.ai/jobs/info/6b27392c8c05d77f4126b34d"
     ],
     "beauty-finance": [
-      "jobright-8bc4848e512e",
-      "url:https://jobright.ai/jobs/info/6adfbe629a8c91d5c3588cac",
       "jobright-0d64f6a03763",
       "url:https://jobright.ai/jobs/info/6afdc27ff170d82b3966dadb",
       "jobright-1a5e404c579b",
