@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-9130e5265384",
-      "seen_at": "2026-11-20T17:03:51.346448+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-085352",
-      "seen_at": "2026-11-20T17:03:51.346794+00:00"
-    },
-    {
-      "id": "greenhouse-anthropic-5485188008",
-      "seen_at": "2026-11-20T17:03:53.247895+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5485188008",
-      "seen_at": "2026-11-20T17:03:53.248292+00:00"
-    },
-    {
-      "id": "jobright-dae0f73a3730",
-      "seen_at": "2026-11-20T17:03:53.248653+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b005f7d89d8ca1e849558ae",
-      "seen_at": "2026-11-20T17:03:53.248973+00:00"
-    },
-    {
-      "id": "jobright-9fc24f76c9ec",
-      "seen_at": "2026-11-20T17:03:57.275886+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b006819e0dc9619592809bb",
-      "seen_at": "2026-11-20T17:03:57.276259+00:00"
-    },
-    {
-      "id": "jobright-e92a2290ca0a",
-      "seen_at": "2026-11-20T17:03:57.276580+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adacd23f6e3ea828242812c",
-      "seen_at": "2026-11-20T17:03:57.276874+00:00"
-    },
-    {
       "id": "zapply-2df46bf2a453",
       "seen_at": "2026-11-20T17:33:11.679721+00:00"
     },
@@ -21533,12 +21493,10 @@
       "seen_at": "2026-12-20T17:03:40.630431+00:00"
     }
   ],
-  "last_run": "2026-12-20T17:03:41.974484+00:00",
+  "last_run": "2026-12-20T17:32:58.592699+00:00",
   "total_notified": 15845,
   "channels": {
     "pm-jobs": [
-      "zapply-9130e5265384",
-      "url:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-085352",
       "zapply-2df46bf2a453",
       "url:https://zapply.jobs/l/d/oracle-cummins-2436136",
       "zapply-25bbdb1748ea",
@@ -22365,10 +22323,6 @@
       "url:https://jobright.ai/jobs/info/6b27efa4b389ac6326ac888d"
     ],
     "swe-ai-full-time": [
-      "greenhouse-anthropic-5485188008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5485188008",
-      "jobright-dae0f73a3730",
-      "url:https://jobright.ai/jobs/info/6b005f7d89d8ca1e849558ae",
       "gradtracker-7a1b43d32b14",
       "url:https://www.amazon.jobs/en/jobs/10610327/data-engineer-i",
       "zapply-73e9df151f7c",
@@ -26100,10 +26054,6 @@
       "url:https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf"
     ],
     "beauty-finance": [
-      "jobright-9fc24f76c9ec",
-      "url:https://jobright.ai/jobs/info/6b006819e0dc9619592809bb",
-      "jobright-e92a2290ca0a",
-      "url:https://jobright.ai/jobs/info/6adacd23f6e3ea828242812c",
       "jobright-0d2d6b44534a",
       "url:https://jobright.ai/jobs/info/6b006a8dd1fe3bc162e3b5af",
       "jobright-c435797d4dcc",
