@@ -20739,10 +20739,58 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b288cb08adab3bec5612259",
       "seen_at": "2026-12-21T03:57:33.397623+00:00"
+    },
+    {
+      "id": "simplify-543b0d2b-5053-41c6-b370-5165047f095c",
+      "seen_at": "2026-12-21T11:04:15.463887+00:00"
+    },
+    {
+      "id": "url:https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
+      "seen_at": "2026-12-21T11:04:15.464392+00:00"
+    },
+    {
+      "id": "jobright-3f9ec376bc3b",
+      "seen_at": "2026-12-21T11:04:15.464824+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab680f44873fd3fd852d7b6",
+      "seen_at": "2026-12-21T11:04:15.465205+00:00"
+    },
+    {
+      "id": "jobright-3c34f77262c6",
+      "seen_at": "2026-12-21T11:04:15.465601+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab1263d32552369083e07a4",
+      "seen_at": "2026-12-21T11:04:15.465976+00:00"
+    },
+    {
+      "id": "jobright-564f844e9dd4",
+      "seen_at": "2026-12-21T11:04:15.466353+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b28ca2814df4cb6e63ce0ed",
+      "seen_at": "2026-12-21T11:04:15.466733+00:00"
+    },
+    {
+      "id": "jobright-4b92665e39eb",
+      "seen_at": "2026-12-21T11:04:18.087105+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b28eeaf8c05d77f4126eb79",
+      "seen_at": "2026-12-21T11:04:18.087580+00:00"
+    },
+    {
+      "id": "jobright-5940495b8102",
+      "seen_at": "2026-12-21T11:04:18.087967+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b28ee6114df4cb6e63ce485",
+      "seen_at": "2026-12-21T11:04:18.088304+00:00"
     }
   ],
-  "last_run": "2026-12-21T04:34:03.818575+00:00",
-  "total_notified": 15856,
+  "last_run": "2026-12-21T11:04:18.432241+00:00",
+  "total_notified": 15862,
   "channels": {
     "pm-jobs": [
       "zapply-fe9be59c4381",
@@ -25129,7 +25177,15 @@
       "jobright-4ad35607df4d",
       "url:https://jobright.ai/jobs/info/6a7f602119ce4e6e9d9374dc",
       "jobright-8274522c4dae",
-      "url:https://jobright.ai/jobs/info/6b288ace6b78cb638370e1a3"
+      "url:https://jobright.ai/jobs/info/6b288ace6b78cb638370e1a3",
+      "simplify-543b0d2b-5053-41c6-b370-5165047f095c",
+      "url:https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
+      "jobright-3f9ec376bc3b",
+      "url:https://jobright.ai/jobs/info/6ab680f44873fd3fd852d7b6",
+      "jobright-3c34f77262c6",
+      "url:https://jobright.ai/jobs/info/6ab1263d32552369083e07a4",
+      "jobright-564f844e9dd4",
+      "url:https://jobright.ai/jobs/info/6b28ca2814df4cb6e63ce0ed"
     ],
     "beauty-finance": [
       "jobright-da7ede3e9619",
@@ -25943,7 +25999,11 @@
       "jobright-40c590e6f772",
       "url:https://jobright.ai/jobs/info/6aee3dbdd20350c7a507b1e6",
       "jobright-0ac0cc9f7f0d",
-      "url:https://jobright.ai/jobs/info/6b288cb08adab3bec5612259"
+      "url:https://jobright.ai/jobs/info/6b288cb08adab3bec5612259",
+      "jobright-4b92665e39eb",
+      "url:https://jobright.ai/jobs/info/6b28eeaf8c05d77f4126eb79",
+      "jobright-5940495b8102",
+      "url:https://jobright.ai/jobs/info/6b28ee6114df4cb6e63ce485"
     ]
   }
 }
