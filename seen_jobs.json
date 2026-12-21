@@ -21043,10 +21043,90 @@
     {
       "id": "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089-1",
       "seen_at": "2026-12-21T22:33:32.195237+00:00"
+    },
+    {
+      "id": "greenhouse-chime-8996193002",
+      "seen_at": "2026-12-21T23:03:14.599296+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/chime/jobs/8996193002",
+      "seen_at": "2026-12-21T23:03:14.599805+00:00"
+    },
+    {
+      "id": "jobright-cb434dd43679",
+      "seen_at": "2026-12-21T23:03:14.600242+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd",
+      "seen_at": "2026-12-21T23:03:14.600652+00:00"
+    },
+    {
+      "id": "jobright-9931a09587fa",
+      "seen_at": "2026-12-21T23:03:16.281579+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2992d56b78cb6383712c9a",
+      "seen_at": "2026-12-21T23:03:16.282087+00:00"
+    },
+    {
+      "id": "workday-salesforce-JR373412",
+      "seen_at": "2026-12-21T23:03:16.282556+00:00"
+    },
+    {
+      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412",
+      "seen_at": "2026-12-21T23:03:16.282969+00:00"
+    },
+    {
+      "id": "jobright-950823517973",
+      "seen_at": "2026-12-21T23:03:16.283308+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2991348adab3bec5616d91",
+      "seen_at": "2026-12-21T23:03:16.283645+00:00"
+    },
+    {
+      "id": "jobright-561b29183d02",
+      "seen_at": "2026-12-21T23:03:16.284065+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29891b8c05d77f412723d3",
+      "seen_at": "2026-12-21T23:03:16.284421+00:00"
+    },
+    {
+      "id": "jobright-ef0737a8ae40",
+      "seen_at": "2026-12-21T23:03:16.284764+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c",
+      "seen_at": "2026-12-21T23:03:16.285110+00:00"
+    },
+    {
+      "id": "jobright-7e7946c9de32",
+      "seen_at": "2026-12-21T23:03:22.738720+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b299e95095adb9185293141",
+      "seen_at": "2026-12-21T23:03:22.739251+00:00"
+    },
+    {
+      "id": "jobright-e48f7956ad67",
+      "seen_at": "2026-12-21T23:03:22.739682+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b299be1b389ac6326aceab6",
+      "seen_at": "2026-12-21T23:03:22.740090+00:00"
+    },
+    {
+      "id": "jobright-e80ae022c837",
+      "seen_at": "2026-12-21T23:03:22.740424+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29996ab389ac6326ace933",
+      "seen_at": "2026-12-21T23:03:22.740736+00:00"
     }
   ],
-  "last_run": "2026-12-21T22:33:34.490447+00:00",
-  "total_notified": 15918,
+  "last_run": "2026-12-21T23:03:22.904051+00:00",
+  "total_notified": 15928,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21844,7 +21924,11 @@
       "zapply-e6443bba04b3",
       "url:https://jobs.smartrecruiters.com/Mirantis/744000168284916",
       "jobright-cef20bea7969",
-      "url:https://jobright.ai/jobs/info/6b297fff095adb9185292122"
+      "url:https://jobright.ai/jobs/info/6b297fff095adb9185292122",
+      "greenhouse-chime-8996193002",
+      "url:https://boards.greenhouse.io/chime/jobs/8996193002",
+      "jobright-cb434dd43679",
+      "url:https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd"
     ],
     "swe-ai-full-time": [
       "jobright-4ecc185f9837",
@@ -25485,7 +25569,17 @@
       "jobright-47739e17faa8",
       "url:https://jobright.ai/jobs/info/6b29836114df4cb6e63d1b9c",
       "applyguy-aec63289-6a36-451e-8d83-fc5a78480252",
-      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089-1"
+      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Hazelwood-MO/Embedded-Software-Engineer---Entry-Level_JR2026522089-1",
+      "jobright-9931a09587fa",
+      "url:https://jobright.ai/jobs/info/6b2992d56b78cb6383712c9a",
+      "workday-salesforce-JR373412",
+      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412",
+      "jobright-950823517973",
+      "url:https://jobright.ai/jobs/info/6b2991348adab3bec5616d91",
+      "jobright-561b29183d02",
+      "url:https://jobright.ai/jobs/info/6b29891b8c05d77f412723d3",
+      "jobright-ef0737a8ae40",
+      "url:https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
@@ -26323,7 +26417,13 @@
       "jobright-7413f93aa268",
       "url:https://jobright.ai/jobs/info/6b298a968adab3bec56168ee",
       "jobright-b13556945661",
-      "url:https://jobright.ai/jobs/info/6b298fc4095adb918529280e"
+      "url:https://jobright.ai/jobs/info/6b298fc4095adb918529280e",
+      "jobright-7e7946c9de32",
+      "url:https://jobright.ai/jobs/info/6b299e95095adb9185293141",
+      "jobright-e48f7956ad67",
+      "url:https://jobright.ai/jobs/info/6b299be1b389ac6326aceab6",
+      "jobright-e80ae022c837",
+      "url:https://jobright.ai/jobs/info/6b29996ab389ac6326ace933"
     ]
   }
 }
