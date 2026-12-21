@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-ee063c9a791e",
-      "seen_at": "2026-11-21T01:33:00.599382+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afb4d987d1820d918c28b00",
-      "seen_at": "2026-11-21T01:33:00.599912+00:00"
-    },
-    {
-      "id": "greenhouse-affirm-8201469003",
-      "seen_at": "2026-11-21T01:33:02.679832+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-      "seen_at": "2026-11-21T01:33:02.680419+00:00"
-    },
-    {
-      "id": "zapply-3c959f609a59",
-      "seen_at": "2026-11-21T01:33:02.680912+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-spacex-8957363002",
-      "seen_at": "2026-11-21T01:33:02.681348+00:00"
-    },
-    {
       "id": "gradtracker-d6389f6a9d88",
       "seen_at": "2026-11-21T02:03:02.115138+00:00"
     },
@@ -20851,14 +20827,20 @@
     {
       "id": "url:https://go.vansh.nyc/26A",
       "seen_at": "2026-12-21T01:34:32.706933+00:00"
+    },
+    {
+      "id": "jobright-4ad35607df4d",
+      "seen_at": "2026-12-21T02:04:35.128741+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a7f602119ce4e6e9d9374dc",
+      "seen_at": "2026-12-21T02:04:35.129355+00:00"
     }
   ],
-  "last_run": "2026-12-21T01:34:33.472610+00:00",
-  "total_notified": 15853,
+  "last_run": "2026-12-21T02:04:36.082862+00:00",
+  "total_notified": 15854,
   "channels": {
     "pm-jobs": [
-      "jobright-ee063c9a791e",
-      "url:https://jobright.ai/jobs/info/6afb4d987d1820d918c28b00",
       "zapply-c691219754c4",
       "url:https://zapply.jobs/l/d/ashby-openai-43d75302-2eef-46b6-b991-611e705f9fb1",
       "zapply-fe9be59c4381",
@@ -21645,10 +21627,6 @@
       "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
     ],
     "swe-ai-full-time": [
-      "greenhouse-affirm-8201469003",
-      "url:https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-      "zapply-3c959f609a59",
-      "url:https://zapply.jobs/l/d/greenhouse-spacex-8957363002",
       "gradtracker-d6389f6a9d88",
       "url:https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337",
       "gradtracker-3f184bd8da76",
@@ -25269,7 +25247,9 @@
       "simplify-ca70b038-d0d2-4b96-9ca3-78792fd9a30d",
       "url:http://www.actively.ai/careers",
       "simplify-8aaab31b-e87e-4b2f-bb7a-dab6bd09f636",
-      "url:https://go.vansh.nyc/26A"
+      "url:https://go.vansh.nyc/26A",
+      "jobright-4ad35607df4d",
+      "url:https://jobright.ai/jobs/info/6a7f602119ce4e6e9d9374dc"
     ],
     "beauty-finance": [
       "jobright-cd963bfa0ce8",
