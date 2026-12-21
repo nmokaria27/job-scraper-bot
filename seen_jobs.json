@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-fe9be59c4381",
-      "seen_at": "2026-11-21T11:03:00.610856+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-amat-external-R2634039",
-      "seen_at": "2026-11-21T11:03:00.611379+00:00"
-    },
-    {
-      "id": "jobright-856b2ba90de0",
-      "seen_at": "2026-11-21T11:03:02.612457+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00f916f6ef85c61a50de74",
-      "seen_at": "2026-11-21T11:03:02.613113+00:00"
-    },
-    {
-      "id": "jobright-fc342a5393c4",
-      "seen_at": "2026-11-21T11:03:02.613636+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b01258aa512f514bbde2890",
-      "seen_at": "2026-11-21T11:03:02.614087+00:00"
-    },
-    {
-      "id": "jobright-0e8cf60eb54f",
-      "seen_at": "2026-11-21T11:03:02.614545+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0125802ad6cde5ef2511f5",
-      "seen_at": "2026-11-21T11:03:02.615014+00:00"
-    },
-    {
-      "id": "jobright-16442eae739e",
-      "seen_at": "2026-11-21T11:03:02.615463+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b010afb2ad6cde5ef250c68",
-      "seen_at": "2026-11-21T11:03:02.615905+00:00"
-    },
-    {
-      "id": "jobright-5b5f8edf0fe2",
-      "seen_at": "2026-11-21T11:03:02.616338+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b010aaef6ef85c61a50e560",
-      "seen_at": "2026-11-21T11:03:02.616803+00:00"
-    },
-    {
-      "id": "jobright-da7ede3e9619",
-      "seen_at": "2026-11-21T11:03:05.496376+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a56615553b3962b910afb88",
-      "seen_at": "2026-11-21T11:03:05.496903+00:00"
-    },
-    {
       "id": "jobright-355f998b28b2",
       "seen_at": "2026-11-21T12:03:05.467988+00:00"
     },
@@ -20787,14 +20731,28 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b28ee6114df4cb6e63ce485",
       "seen_at": "2026-12-21T11:04:18.088304+00:00"
+    },
+    {
+      "id": "simplify-a9aaeafb-0477-4bb5-98c5-b4dcc32ecc2f",
+      "seen_at": "2026-12-21T11:34:02.342398+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply",
+      "seen_at": "2026-12-21T11:34:02.342654+00:00"
+    },
+    {
+      "id": "jobright-da7ede3e9619",
+      "seen_at": "2026-12-21T11:34:04.314983+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a56615553b3962b910afb88",
+      "seen_at": "2026-12-21T11:34:04.315271+00:00"
     }
   ],
-  "last_run": "2026-12-21T11:04:18.432241+00:00",
-  "total_notified": 15862,
+  "last_run": "2026-12-21T11:34:04.749435+00:00",
+  "total_notified": 15864,
   "channels": {
     "pm-jobs": [
-      "zapply-fe9be59c4381",
-      "url:https://zapply.jobs/l/d/workday-amat-external-R2634039",
       "zapply-6690f0f42df0",
       "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26110936",
       "jobright-088c3984467e",
@@ -21574,19 +21532,11 @@
       "jobright-e03f453535da",
       "url:https://jobright.ai/jobs/info/6b27efa4b389ac6326ac888d",
       "jobright-47ca00ff4a61",
-      "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
+      "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d",
+      "simplify-a9aaeafb-0477-4bb5-98c5-b4dcc32ecc2f",
+      "url:https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply"
     ],
     "swe-ai-full-time": [
-      "jobright-856b2ba90de0",
-      "url:https://jobright.ai/jobs/info/6b00f916f6ef85c61a50de74",
-      "jobright-fc342a5393c4",
-      "url:https://jobright.ai/jobs/info/6b01258aa512f514bbde2890",
-      "jobright-0e8cf60eb54f",
-      "url:https://jobright.ai/jobs/info/6b0125802ad6cde5ef2511f5",
-      "jobright-16442eae739e",
-      "url:https://jobright.ai/jobs/info/6b010afb2ad6cde5ef250c68",
-      "jobright-5b5f8edf0fe2",
-      "url:https://jobright.ai/jobs/info/6b010aaef6ef85c61a50e560",
       "jobright-355f998b28b2",
       "url:https://jobright.ai/jobs/info/6a83c46c9b859b2277670aa6",
       "greenhouse-anthropic-5489567008",
@@ -25188,8 +25138,6 @@
       "url:https://jobright.ai/jobs/info/6b28ca2814df4cb6e63ce0ed"
     ],
     "beauty-finance": [
-      "jobright-da7ede3e9619",
-      "url:https://jobright.ai/jobs/info/6a56615553b3962b910afb88",
       "jobright-6d537bb523b1",
       "url:https://jobright.ai/jobs/info/6b016fbfa512f514bbde315f",
       "jobright-efe2b2fd7359",
@@ -26003,7 +25951,9 @@
       "jobright-4b92665e39eb",
       "url:https://jobright.ai/jobs/info/6b28eeaf8c05d77f4126eb79",
       "jobright-5940495b8102",
-      "url:https://jobright.ai/jobs/info/6b28ee6114df4cb6e63ce485"
+      "url:https://jobright.ai/jobs/info/6b28ee6114df4cb6e63ce485",
+      "jobright-da7ede3e9619",
+      "url:https://jobright.ai/jobs/info/6a56615553b3962b910afb88"
     ]
   }
 }
