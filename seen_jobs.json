@@ -20811,10 +20811,58 @@
     {
       "id": "url:https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237",
       "seen_at": "2026-12-21T17:03:39.905325+00:00"
+    },
+    {
+      "id": "zapply-e6443bba04b3",
+      "seen_at": "2026-12-21T18:03:20.650059+00:00"
+    },
+    {
+      "id": "url:https://jobs.smartrecruiters.com/Mirantis/744000168284916",
+      "seen_at": "2026-12-21T18:03:20.650507+00:00"
+    },
+    {
+      "id": "jobright-0389f2eef4e5",
+      "seen_at": "2026-12-21T18:03:21.901551+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2958438c05d77f41270989",
+      "seen_at": "2026-12-21T18:03:21.901994+00:00"
+    },
+    {
+      "id": "jobright-ade6828b2d60",
+      "seen_at": "2026-12-21T18:03:26.227111+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2956648c05d77f412706d9",
+      "seen_at": "2026-12-21T18:03:26.227563+00:00"
+    },
+    {
+      "id": "jobright-e0243d4943ac",
+      "seen_at": "2026-12-21T18:03:26.227905+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2956518c05d77f412706bd",
+      "seen_at": "2026-12-21T18:03:26.228202+00:00"
+    },
+    {
+      "id": "jobright-26865d874e00",
+      "seen_at": "2026-12-21T18:03:26.228517+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b294f048c05d77f41270169",
+      "seen_at": "2026-12-21T18:03:26.228804+00:00"
+    },
+    {
+      "id": "jobright-22f1cd5c2954",
+      "seen_at": "2026-12-21T18:03:26.229092+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2956996b78cb6383710abc",
+      "seen_at": "2026-12-21T18:03:26.229384+00:00"
     }
   ],
-  "last_run": "2026-12-21T17:33:12.312342+00:00",
-  "total_notified": 15879,
+  "last_run": "2026-12-21T18:03:26.471053+00:00",
+  "total_notified": 15885,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21608,7 +21656,9 @@
       "simplify-1417038f-7958-4359-8a8d-caa6b083ee11",
       "url:https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply",
       "simplify-31750794-de33-4ba5-a671-4f4e6c4c45ee",
-      "url:https://go.vansh.nyc/26H"
+      "url:https://go.vansh.nyc/26H",
+      "zapply-e6443bba04b3",
+      "url:https://jobs.smartrecruiters.com/Mirantis/744000168284916"
     ],
     "swe-ai-full-time": [
       "ashby-harvey-e46d48b8-57c7-401c-be33-f56774dc072d",
@@ -25217,7 +25267,9 @@
       "simplify-80442171-1715-4bbd-bacd-1a4a0d6ccb04",
       "url:https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
       "simplify-2b8c7ebd-3a5d-46d9-a21c-a9475ffbb3e9",
-      "url:https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237"
+      "url:https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237",
+      "jobright-0389f2eef4e5",
+      "url:https://jobright.ai/jobs/info/6b2958438c05d77f41270989"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
@@ -26033,7 +26085,15 @@
       "jobright-da7ede3e9619",
       "url:https://jobright.ai/jobs/info/6a56615553b3962b910afb88",
       "jobright-70a17e41395a",
-      "url:https://jobright.ai/jobs/info/6b27e1f48c05d77f4126c862"
+      "url:https://jobright.ai/jobs/info/6b27e1f48c05d77f4126c862",
+      "jobright-ade6828b2d60",
+      "url:https://jobright.ai/jobs/info/6b2956648c05d77f412706d9",
+      "jobright-e0243d4943ac",
+      "url:https://jobright.ai/jobs/info/6b2956518c05d77f412706bd",
+      "jobright-26865d874e00",
+      "url:https://jobright.ai/jobs/info/6b294f048c05d77f41270169",
+      "jobright-22f1cd5c2954",
+      "url:https://jobright.ai/jobs/info/6b2956996b78cb6383710abc"
     ]
   }
 }
