@@ -20971,10 +20971,74 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier",
       "seen_at": "2026-12-21T21:33:08.175020+00:00"
+    },
+    {
+      "id": "jobright-cef20bea7969",
+      "seen_at": "2026-12-21T22:03:02.033547+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b297fff095adb9185292122",
+      "seen_at": "2026-12-21T22:03:02.033817+00:00"
+    },
+    {
+      "id": "jobright-3fb6db217222",
+      "seen_at": "2026-12-21T22:03:04.461683+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2980c66b78cb63837122d9",
+      "seen_at": "2026-12-21T22:03:04.461986+00:00"
+    },
+    {
+      "id": "jobright-79ed280dd99a",
+      "seen_at": "2026-12-21T22:03:04.462226+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b298f1c6b78cb6383712918",
+      "seen_at": "2026-12-21T22:03:04.462446+00:00"
+    },
+    {
+      "id": "jobright-1be1cd563750",
+      "seen_at": "2026-12-21T22:03:04.462644+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29837c8c05d77f41272187",
+      "seen_at": "2026-12-21T22:03:04.462828+00:00"
+    },
+    {
+      "id": "applyguy-bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
+      "seen_at": "2026-12-21T22:03:04.463010+00:00"
+    },
+    {
+      "id": "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709",
+      "seen_at": "2026-12-21T22:03:04.463180+00:00"
+    },
+    {
+      "id": "jobright-47739e17faa8",
+      "seen_at": "2026-12-21T22:03:04.463348+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29836114df4cb6e63d1b9c",
+      "seen_at": "2026-12-21T22:03:04.463562+00:00"
+    },
+    {
+      "id": "jobright-7413f93aa268",
+      "seen_at": "2026-12-21T22:03:07.485740+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b298a968adab3bec56168ee",
+      "seen_at": "2026-12-21T22:03:07.485992+00:00"
+    },
+    {
+      "id": "jobright-b13556945661",
+      "seen_at": "2026-12-21T22:03:07.486207+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b298fc4095adb918529280e",
+      "seen_at": "2026-12-21T22:03:07.486413+00:00"
     }
   ],
-  "last_run": "2026-12-21T21:33:10.103789+00:00",
-  "total_notified": 15909,
+  "last_run": "2026-12-21T22:03:07.923701+00:00",
+  "total_notified": 15917,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21770,7 +21834,9 @@
       "simplify-31750794-de33-4ba5-a671-4f4e6c4c45ee",
       "url:https://go.vansh.nyc/26H",
       "zapply-e6443bba04b3",
-      "url:https://jobs.smartrecruiters.com/Mirantis/744000168284916"
+      "url:https://jobs.smartrecruiters.com/Mirantis/744000168284916",
+      "jobright-cef20bea7969",
+      "url:https://jobright.ai/jobs/info/6b297fff095adb9185292122"
     ],
     "swe-ai-full-time": [
       "jobright-4ecc185f9837",
@@ -25399,7 +25465,17 @@
       "jobright-89310d9e8673",
       "url:https://jobright.ai/jobs/info/6b297af18adab3bec561617d",
       "amazon-10630224",
-      "url:https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier"
+      "url:https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier",
+      "jobright-3fb6db217222",
+      "url:https://jobright.ai/jobs/info/6b2980c66b78cb63837122d9",
+      "jobright-79ed280dd99a",
+      "url:https://jobright.ai/jobs/info/6b298f1c6b78cb6383712918",
+      "jobright-1be1cd563750",
+      "url:https://jobright.ai/jobs/info/6b29837c8c05d77f41272187",
+      "applyguy-bdf2e61a-7273-4fd0-a2f8-ac444f66c965",
+      "url:https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709",
+      "jobright-47739e17faa8",
+      "url:https://jobright.ai/jobs/info/6b29836114df4cb6e63d1b9c"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
@@ -26233,7 +26309,11 @@
       "zapply-8d898362e100",
       "url:https://jobs.smartrecruiters.com/CapTechConsulting/744000168305709",
       "jobright-d60f6985e511",
-      "url:https://jobright.ai/jobs/info/6b2975a6b389ac6326acd5e2"
+      "url:https://jobright.ai/jobs/info/6b2975a6b389ac6326acd5e2",
+      "jobright-7413f93aa268",
+      "url:https://jobright.ai/jobs/info/6b298a968adab3bec56168ee",
+      "jobright-b13556945661",
+      "url:https://jobright.ai/jobs/info/6b298fc4095adb918529280e"
     ]
   }
 }
