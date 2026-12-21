@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-f7c334e4-cf93-44b4-a838-64e47a83f8c1",
-      "seen_at": "2026-11-21T01:03:18.903558+00:00"
-    },
-    {
-      "id": "url:https://laansu.applytojob.com/apply/VlgxKiBUqZ/Junior-Software-Developer",
-      "seen_at": "2026-11-21T01:03:18.904095+00:00"
-    },
-    {
-      "id": "simplify-c9344731-46ee-48eb-bbf4-b01acf1ad7f1",
-      "seen_at": "2026-11-21T01:03:18.904596+00:00"
-    },
-    {
-      "id": "url:https://recruiting.ultipro.com/MIC1007/JobBoard/24c0bd68-a7ff-5460-0b4e-fe75a81b0396/OpportunityDetail",
-      "seen_at": "2026-11-21T01:03:18.905060+00:00"
-    },
-    {
-      "id": "jobright-3e90527a1102",
-      "seen_at": "2026-11-21T01:03:18.905532+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00d9c9a512f514bbde0fb6",
-      "seen_at": "2026-11-21T01:03:18.905994+00:00"
-    },
-    {
-      "id": "jobright-31376fca8cbd",
-      "seen_at": "2026-11-21T01:03:18.906527+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6acd0c0bd113c967e3c7bd3d",
-      "seen_at": "2026-11-21T01:03:18.906987+00:00"
-    },
-    {
-      "id": "jobright-303b9975971d",
-      "seen_at": "2026-11-21T01:03:18.907483+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abdfedd064da25272dff9c2",
-      "seen_at": "2026-11-21T01:03:18.907939+00:00"
-    },
-    {
-      "id": "jobright-e19b4b97eabc",
-      "seen_at": "2026-11-21T01:03:18.908433+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aff76fab47661ae4a62cd30",
-      "seen_at": "2026-11-21T01:03:18.908886+00:00"
-    },
-    {
-      "id": "jobright-e45ce65a56d4",
-      "seen_at": "2026-11-21T01:03:18.909355+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aaef1adde327d3e210d6315",
-      "seen_at": "2026-11-21T01:03:18.909808+00:00"
-    },
-    {
-      "id": "jobright-f95c6a68d6db",
-      "seen_at": "2026-11-21T01:03:18.910313+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00cd272ad6cde5ef24f335",
-      "seen_at": "2026-11-21T01:03:18.910774+00:00"
-    },
-    {
       "id": "jobright-ee063c9a791e",
       "seen_at": "2026-11-21T01:33:00.599382+00:00"
     },
@@ -20907,10 +20843,18 @@
     {
       "id": "url:http://www.actively.ai/careers",
       "seen_at": "2026-12-21T00:04:13.277273+00:00"
+    },
+    {
+      "id": "simplify-8aaab31b-e87e-4b2f-bb7a-dab6bd09f636",
+      "seen_at": "2026-12-21T01:34:32.706503+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/26A",
+      "seen_at": "2026-12-21T01:34:32.706933+00:00"
     }
   ],
-  "last_run": "2026-12-21T01:04:20.651697+00:00",
-  "total_notified": 15852,
+  "last_run": "2026-12-21T01:34:33.472610+00:00",
+  "total_notified": 15853,
   "channels": {
     "pm-jobs": [
       "jobright-ee063c9a791e",
@@ -21701,22 +21645,6 @@
       "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
     ],
     "swe-ai-full-time": [
-      "simplify-f7c334e4-cf93-44b4-a838-64e47a83f8c1",
-      "url:https://laansu.applytojob.com/apply/VlgxKiBUqZ/Junior-Software-Developer",
-      "simplify-c9344731-46ee-48eb-bbf4-b01acf1ad7f1",
-      "url:https://recruiting.ultipro.com/MIC1007/JobBoard/24c0bd68-a7ff-5460-0b4e-fe75a81b0396/OpportunityDetail",
-      "jobright-3e90527a1102",
-      "url:https://jobright.ai/jobs/info/6b00d9c9a512f514bbde0fb6",
-      "jobright-31376fca8cbd",
-      "url:https://jobright.ai/jobs/info/6acd0c0bd113c967e3c7bd3d",
-      "jobright-303b9975971d",
-      "url:https://jobright.ai/jobs/info/6abdfedd064da25272dff9c2",
-      "jobright-e19b4b97eabc",
-      "url:https://jobright.ai/jobs/info/6aff76fab47661ae4a62cd30",
-      "jobright-e45ce65a56d4",
-      "url:https://jobright.ai/jobs/info/6aaef1adde327d3e210d6315",
-      "jobright-f95c6a68d6db",
-      "url:https://jobright.ai/jobs/info/6b00cd272ad6cde5ef24f335",
       "greenhouse-affirm-8201469003",
       "url:https://job-boards.greenhouse.io/affirm/jobs/8201469003",
       "zapply-3c959f609a59",
@@ -25339,7 +25267,9 @@
       "jobright-6db0fcb438ad",
       "url:https://jobright.ai/jobs/info/6b28395414df4cb6e63cce35",
       "simplify-ca70b038-d0d2-4b96-9ca3-78792fd9a30d",
-      "url:http://www.actively.ai/careers"
+      "url:http://www.actively.ai/careers",
+      "simplify-8aaab31b-e87e-4b2f-bb7a-dab6bd09f636",
+      "url:https://go.vansh.nyc/26A"
     ],
     "beauty-finance": [
       "jobright-cd963bfa0ce8",
