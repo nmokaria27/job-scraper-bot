@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-0eb58d2ef9c9",
-      "seen_at": "2026-11-21T04:02:55.426643+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-affirm-8201469003",
-      "seen_at": "2026-11-21T04:02:55.427043+00:00"
-    },
-    {
-      "id": "jobright-cd963bfa0ce8",
-      "seen_at": "2026-11-21T04:02:59.079566+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae394bbeab1f967309755a4",
-      "seen_at": "2026-11-21T04:02:59.079890+00:00"
-    },
-    {
       "id": "zapply-fe9be59c4381",
       "seen_at": "2026-11-21T11:03:00.610856+00:00"
     },
@@ -20757,7 +20741,7 @@
       "seen_at": "2026-12-21T03:57:33.397623+00:00"
     }
   ],
-  "last_run": "2026-12-21T04:04:45.132726+00:00",
+  "last_run": "2026-12-21T04:34:03.818575+00:00",
   "total_notified": 15856,
   "channels": {
     "pm-jobs": [
@@ -21545,8 +21529,6 @@
       "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
     ],
     "swe-ai-full-time": [
-      "zapply-0eb58d2ef9c9",
-      "url:https://zapply.jobs/l/d/greenhouse-affirm-8201469003",
       "jobright-856b2ba90de0",
       "url:https://jobright.ai/jobs/info/6b00f916f6ef85c61a50de74",
       "jobright-fc342a5393c4",
@@ -25150,8 +25132,6 @@
       "url:https://jobright.ai/jobs/info/6b288ace6b78cb638370e1a3"
     ],
     "beauty-finance": [
-      "jobright-cd963bfa0ce8",
-      "url:https://jobright.ai/jobs/info/6ae394bbeab1f967309755a4",
       "jobright-da7ede3e9619",
       "url:https://jobright.ai/jobs/info/6a56615553b3962b910afb88",
       "jobright-6d537bb523b1",
