@@ -20819,10 +20819,50 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores",
       "seen_at": "2026-12-21T18:33:08.221019+00:00"
+    },
+    {
+      "id": "jobright-b92336a54d2c",
+      "seen_at": "2026-12-21T19:03:17.726186+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29598f14df4cb6e63d03ef",
+      "seen_at": "2026-12-21T19:03:17.726548+00:00"
+    },
+    {
+      "id": "amazon-10634531",
+      "seen_at": "2026-12-21T19:03:17.726875+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10634531/applied-scientist-last-mile-science",
+      "seen_at": "2026-12-21T19:03:17.727151+00:00"
+    },
+    {
+      "id": "jobright-e3a96ed057ad",
+      "seen_at": "2026-12-21T19:03:17.727422+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2961618c05d77f41270edb",
+      "seen_at": "2026-12-21T19:03:17.727683+00:00"
+    },
+    {
+      "id": "jobright-524a7df289da",
+      "seen_at": "2026-12-21T19:03:17.727965+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b295e1b8c05d77f41270cf0",
+      "seen_at": "2026-12-21T19:03:17.728218+00:00"
+    },
+    {
+      "id": "jobright-6d9179213bf0",
+      "seen_at": "2026-12-21T19:03:17.728491+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29633a095adb91852910a1",
+      "seen_at": "2026-12-21T19:03:17.728764+00:00"
     }
   ],
-  "last_run": "2026-12-21T18:33:10.456215+00:00",
-  "total_notified": 15886,
+  "last_run": "2026-12-21T19:03:22.270156+00:00",
+  "total_notified": 15891,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -25219,7 +25259,17 @@
       "jobright-0389f2eef4e5",
       "url:https://jobright.ai/jobs/info/6b2958438c05d77f41270989",
       "gradtracker-3eb3cb2b4054",
-      "url:https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores"
+      "url:https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores",
+      "jobright-b92336a54d2c",
+      "url:https://jobright.ai/jobs/info/6b29598f14df4cb6e63d03ef",
+      "amazon-10634531",
+      "url:https://www.amazon.jobs/en/jobs/10634531/applied-scientist-last-mile-science",
+      "jobright-e3a96ed057ad",
+      "url:https://jobright.ai/jobs/info/6b2961618c05d77f41270edb",
+      "jobright-524a7df289da",
+      "url:https://jobright.ai/jobs/info/6b295e1b8c05d77f41270cf0",
+      "jobright-6d9179213bf0",
+      "url:https://jobright.ai/jobs/info/6b29633a095adb91852910a1"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
