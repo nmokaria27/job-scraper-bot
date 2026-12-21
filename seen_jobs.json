@@ -20739,10 +20739,34 @@
     {
       "id": "url:https://jobs.smartrecruiters.com/Intuitive/744000168248241",
       "seen_at": "2026-12-21T15:33:16.986260+00:00"
+    },
+    {
+      "id": "greenhouse-block-5517097008",
+      "seen_at": "2026-12-21T16:04:40.905751+00:00"
+    },
+    {
+      "id": "url:http://block.xyz/careers/jobs/5517097008",
+      "seen_at": "2026-12-21T16:04:40.906065+00:00"
+    },
+    {
+      "id": "simplify-ae91dd6d-f98c-4147-b689-ea0527c3330d",
+      "seen_at": "2026-12-21T16:04:42.249493+00:00"
+    },
+    {
+      "id": "url:https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2",
+      "seen_at": "2026-12-21T16:04:42.249823+00:00"
+    },
+    {
+      "id": "amazon-10634297",
+      "seen_at": "2026-12-21T16:04:42.250122+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra",
+      "seen_at": "2026-12-21T16:04:42.250379+00:00"
     }
   ],
-  "last_run": "2026-12-21T15:33:18.968255+00:00",
-  "total_notified": 15869,
+  "last_run": "2026-12-21T16:04:43.572415+00:00",
+  "total_notified": 15872,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21528,7 +21552,9 @@
       "simplify-a9aaeafb-0477-4bb5-98c5-b4dcc32ecc2f",
       "url:https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply",
       "zapply-fad9b22724ed",
-      "url:https://jobs.smartrecruiters.com/Intuitive/744000168248241"
+      "url:https://jobs.smartrecruiters.com/Intuitive/744000168248241",
+      "greenhouse-block-5517097008",
+      "url:http://block.xyz/careers/jobs/5517097008"
     ],
     "swe-ai-full-time": [
       "simplify-99cd5349-8e9e-40e3-966e-f41ccfd17d61",
@@ -25127,7 +25153,11 @@
       "jobright-e1111f2e361f",
       "url:https://jobright.ai/jobs/info/6a927555d18f75674827be28",
       "jobright-b87fbed32d93",
-      "url:https://jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c"
+      "url:https://jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c",
+      "simplify-ae91dd6d-f98c-4147-b689-ea0527c3330d",
+      "url:https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2",
+      "amazon-10634297",
+      "url:https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
