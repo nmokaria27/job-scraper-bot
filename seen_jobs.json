@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-cbd0c80d78c8",
-      "seen_at": "2026-11-21T03:03:03.775970+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b00eff2af6fea8c089b5a52",
-      "seen_at": "2026-11-21T03:03:03.776576+00:00"
-    },
-    {
       "id": "zapply-0eb58d2ef9c9",
       "seen_at": "2026-11-21T04:02:55.426643+00:00"
     },
@@ -20747,10 +20739,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a7f602119ce4e6e9d9374dc",
       "seen_at": "2026-12-21T02:04:35.129355+00:00"
+    },
+    {
+      "id": "jobright-8274522c4dae",
+      "seen_at": "2026-12-21T03:57:32.014945+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b288ace6b78cb638370e1a3",
+      "seen_at": "2026-12-21T03:57:32.015272+00:00"
+    },
+    {
+      "id": "jobright-0ac0cc9f7f0d",
+      "seen_at": "2026-12-21T03:57:33.397341+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b288cb08adab3bec5612259",
+      "seen_at": "2026-12-21T03:57:33.397623+00:00"
     }
   ],
-  "last_run": "2026-12-21T03:05:01.017273+00:00",
-  "total_notified": 15854,
+  "last_run": "2026-12-21T03:57:33.604371+00:00",
+  "total_notified": 15856,
   "channels": {
     "pm-jobs": [
       "zapply-fe9be59c4381",
@@ -21537,8 +21545,6 @@
       "url:https://jobright.ai/jobs/info/6b28148914df4cb6e63cca1d"
     ],
     "swe-ai-full-time": [
-      "jobright-cbd0c80d78c8",
-      "url:https://jobright.ai/jobs/info/6b00eff2af6fea8c089b5a52",
       "zapply-0eb58d2ef9c9",
       "url:https://zapply.jobs/l/d/greenhouse-affirm-8201469003",
       "jobright-856b2ba90de0",
@@ -25139,7 +25145,9 @@
       "simplify-8aaab31b-e87e-4b2f-bb7a-dab6bd09f636",
       "url:https://go.vansh.nyc/26A",
       "jobright-4ad35607df4d",
-      "url:https://jobright.ai/jobs/info/6a7f602119ce4e6e9d9374dc"
+      "url:https://jobright.ai/jobs/info/6a7f602119ce4e6e9d9374dc",
+      "jobright-8274522c4dae",
+      "url:https://jobright.ai/jobs/info/6b288ace6b78cb638370e1a3"
     ],
     "beauty-finance": [
       "jobright-cd963bfa0ce8",
@@ -25953,7 +25961,9 @@
       "jobright-80838c26ca91",
       "url:https://jobright.ai/jobs/info/6aede786d20350c7a507605e",
       "jobright-40c590e6f772",
-      "url:https://jobright.ai/jobs/info/6aee3dbdd20350c7a507b1e6"
+      "url:https://jobright.ai/jobs/info/6aee3dbdd20350c7a507b1e6",
+      "jobright-0ac0cc9f7f0d",
+      "url:https://jobright.ai/jobs/info/6b288cb08adab3bec5612259"
     ]
   }
 }
