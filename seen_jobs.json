@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-0a4c95ff4902",
-      "seen_at": "2026-11-21T19:02:54.016569+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b01ce550ae14188d58c4bc0",
-      "seen_at": "2026-11-21T19:02:54.016932+00:00"
-    },
-    {
       "id": "jobright-71bcb1ad6bfd",
       "seen_at": "2026-11-21T20:02:58.141219+00:00"
     },
@@ -20859,10 +20851,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b29633a095adb91852910a1",
       "seen_at": "2026-12-21T19:03:17.728764+00:00"
+    },
+    {
+      "id": "greenhouse-robinhood-8464636",
+      "seen_at": "2026-12-21T19:33:31.310380+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8464636",
+      "seen_at": "2026-12-21T19:33:31.310808+00:00"
+    },
+    {
+      "id": "amazon-10634672",
+      "seen_at": "2026-12-21T19:33:31.311174+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka",
+      "seen_at": "2026-12-21T19:33:31.311492+00:00"
     }
   ],
-  "last_run": "2026-12-21T19:03:22.270156+00:00",
-  "total_notified": 15891,
+  "last_run": "2026-12-21T19:33:36.210896+00:00",
+  "total_notified": 15893,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21661,8 +21669,6 @@
       "url:https://jobs.smartrecruiters.com/Mirantis/744000168284916"
     ],
     "swe-ai-full-time": [
-      "jobright-0a4c95ff4902",
-      "url:https://jobright.ai/jobs/info/6b01ce550ae14188d58c4bc0",
       "jobright-71bcb1ad6bfd",
       "url:https://jobright.ai/jobs/info/6b01dd54a512f514bbde3d91",
       "jobright-7b65068a6601",
@@ -25269,7 +25275,11 @@
       "jobright-524a7df289da",
       "url:https://jobright.ai/jobs/info/6b295e1b8c05d77f41270cf0",
       "jobright-6d9179213bf0",
-      "url:https://jobright.ai/jobs/info/6b29633a095adb91852910a1"
+      "url:https://jobright.ai/jobs/info/6b29633a095adb91852910a1",
+      "greenhouse-robinhood-8464636",
+      "url:https://boards.greenhouse.io/robinhood/jobs/8464636",
+      "amazon-10634672",
+      "url:https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
