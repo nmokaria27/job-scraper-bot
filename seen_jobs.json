@@ -21131,10 +21131,34 @@
     {
       "id": "url:https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-%28AI%29-Co-Op-NY-14605/1460518300",
       "seen_at": "2026-12-21T23:33:09.933977+00:00"
+    },
+    {
+      "id": "zapply-9d6cde81a59f",
+      "seen_at": "2026-12-22T00:03:45.470755+00:00"
+    },
+    {
+      "id": "url:https://fiserv.wd5.myworkdayjobs.com/ext/job/Hagerstown-Maryland/Product-Manager---Settlement-Controls---Solutions_R-10408841",
+      "seen_at": "2026-12-22T00:03:45.471311+00:00"
+    },
+    {
+      "id": "zapply-9c08df0c28df",
+      "seen_at": "2026-12-22T00:03:45.471733+00:00"
+    },
+    {
+      "id": "url:https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46382",
+      "seen_at": "2026-12-22T00:03:45.472155+00:00"
+    },
+    {
+      "id": "ashby-Ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "seen_at": "2026-12-22T00:03:47.169770+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "seen_at": "2026-12-22T00:03:47.170387+00:00"
     }
   ],
-  "last_run": "2026-12-21T23:33:14.291105+00:00",
-  "total_notified": 15929,
+  "last_run": "2026-12-22T00:03:49.669621+00:00",
+  "total_notified": 15932,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21936,7 +21960,11 @@
       "greenhouse-chime-8996193002",
       "url:https://boards.greenhouse.io/chime/jobs/8996193002",
       "jobright-cb434dd43679",
-      "url:https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd"
+      "url:https://jobright.ai/jobs/info/6ab5865ed85922de20ce19bd",
+      "zapply-9d6cde81a59f",
+      "url:https://fiserv.wd5.myworkdayjobs.com/ext/job/Hagerstown-Maryland/Product-Manager---Settlement-Controls---Solutions_R-10408841",
+      "zapply-9c08df0c28df",
+      "url:https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46382"
     ],
     "swe-ai-full-time": [
       "jobright-4ecc185f9837",
@@ -25589,7 +25617,9 @@
       "jobright-ef0737a8ae40",
       "url:https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c",
       "zapply-a25149e39c55",
-      "url:https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-%28AI%29-Co-Op-NY-14605/1460518300"
+      "url:https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-%28AI%29-Co-Op-NY-14605/1460518300",
+      "ashby-Ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "url:https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
