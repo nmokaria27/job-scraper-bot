@@ -21203,10 +21203,34 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
       "seen_at": "2026-12-22T01:33:18.051325+00:00"
+    },
+    {
+      "id": "jobright-5aaaca153be8",
+      "seen_at": "2026-12-22T02:03:24.491864+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9",
+      "seen_at": "2026-12-22T02:03:24.492189+00:00"
+    },
+    {
+      "id": "jobright-5e4e12c26fb2",
+      "seen_at": "2026-12-22T02:03:24.492490+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29c2c814df4cb6e63d3f83",
+      "seen_at": "2026-12-22T02:03:24.492765+00:00"
+    },
+    {
+      "id": "jobright-065eaaf89c21",
+      "seen_at": "2026-12-22T02:03:24.493024+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29bf54b389ac6326ad004d",
+      "seen_at": "2026-12-22T02:03:24.493266+00:00"
     }
   ],
-  "last_run": "2026-12-22T01:33:19.467982+00:00",
-  "total_notified": 15939,
+  "last_run": "2026-12-22T02:03:26.013976+00:00",
+  "total_notified": 15942,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -25679,7 +25703,13 @@
       "jobright-7f4b5a04a5b7",
       "url:https://jobright.ai/jobs/info/6b29ab1a095adb918529393a",
       "amazon-10634917",
-      "url:https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence"
+      "url:https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
+      "jobright-5aaaca153be8",
+      "url:https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9",
+      "jobright-5e4e12c26fb2",
+      "url:https://jobright.ai/jobs/info/6b29c2c814df4cb6e63d3f83",
+      "jobright-065eaaf89c21",
+      "url:https://jobright.ai/jobs/info/6b29bf54b389ac6326ad004d"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
