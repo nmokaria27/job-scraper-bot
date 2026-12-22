@@ -21443,10 +21443,50 @@
     {
       "id": "url:https://www.google.com/about/careers/applications/jobs/results/123871067281203910",
       "seen_at": "2026-12-22T19:33:53.662879+00:00"
+    },
+    {
+      "id": "zapply-66a5408dc738",
+      "seen_at": "2026-12-22T20:03:15.088152+00:00"
+    },
+    {
+      "id": "url:https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731",
+      "seen_at": "2026-12-22T20:03:15.088490+00:00"
+    },
+    {
+      "id": "simplify-60bc5727-fff7-47f4-b274-560b8f01ca50",
+      "seen_at": "2026-12-22T20:03:17.202594+00:00"
+    },
+    {
+      "id": "url:https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
+      "seen_at": "2026-12-22T20:03:17.202946+00:00"
+    },
+    {
+      "id": "jobright-180d039a8270",
+      "seen_at": "2026-12-22T20:03:17.203236+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ab8a990afa188b0bcd95f",
+      "seen_at": "2026-12-22T20:03:17.203515+00:00"
+    },
+    {
+      "id": "amazon-10635957",
+      "seen_at": "2026-12-22T20:03:17.203775+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10635957/applied-scientist-wwgs-data-and-science",
+      "seen_at": "2026-12-22T20:03:17.204015+00:00"
+    },
+    {
+      "id": "jobright-91322b509cdd",
+      "seen_at": "2026-12-22T20:03:20.456015+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ab9e982ee6486b0b52b28",
+      "seen_at": "2026-12-22T20:03:20.456303+00:00"
     }
   ],
-  "last_run": "2026-12-22T19:33:58.967790+00:00",
-  "total_notified": 15983,
+  "last_run": "2026-12-22T20:03:20.724280+00:00",
+  "total_notified": 15988,
   "channels": {
     "pm-jobs": [
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
@@ -22264,7 +22304,9 @@
       "greenhouse-snorkelai-6304233004",
       "url:https://job-boards.greenhouse.io/snorkelai/jobs/6304233004",
       "zapply-9a337063b2fe",
-      "url:https://www.google.com/about/careers/applications/jobs/results/123871067281203910"
+      "url:https://www.google.com/about/careers/applications/jobs/results/123871067281203910",
+      "zapply-66a5408dc738",
+      "url:https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731"
     ],
     "swe-ai-full-time": [
       "jobright-e7fdaa3fbc15",
@@ -25969,7 +26011,13 @@
       "jobright-bcf85602f922",
       "url:https://jobright.ai/jobs/info/6b2ab01582ee6486b0b526e6",
       "jobright-765c106f28d7",
-      "url:https://jobright.ai/jobs/info/6b2ab5250ca95bbbff87c9ca"
+      "url:https://jobright.ai/jobs/info/6b2ab5250ca95bbbff87c9ca",
+      "simplify-60bc5727-fff7-47f4-b274-560b8f01ca50",
+      "url:https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
+      "jobright-180d039a8270",
+      "url:https://jobright.ai/jobs/info/6b2ab8a990afa188b0bcd95f",
+      "amazon-10635957",
+      "url:https://www.amazon.jobs/en/jobs/10635957/applied-scientist-wwgs-data-and-science"
     ],
     "beauty-finance": [
       "jobright-532909453238",
@@ -26823,7 +26871,9 @@
       "jobright-cd8c3a45fc5b",
       "url:https://jobright.ai/jobs/info/6b2a95f22c400b47be4a1571",
       "jobright-d81093e71b9a",
-      "url:https://jobright.ai/jobs/info/6b2a93172c400b47be4a14e6"
+      "url:https://jobright.ai/jobs/info/6b2a93172c400b47be4a14e6",
+      "jobright-91322b509cdd",
+      "url:https://jobright.ai/jobs/info/6b2ab9e982ee6486b0b52b28"
     ]
   }
 }
