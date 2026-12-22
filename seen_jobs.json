@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-32e385a21da9",
-      "seen_at": "2026-11-22T18:40:33.197473+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b031fde4e3d6ecd7d5e4489",
-      "seen_at": "2026-11-22T18:40:33.198002+00:00"
-    },
-    {
       "id": "jobright-e7fdaa3fbc15",
       "seen_at": "2026-11-22T21:02:59.746554+00:00"
     },
@@ -21411,10 +21403,42 @@
     {
       "id": "url:https://job-boards.greenhouse.io/doordashusa/jobs/8507237",
       "seen_at": "2026-12-22T18:33:23.274216+00:00"
+    },
+    {
+      "id": "zapply-0674f75b0ce7",
+      "seen_at": "2026-12-22T19:03:02.118103+00:00"
+    },
+    {
+      "id": "url:https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707",
+      "seen_at": "2026-12-22T19:03:02.118593+00:00"
+    },
+    {
+      "id": "applyguy-a58a3b3c-1bc0-4f5f-966b-1fa2103caa39",
+      "seen_at": "2026-12-22T19:03:02.118960+00:00"
+    },
+    {
+      "id": "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178798-1",
+      "seen_at": "2026-12-22T19:03:02.119275+00:00"
+    },
+    {
+      "id": "jobright-bcf85602f922",
+      "seen_at": "2026-12-22T19:03:02.119584+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ab01582ee6486b0b526e6",
+      "seen_at": "2026-12-22T19:03:02.119973+00:00"
+    },
+    {
+      "id": "jobright-765c106f28d7",
+      "seen_at": "2026-12-22T19:03:02.120280+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ab5250ca95bbbff87c9ca",
+      "seen_at": "2026-12-22T19:03:02.120571+00:00"
     }
   ],
-  "last_run": "2026-12-22T18:33:25.459371+00:00",
-  "total_notified": 15978,
+  "last_run": "2026-12-22T19:03:04.823065+00:00",
+  "total_notified": 15982,
   "channels": {
     "pm-jobs": [
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
@@ -22233,8 +22257,6 @@
       "url:https://job-boards.greenhouse.io/snorkelai/jobs/6304233004"
     ],
     "swe-ai-full-time": [
-      "jobright-32e385a21da9",
-      "url:https://jobright.ai/jobs/info/6b031fde4e3d6ecd7d5e4489",
       "jobright-e7fdaa3fbc15",
       "url:https://jobright.ai/jobs/info/6ada8afbe4b94611ab85dbb4",
       "jobright-f5a5955a035c",
@@ -25929,7 +25951,15 @@
       "jobright-25c6bbdaafb3",
       "url:https://jobright.ai/jobs/info/6b2aa70082ee6486b0b5228f",
       "greenhouse-doordashusa-8507237",
-      "url:https://job-boards.greenhouse.io/doordashusa/jobs/8507237"
+      "url:https://job-boards.greenhouse.io/doordashusa/jobs/8507237",
+      "zapply-0674f75b0ce7",
+      "url:https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707",
+      "applyguy-a58a3b3c-1bc0-4f5f-966b-1fa2103caa39",
+      "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178798-1",
+      "jobright-bcf85602f922",
+      "url:https://jobright.ai/jobs/info/6b2ab01582ee6486b0b526e6",
+      "jobright-765c106f28d7",
+      "url:https://jobright.ai/jobs/info/6b2ab5250ca95bbbff87c9ca"
     ],
     "beauty-finance": [
       "jobright-532909453238",
