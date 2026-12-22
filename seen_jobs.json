@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-4b127fdd-f3a4-4234-9247-493a785c3c06",
-      "seen_at": "2026-11-22T22:33:05.053179+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Gu",
-      "seen_at": "2026-11-22T22:33:05.053459+00:00"
-    },
-    {
-      "id": "simplify-09938999-48a9-4043-9c2e-efc50a18e5a6",
-      "seen_at": "2026-11-22T22:33:05.053702+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Gw",
-      "seen_at": "2026-11-22T22:33:05.053925+00:00"
-    },
-    {
-      "id": "simplify-ed575980-8cfd-434e-869b-91f8f7eb7908",
-      "seen_at": "2026-11-22T22:33:05.054150+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Gs",
-      "seen_at": "2026-11-22T22:33:05.054349+00:00"
-    },
-    {
       "id": "jobright-531943f5bf27",
       "seen_at": "2026-11-23T04:03:04.729160+00:00"
     },
@@ -21491,10 +21467,74 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
       "seen_at": "2026-12-22T22:27:43.809144+00:00"
+    },
+    {
+      "id": "zapply-7c9cad6b49e3",
+      "seen_at": "2026-12-22T23:03:12.506387+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/135114316704555718",
+      "seen_at": "2026-12-22T23:03:12.506698+00:00"
+    },
+    {
+      "id": "zapply-6524978bbe9b",
+      "seen_at": "2026-12-22T23:03:12.506992+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/78402778254189254",
+      "seen_at": "2026-12-22T23:03:12.507242+00:00"
+    },
+    {
+      "id": "greenhouse-robinhood-8502582",
+      "seen_at": "2026-12-22T23:03:14.192467+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8502582",
+      "seen_at": "2026-12-22T23:03:14.192820+00:00"
+    },
+    {
+      "id": "jobright-7c7261ed0811",
+      "seen_at": "2026-12-22T23:03:14.193144+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ae42e0f76006e96e0d891",
+      "seen_at": "2026-12-22T23:03:14.193410+00:00"
+    },
+    {
+      "id": "amazon-10634063",
+      "seen_at": "2026-12-22T23:03:14.193664+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems",
+      "seen_at": "2026-12-22T23:03:14.193896+00:00"
+    },
+    {
+      "id": "workday-nvidia-JR2031572",
+      "seen_at": "2026-12-22T23:03:14.194143+00:00"
+    },
+    {
+      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+      "seen_at": "2026-12-22T23:03:14.194368+00:00"
+    },
+    {
+      "id": "jobright-b8256c4546d6",
+      "seen_at": "2026-12-22T23:03:14.194594+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ae36382ee6486b0b54242",
+      "seen_at": "2026-12-22T23:03:14.194818+00:00"
+    },
+    {
+      "id": "jobright-72b09e774c80",
+      "seen_at": "2026-12-22T23:03:17.567109+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ae97b90afa188b0bcf56a",
+      "seen_at": "2026-12-22T23:03:17.567410+00:00"
     }
   ],
-  "last_run": "2026-12-22T22:33:20.196267+00:00",
-  "total_notified": 16004,
+  "last_run": "2026-12-22T23:03:17.800254+00:00",
+  "total_notified": 16012,
   "channels": {
     "pm-jobs": [
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
@@ -22320,15 +22360,13 @@
       "jobright-64eaafe8d238",
       "url:https://jobright.ai/jobs/info/6b2ac62990afa188b0bce218",
       "jobright-3fdf2bf4b692",
-      "url:https://jobright.ai/jobs/info/6b2ad2702c400b47be4a32e2"
+      "url:https://jobright.ai/jobs/info/6b2ad2702c400b47be4a32e2",
+      "zapply-7c9cad6b49e3",
+      "url:https://www.google.com/about/careers/applications/jobs/results/135114316704555718",
+      "zapply-6524978bbe9b",
+      "url:https://www.google.com/about/careers/applications/jobs/results/78402778254189254"
     ],
     "swe-ai-full-time": [
-      "simplify-4b127fdd-f3a4-4234-9247-493a785c3c06",
-      "url:https://go.vansh.nyc/1Gu",
-      "simplify-09938999-48a9-4043-9c2e-efc50a18e5a6",
-      "url:https://go.vansh.nyc/1Gw",
-      "simplify-ed575980-8cfd-434e-869b-91f8f7eb7908",
-      "url:https://go.vansh.nyc/1Gs",
       "jobright-531943f5bf27",
       "url:https://jobright.ai/jobs/info/6ac8bdcac3a8af9c54a07930",
       "jobright-8c4c3a94f36a",
@@ -26025,7 +26063,17 @@
       "simplify-0a0951cd-928f-4435-ab64-1fc6aafa335a",
       "url:https://go.vansh.nyc/27F",
       "amazon-10636036",
-      "url:https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
+      "url:https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+      "greenhouse-robinhood-8502582",
+      "url:https://boards.greenhouse.io/robinhood/jobs/8502582",
+      "jobright-7c7261ed0811",
+      "url:https://jobright.ai/jobs/info/6b2ae42e0f76006e96e0d891",
+      "amazon-10634063",
+      "url:https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems",
+      "workday-nvidia-JR2031572",
+      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+      "jobright-b8256c4546d6",
+      "url:https://jobright.ai/jobs/info/6b2ae36382ee6486b0b54242"
     ],
     "beauty-finance": [
       "jobright-532909453238",
@@ -26883,7 +26931,9 @@
       "jobright-91322b509cdd",
       "url:https://jobright.ai/jobs/info/6b2ab9e982ee6486b0b52b28",
       "jobright-073651caae75",
-      "url:https://jobright.ai/jobs/info/6b2ad6dc0ca95bbbff87de9c"
+      "url:https://jobright.ai/jobs/info/6b2ad6dc0ca95bbbff87de9c",
+      "jobright-72b09e774c80",
+      "url:https://jobright.ai/jobs/info/6b2ae97b90afa188b0bcf56a"
     ]
   }
 }
