@@ -21459,10 +21459,26 @@
     {
       "id": "url:https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
       "seen_at": "2026-12-22T21:33:03.701301+00:00"
+    },
+    {
+      "id": "jobright-321894be2f87",
+      "seen_at": "2026-12-22T22:04:17.516784+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ad72cfa9450e2fd07c673",
+      "seen_at": "2026-12-22T22:04:17.517090+00:00"
+    },
+    {
+      "id": "jobright-073651caae75",
+      "seen_at": "2026-12-22T22:04:20.523954+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ad6dc0ca95bbbff87de9c",
+      "seen_at": "2026-12-22T22:04:20.524195+00:00"
     }
   ],
-  "last_run": "2026-12-22T21:33:06.375982+00:00",
-  "total_notified": 16000,
+  "last_run": "2026-12-22T22:04:20.769378+00:00",
+  "total_notified": 16002,
   "channels": {
     "pm-jobs": [
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
@@ -25987,7 +26003,9 @@
       "jobright-673da97c143a",
       "url:https://jobright.ai/jobs/info/6b2acbce0f76006e96e0c9df",
       "greenhouse-anthropic-5517985008",
-      "url:https://job-boards.greenhouse.io/anthropic/jobs/5517985008"
+      "url:https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+      "jobright-321894be2f87",
+      "url:https://jobright.ai/jobs/info/6b2ad72cfa9450e2fd07c673"
     ],
     "beauty-finance": [
       "jobright-532909453238",
@@ -26843,7 +26861,9 @@
       "jobright-d81093e71b9a",
       "url:https://jobright.ai/jobs/info/6b2a93172c400b47be4a14e6",
       "jobright-91322b509cdd",
-      "url:https://jobright.ai/jobs/info/6b2ab9e982ee6486b0b52b28"
+      "url:https://jobright.ai/jobs/info/6b2ab9e982ee6486b0b52b28",
+      "jobright-073651caae75",
+      "url:https://jobright.ai/jobs/info/6b2ad6dc0ca95bbbff87de9c"
     ]
   }
 }
