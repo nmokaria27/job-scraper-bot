@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-4ecc185f9837",
-      "seen_at": "2026-11-22T00:32:47.072116+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa06a51a2266b538d2302df",
-      "seen_at": "2026-11-22T00:32:47.072709+00:00"
-    },
-    {
       "id": "jobright-b90d823d9862",
       "seen_at": "2026-11-22T11:03:05.392103+00:00"
     },
@@ -21163,10 +21155,50 @@
     {
       "id": "url:https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
       "seen_at": "2026-12-22T00:33:39.302593+00:00"
+    },
+    {
+      "id": "zapply-e29b100f8085",
+      "seen_at": "2026-12-22T01:03:22.239476+00:00"
+    },
+    {
+      "id": "url:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Digital-Product-Manager---Site-UX--Remote-_R31314",
+      "seen_at": "2026-12-22T01:03:22.239751+00:00"
+    },
+    {
+      "id": "jobright-4631e21c5989",
+      "seen_at": "2026-12-22T01:03:22.239991+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b227583714c4b0694cebf29",
+      "seen_at": "2026-12-22T01:03:22.240224+00:00"
+    },
+    {
+      "id": "jobright-f27911ddb5fd",
+      "seen_at": "2026-12-22T01:03:23.793226+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29b66714df4cb6e63d3bdb",
+      "seen_at": "2026-12-22T01:03:23.793546+00:00"
+    },
+    {
+      "id": "jobright-7cda1e7b581d",
+      "seen_at": "2026-12-22T01:03:23.793804+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29ab1b095adb918529393d",
+      "seen_at": "2026-12-22T01:03:23.794034+00:00"
+    },
+    {
+      "id": "jobright-7f4b5a04a5b7",
+      "seen_at": "2026-12-22T01:03:23.794262+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29ab1a095adb918529393a",
+      "seen_at": "2026-12-22T01:03:23.794464+00:00"
     }
   ],
-  "last_run": "2026-12-22T00:33:41.197634+00:00",
-  "total_notified": 15933,
+  "last_run": "2026-12-22T01:03:28.114160+00:00",
+  "total_notified": 15938,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -21972,11 +22004,13 @@
       "zapply-9d6cde81a59f",
       "url:https://fiserv.wd5.myworkdayjobs.com/ext/job/Hagerstown-Maryland/Product-Manager---Settlement-Controls---Solutions_R-10408841",
       "zapply-9c08df0c28df",
-      "url:https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46382"
+      "url:https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46382",
+      "zapply-e29b100f8085",
+      "url:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Digital-Product-Manager---Site-UX--Remote-_R31314",
+      "jobright-4631e21c5989",
+      "url:https://jobright.ai/jobs/info/6b227583714c4b0694cebf29"
     ],
     "swe-ai-full-time": [
-      "jobright-4ecc185f9837",
-      "url:https://jobright.ai/jobs/info/6aa06a51a2266b538d2302df",
       "jobright-b90d823d9862",
       "url:https://jobright.ai/jobs/info/6ac924e9d4a5a03707410f2e",
       "jobright-0e6248755c59",
@@ -25629,7 +25663,13 @@
       "ashby-Ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
       "url:https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
       "applyguy-ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c",
-      "url:https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
+      "url:https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
+      "jobright-f27911ddb5fd",
+      "url:https://jobright.ai/jobs/info/6b29b66714df4cb6e63d3bdb",
+      "jobright-7cda1e7b581d",
+      "url:https://jobright.ai/jobs/info/6b29ab1b095adb918529393d",
+      "jobright-7f4b5a04a5b7",
+      "url:https://jobright.ai/jobs/info/6b29ab1a095adb918529393a"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
