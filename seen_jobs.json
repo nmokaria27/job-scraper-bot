@@ -21475,10 +21475,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2ad6dc0ca95bbbff87de9c",
       "seen_at": "2026-12-22T22:04:20.524195+00:00"
+    },
+    {
+      "id": "simplify-0a0951cd-928f-4435-ab64-1fc6aafa335a",
+      "seen_at": "2026-12-22T22:27:43.807853+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/27F",
+      "seen_at": "2026-12-22T22:27:43.808328+00:00"
+    },
+    {
+      "id": "amazon-10636036",
+      "seen_at": "2026-12-22T22:27:43.808743+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+      "seen_at": "2026-12-22T22:27:43.809144+00:00"
     }
   ],
-  "last_run": "2026-12-22T22:04:20.769378+00:00",
-  "total_notified": 16002,
+  "last_run": "2026-12-22T22:27:47.339600+00:00",
+  "total_notified": 16004,
   "channels": {
     "pm-jobs": [
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
@@ -26005,7 +26021,11 @@
       "greenhouse-anthropic-5517985008",
       "url:https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
       "jobright-321894be2f87",
-      "url:https://jobright.ai/jobs/info/6b2ad72cfa9450e2fd07c673"
+      "url:https://jobright.ai/jobs/info/6b2ad72cfa9450e2fd07c673",
+      "simplify-0a0951cd-928f-4435-ab64-1fc6aafa335a",
+      "url:https://go.vansh.nyc/27F",
+      "amazon-10636036",
+      "url:https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
     ],
     "beauty-finance": [
       "jobright-532909453238",
