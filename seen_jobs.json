@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-088c3984467e",
-      "seen_at": "2026-11-22T17:02:52.932480+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aac877295c707f49dff1aa5",
-      "seen_at": "2026-11-22T17:02:52.932961+00:00"
-    },
-    {
       "id": "ashby-openai-6785d983-8831-46d0-9c81-443f83664948",
       "seen_at": "2026-11-22T17:33:06.887064+00:00"
     },
@@ -21421,12 +21413,10 @@
       "seen_at": "2026-12-22T17:03:43.650009+00:00"
     }
   ],
-  "last_run": "2026-12-22T17:03:43.808316+00:00",
+  "last_run": "2026-12-22T17:33:04.817785+00:00",
   "total_notified": 15972,
   "channels": {
     "pm-jobs": [
-      "jobright-088c3984467e",
-      "url:https://jobright.ai/jobs/info/6aac877295c707f49dff1aa5",
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
       "url:https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810495",
       "zapply-d06457cd35f2",
