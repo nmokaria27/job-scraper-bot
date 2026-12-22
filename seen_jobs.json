@@ -21371,10 +21371,58 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af256978cbcfef4a59dbac8",
       "seen_at": "2026-12-22T16:03:31.659930+00:00"
+    },
+    {
+      "id": "zapply-cae23572384f",
+      "seen_at": "2026-12-22T17:03:40.719557+00:00"
+    },
+    {
+      "id": "url:https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Engineer-I_R12059",
+      "seen_at": "2026-12-22T17:03:40.720021+00:00"
+    },
+    {
+      "id": "jobright-be4a47522706",
+      "seen_at": "2026-12-22T17:03:40.720405+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2a97f40ca95bbbff87bb66",
+      "seen_at": "2026-12-22T17:03:40.720741+00:00"
+    },
+    {
+      "id": "jobright-4dde201e10a1",
+      "seen_at": "2026-12-22T17:03:40.721118+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2a8fcf90afa188b0bcc74c",
+      "seen_at": "2026-12-22T17:03:40.721429+00:00"
+    },
+    {
+      "id": "jobright-49b00ced972e",
+      "seen_at": "2026-12-22T17:03:40.721814+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af1f8bf905985ccaa407246",
+      "seen_at": "2026-12-22T17:03:40.722119+00:00"
+    },
+    {
+      "id": "jobright-cd8c3a45fc5b",
+      "seen_at": "2026-12-22T17:03:43.649022+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2a95f22c400b47be4a1571",
+      "seen_at": "2026-12-22T17:03:43.649401+00:00"
+    },
+    {
+      "id": "jobright-d81093e71b9a",
+      "seen_at": "2026-12-22T17:03:43.649727+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2a93172c400b47be4a14e6",
+      "seen_at": "2026-12-22T17:03:43.650009+00:00"
     }
   ],
-  "last_run": "2026-12-22T16:33:36.808688+00:00",
-  "total_notified": 15966,
+  "last_run": "2026-12-22T17:03:43.808316+00:00",
+  "total_notified": 15972,
   "channels": {
     "pm-jobs": [
       "jobright-088c3984467e",
@@ -25883,7 +25931,15 @@
       "jobright-78401f4a193a",
       "url:https://jobright.ai/jobs/info/6af1fbfc62fb9f5fcd892741",
       "amazon-10635341",
-      "url:https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service"
+      "url:https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service",
+      "zapply-cae23572384f",
+      "url:https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Engineer-I_R12059",
+      "jobright-be4a47522706",
+      "url:https://jobright.ai/jobs/info/6b2a97f40ca95bbbff87bb66",
+      "jobright-4dde201e10a1",
+      "url:https://jobright.ai/jobs/info/6b2a8fcf90afa188b0bcc74c",
+      "jobright-49b00ced972e",
+      "url:https://jobright.ai/jobs/info/6af1f8bf905985ccaa407246"
     ],
     "beauty-finance": [
       "jobright-532909453238",
@@ -26733,7 +26789,11 @@
       "jobright-4fadd1552da3",
       "url:https://jobright.ai/jobs/info/6b2a49925f6728216ae50e92",
       "jobright-5ce36e8bd394",
-      "url:https://jobright.ai/jobs/info/6af256978cbcfef4a59dbac8"
+      "url:https://jobright.ai/jobs/info/6af256978cbcfef4a59dbac8",
+      "jobright-cd8c3a45fc5b",
+      "url:https://jobright.ai/jobs/info/6b2a95f22c400b47be4a1571",
+      "jobright-d81093e71b9a",
+      "url:https://jobright.ai/jobs/info/6b2a93172c400b47be4a14e6"
     ]
   }
 }
