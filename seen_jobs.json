@@ -21251,10 +21251,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b16fd420e5f00f17d069eda",
       "seen_at": "2026-12-22T02:33:24.736002+00:00"
+    },
+    {
+      "id": "zapply-6d6a452e88ae",
+      "seen_at": "2026-12-22T03:03:26.729205+00:00"
+    },
+    {
+      "id": "url:https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Data-Product-Manager_R2636252",
+      "seen_at": "2026-12-22T03:03:26.729668+00:00"
+    },
+    {
+      "id": "zapply-6876d11abd3e",
+      "seen_at": "2026-12-22T03:03:28.971600+00:00"
+    },
+    {
+      "id": "url:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Software-Engineering--Full-Stack_P752268",
+      "seen_at": "2026-12-22T03:03:28.972294+00:00"
+    },
+    {
+      "id": "jobright-c0eded2c82cb",
+      "seen_at": "2026-12-22T03:03:28.972769+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b29ca148adab3bec5618d4e",
+      "seen_at": "2026-12-22T03:03:28.973222+00:00"
+    },
+    {
+      "id": "jobright-71081d95fbaf",
+      "seen_at": "2026-12-22T03:03:28.973626+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af82d344ddfc50167b962c8",
+      "seen_at": "2026-12-22T03:03:28.974000+00:00"
     }
   ],
-  "last_run": "2026-12-22T02:33:24.976610+00:00",
-  "total_notified": 15945,
+  "last_run": "2026-12-22T03:03:33.563465+00:00",
+  "total_notified": 15949,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -22064,7 +22096,9 @@
       "zapply-e29b100f8085",
       "url:https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Digital-Product-Manager---Site-UX--Remote-_R31314",
       "jobright-4631e21c5989",
-      "url:https://jobright.ai/jobs/info/6b227583714c4b0694cebf29"
+      "url:https://jobright.ai/jobs/info/6b227583714c4b0694cebf29",
+      "zapply-6d6a452e88ae",
+      "url:https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Data-Product-Manager_R2636252"
     ],
     "swe-ai-full-time": [
       "jobright-b90d823d9862",
@@ -25735,7 +25769,13 @@
       "jobright-065eaaf89c21",
       "url:https://jobright.ai/jobs/info/6b29bf54b389ac6326ad004d",
       "applyguy-723a2dac-effc-4799-ab7d-0e91e7f6ec61",
-      "url:https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1"
+      "url:https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1",
+      "zapply-6876d11abd3e",
+      "url:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Software-Engineering--Full-Stack_P752268",
+      "jobright-c0eded2c82cb",
+      "url:https://jobright.ai/jobs/info/6b29ca148adab3bec5618d4e",
+      "jobright-71081d95fbaf",
+      "url:https://jobright.ai/jobs/info/6af82d344ddfc50167b962c8"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
