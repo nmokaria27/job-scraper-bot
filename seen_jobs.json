@@ -21155,10 +21155,18 @@
     {
       "id": "url:https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
       "seen_at": "2026-12-22T00:03:47.170387+00:00"
+    },
+    {
+      "id": "applyguy-ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c",
+      "seen_at": "2026-12-22T00:33:39.302267+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
+      "seen_at": "2026-12-22T00:33:39.302593+00:00"
     }
   ],
-  "last_run": "2026-12-22T00:03:49.669621+00:00",
-  "total_notified": 15932,
+  "last_run": "2026-12-22T00:33:41.197634+00:00",
+  "total_notified": 15933,
   "channels": {
     "pm-jobs": [
       "zapply-6690f0f42df0",
@@ -25619,7 +25627,9 @@
       "zapply-a25149e39c55",
       "url:https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-%28AI%29-Co-Op-NY-14605/1460518300",
       "ashby-Ashby-80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
-      "url:https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670"
+      "url:https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+      "applyguy-ccd6ade3-16a9-42ca-ab60-dc77ee9c7c6c",
+      "url:https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
     ],
     "beauty-finance": [
       "jobright-7c17e37cb02a",
