@@ -21659,10 +21659,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2b04690ca95bbbff87f57b",
       "seen_at": "2026-12-23T01:03:23.614835+00:00"
+    },
+    {
+      "id": "zapply-1742c963fac7",
+      "seen_at": "2026-12-23T01:33:58.424342+00:00"
+    },
+    {
+      "id": "url:https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Remote---Florida-US/DomaniRx-Product-Owner--Eligibility_R48193-1",
+      "seen_at": "2026-12-23T01:33:58.424780+00:00"
+    },
+    {
+      "id": "amazon-10634487",
+      "seen_at": "2026-12-23T01:34:00.448913+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai",
+      "seen_at": "2026-12-23T01:34:00.449436+00:00"
     }
   ],
-  "last_run": "2026-12-23T01:03:23.999811+00:00",
-  "total_notified": 16028,
+  "last_run": "2026-12-23T01:34:02.297387+00:00",
+  "total_notified": 16030,
   "channels": {
     "pm-jobs": [
       "simplify-4080c80c-d1ea-43e0-a258-493945bb1294",
@@ -22500,7 +22516,9 @@
       "zapply-1b4f390c8606",
       "url:https://www.google.com/about/careers/applications/jobs/results/81761498514236102",
       "zapply-4149c5241392",
-      "url:https://www.google.com/about/careers/applications/jobs/results/119706417882899142"
+      "url:https://www.google.com/about/careers/applications/jobs/results/119706417882899142",
+      "zapply-1742c963fac7",
+      "url:https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Remote---Florida-US/DomaniRx-Product-Owner--Eligibility_R48193-1"
     ],
     "swe-ai-full-time": [
       "jobright-531943f5bf27",
@@ -26229,7 +26247,9 @@
       "jobright-38d76cb4436a",
       "url:https://jobright.ai/jobs/info/6b2afe08fa9450e2fd07dc4a",
       "gradtracker-a58380241d7d",
-      "url:https://careers.qualcomm.com/careers/job/446722927736"
+      "url:https://careers.qualcomm.com/careers/job/446722927736",
+      "amazon-10634487",
+      "url:https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai"
     ],
     "beauty-finance": [
       "jobright-532909453238",
