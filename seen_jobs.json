@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-07afeafc24ec",
-      "seen_at": "2026-11-23T19:03:19.852595+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b046df4c8533c23e3c35b57",
-      "seen_at": "2026-11-23T19:03:19.853053+00:00"
-    },
-    {
-      "id": "jobright-e36d7de3878c",
-      "seen_at": "2026-11-23T19:03:19.853433+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b046af34c822a415e67076a",
-      "seen_at": "2026-11-23T19:03:19.853761+00:00"
-    },
-    {
-      "id": "jobright-9725b46a3209",
-      "seen_at": "2026-11-23T19:03:21.229668+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0472e3c8533c23e3c35f1a",
-      "seen_at": "2026-11-23T19:03:21.230182+00:00"
-    },
-    {
-      "id": "jobright-8d7be05f2553",
-      "seen_at": "2026-11-23T19:03:21.230595+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a5a6da3686b4755d1e15113",
-      "seen_at": "2026-11-23T19:03:21.230978+00:00"
-    },
-    {
-      "id": "jobright-264a356797f6",
-      "seen_at": "2026-11-23T19:03:21.231380+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a93c868c12c90443efccb0e",
-      "seen_at": "2026-11-23T19:03:21.231730+00:00"
-    },
-    {
-      "id": "amazon-10611895",
-      "seen_at": "2026-11-23T19:03:21.232086+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10611895/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
-      "seen_at": "2026-11-23T19:03:21.232451+00:00"
-    },
-    {
-      "id": "jobright-3b3d738faaaa",
-      "seen_at": "2026-11-23T19:03:23.187269+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b046db121f0a1e0c849adba",
-      "seen_at": "2026-11-23T19:03:23.187740+00:00"
-    },
-    {
-      "id": "jobright-e46369edfcde",
-      "seen_at": "2026-11-23T19:03:23.188060+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b046b8d566251ad7b861977",
-      "seen_at": "2026-11-23T19:03:23.188385+00:00"
-    },
-    {
-      "id": "jobright-625b850e73bf",
-      "seen_at": "2026-11-23T19:03:23.188699+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b046f35526905eb2bcf6fd6",
-      "seen_at": "2026-11-23T19:03:23.188986+00:00"
-    },
-    {
       "id": "workday-adobe-R173584",
       "seen_at": "2026-11-23T19:33:10.092357+00:00"
     },
@@ -21651,16 +21579,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2bf9913e6a59afa76ca789",
       "seen_at": "2026-12-23T19:03:21.499952+00:00"
+    },
+    {
+      "id": "ashby-baseten-1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "seen_at": "2026-12-23T19:33:05.748659+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "seen_at": "2026-12-23T19:33:05.749131+00:00"
     }
   ],
-  "last_run": "2026-12-23T19:03:21.717810+00:00",
-  "total_notified": 16064,
+  "last_run": "2026-12-23T19:33:08.791664+00:00",
+  "total_notified": 16065,
   "channels": {
     "pm-jobs": [
-      "jobright-07afeafc24ec",
-      "url:https://jobright.ai/jobs/info/6b046df4c8533c23e3c35b57",
-      "jobright-e36d7de3878c",
-      "url:https://jobright.ai/jobs/info/6b046af34c822a415e67076a",
       "zapply-737edb59795a",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3167295",
       "zapply-66e0a00f4142",
@@ -22499,14 +22431,6 @@
       "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df"
     ],
     "swe-ai-full-time": [
-      "jobright-9725b46a3209",
-      "url:https://jobright.ai/jobs/info/6b0472e3c8533c23e3c35f1a",
-      "jobright-8d7be05f2553",
-      "url:https://jobright.ai/jobs/info/6a5a6da3686b4755d1e15113",
-      "jobright-264a356797f6",
-      "url:https://jobright.ai/jobs/info/6a93c868c12c90443efccb0e",
-      "amazon-10611895",
-      "url:https://www.amazon.jobs/en/jobs/10611895/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
       "workday-adobe-R173584",
       "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173584",
       "jobright-ae90690e8915",
@@ -26213,15 +26137,11 @@
       "jobright-8a30abf208e3",
       "url:https://jobright.ai/jobs/info/6a7c2ec7d77e8156a8e31545",
       "amazon-10636899",
-      "url:https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team"
+      "url:https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team",
+      "ashby-baseten-1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "url:https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5"
     ],
     "beauty-finance": [
-      "jobright-3b3d738faaaa",
-      "url:https://jobright.ai/jobs/info/6b046db121f0a1e0c849adba",
-      "jobright-e46369edfcde",
-      "url:https://jobright.ai/jobs/info/6b046b8d566251ad7b861977",
-      "jobright-625b850e73bf",
-      "url:https://jobright.ai/jobs/info/6b046f35526905eb2bcf6fd6",
       "jobright-a35ea3a144de",
       "url:https://jobright.ai/jobs/info/6b048426a72582cade08e4e5",
       "jobright-35149b119585",
