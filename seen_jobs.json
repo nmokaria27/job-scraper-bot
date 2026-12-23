@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-c83b39eeb56c",
-      "seen_at": "2026-11-23T16:03:20.779065+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-oracle-349896",
-      "seen_at": "2026-11-23T16:03:20.779558+00:00"
-    },
-    {
-      "id": "jobright-126b705efe9a",
-      "seen_at": "2026-11-23T16:03:22.779883+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b044bdfc8533c23e3c348a1",
-      "seen_at": "2026-11-23T16:03:22.780417+00:00"
-    },
-    {
-      "id": "jobright-418de2cf2c64",
-      "seen_at": "2026-11-23T16:03:22.780895+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac53fc3372c01f6cd73875e",
-      "seen_at": "2026-11-23T16:03:22.781312+00:00"
-    },
-    {
-      "id": "jobright-a974527680e4",
-      "seen_at": "2026-11-23T16:03:22.781740+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b04470aa72582cade08c2d5",
-      "seen_at": "2026-11-23T16:03:22.782147+00:00"
-    },
-    {
-      "id": "jobright-cc0f5b12a2ac",
-      "seen_at": "2026-11-23T16:03:25.312322+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b044f97c8533c23e3c34a88",
-      "seen_at": "2026-11-23T16:03:25.312831+00:00"
-    },
-    {
       "id": "zapply-4b3e94bb64db",
       "seen_at": "2026-11-23T16:33:20.186212+00:00"
     },
@@ -21723,14 +21683,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b126488cb4e76ecee63f73a",
       "seen_at": "2026-12-23T16:03:56.366298+00:00"
+    },
+    {
+      "id": "simplify-8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+      "seen_at": "2026-12-23T16:33:22.263087+00:00"
+    },
+    {
+      "id": "url:https://starbucks.eightfold.ai/careers/job/481082499488",
+      "seen_at": "2026-12-23T16:33:22.263536+00:00"
     }
   ],
-  "last_run": "2026-12-23T16:03:57.025289+00:00",
-  "total_notified": 16050,
+  "last_run": "2026-12-23T16:33:25.507184+00:00",
+  "total_notified": 16051,
   "channels": {
     "pm-jobs": [
-      "zapply-c83b39eeb56c",
-      "url:https://zapply.jobs/l/d/oracle-oracle-349896",
       "zapply-4b3e94bb64db",
       "url:https://zapply.jobs/l/d/workday-wustl-external-JR98828",
       "zapply-a316ad3ad299",
@@ -22573,12 +22539,6 @@
       "url:https://job-boards.greenhouse.io/queracomputinginc/jobs/5519239008"
     ],
     "swe-ai-full-time": [
-      "jobright-126b705efe9a",
-      "url:https://jobright.ai/jobs/info/6b044bdfc8533c23e3c348a1",
-      "jobright-418de2cf2c64",
-      "url:https://jobright.ai/jobs/info/6ac53fc3372c01f6cd73875e",
-      "jobright-a974527680e4",
-      "url:https://jobright.ai/jobs/info/6b04470aa72582cade08c2d5",
       "simplify-5b7a91e8-86e8-400b-98fc-90a9793ab6e4",
       "url:https://wyetech.applytojob.com/apply/xzmg4UGLyj/SWE-0-Software-Engineer",
       "simplify-63a56c69-391e-4b00-88b2-7112ae12f606",
@@ -26309,11 +26269,11 @@
       "greenhouse-lyft-8995781002",
       "url:https://app.careerpuck.com/job-board/lyft/job/8995781002",
       "applyguy-8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
-      "url:https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524"
+      "url:https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524",
+      "simplify-8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+      "url:https://starbucks.eightfold.ai/careers/job/481082499488"
     ],
     "beauty-finance": [
-      "jobright-cc0f5b12a2ac",
-      "url:https://jobright.ai/jobs/info/6b044f97c8533c23e3c34a88",
       "jobright-d02762e309a1",
       "url:https://jobright.ai/jobs/info/6b045c0e21f0a1e0c849a349",
       "jobright-3b3d738faaaa",
