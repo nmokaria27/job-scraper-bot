@@ -21667,10 +21667,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c183d3e6a59afa76cb79c",
       "seen_at": "2026-12-23T21:03:07.814432+00:00"
+    },
+    {
+      "id": "zapply-22ed50aab4d5",
+      "seen_at": "2026-12-23T22:03:11.218796+00:00"
+    },
+    {
+      "id": "url:https://jj.wd5.myworkdayjobs.com/jj/job/Danvers-Massachusetts-United-States-of-America/Global-Product-Manager_R-111834-1",
+      "seen_at": "2026-12-23T22:03:11.219116+00:00"
+    },
+    {
+      "id": "zapply-775d84542132",
+      "seen_at": "2026-12-23T22:03:11.219392+00:00"
+    },
+    {
+      "id": "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Engineering-Product-Manager-Hybrid_2026064",
+      "seen_at": "2026-12-23T22:03:11.219647+00:00"
+    },
+    {
+      "id": "jobright-b09dd471a279",
+      "seen_at": "2026-12-23T22:03:12.947378+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c2f0ba09435ffa577116d",
+      "seen_at": "2026-12-23T22:03:12.947761+00:00"
+    },
+    {
+      "id": "jobright-e5e46c70f853",
+      "seen_at": "2026-12-23T22:03:12.948061+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c2c0b3e6a59afa76cc2d5",
+      "seen_at": "2026-12-23T22:03:12.948330+00:00"
+    },
+    {
+      "id": "jobright-d1f4fb69a7f0",
+      "seen_at": "2026-12-23T22:03:15.931069+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ad4c05183ada13a9da0cc44",
+      "seen_at": "2026-12-23T22:03:15.931403+00:00"
     }
   ],
-  "last_run": "2026-12-23T21:33:50.856296+00:00",
-  "total_notified": 16085,
+  "last_run": "2026-12-23T22:03:16.688766+00:00",
+  "total_notified": 16090,
   "channels": {
     "pm-jobs": [
       "zapply-737edb59795a",
@@ -22510,7 +22550,11 @@
       "jobright-8faf3bec5d90",
       "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df",
       "jobright-143970f48ce2",
-      "url:https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce"
+      "url:https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce",
+      "zapply-22ed50aab4d5",
+      "url:https://jj.wd5.myworkdayjobs.com/jj/job/Danvers-Massachusetts-United-States-of-America/Global-Product-Manager_R-111834-1",
+      "zapply-775d84542132",
+      "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Engineering-Product-Manager-Hybrid_2026064"
     ],
     "swe-ai-full-time": [
       "zapply-d63df460dedc",
@@ -26239,7 +26283,11 @@
       "jobright-1df60428c81b",
       "url:https://jobright.ai/jobs/info/6b2c1e0d7906d2159fe48f82",
       "jobright-3af2017db381",
-      "url:https://jobright.ai/jobs/info/6b2c24188933287d3733829e"
+      "url:https://jobright.ai/jobs/info/6b2c24188933287d3733829e",
+      "jobright-b09dd471a279",
+      "url:https://jobright.ai/jobs/info/6b2c2f0ba09435ffa577116d",
+      "jobright-e5e46c70f853",
+      "url:https://jobright.ai/jobs/info/6b2c2c0b3e6a59afa76cc2d5"
     ],
     "beauty-finance": [
       "jobright-35149b119585",
@@ -27101,7 +27149,9 @@
       "jobright-3f4c1b68f600",
       "url:https://jobright.ai/jobs/info/6b2bf9913e6a59afa76ca789",
       "jobright-f1bb5d8924b9",
-      "url:https://jobright.ai/jobs/info/6b2c183d3e6a59afa76cb79c"
+      "url:https://jobright.ai/jobs/info/6b2c183d3e6a59afa76cb79c",
+      "jobright-d1f4fb69a7f0",
+      "url:https://jobright.ai/jobs/info/6ad4c05183ada13a9da0cc44"
     ]
   }
 }
