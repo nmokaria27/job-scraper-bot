@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-9be7dce2ce8a",
-      "seen_at": "2026-11-23T14:03:18.733804+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10397243",
-      "seen_at": "2026-11-23T14:03:18.734148+00:00"
-    },
-    {
-      "id": "jobright-e60d0206f770",
-      "seen_at": "2026-11-23T14:03:20.918383+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae81eea77c09cb3bd4b9e0b",
-      "seen_at": "2026-11-23T14:03:20.918675+00:00"
-    },
-    {
       "id": "zapply-c4d28a2f4008",
       "seen_at": "2026-11-23T15:03:23.940000+00:00"
     },
@@ -21733,12 +21717,10 @@
       "seen_at": "2026-12-23T14:03:15.367342+00:00"
     }
   ],
-  "last_run": "2026-12-23T14:03:17.272837+00:00",
+  "last_run": "2026-12-23T14:33:23.527209+00:00",
   "total_notified": 16044,
   "channels": {
     "pm-jobs": [
-      "zapply-9be7dce2ce8a",
-      "url:https://zapply.jobs/l/d/workday-fiserv-ext-R-10397243",
       "zapply-c83b39eeb56c",
       "url:https://zapply.jobs/l/d/oracle-oracle-349896",
       "zapply-4b3e94bb64db",
@@ -26322,8 +26304,6 @@
       "url:https://jobright.ai/jobs/info/6b2bc0eda09435ffa576deb6"
     ],
     "beauty-finance": [
-      "jobright-e60d0206f770",
-      "url:https://jobright.ai/jobs/info/6ae81eea77c09cb3bd4b9e0b",
       "jobright-cc0f5b12a2ac",
       "url:https://jobright.ai/jobs/info/6b044f97c8533c23e3c34a88",
       "jobright-d02762e309a1",
