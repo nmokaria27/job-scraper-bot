@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-e93b960fcaf0",
-      "seen_at": "2026-11-23T17:33:40.983906+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-analogdevices-external-R269503",
-      "seen_at": "2026-11-23T17:33:40.984441+00:00"
-    },
-    {
-      "id": "greenhouse-roblox-8395051",
-      "seen_at": "2026-11-23T17:33:40.984818+00:00"
-    },
-    {
-      "id": "url:https://careers.roblox.com/jobs/8395051",
-      "seen_at": "2026-11-23T17:33:40.985181+00:00"
-    },
-    {
-      "id": "amazon-10611508",
-      "seen_at": "2026-11-23T17:33:40.985524+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10611508/software-development-engineer",
-      "seen_at": "2026-11-23T17:33:40.985851+00:00"
-    },
-    {
-      "id": "workday-salesforce-JR365253",
-      "seen_at": "2026-11-23T17:33:40.986214+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-MTS_JR365253-1",
-      "seen_at": "2026-11-23T17:33:40.986538+00:00"
-    },
-    {
       "id": "greenhouse-figma-6265726004",
       "seen_at": "2026-11-23T18:03:12.568628+00:00"
     },
@@ -21651,10 +21619,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9",
       "seen_at": "2026-12-23T17:03:12.284583+00:00"
+    },
+    {
+      "id": "jobright-5cf7605c984d",
+      "seen_at": "2026-12-23T18:03:28.428876+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2bf8557906d2159fe479e4",
+      "seen_at": "2026-12-23T18:03:28.429179+00:00"
     }
   ],
-  "last_run": "2026-12-23T17:34:09.130953+00:00",
-  "total_notified": 16052,
+  "last_run": "2026-12-23T18:03:28.665551+00:00",
+  "total_notified": 16053,
   "channels": {
     "pm-jobs": [
       "zapply-a316ad3ad299",
@@ -22499,14 +22475,6 @@
       "url:https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9"
     ],
     "swe-ai-full-time": [
-      "zapply-e93b960fcaf0",
-      "url:https://zapply.jobs/l/d/workday-analogdevices-external-R269503",
-      "greenhouse-roblox-8395051",
-      "url:https://careers.roblox.com/jobs/8395051",
-      "amazon-10611508",
-      "url:https://www.amazon.jobs/en/jobs/10611508/software-development-engineer",
-      "workday-salesforce-JR365253",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-MTS_JR365253-1",
       "greenhouse-figma-6265726004",
       "url:https://boards.greenhouse.io/figma/jobs/6265726004",
       "greenhouse-togetherai-5302781007",
@@ -27083,7 +27051,9 @@
       "jobright-cdfa1c58875c",
       "url:https://jobright.ai/jobs/info/6b2b5dca1a265ccf836e7d2c",
       "jobright-29438a3dd2e9",
-      "url:https://jobright.ai/jobs/info/6b126488cb4e76ecee63f73a"
+      "url:https://jobright.ai/jobs/info/6b126488cb4e76ecee63f73a",
+      "jobright-5cf7605c984d",
+      "url:https://jobright.ai/jobs/info/6b2bf8557906d2159fe479e4"
     ]
   }
 }
