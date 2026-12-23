@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-figma-6265726004",
-      "seen_at": "2026-11-23T18:03:12.568628+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/figma/jobs/6265726004",
-      "seen_at": "2026-11-23T18:03:12.569116+00:00"
-    },
-    {
-      "id": "greenhouse-togetherai-5302781007",
-      "seen_at": "2026-11-23T18:03:12.569570+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
-      "seen_at": "2026-11-23T18:03:12.570015+00:00"
-    },
-    {
-      "id": "jobright-c2377e0fa3d3",
-      "seen_at": "2026-11-23T18:03:12.570417+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c",
-      "seen_at": "2026-11-23T18:03:12.570815+00:00"
-    },
-    {
-      "id": "jobright-2244f7f31609",
-      "seen_at": "2026-11-23T18:03:12.571239+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a93cbf73603630099199105",
-      "seen_at": "2026-11-23T18:03:12.571638+00:00"
-    },
-    {
-      "id": "jobright-ea8d6e979c3a",
-      "seen_at": "2026-11-23T18:03:12.572050+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0464c421f0a1e0c849a720",
-      "seen_at": "2026-11-23T18:03:12.572445+00:00"
-    },
-    {
-      "id": "amazon-10611635",
-      "seen_at": "2026-11-23T18:03:12.572856+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10611635/software-development-engineer-data",
-      "seen_at": "2026-11-23T18:03:12.573241+00:00"
-    },
-    {
       "id": "zapply-a316ad3ad299",
       "seen_at": "2026-11-23T18:33:20.808545+00:00"
     },
@@ -21629,7 +21581,7 @@
       "seen_at": "2026-12-23T18:03:28.429179+00:00"
     }
   ],
-  "last_run": "2026-12-23T18:03:28.665551+00:00",
+  "last_run": "2026-12-23T18:33:03.241170+00:00",
   "total_notified": 16053,
   "channels": {
     "pm-jobs": [
@@ -22475,18 +22427,6 @@
       "url:https://jobright.ai/jobs/info/6b2bebef7906d2159fe472c9"
     ],
     "swe-ai-full-time": [
-      "greenhouse-figma-6265726004",
-      "url:https://boards.greenhouse.io/figma/jobs/6265726004",
-      "greenhouse-togetherai-5302781007",
-      "url:https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
-      "jobright-c2377e0fa3d3",
-      "url:https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c",
-      "jobright-2244f7f31609",
-      "url:https://jobright.ai/jobs/info/6a93cbf73603630099199105",
-      "jobright-ea8d6e979c3a",
-      "url:https://jobright.ai/jobs/info/6b0464c421f0a1e0c849a720",
-      "amazon-10611635",
-      "url:https://www.amazon.jobs/en/jobs/10611635/software-development-engineer-data",
       "workday-capitalone-R1004353",
       "url:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Product-Management--GenAI-Platforms_R1004353-1",
       "jobright-9725b46a3209",
