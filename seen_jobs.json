@@ -21691,10 +21691,42 @@
     {
       "id": "url:https://job-boards.greenhouse.io/queracomputinginc/jobs/5519239008",
       "seen_at": "2026-12-23T15:33:14.352927+00:00"
+    },
+    {
+      "id": "greenhouse-lyft-8995808002",
+      "seen_at": "2026-12-23T16:03:51.140686+00:00"
+    },
+    {
+      "id": "url:https://app.careerpuck.com/job-board/lyft/job/8995808002",
+      "seen_at": "2026-12-23T16:03:51.141175+00:00"
+    },
+    {
+      "id": "greenhouse-lyft-8995781002",
+      "seen_at": "2026-12-23T16:03:51.141590+00:00"
+    },
+    {
+      "id": "url:https://app.careerpuck.com/job-board/lyft/job/8995781002",
+      "seen_at": "2026-12-23T16:03:51.141982+00:00"
+    },
+    {
+      "id": "applyguy-8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
+      "seen_at": "2026-12-23T16:03:51.142416+00:00"
+    },
+    {
+      "id": "url:https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524",
+      "seen_at": "2026-12-23T16:03:51.142764+00:00"
+    },
+    {
+      "id": "jobright-29438a3dd2e9",
+      "seen_at": "2026-12-23T16:03:56.365821+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b126488cb4e76ecee63f73a",
+      "seen_at": "2026-12-23T16:03:56.366298+00:00"
     }
   ],
-  "last_run": "2026-12-23T15:33:19.270240+00:00",
-  "total_notified": 16046,
+  "last_run": "2026-12-23T16:03:57.025289+00:00",
+  "total_notified": 16050,
   "channels": {
     "pm-jobs": [
       "zapply-c83b39eeb56c",
@@ -26271,7 +26303,13 @@
       "gradtracker-d9e00eee385d",
       "url:https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Legal-AI-Engineer_JR-0112700",
       "jobright-b8848d455bb7",
-      "url:https://jobright.ai/jobs/info/6b2bc0eda09435ffa576deb6"
+      "url:https://jobright.ai/jobs/info/6b2bc0eda09435ffa576deb6",
+      "greenhouse-lyft-8995808002",
+      "url:https://app.careerpuck.com/job-board/lyft/job/8995808002",
+      "greenhouse-lyft-8995781002",
+      "url:https://app.careerpuck.com/job-board/lyft/job/8995781002",
+      "applyguy-8f9e38f0-1cd8-478a-970a-ef88eb6d0ddc",
+      "url:https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524"
     ],
     "beauty-finance": [
       "jobright-cc0f5b12a2ac",
@@ -27133,7 +27171,9 @@
       "jobright-9f757bb1259c",
       "url:https://jobright.ai/jobs/info/6b2afe2cfa9450e2fd07dc6a",
       "jobright-cdfa1c58875c",
-      "url:https://jobright.ai/jobs/info/6b2b5dca1a265ccf836e7d2c"
+      "url:https://jobright.ai/jobs/info/6b2b5dca1a265ccf836e7d2c",
+      "jobright-29438a3dd2e9",
+      "url:https://jobright.ai/jobs/info/6b126488cb4e76ecee63f73a"
     ]
   }
 }
