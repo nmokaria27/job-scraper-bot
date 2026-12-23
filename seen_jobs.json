@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-532909453238",
-      "seen_at": "2026-11-23T13:03:33.165226+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae861af77c09cb3bd4bb2de",
-      "seen_at": "2026-11-23T13:03:33.165672+00:00"
-    },
-    {
-      "id": "jobright-554ddd4aa1e7",
-      "seen_at": "2026-11-23T13:03:33.165991+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae861c0a2a252e2194269bb",
-      "seen_at": "2026-11-23T13:03:33.166316+00:00"
-    },
-    {
       "id": "zapply-9be7dce2ce8a",
       "seen_at": "2026-11-23T14:03:18.733804+00:00"
     },
@@ -21741,7 +21725,7 @@
       "seen_at": "2026-12-23T11:03:32.570099+00:00"
     }
   ],
-  "last_run": "2026-12-23T13:03:34.312134+00:00",
+  "last_run": "2026-12-23T13:33:13.226249+00:00",
   "total_notified": 16043,
   "channels": {
     "pm-jobs": [
@@ -26328,10 +26312,6 @@
       "url:https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Legal-AI-Engineer_JR-0112700"
     ],
     "beauty-finance": [
-      "jobright-532909453238",
-      "url:https://jobright.ai/jobs/info/6ae861af77c09cb3bd4bb2de",
-      "jobright-554ddd4aa1e7",
-      "url:https://jobright.ai/jobs/info/6ae861c0a2a252e2194269bb",
       "jobright-e60d0206f770",
       "url:https://jobright.ai/jobs/info/6ae81eea77c09cb3bd4b9e0b",
       "jobright-cc0f5b12a2ac",
