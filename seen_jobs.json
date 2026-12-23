@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-d63df460dedc",
-      "seen_at": "2026-11-23T22:03:01.903663+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-troweprice-troweprice-82209",
-      "seen_at": "2026-11-23T22:03:01.904163+00:00"
-    },
-    {
-      "id": "jobright-3d1681b1d2c7",
-      "seen_at": "2026-11-23T22:03:01.904658+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b04a07d2d88b678f1177ea2",
-      "seen_at": "2026-11-23T22:03:01.905081+00:00"
-    },
-    {
       "id": "applyguy-65a80b58-8c9a-4f2e-82c1-473783fb1bf0",
       "seen_at": "2026-11-23T22:33:23.642278+00:00"
     },
@@ -21709,7 +21693,7 @@
       "seen_at": "2026-12-23T22:03:15.931403+00:00"
     }
   ],
-  "last_run": "2026-12-23T22:03:16.688766+00:00",
+  "last_run": "2026-12-23T22:11:02.854503+00:00",
   "total_notified": 16090,
   "channels": {
     "pm-jobs": [
@@ -22557,10 +22541,6 @@
       "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Engineering-Product-Manager-Hybrid_2026064"
     ],
     "swe-ai-full-time": [
-      "zapply-d63df460dedc",
-      "url:https://zapply.jobs/l/d/workday-troweprice-troweprice-82209",
-      "jobright-3d1681b1d2c7",
-      "url:https://jobright.ai/jobs/info/6b04a07d2d88b678f1177ea2",
       "applyguy-65a80b58-8c9a-4f2e-82c1-473783fb1bf0",
       "url:https://m1technology.com/careers",
       "amazon-10612224",
