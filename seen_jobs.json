@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-59fb19676509",
-      "seen_at": "2026-11-23T20:33:22.353223+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10611290/software-development-engineer-playback-insights-optimization",
-      "seen_at": "2026-11-23T20:33:22.353595+00:00"
-    },
-    {
-      "id": "gradtracker-ff81231b038e",
-      "seen_at": "2026-11-23T20:33:22.353941+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446718486357",
-      "seen_at": "2026-11-23T20:33:22.354251+00:00"
-    },
-    {
       "id": "ashby-perplexity-9e738c21-f2ab-49d7-b545-b519bb2cf8ae",
       "seen_at": "2026-11-23T21:03:15.935077+00:00"
     },
@@ -21659,10 +21643,66 @@
     {
       "id": "url:https://go.vansh.nyc/28j",
       "seen_at": "2026-12-23T20:33:10.188984+00:00"
+    },
+    {
+      "id": "jobright-143970f48ce2",
+      "seen_at": "2026-12-23T21:03:02.381630+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce",
+      "seen_at": "2026-12-23T21:03:02.381928+00:00"
+    },
+    {
+      "id": "jobright-f644412d3d04",
+      "seen_at": "2026-12-23T21:03:04.008405+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c24258933287d373382a5",
+      "seen_at": "2026-12-23T21:03:04.008708+00:00"
+    },
+    {
+      "id": "jobright-912951e68a1c",
+      "seen_at": "2026-12-23T21:03:04.008948+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d",
+      "seen_at": "2026-12-23T21:03:04.009176+00:00"
+    },
+    {
+      "id": "jobright-39dabdefc790",
+      "seen_at": "2026-12-23T21:03:04.009381+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb",
+      "seen_at": "2026-12-23T21:03:04.009569+00:00"
+    },
+    {
+      "id": "jobright-1df60428c81b",
+      "seen_at": "2026-12-23T21:03:04.009754+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c1e0d7906d2159fe48f82",
+      "seen_at": "2026-12-23T21:03:04.009930+00:00"
+    },
+    {
+      "id": "jobright-3af2017db381",
+      "seen_at": "2026-12-23T21:03:04.010116+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c24188933287d3733829e",
+      "seen_at": "2026-12-23T21:03:04.010289+00:00"
+    },
+    {
+      "id": "jobright-f1bb5d8924b9",
+      "seen_at": "2026-12-23T21:03:07.814163+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c183d3e6a59afa76cb79c",
+      "seen_at": "2026-12-23T21:03:07.814432+00:00"
     }
   ],
-  "last_run": "2026-12-23T20:33:12.846234+00:00",
-  "total_notified": 16078,
+  "last_run": "2026-12-23T21:03:08.169057+00:00",
+  "total_notified": 16085,
   "channels": {
     "pm-jobs": [
       "zapply-737edb59795a",
@@ -22500,13 +22540,11 @@
       "zapply-11397067fdc2",
       "url:https://jobs.smartrecruiters.com/NBCUniversal3/744000168798949",
       "jobright-8faf3bec5d90",
-      "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df"
+      "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df",
+      "jobright-143970f48ce2",
+      "url:https://jobright.ai/jobs/info/6b2c1a81c59bb841665fb7ce"
     ],
     "swe-ai-full-time": [
-      "gradtracker-59fb19676509",
-      "url:https://www.amazon.jobs/en/jobs/10611290/software-development-engineer-playback-insights-optimization",
-      "gradtracker-ff81231b038e",
-      "url:https://careers.qualcomm.com/careers/job/446718486357",
       "ashby-perplexity-9e738c21-f2ab-49d7-b545-b519bb2cf8ae",
       "url:https://jobs.ashbyhq.com/Perplexity/9e738c21-f2ab-49d7-b545-b519bb2cf8ae",
       "simplify-c041546c-df4d-4126-9f68-7adf4232e660",
@@ -26231,7 +26269,17 @@
       "simplify-c92b03ed-74a4-4dfa-8a11-a94115e1a90a",
       "url:https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
       "simplify-51f11741-097e-4689-8c33-6ff53b1b29b6",
-      "url:https://go.vansh.nyc/28j"
+      "url:https://go.vansh.nyc/28j",
+      "jobright-f644412d3d04",
+      "url:https://jobright.ai/jobs/info/6b2c24258933287d373382a5",
+      "jobright-912951e68a1c",
+      "url:https://jobright.ai/jobs/info/6af4ae6f9144106c56a2080d",
+      "jobright-39dabdefc790",
+      "url:https://jobright.ai/jobs/info/6b2c1c008933287d37337bdb",
+      "jobright-1df60428c81b",
+      "url:https://jobright.ai/jobs/info/6b2c1e0d7906d2159fe48f82",
+      "jobright-3af2017db381",
+      "url:https://jobright.ai/jobs/info/6b2c24188933287d3733829e"
     ],
     "beauty-finance": [
       "jobright-35149b119585",
@@ -27091,7 +27139,9 @@
       "jobright-72f387a82933",
       "url:https://jobright.ai/jobs/info/6b2af32182ee6486b0b54c5a",
       "jobright-3f4c1b68f600",
-      "url:https://jobright.ai/jobs/info/6b2bf9913e6a59afa76ca789"
+      "url:https://jobright.ai/jobs/info/6b2bf9913e6a59afa76ca789",
+      "jobright-f1bb5d8924b9",
+      "url:https://jobright.ai/jobs/info/6b2c183d3e6a59afa76cb79c"
     ]
   }
 }
