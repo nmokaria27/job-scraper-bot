@@ -21691,10 +21691,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6ad4c05183ada13a9da0cc44",
       "seen_at": "2026-12-23T22:03:15.931403+00:00"
+    },
+    {
+      "id": "zapply-b1f718461728",
+      "seen_at": "2026-12-23T22:32:56.841804+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/116992028616598214",
+      "seen_at": "2026-12-23T22:32:56.842158+00:00"
+    },
+    {
+      "id": "zapply-de241a8cc395",
+      "seen_at": "2026-12-23T22:32:58.901662+00:00"
+    },
+    {
+      "id": "url:https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering---Development--Off_R-802570-1",
+      "seen_at": "2026-12-23T22:32:58.902103+00:00"
     }
   ],
-  "last_run": "2026-12-23T22:11:02.854503+00:00",
-  "total_notified": 16090,
+  "last_run": "2026-12-23T22:33:01.980271+00:00",
+  "total_notified": 16092,
   "channels": {
     "pm-jobs": [
       "zapply-737edb59795a",
@@ -22538,7 +22554,9 @@
       "zapply-22ed50aab4d5",
       "url:https://jj.wd5.myworkdayjobs.com/jj/job/Danvers-Massachusetts-United-States-of-America/Global-Product-Manager_R-111834-1",
       "zapply-775d84542132",
-      "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Engineering-Product-Manager-Hybrid_2026064"
+      "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Engineering-Product-Manager-Hybrid_2026064",
+      "zapply-b1f718461728",
+      "url:https://www.google.com/about/careers/applications/jobs/results/116992028616598214"
     ],
     "swe-ai-full-time": [
       "applyguy-65a80b58-8c9a-4f2e-82c1-473783fb1bf0",
@@ -26267,7 +26285,9 @@
       "jobright-b09dd471a279",
       "url:https://jobright.ai/jobs/info/6b2c2f0ba09435ffa577116d",
       "jobright-e5e46c70f853",
-      "url:https://jobright.ai/jobs/info/6b2c2c0b3e6a59afa76cc2d5"
+      "url:https://jobright.ai/jobs/info/6b2c2c0b3e6a59afa76cc2d5",
+      "zapply-de241a8cc395",
+      "url:https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering---Development--Off_R-802570-1"
     ],
     "beauty-finance": [
       "jobright-35149b119585",
