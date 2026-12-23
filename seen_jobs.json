@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-ae90690e8915",
-      "seen_at": "2026-11-23T20:03:15.237648+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a93639ec12c90443efcc07d",
-      "seen_at": "2026-11-23T20:03:15.238244+00:00"
-    },
-    {
-      "id": "jobright-a5d13876b973",
-      "seen_at": "2026-11-23T20:03:15.238673+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0487d5526905eb2bcf7f60",
-      "seen_at": "2026-11-23T20:03:15.239072+00:00"
-    },
-    {
-      "id": "jobright-a35ea3a144de",
-      "seen_at": "2026-11-23T20:03:17.685761+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b048426a72582cade08e4e5",
-      "seen_at": "2026-11-23T20:03:17.686209+00:00"
-    },
-    {
       "id": "gradtracker-59fb19676509",
       "seen_at": "2026-11-23T20:33:22.353223+00:00"
     },
@@ -21619,10 +21595,74 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c0f18b9c5ea21ace0ab31",
       "seen_at": "2026-12-23T20:03:27.779391+00:00"
+    },
+    {
+      "id": "simplify-326049be-dc2b-4beb-b3cb-036323cd6315",
+      "seen_at": "2026-12-23T20:33:10.185318+00:00"
+    },
+    {
+      "id": "url:https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply",
+      "seen_at": "2026-12-23T20:33:10.185757+00:00"
+    },
+    {
+      "id": "simplify-b7315ddd-8f5d-4b4c-94a3-a91255f1ca7a",
+      "seen_at": "2026-12-23T20:33:10.186053+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/28k",
+      "seen_at": "2026-12-23T20:33:10.186314+00:00"
+    },
+    {
+      "id": "simplify-21513e3f-678b-43e5-bd4e-39383e77b871",
+      "seen_at": "2026-12-23T20:33:10.186568+00:00"
+    },
+    {
+      "id": "url:https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply",
+      "seen_at": "2026-12-23T20:33:10.186794+00:00"
+    },
+    {
+      "id": "simplify-18708b91-8b32-4f78-889c-308cda1b2178",
+      "seen_at": "2026-12-23T20:33:10.187010+00:00"
+    },
+    {
+      "id": "url:https://boards.greenhouse.io/embed/job_app",
+      "seen_at": "2026-12-23T20:33:10.187248+00:00"
+    },
+    {
+      "id": "simplify-79f73be8-7fc0-447f-92c4-a1cd19025aa5",
+      "seen_at": "2026-12-23T20:33:10.187496+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/28l",
+      "seen_at": "2026-12-23T20:33:10.187707+00:00"
+    },
+    {
+      "id": "simplify-b5ee9f15-8ce7-4778-87fd-0e91c41303a1",
+      "seen_at": "2026-12-23T20:33:10.187917+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+      "seen_at": "2026-12-23T20:33:10.188125+00:00"
+    },
+    {
+      "id": "simplify-c92b03ed-74a4-4dfa-8a11-a94115e1a90a",
+      "seen_at": "2026-12-23T20:33:10.188351+00:00"
+    },
+    {
+      "id": "url:https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+      "seen_at": "2026-12-23T20:33:10.188574+00:00"
+    },
+    {
+      "id": "simplify-51f11741-097e-4689-8c33-6ff53b1b29b6",
+      "seen_at": "2026-12-23T20:33:10.188778+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/28j",
+      "seen_at": "2026-12-23T20:33:10.188984+00:00"
     }
   ],
-  "last_run": "2026-12-23T20:03:31.246996+00:00",
-  "total_notified": 16070,
+  "last_run": "2026-12-23T20:33:12.846234+00:00",
+  "total_notified": 16078,
   "channels": {
     "pm-jobs": [
       "zapply-737edb59795a",
@@ -22463,10 +22503,6 @@
       "url:https://jobright.ai/jobs/info/6a7e7e470cd4a070325805df"
     ],
     "swe-ai-full-time": [
-      "jobright-ae90690e8915",
-      "url:https://jobright.ai/jobs/info/6a93639ec12c90443efcc07d",
-      "jobright-a5d13876b973",
-      "url:https://jobright.ai/jobs/info/6b0487d5526905eb2bcf7f60",
       "gradtracker-59fb19676509",
       "url:https://www.amazon.jobs/en/jobs/10611290/software-development-engineer-playback-insights-optimization",
       "gradtracker-ff81231b038e",
@@ -26179,11 +26215,25 @@
       "jobright-990d0f372ad6",
       "url:https://jobright.ai/jobs/info/6b2c1117a09435ffa576ff22",
       "jobright-010ce57c4b2b",
-      "url:https://jobright.ai/jobs/info/6b2c0f18b9c5ea21ace0ab31"
+      "url:https://jobright.ai/jobs/info/6b2c0f18b9c5ea21ace0ab31",
+      "simplify-326049be-dc2b-4beb-b3cb-036323cd6315",
+      "url:https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply",
+      "simplify-b7315ddd-8f5d-4b4c-94a3-a91255f1ca7a",
+      "url:https://go.vansh.nyc/28k",
+      "simplify-21513e3f-678b-43e5-bd4e-39383e77b871",
+      "url:https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply",
+      "simplify-18708b91-8b32-4f78-889c-308cda1b2178",
+      "url:https://boards.greenhouse.io/embed/job_app",
+      "simplify-79f73be8-7fc0-447f-92c4-a1cd19025aa5",
+      "url:https://go.vansh.nyc/28l",
+      "simplify-b5ee9f15-8ce7-4778-87fd-0e91c41303a1",
+      "url:https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+      "simplify-c92b03ed-74a4-4dfa-8a11-a94115e1a90a",
+      "url:https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+      "simplify-51f11741-097e-4689-8c33-6ff53b1b29b6",
+      "url:https://go.vansh.nyc/28j"
     ],
     "beauty-finance": [
-      "jobright-a35ea3a144de",
-      "url:https://jobright.ai/jobs/info/6b048426a72582cade08e4e5",
       "jobright-35149b119585",
       "url:https://jobright.ai/jobs/info/6a4819635d7b097d2df39390",
       "jobright-7289da56a39e",
