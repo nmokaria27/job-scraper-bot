@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-96d5032c-7603-4116-af57-e676879a678e",
-      "seen_at": "2026-11-24T03:33:01.747147+00:00"
-    },
-    {
-      "id": "url:https://x.company/careers/8959513002",
-      "seen_at": "2026-11-24T03:33:01.747719+00:00"
-    },
-    {
       "id": "jobright-122179ccd86c",
       "seen_at": "2026-11-24T04:03:11.246311+00:00"
     },
@@ -21715,10 +21707,50 @@
     {
       "id": "url:https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844",
       "seen_at": "2026-12-24T02:57:38.932879+00:00"
+    },
+    {
+      "id": "jobright-16bd9800336a",
+      "seen_at": "2026-12-24T04:03:18.948416+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c7c227906d2159fe4b537",
+      "seen_at": "2026-12-24T04:03:18.948892+00:00"
+    },
+    {
+      "id": "jobright-4b92b8292682",
+      "seen_at": "2026-12-24T04:03:18.949241+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c7c1ac59bb841665fe0ac",
+      "seen_at": "2026-12-24T04:03:18.949598+00:00"
+    },
+    {
+      "id": "jobright-34b750b0e71a",
+      "seen_at": "2026-12-24T04:03:18.949930+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c7c16c59bb841665fe0ab",
+      "seen_at": "2026-12-24T04:03:18.950244+00:00"
+    },
+    {
+      "id": "jobright-0295c3ddfd47",
+      "seen_at": "2026-12-24T04:03:18.950570+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c79b67906d2159fe4b4e8",
+      "seen_at": "2026-12-24T04:03:18.950879+00:00"
+    },
+    {
+      "id": "jobright-bc50c6855e30",
+      "seen_at": "2026-12-24T04:03:18.951192+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c7dea8933287d3733a48b",
+      "seen_at": "2026-12-24T04:03:18.951506+00:00"
     }
   ],
-  "last_run": "2026-12-24T03:33:02.247705+00:00",
-  "total_notified": 16115,
+  "last_run": "2026-12-24T04:03:19.191466+00:00",
+  "total_notified": 16120,
   "channels": {
     "pm-jobs": [
       "zapply-d66ba070f7f0",
@@ -22567,8 +22599,6 @@
       "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867"
     ],
     "swe-ai-full-time": [
-      "simplify-96d5032c-7603-4116-af57-e676879a678e",
-      "url:https://x.company/careers/8959513002",
       "jobright-122179ccd86c",
       "url:https://jobright.ai/jobs/info/6a95e03ecabc9f6703e1a824",
       "simplify-2324a810-93c9-490d-bf45-95f28f9dda1f",
@@ -27161,7 +27191,17 @@
       "jobright-7def0767b207",
       "url:https://jobright.ai/jobs/info/6b2c43b17906d2159fe4a02d",
       "jobright-37108f38fa4a",
-      "url:https://jobright.ai/jobs/info/6b2c525b8933287d373397d2"
+      "url:https://jobright.ai/jobs/info/6b2c525b8933287d373397d2",
+      "jobright-16bd9800336a",
+      "url:https://jobright.ai/jobs/info/6b2c7c227906d2159fe4b537",
+      "jobright-4b92b8292682",
+      "url:https://jobright.ai/jobs/info/6b2c7c1ac59bb841665fe0ac",
+      "jobright-34b750b0e71a",
+      "url:https://jobright.ai/jobs/info/6b2c7c16c59bb841665fe0ab",
+      "jobright-0295c3ddfd47",
+      "url:https://jobright.ai/jobs/info/6b2c79b67906d2159fe4b4e8",
+      "jobright-bc50c6855e30",
+      "url:https://jobright.ai/jobs/info/6b2c7dea8933287d3733a48b"
     ]
   }
 }
