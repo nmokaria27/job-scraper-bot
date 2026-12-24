@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-9a40622069f7",
-      "seen_at": "2026-11-24T23:03:10.507085+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05fb750e7eacd1ea6450ca",
-      "seen_at": "2026-11-24T23:03:10.507514+00:00"
-    },
-    {
-      "id": "greenhouse-robinhood-8355591",
-      "seen_at": "2026-11-24T23:03:12.684890+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8355591",
-      "seen_at": "2026-11-24T23:03:12.685520+00:00"
-    },
-    {
-      "id": "jobright-dd1f1dcdd47d",
-      "seen_at": "2026-11-24T23:03:12.686035+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0601db71c8f4e3660eab6c",
-      "seen_at": "2026-11-24T23:03:12.686493+00:00"
-    },
-    {
-      "id": "jobright-9fb476fc0519",
-      "seen_at": "2026-11-24T23:03:12.686955+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05fb9b0e7eacd1ea6450d9",
-      "seen_at": "2026-11-24T23:03:12.687396+00:00"
-    },
-    {
       "id": "ashby-baseten-cfc186d9-261a-46c6-87a9-fb001edf57e1",
       "seen_at": "2026-11-24T23:32:55.608414+00:00"
     },
@@ -21373,12 +21341,10 @@
       "seen_at": "2026-12-24T22:32:49.930842+00:00"
     }
   ],
-  "last_run": "2026-12-24T23:03:37.829269+00:00",
+  "last_run": "2026-12-24T23:33:00.059913+00:00",
   "total_notified": 16167,
   "channels": {
     "pm-jobs": [
-      "jobright-9a40622069f7",
-      "url:https://jobright.ai/jobs/info/6b05fb750e7eacd1ea6450ca",
       "zapply-245096846f7f",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030526",
       "jobright-7e62162043b0",
@@ -22217,12 +22183,6 @@
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "greenhouse-robinhood-8355591",
-      "url:https://boards.greenhouse.io/robinhood/jobs/8355591",
-      "jobright-dd1f1dcdd47d",
-      "url:https://jobright.ai/jobs/info/6b0601db71c8f4e3660eab6c",
-      "jobright-9fb476fc0519",
-      "url:https://jobright.ai/jobs/info/6b05fb9b0e7eacd1ea6450d9",
       "ashby-baseten-cfc186d9-261a-46c6-87a9-fb001edf57e1",
       "url:https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
       "ashby-baseten-a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
