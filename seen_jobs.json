@@ -21395,10 +21395,18 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2d831d01d02c0be7f12eb2",
       "seen_at": "2026-12-24T22:03:06.892189+00:00"
+    },
+    {
+      "id": "applyguy-e67c6203-f828-4a08-9f42-76262a42816b",
+      "seen_at": "2026-12-24T22:32:49.930515+00:00"
+    },
+    {
+      "id": "url:https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3",
+      "seen_at": "2026-12-24T22:32:49.930842+00:00"
     }
   ],
-  "last_run": "2026-12-24T22:12:24.585029+00:00",
-  "total_notified": 16166,
+  "last_run": "2026-12-24T22:32:52.637347+00:00",
+  "total_notified": 16167,
   "channels": {
     "pm-jobs": [
       "zapply-42006e693e12",
@@ -25915,7 +25923,9 @@
       "jobright-7f1801cb8086",
       "url:https://jobright.ai/jobs/info/6af47a329144106c56a1e672",
       "jobright-0225087bce27",
-      "url:https://jobright.ai/jobs/info/6b2d831d01d02c0be7f12eb2"
+      "url:https://jobright.ai/jobs/info/6b2d831d01d02c0be7f12eb2",
+      "applyguy-e67c6203-f828-4a08-9f42-76262a42816b",
+      "url:https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3"
     ],
     "beauty-finance": [
       "amazon-10613551",
