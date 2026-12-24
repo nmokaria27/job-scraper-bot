@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-122179ccd86c",
-      "seen_at": "2026-11-24T04:03:11.246311+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a95e03ecabc9f6703e1a824",
-      "seen_at": "2026-11-24T04:03:11.246820+00:00"
-    },
-    {
       "id": "zapply-d66ba070f7f0",
       "seen_at": "2026-11-24T11:03:23.700444+00:00"
     },
@@ -21749,7 +21741,7 @@
       "seen_at": "2026-12-24T04:03:18.951506+00:00"
     }
   ],
-  "last_run": "2026-12-24T04:03:19.191466+00:00",
+  "last_run": "2026-12-24T04:33:02.336183+00:00",
   "total_notified": 16120,
   "channels": {
     "pm-jobs": [
@@ -22599,8 +22591,6 @@
       "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867"
     ],
     "swe-ai-full-time": [
-      "jobright-122179ccd86c",
-      "url:https://jobright.ai/jobs/info/6a95e03ecabc9f6703e1a824",
       "simplify-2324a810-93c9-490d-bf45-95f28f9dda1f",
       "url:https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply",
       "simplify-63544628-eb67-4de6-ba3c-597d09cbf355",
