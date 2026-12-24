@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-fbefa51b-8b58-4bd0-81c0-6eee36d64ce9",
-      "seen_at": "2026-11-24T19:03:24.902117+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Io",
-      "seen_at": "2026-11-24T19:03:24.902499+00:00"
-    },
-    {
-      "id": "zapply-204ac9b5f7ad",
-      "seen_at": "2026-11-24T19:03:24.902849+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/amd-93258",
-      "seen_at": "2026-11-24T19:03:24.903160+00:00"
-    },
-    {
-      "id": "jobright-92390b7eb297",
-      "seen_at": "2026-11-24T19:03:24.903456+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05c1990a025d0ca4ff5215",
-      "seen_at": "2026-11-24T19:03:24.903754+00:00"
-    },
-    {
-      "id": "jobright-7b792de7d715",
-      "seen_at": "2026-11-24T19:03:24.904037+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05c16fd43f730eab595cd1",
-      "seen_at": "2026-11-24T19:03:24.904315+00:00"
-    },
-    {
-      "id": "jobright-0c64d9e2c55d",
-      "seen_at": "2026-11-24T19:03:24.904615+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05bea263d280053ef847c1",
-      "seen_at": "2026-11-24T19:03:24.904898+00:00"
-    },
-    {
-      "id": "jobright-5c5b0c9b3608",
-      "seen_at": "2026-11-24T19:03:24.905172+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a",
-      "seen_at": "2026-11-24T19:03:24.905437+00:00"
-    },
-    {
-      "id": "amazon-10612974",
-      "seen_at": "2026-11-24T19:03:24.905744+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team",
-      "seen_at": "2026-11-24T19:03:24.906005+00:00"
-    },
-    {
-      "id": "jobright-0927cef062e3",
-      "seen_at": "2026-11-24T19:03:28.732434+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05c1a90a025d0ca4ff5224",
-      "seen_at": "2026-11-24T19:03:28.732828+00:00"
-    },
-    {
-      "id": "jobright-a5ac3f232d1c",
-      "seen_at": "2026-11-24T19:03:28.733133+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05c2f563d280053ef84bed",
-      "seen_at": "2026-11-24T19:03:28.733404+00:00"
-    },
-    {
       "id": "zapply-8a26f94fcc34",
       "seen_at": "2026-11-24T20:03:18.300882+00:00"
     },
@@ -21563,10 +21491,26 @@
     {
       "id": "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1",
       "seen_at": "2026-12-24T18:33:08.930628+00:00"
+    },
+    {
+      "id": "amazon-10637561",
+      "seen_at": "2026-12-24T19:32:54.963747+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+      "seen_at": "2026-12-24T19:32:54.964082+00:00"
+    },
+    {
+      "id": "jobright-5c5b0c9b3608",
+      "seen_at": "2026-12-24T19:32:54.964391+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a",
+      "seen_at": "2026-12-24T19:32:54.964648+00:00"
     }
   ],
-  "last_run": "2026-12-24T19:03:12.990540+00:00",
-  "total_notified": 16151,
+  "last_run": "2026-12-24T19:32:57.587393+00:00",
+  "total_notified": 16153,
   "channels": {
     "pm-jobs": [
       "zapply-8a26f94fcc34",
@@ -22417,20 +22361,6 @@
       "url:https://jobright.ai/jobs/info/6abac06b7220f52e62ae8090"
     ],
     "swe-ai-full-time": [
-      "simplify-fbefa51b-8b58-4bd0-81c0-6eee36d64ce9",
-      "url:https://go.vansh.nyc/1Io",
-      "zapply-204ac9b5f7ad",
-      "url:https://zapply.jobs/l/d/amd-93258",
-      "jobright-92390b7eb297",
-      "url:https://jobright.ai/jobs/info/6b05c1990a025d0ca4ff5215",
-      "jobright-7b792de7d715",
-      "url:https://jobright.ai/jobs/info/6b05c16fd43f730eab595cd1",
-      "jobright-0c64d9e2c55d",
-      "url:https://jobright.ai/jobs/info/6b05bea263d280053ef847c1",
-      "jobright-5c5b0c9b3608",
-      "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a",
-      "amazon-10612974",
-      "url:https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team",
       "greenhouse-rubrik-8314058",
       "url:https://www.rubrik.com/company/careers/departments/job.8314058",
       "jobright-016b65ef978e",
@@ -26115,13 +26045,13 @@
       "jobright-33eec196c954",
       "url:https://jobright.ai/jobs/info/6a72950802d93145bf895468",
       "zapply-24b917a4086b",
-      "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1"
+      "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1",
+      "amazon-10637561",
+      "url:https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+      "jobright-5c5b0c9b3608",
+      "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a"
     ],
     "beauty-finance": [
-      "jobright-0927cef062e3",
-      "url:https://jobright.ai/jobs/info/6b05c1a90a025d0ca4ff5224",
-      "jobright-a5ac3f232d1c",
-      "url:https://jobright.ai/jobs/info/6b05c2f563d280053ef84bed",
       "jobright-86035108047a",
       "url:https://jobright.ai/jobs/info/6b05dd54707ad7f35053b6a7",
       "jobright-caf9765be0c5",
