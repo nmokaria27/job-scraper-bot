@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-8a26f94fcc34",
-      "seen_at": "2026-11-24T20:03:18.300882+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030019",
-      "seen_at": "2026-11-24T20:03:18.301370+00:00"
-    },
-    {
-      "id": "greenhouse-rubrik-8314058",
-      "seen_at": "2026-11-24T20:03:20.153329+00:00"
-    },
-    {
-      "id": "url:https://www.rubrik.com/company/careers/departments/job.8314058",
-      "seen_at": "2026-11-24T20:03:20.153893+00:00"
-    },
-    {
-      "id": "jobright-016b65ef978e",
-      "seen_at": "2026-11-24T20:03:20.154301+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05d7372cb8a4d8561c7326",
-      "seen_at": "2026-11-24T20:03:20.154670+00:00"
-    },
-    {
-      "id": "jobright-5be86340cf29",
-      "seen_at": "2026-11-24T20:03:20.155042+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05d6cc2cb8a4d8561c729c",
-      "seen_at": "2026-11-24T20:03:20.155418+00:00"
-    },
-    {
-      "id": "jobright-b1c973edf1c5",
-      "seen_at": "2026-11-24T20:03:20.155778+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05d3852835ccc63ff55226",
-      "seen_at": "2026-11-24T20:03:20.156143+00:00"
-    },
-    {
-      "id": "jobright-5dfeb43c137a",
-      "seen_at": "2026-11-24T20:03:20.156501+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05ce9d2cb8a4d8561c6f0a",
-      "seen_at": "2026-11-24T20:03:20.156843+00:00"
-    },
-    {
-      "id": "jobright-32f8a40136da",
-      "seen_at": "2026-11-24T20:03:20.157215+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aed790ec3da5933b8137341",
-      "seen_at": "2026-11-24T20:03:20.157556+00:00"
-    },
-    {
-      "id": "gradtracker-ab7565d473dd",
-      "seen_at": "2026-11-24T20:03:20.157927+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10612772/data-engineer-flex-analytics",
-      "seen_at": "2026-11-24T20:03:20.158290+00:00"
-    },
-    {
       "id": "zapply-c598fbbbebd4",
       "seen_at": "2026-11-24T20:33:13.681044+00:00"
     },
@@ -21539,14 +21475,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af31a754ac248020e8cdd2c",
       "seen_at": "2026-12-24T20:03:35.961422+00:00"
+    },
+    {
+      "id": "simplify-f6654a77-b51c-496f-b98b-f9864688b6a7",
+      "seen_at": "2026-12-24T20:33:05.220574+00:00"
+    },
+    {
+      "id": "url:https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+      "seen_at": "2026-12-24T20:33:05.220932+00:00"
+    },
+    {
+      "id": "simplify-42a06841-fb86-40b0-8e14-39d18fd989ca",
+      "seen_at": "2026-12-24T20:33:05.221223+00:00"
+    },
+    {
+      "id": "url:https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200",
+      "seen_at": "2026-12-24T20:33:05.221481+00:00"
+    },
+    {
+      "id": "simplify-b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
+      "seen_at": "2026-12-24T20:33:05.221742+00:00"
+    },
+    {
+      "id": "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2",
+      "seen_at": "2026-12-24T20:33:05.221975+00:00"
     }
   ],
-  "last_run": "2026-12-24T20:03:36.261032+00:00",
-  "total_notified": 16157,
+  "last_run": "2026-12-24T20:33:07.189815+00:00",
+  "total_notified": 16160,
   "channels": {
     "pm-jobs": [
-      "zapply-8a26f94fcc34",
-      "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030019",
       "zapply-c598fbbbebd4",
       "url:https://zapply.jobs/l/d/workday-fis-searchjobs-JR0311043",
       "jobright-b83c4d9c0fc3",
@@ -22393,20 +22351,6 @@
       "url:https://jobright.ai/jobs/info/6abac06b7220f52e62ae8090"
     ],
     "swe-ai-full-time": [
-      "greenhouse-rubrik-8314058",
-      "url:https://www.rubrik.com/company/careers/departments/job.8314058",
-      "jobright-016b65ef978e",
-      "url:https://jobright.ai/jobs/info/6b05d7372cb8a4d8561c7326",
-      "jobright-5be86340cf29",
-      "url:https://jobright.ai/jobs/info/6b05d6cc2cb8a4d8561c729c",
-      "jobright-b1c973edf1c5",
-      "url:https://jobright.ai/jobs/info/6b05d3852835ccc63ff55226",
-      "jobright-5dfeb43c137a",
-      "url:https://jobright.ai/jobs/info/6b05ce9d2cb8a4d8561c6f0a",
-      "jobright-32f8a40136da",
-      "url:https://jobright.ai/jobs/info/6aed790ec3da5933b8137341",
-      "gradtracker-ab7565d473dd",
-      "url:https://www.amazon.jobs/en/jobs/10612772/data-engineer-flex-analytics",
       "zapply-ebcb8ed8f30e",
       "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621753",
       "applyguy-3606080c-a67c-46a7-b805-23bbc0414d76",
@@ -26085,7 +26029,13 @@
       "simplify-8482c110-98f3-4730-88a3-96768eb6e228",
       "url:https://go.vansh.nyc/28W",
       "jobright-30f8fd39e9c7",
-      "url:https://jobright.ai/jobs/info/6b008d7189d8ca1e8495733c"
+      "url:https://jobright.ai/jobs/info/6b008d7189d8ca1e8495733c",
+      "simplify-f6654a77-b51c-496f-b98b-f9864688b6a7",
+      "url:https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+      "simplify-42a06841-fb86-40b0-8e14-39d18fd989ca",
+      "url:https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200",
+      "simplify-b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
+      "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2"
     ],
     "beauty-finance": [
       "jobright-86035108047a",
