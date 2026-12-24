@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-073d21ae095b",
-      "seen_at": "2026-11-24T02:03:14.159822+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10612303/software-development-engineer-data-communications-tech",
-      "seen_at": "2026-11-24T02:03:14.160362+00:00"
-    },
-    {
-      "id": "gradtracker-ac147164d026",
-      "seen_at": "2026-11-24T02:03:14.160826+00:00"
-    },
-    {
-      "id": "url:https://careers.qualcomm.com/careers/job/446721051165",
-      "seen_at": "2026-11-24T02:03:14.161240+00:00"
-    },
-    {
       "id": "simplify-96d5032c-7603-4116-af57-e676879a678e",
       "seen_at": "2026-11-24T03:33:01.747147+00:00"
     },
@@ -21707,10 +21691,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c608ac59bb841665fd7e3",
       "seen_at": "2026-12-24T02:02:55.829623+00:00"
+    },
+    {
+      "id": "amazon-10637150",
+      "seen_at": "2026-12-24T02:33:14.399837+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform",
+      "seen_at": "2026-12-24T02:33:14.400137+00:00"
+    },
+    {
+      "id": "amazon-10637096",
+      "seen_at": "2026-12-24T02:33:14.400375+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations",
+      "seen_at": "2026-12-24T02:33:14.400605+00:00"
     }
   ],
-  "last_run": "2026-12-24T02:02:57.825971+00:00",
-  "total_notified": 16112,
+  "last_run": "2026-12-24T02:33:18.706188+00:00",
+  "total_notified": 16114,
   "channels": {
     "pm-jobs": [
       "zapply-d66ba070f7f0",
@@ -22559,10 +22559,6 @@
       "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867"
     ],
     "swe-ai-full-time": [
-      "gradtracker-073d21ae095b",
-      "url:https://www.amazon.jobs/en/jobs/10612303/software-development-engineer-data-communications-tech",
-      "gradtracker-ac147164d026",
-      "url:https://careers.qualcomm.com/careers/job/446721051165",
       "simplify-96d5032c-7603-4116-af57-e676879a678e",
       "url:https://x.company/careers/8959513002",
       "jobright-122179ccd86c",
@@ -26265,7 +26261,11 @@
       "amazon-10637137",
       "url:https://www.amazon.jobs/en/jobs/10637137/member-of-technical-staff-science-frontier-ai-robotics-far",
       "jobright-62c5ef2e0006",
-      "url:https://jobright.ai/jobs/info/6b2c608ac59bb841665fd7e3"
+      "url:https://jobright.ai/jobs/info/6b2c608ac59bb841665fd7e3",
+      "amazon-10637150",
+      "url:https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform",
+      "amazon-10637096",
+      "url:https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations"
     ],
     "beauty-finance": [
       "jobright-35149b119585",
