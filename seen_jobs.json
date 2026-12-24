@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-ffbe440463b3",
-      "seen_at": "2026-11-24T17:03:31.617250+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-129148",
-      "seen_at": "2026-11-24T17:03:31.617847+00:00"
-    },
-    {
-      "id": "zapply-f4487ea8fde5",
-      "seen_at": "2026-11-24T17:03:31.618273+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/sr-Intuitive-744000163502445",
-      "seen_at": "2026-11-24T17:03:31.618694+00:00"
-    },
-    {
-      "id": "jobright-64e72fe2b623",
-      "seen_at": "2026-11-24T17:03:33.490578+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a4ffe7e1544d7246c0d73f9",
-      "seen_at": "2026-11-24T17:03:33.491153+00:00"
-    },
-    {
-      "id": "workday-salesforce-JR361861",
-      "seen_at": "2026-11-24T17:03:33.491734+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineer--MTS---Frontier-Strike--EntSecTech-_JR361861",
-      "seen_at": "2026-11-24T17:03:33.492178+00:00"
-    },
-    {
-      "id": "zapply-0092941b9e82",
-      "seen_at": "2026-11-24T17:03:37.248573+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-cibc-search-2613909",
-      "seen_at": "2026-11-24T17:03:37.249073+00:00"
-    },
-    {
       "id": "greenhouse-drweng-8414528",
       "seen_at": "2026-11-24T17:33:15.121536+00:00"
     },
@@ -21621,14 +21581,10 @@
       "seen_at": "2026-12-24T17:03:11.692607+00:00"
     }
   ],
-  "last_run": "2026-12-24T17:03:14.602957+00:00",
+  "last_run": "2026-12-24T17:27:53.667449+00:00",
   "total_notified": 16148,
   "channels": {
     "pm-jobs": [
-      "zapply-ffbe440463b3",
-      "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-129148",
-      "zapply-f4487ea8fde5",
-      "url:https://zapply.jobs/l/d/sr-Intuitive-744000163502445",
       "zapply-e1b50b50d195",
       "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R69426",
       "zapply-8a26f94fcc34",
@@ -22477,10 +22433,6 @@
       "url:https://jobright.ai/jobs/info/6b2d25681ed0bb05350704f5"
     ],
     "swe-ai-full-time": [
-      "jobright-64e72fe2b623",
-      "url:https://jobright.ai/jobs/info/6a4ffe7e1544d7246c0d73f9",
-      "workday-salesforce-JR361861",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineer--MTS---Frontier-Strike--EntSecTech-_JR361861",
       "greenhouse-drweng-8414528",
       "url:https://job-boards.greenhouse.io/drweng/jobs/8414528",
       "amazon-10612878",
@@ -26186,8 +26138,6 @@
       "url:https://jobright.ai/jobs/info/6b2d3b0001d02c0be7f11e71"
     ],
     "beauty-finance": [
-      "zapply-0092941b9e82",
-      "url:https://zapply.jobs/l/d/workday-cibc-search-2613909",
       "jobright-0927cef062e3",
       "url:https://jobright.ai/jobs/info/6b05c1a90a025d0ca4ff5224",
       "jobright-a5ac3f232d1c",
