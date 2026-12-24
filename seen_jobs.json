@@ -21683,10 +21683,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c43b17906d2159fe4a02d",
       "seen_at": "2026-12-24T00:03:15.895003+00:00"
+    },
+    {
+      "id": "jobright-efea4c846eb7",
+      "seen_at": "2026-12-24T01:02:57.653443+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867",
+      "seen_at": "2026-12-24T01:02:57.653963+00:00"
+    },
+    {
+      "id": "jobright-37108f38fa4a",
+      "seen_at": "2026-12-24T01:03:01.005908+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c525b8933287d373397d2",
+      "seen_at": "2026-12-24T01:03:01.006372+00:00"
     }
   ],
-  "last_run": "2026-12-24T00:33:06.530608+00:00",
-  "total_notified": 16108,
+  "last_run": "2026-12-24T01:03:01.469230+00:00",
+  "total_notified": 16110,
   "channels": {
     "pm-jobs": [
       "zapply-d66ba070f7f0",
@@ -22530,7 +22546,9 @@
       "zapply-f4f2f7467581",
       "url:https://jobs.smartrecruiters.com/INFICON2/744000168817429",
       "zapply-e03fcc35815d",
-      "url:https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Remote---Florida-US/Product-Owner--Pharmacy-API-Services_R48681-2"
+      "url:https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Remote---Florida-US/Product-Owner--Pharmacy-API-Services_R48681-2",
+      "jobright-efea4c846eb7",
+      "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867"
     ],
     "swe-ai-full-time": [
       "jobright-0ee240a60e2e",
@@ -27121,7 +27139,9 @@
       "jobright-0c48ded2e3a7",
       "url:https://jobright.ai/jobs/info/6b2c43b53e6a59afa76ccce9",
       "jobright-7def0767b207",
-      "url:https://jobright.ai/jobs/info/6b2c43b17906d2159fe4a02d"
+      "url:https://jobright.ai/jobs/info/6b2c43b17906d2159fe4a02d",
+      "jobright-37108f38fa4a",
+      "url:https://jobright.ai/jobs/info/6b2c525b8933287d373397d2"
     ]
   }
 }
