@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-d859a1177986",
-      "seen_at": "2026-11-24T21:33:10.070250+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-jj-jj-R-111834",
-      "seen_at": "2026-11-24T21:33:10.070739+00:00"
-    },
-    {
       "id": "simplify-142c0840-653a-43a0-882a-25b47e35f3f3",
       "seen_at": "2026-11-24T22:03:19.614795+00:00"
     },
@@ -21435,14 +21427,28 @@
     {
       "id": "url:https://joinbytedance.com/search/7668473918173284661",
       "seen_at": "2026-12-24T21:32:58.766705+00:00"
+    },
+    {
+      "id": "jobright-7f1801cb8086",
+      "seen_at": "2026-12-24T22:03:06.890842+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af47a329144106c56a1e672",
+      "seen_at": "2026-12-24T22:03:06.891374+00:00"
+    },
+    {
+      "id": "jobright-0225087bce27",
+      "seen_at": "2026-12-24T22:03:06.891796+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2d831d01d02c0be7f12eb2",
+      "seen_at": "2026-12-24T22:03:06.892189+00:00"
     }
   ],
-  "last_run": "2026-12-24T21:33:00.658751+00:00",
-  "total_notified": 16164,
+  "last_run": "2026-12-24T22:03:09.290075+00:00",
+  "total_notified": 16166,
   "channels": {
     "pm-jobs": [
-      "zapply-d859a1177986",
-      "url:https://zapply.jobs/l/d/workday-jj-jj-R-111834",
       "zapply-42006e693e12",
       "url:https://zapply.jobs/l/d/workday-broadcom-external-career-R026191",
       "jobright-9a40622069f7",
@@ -25959,7 +25965,11 @@
       "jobright-aa0c3c120203",
       "url:https://jobright.ai/jobs/info/6b2d6e69baa602310700ccaa",
       "zapply-73c5a78b2a6f",
-      "url:https://joinbytedance.com/search/7668473918173284661"
+      "url:https://joinbytedance.com/search/7668473918173284661",
+      "jobright-7f1801cb8086",
+      "url:https://jobright.ai/jobs/info/6af47a329144106c56a1e672",
+      "jobright-0225087bce27",
+      "url:https://jobright.ai/jobs/info/6b2d831d01d02c0be7f12eb2"
     ],
     "beauty-finance": [
       "jobright-2fc5314ad62d",
