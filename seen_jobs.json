@@ -21507,10 +21507,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a",
       "seen_at": "2026-12-24T19:32:54.964648+00:00"
+    },
+    {
+      "id": "simplify-8482c110-98f3-4730-88a3-96768eb6e228",
+      "seen_at": "2026-12-24T20:03:33.034259+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/28W",
+      "seen_at": "2026-12-24T20:03:33.034624+00:00"
+    },
+    {
+      "id": "jobright-30f8fd39e9c7",
+      "seen_at": "2026-12-24T20:03:33.034905+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b008d7189d8ca1e8495733c",
+      "seen_at": "2026-12-24T20:03:33.035162+00:00"
+    },
+    {
+      "id": "jobright-7a2aa2acfb8b",
+      "seen_at": "2026-12-24T20:03:35.960616+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6adfe40b065c4e77efafc9d6",
+      "seen_at": "2026-12-24T20:03:35.960904+00:00"
+    },
+    {
+      "id": "jobright-afa3b052967d",
+      "seen_at": "2026-12-24T20:03:35.961169+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af31a754ac248020e8cdd2c",
+      "seen_at": "2026-12-24T20:03:35.961422+00:00"
     }
   ],
-  "last_run": "2026-12-24T19:32:57.587393+00:00",
-  "total_notified": 16153,
+  "last_run": "2026-12-24T20:03:36.261032+00:00",
+  "total_notified": 16157,
   "channels": {
     "pm-jobs": [
       "zapply-8a26f94fcc34",
@@ -26049,7 +26081,11 @@
       "amazon-10637561",
       "url:https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
       "jobright-5c5b0c9b3608",
-      "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a"
+      "url:https://jobright.ai/jobs/info/6ac69a680e027c0f3b3b363a",
+      "simplify-8482c110-98f3-4730-88a3-96768eb6e228",
+      "url:https://go.vansh.nyc/28W",
+      "jobright-30f8fd39e9c7",
+      "url:https://jobright.ai/jobs/info/6b008d7189d8ca1e8495733c"
     ],
     "beauty-finance": [
       "jobright-86035108047a",
@@ -26901,7 +26937,11 @@
       "jobright-0295c3ddfd47",
       "url:https://jobright.ai/jobs/info/6b2c79b67906d2159fe4b4e8",
       "jobright-bc50c6855e30",
-      "url:https://jobright.ai/jobs/info/6b2c7dea8933287d3733a48b"
+      "url:https://jobright.ai/jobs/info/6b2c7dea8933287d3733a48b",
+      "jobright-7a2aa2acfb8b",
+      "url:https://jobright.ai/jobs/info/6adfe40b065c4e77efafc9d6",
+      "jobright-afa3b052967d",
+      "url:https://jobright.ai/jobs/info/6af31a754ac248020e8cdd2c"
     ]
   }
 }
