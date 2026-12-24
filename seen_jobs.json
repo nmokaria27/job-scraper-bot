@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-c598fbbbebd4",
-      "seen_at": "2026-11-24T20:33:13.681044+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-fis-searchjobs-JR0311043",
-      "seen_at": "2026-11-24T20:33:13.681532+00:00"
-    },
-    {
-      "id": "zapply-ebcb8ed8f30e",
-      "seen_at": "2026-11-24T20:33:15.132370+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621753",
-      "seen_at": "2026-11-24T20:33:15.132862+00:00"
-    },
-    {
-      "id": "applyguy-3606080c-a67c-46a7-b805-23bbc0414d76",
-      "seen_at": "2026-11-24T20:33:15.133261+00:00"
-    },
-    {
-      "id": "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Associate-Software-Engineer-Developer_JR2026527316-1",
-      "seen_at": "2026-11-24T20:33:15.133621+00:00"
-    },
-    {
-      "id": "gradtracker-61ce6ffb14bc",
-      "seen_at": "2026-11-24T20:33:15.134002+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10611894/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
-      "seen_at": "2026-11-24T20:33:15.134352+00:00"
-    },
-    {
-      "id": "greenhouse-point72-8959723002",
-      "seen_at": "2026-11-24T20:39:38.660061+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/point72/jobs/8959723002",
-      "seen_at": "2026-11-24T20:39:38.660652+00:00"
-    },
-    {
-      "id": "jobright-86035108047a",
-      "seen_at": "2026-11-24T20:39:42.983459+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05dd54707ad7f35053b6a7",
-      "seen_at": "2026-11-24T20:39:42.983865+00:00"
-    },
-    {
       "id": "jobright-b83c4d9c0fc3",
       "seen_at": "2026-11-24T21:03:34.701581+00:00"
     },
@@ -21499,14 +21451,36 @@
     {
       "id": "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2",
       "seen_at": "2026-12-24T20:33:05.221975+00:00"
+    },
+    {
+      "id": "jobright-ef13c5f09b20",
+      "seen_at": "2026-12-24T21:03:20.062059+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df",
+      "seen_at": "2026-12-24T21:03:20.062537+00:00"
+    },
+    {
+      "id": "zapply-be561cc10a2f",
+      "seen_at": "2026-12-24T21:03:21.542169+00:00"
+    },
+    {
+      "id": "url:https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541",
+      "seen_at": "2026-12-24T21:03:21.542662+00:00"
+    },
+    {
+      "id": "jobright-aa0c3c120203",
+      "seen_at": "2026-12-24T21:03:21.542996+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2d6e69baa602310700ccaa",
+      "seen_at": "2026-12-24T21:03:21.543344+00:00"
     }
   ],
-  "last_run": "2026-12-24T20:33:07.189815+00:00",
-  "total_notified": 16160,
+  "last_run": "2026-12-24T21:03:23.168596+00:00",
+  "total_notified": 16163,
   "channels": {
     "pm-jobs": [
-      "zapply-c598fbbbebd4",
-      "url:https://zapply.jobs/l/d/workday-fis-searchjobs-JR0311043",
       "jobright-b83c4d9c0fc3",
       "url:https://jobright.ai/jobs/info/6b05d83b707ad7f35053b235",
       "zapply-d859a1177986",
@@ -22348,17 +22322,11 @@
       "jobright-f758143a5c35",
       "url:https://jobright.ai/jobs/info/6b2d25681ed0bb05350704f5",
       "jobright-204263666c36",
-      "url:https://jobright.ai/jobs/info/6abac06b7220f52e62ae8090"
+      "url:https://jobright.ai/jobs/info/6abac06b7220f52e62ae8090",
+      "jobright-ef13c5f09b20",
+      "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "zapply-ebcb8ed8f30e",
-      "url:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621753",
-      "applyguy-3606080c-a67c-46a7-b805-23bbc0414d76",
-      "url:https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---El-Segundo-CA/Associate-Software-Engineer-Developer_JR2026527316-1",
-      "gradtracker-61ce6ffb14bc",
-      "url:https://www.amazon.jobs/en/jobs/10611894/software-development-engineer-leo-commerce-financial-systems-and-data-bestia-triton-lucid",
-      "greenhouse-point72-8959723002",
-      "url:https://boards.greenhouse.io/point72/jobs/8959723002",
       "zapply-1d03c0b5f1ea",
       "url:https://zapply.jobs/l/d/greenhouse-freedomconsulting-5308625007",
       "jobright-c0e9b61f7503",
@@ -26035,11 +26003,13 @@
       "simplify-42a06841-fb86-40b0-8e14-39d18fd989ca",
       "url:https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200",
       "simplify-b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
-      "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2"
+      "url:https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2",
+      "zapply-be561cc10a2f",
+      "url:https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541",
+      "jobright-aa0c3c120203",
+      "url:https://jobright.ai/jobs/info/6b2d6e69baa602310700ccaa"
     ],
     "beauty-finance": [
-      "jobright-86035108047a",
-      "url:https://jobright.ai/jobs/info/6b05dd54707ad7f35053b6a7",
       "jobright-caf9765be0c5",
       "url:https://jobright.ai/jobs/info/6b05a2230a025d0ca4ff3f99",
       "jobright-2fc5314ad62d",
