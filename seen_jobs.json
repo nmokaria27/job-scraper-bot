@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-737edb59795a",
-      "seen_at": "2026-11-23T23:33:02.144730+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3167295",
-      "seen_at": "2026-11-23T23:33:02.145199+00:00"
-    },
-    {
-      "id": "amazon-10612257",
-      "seen_at": "2026-11-23T23:33:03.927404+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10612257/product-designer-agentic-ai-experiences-aws-billing",
-      "seen_at": "2026-11-23T23:33:03.927952+00:00"
-    },
-    {
-      "id": "workday-adobe-R173801",
-      "seen_at": "2026-11-23T23:33:03.928397+00:00"
-    },
-    {
-      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer---Incubation_R173801",
-      "seen_at": "2026-11-23T23:33:03.928826+00:00"
-    },
-    {
       "id": "zapply-66e0a00f4142",
       "seen_at": "2026-11-24T00:03:09.384458+00:00"
     },
@@ -21723,14 +21699,68 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c3580a09435ffa5771552",
       "seen_at": "2026-12-23T23:03:25.701903+00:00"
+    },
+    {
+      "id": "jobright-5c42fc289401",
+      "seen_at": "2026-12-24T00:03:15.890572+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c45e8c59bb841665fcc82",
+      "seen_at": "2026-12-24T00:03:15.891114+00:00"
+    },
+    {
+      "id": "jobright-636613e5bec9",
+      "seen_at": "2026-12-24T00:03:15.891451+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c45d8a09435ffa5771a6d",
+      "seen_at": "2026-12-24T00:03:15.891786+00:00"
+    },
+    {
+      "id": "jobright-6249c8b6ad2e",
+      "seen_at": "2026-12-24T00:03:15.892119+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c45d2c59bb841665fcc74",
+      "seen_at": "2026-12-24T00:03:15.892436+00:00"
+    },
+    {
+      "id": "jobright-3c37dba4ddd8",
+      "seen_at": "2026-12-24T00:03:15.892748+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c45cb3e6a59afa76ccdca",
+      "seen_at": "2026-12-24T00:03:15.893069+00:00"
+    },
+    {
+      "id": "jobright-dd8eca578993",
+      "seen_at": "2026-12-24T00:03:15.893380+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c43bdb9c5ea21ace0c638",
+      "seen_at": "2026-12-24T00:03:15.893675+00:00"
+    },
+    {
+      "id": "jobright-0c48ded2e3a7",
+      "seen_at": "2026-12-24T00:03:15.894018+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c43b53e6a59afa76ccce9",
+      "seen_at": "2026-12-24T00:03:15.894317+00:00"
+    },
+    {
+      "id": "jobright-7def0767b207",
+      "seen_at": "2026-12-24T00:03:15.894676+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c43b17906d2159fe4a02d",
+      "seen_at": "2026-12-24T00:03:15.895003+00:00"
     }
   ],
-  "last_run": "2026-12-23T23:34:19.107482+00:00",
-  "total_notified": 16101,
+  "last_run": "2026-12-24T00:03:16.212977+00:00",
+  "total_notified": 16108,
   "channels": {
     "pm-jobs": [
-      "zapply-737edb59795a",
-      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3167295",
       "zapply-66e0a00f4142",
       "url:https://zapply.jobs/l/d/workday-visa-visa-REF090730W",
       "jobright-9afb0ac1808e",
@@ -22579,10 +22609,6 @@
       "url:https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Remote---Florida-US/Product-Owner--Pharmacy-API-Services_R48681-2"
     ],
     "swe-ai-full-time": [
-      "amazon-10612257",
-      "url:https://www.amazon.jobs/en/jobs/10612257/product-designer-agentic-ai-experiences-aws-billing",
-      "workday-adobe-R173801",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer---Incubation_R173801",
       "simplify-51743f42-51e8-4eaa-b657-bf114bf6f2b0",
       "url:https://go.vansh.nyc/1Hy",
       "simplify-7441ed91-836c-4b97-83ef-304a97f7a752",
@@ -27171,7 +27197,21 @@
       "jobright-4f89bbafccc1",
       "url:https://jobright.ai/jobs/info/6b2c3dc28933287d37338c9e",
       "jobright-f1fa75e7028b",
-      "url:https://jobright.ai/jobs/info/6b2c3580a09435ffa5771552"
+      "url:https://jobright.ai/jobs/info/6b2c3580a09435ffa5771552",
+      "jobright-5c42fc289401",
+      "url:https://jobright.ai/jobs/info/6b2c45e8c59bb841665fcc82",
+      "jobright-636613e5bec9",
+      "url:https://jobright.ai/jobs/info/6b2c45d8a09435ffa5771a6d",
+      "jobright-6249c8b6ad2e",
+      "url:https://jobright.ai/jobs/info/6b2c45d2c59bb841665fcc74",
+      "jobright-3c37dba4ddd8",
+      "url:https://jobright.ai/jobs/info/6b2c45cb3e6a59afa76ccdca",
+      "jobright-dd8eca578993",
+      "url:https://jobright.ai/jobs/info/6b2c43bdb9c5ea21ace0c638",
+      "jobright-0c48ded2e3a7",
+      "url:https://jobright.ai/jobs/info/6b2c43b53e6a59afa76ccce9",
+      "jobright-7def0767b207",
+      "url:https://jobright.ai/jobs/info/6b2c43b17906d2159fe4a02d"
     ]
   }
 }
