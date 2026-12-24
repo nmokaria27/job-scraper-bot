@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-2962f20507b0",
-      "seen_at": "2026-11-24T16:33:09.254850+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-cloudflare-8406966",
-      "seen_at": "2026-11-24T16:33:09.255391+00:00"
-    },
-    {
-      "id": "amazon-10612795",
-      "seen_at": "2026-11-24T16:33:11.048288+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10612795/embedded-software-engineer-annapurna-ml-software",
-      "seen_at": "2026-11-24T16:33:11.048887+00:00"
-    },
-    {
       "id": "zapply-ffbe440463b3",
       "seen_at": "2026-11-24T17:03:31.617250+00:00"
     },
@@ -21611,14 +21595,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aa824353a9f0a4fe6f177f4",
       "seen_at": "2026-12-24T16:03:32.731704+00:00"
+    },
+    {
+      "id": "jobright-f378ff720a9e",
+      "seen_at": "2026-12-24T17:03:11.690714+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af4b7519144106c56a20d70",
+      "seen_at": "2026-12-24T17:03:11.691144+00:00"
+    },
+    {
+      "id": "jobright-55290bbbbab7",
+      "seen_at": "2026-12-24T17:03:11.691534+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
+      "seen_at": "2026-12-24T17:03:11.691890+00:00"
+    },
+    {
+      "id": "jobright-b3a6eb9c5923",
+      "seen_at": "2026-12-24T17:03:11.692254+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2d3b0001d02c0be7f11e71",
+      "seen_at": "2026-12-24T17:03:11.692607+00:00"
     }
   ],
-  "last_run": "2026-12-24T16:33:57.714559+00:00",
-  "total_notified": 16145,
+  "last_run": "2026-12-24T17:03:14.602957+00:00",
+  "total_notified": 16148,
   "channels": {
     "pm-jobs": [
-      "zapply-2962f20507b0",
-      "url:https://zapply.jobs/l/d/greenhouse-cloudflare-8406966",
       "zapply-ffbe440463b3",
       "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-129148",
       "zapply-f4487ea8fde5",
@@ -22471,8 +22477,6 @@
       "url:https://jobright.ai/jobs/info/6b2d25681ed0bb05350704f5"
     ],
     "swe-ai-full-time": [
-      "amazon-10612795",
-      "url:https://www.amazon.jobs/en/jobs/10612795/embedded-software-engineer-annapurna-ml-software",
       "jobright-64e72fe2b623",
       "url:https://jobright.ai/jobs/info/6a4ffe7e1544d7246c0d73f9",
       "workday-salesforce-JR361861",
@@ -26173,7 +26177,13 @@
       "jobright-7101228d0c60",
       "url:https://jobright.ai/jobs/info/6ad667ca3dc655658d8e5b09",
       "jobright-fa0609629c64",
-      "url:https://jobright.ai/jobs/info/6aa824353a9f0a4fe6f177f4"
+      "url:https://jobright.ai/jobs/info/6aa824353a9f0a4fe6f177f4",
+      "jobright-f378ff720a9e",
+      "url:https://jobright.ai/jobs/info/6af4b7519144106c56a20d70",
+      "jobright-55290bbbbab7",
+      "url:https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
+      "jobright-b3a6eb9c5923",
+      "url:https://jobright.ai/jobs/info/6b2d3b0001d02c0be7f11e71"
     ],
     "beauty-finance": [
       "zapply-0092941b9e82",
