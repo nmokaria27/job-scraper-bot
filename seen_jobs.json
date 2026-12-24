@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-drweng-8414528",
-      "seen_at": "2026-11-24T17:33:15.121536+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/drweng/jobs/8414528",
-      "seen_at": "2026-11-24T17:33:15.122039+00:00"
-    },
-    {
-      "id": "amazon-10612878",
-      "seen_at": "2026-11-24T17:33:15.122477+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10612878/software-development-engineer-elasticache",
-      "seen_at": "2026-11-24T17:33:15.122908+00:00"
-    },
-    {
-      "id": "simplify-6892a744-f18f-447c-a687-ff8d35de4e66",
-      "seen_at": "2026-11-24T17:33:15.123304+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/koddi/jobs/8944769002",
-      "seen_at": "2026-11-24T17:33:15.123710+00:00"
-    },
-    {
       "id": "zapply-cfdb06b3c709",
       "seen_at": "2026-11-24T18:03:29.845948+00:00"
     },
@@ -21579,10 +21555,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2d3b0001d02c0be7f11e71",
       "seen_at": "2026-12-24T17:03:11.692607+00:00"
+    },
+    {
+      "id": "jobright-204263666c36",
+      "seen_at": "2026-12-24T18:03:19.821994+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6abac06b7220f52e62ae8090",
+      "seen_at": "2026-12-24T18:03:19.822401+00:00"
+    },
+    {
+      "id": "jobright-33eec196c954",
+      "seen_at": "2026-12-24T18:03:21.400007+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a72950802d93145bf895468",
+      "seen_at": "2026-12-24T18:03:21.400545+00:00"
     }
   ],
-  "last_run": "2026-12-24T17:32:59.778474+00:00",
-  "total_notified": 16148,
+  "last_run": "2026-12-24T18:03:22.920100+00:00",
+  "total_notified": 16150,
   "channels": {
     "pm-jobs": [
       "zapply-e1b50b50d195",
@@ -22430,15 +22422,11 @@
       "zapply-2cdccc6cd8f9",
       "url:https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Data-Product-Manager_R2636385-1",
       "jobright-f758143a5c35",
-      "url:https://jobright.ai/jobs/info/6b2d25681ed0bb05350704f5"
+      "url:https://jobright.ai/jobs/info/6b2d25681ed0bb05350704f5",
+      "jobright-204263666c36",
+      "url:https://jobright.ai/jobs/info/6abac06b7220f52e62ae8090"
     ],
     "swe-ai-full-time": [
-      "greenhouse-drweng-8414528",
-      "url:https://job-boards.greenhouse.io/drweng/jobs/8414528",
-      "amazon-10612878",
-      "url:https://www.amazon.jobs/en/jobs/10612878/software-development-engineer-elasticache",
-      "simplify-6892a744-f18f-447c-a687-ff8d35de4e66",
-      "url:https://job-boards.greenhouse.io/koddi/jobs/8944769002",
       "zapply-cfdb06b3c709",
       "url:https://zapply.jobs/l/d/workday-unisys-external-REQ575398",
       "simplify-fbefa51b-8b58-4bd0-81c0-6eee36d64ce9",
@@ -26135,7 +26123,9 @@
       "jobright-55290bbbbab7",
       "url:https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
       "jobright-b3a6eb9c5923",
-      "url:https://jobright.ai/jobs/info/6b2d3b0001d02c0be7f11e71"
+      "url:https://jobright.ai/jobs/info/6b2d3b0001d02c0be7f11e71",
+      "jobright-33eec196c954",
+      "url:https://jobright.ai/jobs/info/6a72950802d93145bf895468"
     ],
     "beauty-finance": [
       "jobright-0927cef062e3",
