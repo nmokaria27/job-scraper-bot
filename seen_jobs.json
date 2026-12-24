@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-142c0840-653a-43a0-882a-25b47e35f3f3",
-      "seen_at": "2026-11-24T22:03:19.614795+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Iv",
-      "seen_at": "2026-11-24T22:03:19.615163+00:00"
-    },
-    {
-      "id": "jobright-8bb19f4b57bc",
-      "seen_at": "2026-11-24T22:03:19.615508+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a4330dfb0f2553559ecebb6",
-      "seen_at": "2026-11-24T22:03:19.615814+00:00"
-    },
-    {
-      "id": "jobright-9382406168da",
-      "seen_at": "2026-11-24T22:03:19.616110+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b03c3d45da88988c83fde75",
-      "seen_at": "2026-11-24T22:03:19.616388+00:00"
-    },
-    {
-      "id": "jobright-2fc5314ad62d",
-      "seen_at": "2026-11-24T22:03:23.116020+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05f5dd3e56157448ed2336",
-      "seen_at": "2026-11-24T22:03:23.116346+00:00"
-    },
-    {
-      "id": "jobright-5ebc43ae78d7",
-      "seen_at": "2026-11-24T22:03:23.116671+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05e9dd0e7eacd1ea644617",
-      "seen_at": "2026-11-24T22:03:23.116932+00:00"
-    },
-    {
-      "id": "jobright-916061d3745d",
-      "seen_at": "2026-11-24T22:03:23.117176+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05e680460ce5352ae3c641",
-      "seen_at": "2026-11-24T22:03:23.117399+00:00"
-    },
-    {
       "id": "zapply-42006e693e12",
       "seen_at": "2026-11-24T22:32:59.159029+00:00"
     },
@@ -21445,7 +21397,7 @@
       "seen_at": "2026-12-24T22:03:06.892189+00:00"
     }
   ],
-  "last_run": "2026-12-24T22:03:09.290075+00:00",
+  "last_run": "2026-12-24T22:12:24.585029+00:00",
   "total_notified": 16166,
   "channels": {
     "pm-jobs": [
@@ -22291,12 +22243,6 @@
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "simplify-142c0840-653a-43a0-882a-25b47e35f3f3",
-      "url:https://go.vansh.nyc/1Iv",
-      "jobright-8bb19f4b57bc",
-      "url:https://jobright.ai/jobs/info/6a4330dfb0f2553559ecebb6",
-      "jobright-9382406168da",
-      "url:https://jobright.ai/jobs/info/6b03c3d45da88988c83fde75",
       "ashby-openai-d22b6934-3bdc-459f-b801-87195d79be8a",
       "url:https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a",
       "ashby-openai-0d06daee-298b-4594-a67b-8955d07adb22",
@@ -25972,12 +25918,6 @@
       "url:https://jobright.ai/jobs/info/6b2d831d01d02c0be7f12eb2"
     ],
     "beauty-finance": [
-      "jobright-2fc5314ad62d",
-      "url:https://jobright.ai/jobs/info/6b05f5dd3e56157448ed2336",
-      "jobright-5ebc43ae78d7",
-      "url:https://jobright.ai/jobs/info/6b05e9dd0e7eacd1ea644617",
-      "jobright-916061d3745d",
-      "url:https://jobright.ai/jobs/info/6b05e680460ce5352ae3c641",
       "amazon-10613551",
       "url:https://www.amazon.jobs/en/jobs/10613551/financial-analyst-marketing-finance-amazon-leo",
       "jobright-edf854dfb0e6",
