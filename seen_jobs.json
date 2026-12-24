@@ -21739,10 +21739,122 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c7dea8933287d3733a48b",
       "seen_at": "2026-12-24T04:03:18.951506+00:00"
+    },
+    {
+      "id": "zapply-823d588e9dc4",
+      "seen_at": "2026-12-24T11:03:53.480874+00:00"
+    },
+    {
+      "id": "url:https://www.deshaw.com/careers/product-manager-ai-vendor-tools-5910",
+      "seen_at": "2026-12-24T11:03:53.481174+00:00"
+    },
+    {
+      "id": "zapply-e41cc6d1cf6e",
+      "seen_at": "2026-12-24T11:03:53.481430+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/mytra/jobs/2cc7b1be-68e5-4d19-a16b-7b578c18827b",
+      "seen_at": "2026-12-24T11:03:53.481648+00:00"
+    },
+    {
+      "id": "zapply-93c6564d68e3",
+      "seen_at": "2026-12-24T11:03:53.481843+00:00"
+    },
+    {
+      "id": "url:https://www.deshaw.com/careers/technical-program-manager-generative-ai-tech-services-6035",
+      "seen_at": "2026-12-24T11:03:53.482024+00:00"
+    },
+    {
+      "id": "zapply-278dfeef1dfb",
+      "seen_at": "2026-12-24T11:03:53.482193+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/aalyria-careers/jobs/e1394313-6e36-401f-91ec-1d44fa616ed0",
+      "seen_at": "2026-12-24T11:03:53.482377+00:00"
+    },
+    {
+      "id": "simplify-17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+      "seen_at": "2026-12-24T11:03:54.950738+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+      "seen_at": "2026-12-24T11:03:54.951085+00:00"
+    },
+    {
+      "id": "amazon-10637151",
+      "seen_at": "2026-12-24T11:03:54.951346+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10637151/software-development-engineer-leo-telemetry-platform",
+      "seen_at": "2026-12-24T11:03:54.951595+00:00"
+    },
+    {
+      "id": "amazon-10637152",
+      "seen_at": "2026-12-24T11:03:54.951810+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10637152/software-development-engineer-leo-telemetry-platform",
+      "seen_at": "2026-12-24T11:03:54.952009+00:00"
+    },
+    {
+      "id": "amazon-10637153",
+      "seen_at": "2026-12-24T11:03:54.952202+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10637153/software-development-engineer-leo-telemetry-platform",
+      "seen_at": "2026-12-24T11:03:54.952395+00:00"
+    },
+    {
+      "id": "jobright-b341d61d542f",
+      "seen_at": "2026-12-24T11:03:54.952579+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2cbb373e6a59afa76cf261",
+      "seen_at": "2026-12-24T11:03:54.952760+00:00"
+    },
+    {
+      "id": "zapply-a5af86512e82",
+      "seen_at": "2026-12-24T11:03:54.952947+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
+      "seen_at": "2026-12-24T11:03:54.953123+00:00"
+    },
+    {
+      "id": "zapply-8098a4d44d9d",
+      "seen_at": "2026-12-24T11:03:54.953299+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/84680705375642310",
+      "seen_at": "2026-12-24T11:03:54.953484+00:00"
+    },
+    {
+      "id": "zapply-0c65d04ea1ce",
+      "seen_at": "2026-12-24T11:03:54.953666+00:00"
+    },
+    {
+      "id": "url:https://joinbytedance.com/search/7686732729746950405",
+      "seen_at": "2026-12-24T11:03:54.953842+00:00"
+    },
+    {
+      "id": "zapply-f54a6e420a59",
+      "seen_at": "2026-12-24T11:03:54.954023+00:00"
+    },
+    {
+      "id": "url:https://joinbytedance.com/search/7668365756950137141",
+      "seen_at": "2026-12-24T11:03:54.954201+00:00"
+    },
+    {
+      "id": "zapply-e42a12e89583",
+      "seen_at": "2026-12-24T11:03:54.954395+00:00"
+    },
+    {
+      "id": "url:https://joinbytedance.com/search/7673268418623293749",
+      "seen_at": "2026-12-24T11:03:54.954571+00:00"
     }
   ],
-  "last_run": "2026-12-24T04:33:02.336183+00:00",
-  "total_notified": 16120,
+  "last_run": "2026-12-24T11:04:00.086750+00:00",
+  "total_notified": 16134,
   "channels": {
     "pm-jobs": [
       "zapply-d66ba070f7f0",
@@ -22588,7 +22700,15 @@
       "zapply-e03fcc35815d",
       "url:https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Remote---Florida-US/Product-Owner--Pharmacy-API-Services_R48681-2",
       "jobright-efea4c846eb7",
-      "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867"
+      "url:https://jobright.ai/jobs/info/6af49e4ccbd2ee75d155b867",
+      "zapply-823d588e9dc4",
+      "url:https://www.deshaw.com/careers/product-manager-ai-vendor-tools-5910",
+      "zapply-e41cc6d1cf6e",
+      "url:https://ats.rippling.com/mytra/jobs/2cc7b1be-68e5-4d19-a16b-7b578c18827b",
+      "zapply-93c6564d68e3",
+      "url:https://www.deshaw.com/careers/technical-program-manager-generative-ai-tech-services-6035",
+      "zapply-278dfeef1dfb",
+      "url:https://ats.rippling.com/aalyria-careers/jobs/e1394313-6e36-401f-91ec-1d44fa616ed0"
     ],
     "swe-ai-full-time": [
       "simplify-2324a810-93c9-490d-bf45-95f28f9dda1f",
@@ -26295,7 +26415,27 @@
       "amazon-10637096",
       "url:https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations",
       "simplify-cced2221-201e-421c-8438-3b28aa656aa6",
-      "url:https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844"
+      "url:https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844",
+      "simplify-17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+      "url:https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+      "amazon-10637151",
+      "url:https://www.amazon.jobs/en/jobs/10637151/software-development-engineer-leo-telemetry-platform",
+      "amazon-10637152",
+      "url:https://www.amazon.jobs/en/jobs/10637152/software-development-engineer-leo-telemetry-platform",
+      "amazon-10637153",
+      "url:https://www.amazon.jobs/en/jobs/10637153/software-development-engineer-leo-telemetry-platform",
+      "jobright-b341d61d542f",
+      "url:https://jobright.ai/jobs/info/6b2cbb373e6a59afa76cf261",
+      "zapply-a5af86512e82",
+      "url:https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
+      "zapply-8098a4d44d9d",
+      "url:https://www.google.com/about/careers/applications/jobs/results/84680705375642310",
+      "zapply-0c65d04ea1ce",
+      "url:https://joinbytedance.com/search/7686732729746950405",
+      "zapply-f54a6e420a59",
+      "url:https://joinbytedance.com/search/7668365756950137141",
+      "zapply-e42a12e89583",
+      "url:https://joinbytedance.com/search/7673268418623293749"
     ],
     "beauty-finance": [
       "jobright-35149b119585",
