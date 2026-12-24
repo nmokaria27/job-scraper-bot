@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-80f18c80-5930-4037-96bf-f5f576cc327a",
-      "seen_at": "2026-11-24T14:33:27.973263+00:00"
-    },
-    {
-      "id": "url:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026519147-2",
-      "seen_at": "2026-11-24T14:33:27.973631+00:00"
-    },
-    {
-      "id": "applyguy-34e62682-5eac-41c7-829a-bd9d362ac784",
-      "seen_at": "2026-11-24T14:33:27.973957+00:00"
-    },
-    {
-      "id": "url:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526419",
-      "seen_at": "2026-11-24T14:33:27.974270+00:00"
-    },
-    {
       "id": "jobright-8c56f7018104",
       "seen_at": "2026-11-24T15:03:21.142038+00:00"
     },
@@ -21619,10 +21603,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2cec9f7dc005e5d7573dd7",
       "seen_at": "2026-12-24T12:03:35.319532+00:00"
+    },
+    {
+      "id": "jobright-8ab0a5c9e684",
+      "seen_at": "2026-12-24T15:03:22.394694+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b235e75d32cd76f641e2b71",
+      "seen_at": "2026-12-24T15:03:22.395192+00:00"
+    },
+    {
+      "id": "jobright-90e3d8504fe4",
+      "seen_at": "2026-12-24T15:03:22.395557+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1087fc9889c8801051b34b",
+      "seen_at": "2026-12-24T15:03:22.395914+00:00"
+    },
+    {
+      "id": "jobright-9fee9be565e8",
+      "seen_at": "2026-12-24T15:03:22.396248+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae9d2ed43826864b0fbac99",
+      "seen_at": "2026-12-24T15:03:22.396564+00:00"
     }
   ],
-  "last_run": "2026-12-24T14:33:16.417323+00:00",
-  "total_notified": 16137,
+  "last_run": "2026-12-24T15:03:24.521427+00:00",
+  "total_notified": 16140,
   "channels": {
     "pm-jobs": [
       "greenhouse-cloudflare-8406966",
@@ -22477,10 +22485,6 @@
       "url:https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Associate-Product-Manager--Hybrid---Oak-Brook--IL-_JR31753"
     ],
     "swe-ai-full-time": [
-      "applyguy-80f18c80-5930-4037-96bf-f5f576cc327a",
-      "url:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026519147-2",
-      "applyguy-34e62682-5eac-41c7-829a-bd9d362ac784",
-      "url:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526419",
       "zapply-0e254281df2b",
       "url:https://zapply.jobs/l/d/workday-statestreet-global-R-795584",
       "zapply-e2a9d8f2304f",
@@ -26175,7 +26179,13 @@
       "jobright-688453a3bc1d",
       "url:https://jobright.ai/jobs/info/6b05239713646880439e7064",
       "jobright-d23133bf59c9",
-      "url:https://jobright.ai/jobs/info/6b2cec9f7dc005e5d7573dd7"
+      "url:https://jobright.ai/jobs/info/6b2cec9f7dc005e5d7573dd7",
+      "jobright-8ab0a5c9e684",
+      "url:https://jobright.ai/jobs/info/6b235e75d32cd76f641e2b71",
+      "jobright-90e3d8504fe4",
+      "url:https://jobright.ai/jobs/info/6b1087fc9889c8801051b34b",
+      "jobright-9fee9be565e8",
+      "url:https://jobright.ai/jobs/info/6ae9d2ed43826864b0fbac99"
     ],
     "beauty-finance": [
       "jobright-8c56f7018104",
