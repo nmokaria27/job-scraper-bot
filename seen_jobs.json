@@ -1,78 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-80b13e145bc0",
-      "seen_at": "2026-11-25T17:03:32.909541+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130249",
-      "seen_at": "2026-11-25T17:03:32.910074+00:00"
-    },
-    {
-      "id": "zapply-1347b0789aea",
-      "seen_at": "2026-11-25T17:03:32.910597+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0056675",
-      "seen_at": "2026-11-25T17:03:32.910983+00:00"
-    },
-    {
-      "id": "zapply-f32cb6d820cb",
-      "seen_at": "2026-11-25T17:03:32.911386+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0056676",
-      "seen_at": "2026-11-25T17:03:32.911762+00:00"
-    },
-    {
-      "id": "zapply-08491fef4e5c",
-      "seen_at": "2026-11-25T17:03:32.912151+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1323393",
-      "seen_at": "2026-11-25T17:03:32.912541+00:00"
-    },
-    {
-      "id": "jobright-00097c10daa6",
-      "seen_at": "2026-11-25T17:03:34.846882+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b06ff5f2c2b1d2eebe1123f",
-      "seen_at": "2026-11-25T17:03:34.847525+00:00"
-    },
-    {
-      "id": "jobright-24a8547bb602",
-      "seen_at": "2026-11-25T17:03:34.848043+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b06feeefbcb892eea5df6a7",
-      "seen_at": "2026-11-25T17:03:34.848491+00:00"
-    },
-    {
-      "id": "jobright-bc549f42f0a1",
-      "seen_at": "2026-11-25T17:03:34.848917+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6acd5c5fa56e5406e57c10d0",
-      "seen_at": "2026-11-25T17:03:34.849342+00:00"
-    },
-    {
-      "id": "jobright-6e0a5306011e",
-      "seen_at": "2026-11-25T17:03:39.514608+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b06f8cc2662686ad8e05a88",
-      "seen_at": "2026-11-25T17:03:39.515074+00:00"
-    },
-    {
-      "id": "jobright-308e68ba8f6e",
-      "seen_at": "2026-11-25T17:03:39.515530+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b06fcf608b131a5c6576c02",
-      "seen_at": "2026-11-25T17:03:39.515927+00:00"
-    },
-    {
       "id": "jobright-e559a9b70571",
       "seen_at": "2026-11-25T18:03:23.542011+00:00"
     },
@@ -20969,18 +20897,10 @@
       "seen_at": "2026-12-25T17:03:13.988241+00:00"
     }
   ],
-  "last_run": "2026-12-25T17:03:15.410570+00:00",
+  "last_run": "2026-12-25T17:24:43.082168+00:00",
   "total_notified": 16181,
   "channels": {
     "pm-jobs": [
-      "zapply-80b13e145bc0",
-      "url:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130249",
-      "zapply-1347b0789aea",
-      "url:https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0056675",
-      "zapply-f32cb6d820cb",
-      "url:https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0056676",
-      "zapply-08491fef4e5c",
-      "url:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1323393",
       "jobright-e559a9b70571",
       "url:https://jobright.ai/jobs/info/6ace620fbb78de94580d5c77",
       "zapply-0cfaf547e29e",
@@ -21811,12 +21731,6 @@
       "url:https://careers.ibm.com/en_US/careers/JobDetail"
     ],
     "swe-ai-full-time": [
-      "jobright-00097c10daa6",
-      "url:https://jobright.ai/jobs/info/6b06ff5f2c2b1d2eebe1123f",
-      "jobright-24a8547bb602",
-      "url:https://jobright.ai/jobs/info/6b06feeefbcb892eea5df6a7",
-      "jobright-bc549f42f0a1",
-      "url:https://jobright.ai/jobs/info/6acd5c5fa56e5406e57c10d0",
       "greenhouse-reddit-8415553",
       "url:https://job-boards.greenhouse.io/reddit/jobs/8415553",
       "jobright-f8c0bb450db3",
@@ -25410,10 +25324,6 @@
       "url:https://jobright.ai/jobs/info/6ab6d5a581e327c4bf20165f"
     ],
     "beauty-finance": [
-      "jobright-6e0a5306011e",
-      "url:https://jobright.ai/jobs/info/6b06f8cc2662686ad8e05a88",
-      "jobright-308e68ba8f6e",
-      "url:https://jobright.ai/jobs/info/6b06fcf608b131a5c6576c02",
       "jobright-55756bff7354",
       "url:https://jobright.ai/jobs/info/6af48bf61b2c5dcbbcd61c02",
       "zapply-853d4d507379",
