@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-ab1ca117-d1a9-44ee-9198-6842ab8bb097",
-      "seen_at": "2026-11-25T13:03:11.474103+00:00"
-    },
-    {
-      "id": "url:https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W",
-      "seen_at": "2026-11-25T13:03:11.474513+00:00"
-    },
-    {
       "id": "simplify-503767c7-7b3e-45f6-a0e5-ea26492d249a",
       "seen_at": "2026-11-25T13:33:06.992074+00:00"
     },
@@ -21037,7 +21029,7 @@
       "seen_at": "2026-12-25T12:03:06.000932+00:00"
     }
   ],
-  "last_run": "2026-12-25T13:02:55.816393+00:00",
+  "last_run": "2026-12-25T13:32:58.333568+00:00",
   "total_notified": 16174,
   "channels": {
     "pm-jobs": [
@@ -21873,8 +21865,6 @@
       "url:https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5"
     ],
     "swe-ai-full-time": [
-      "applyguy-ab1ca117-d1a9-44ee-9198-6842ab8bb097",
-      "url:https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W",
       "simplify-503767c7-7b3e-45f6-a0e5-ea26492d249a",
       "url:https://go.vansh.nyc/1J7",
       "jobright-4c616b9e23d2",
