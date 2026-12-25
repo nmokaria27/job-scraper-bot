@@ -20971,10 +20971,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac",
       "seen_at": "2026-12-25T15:03:28.857526+00:00"
+    },
+    {
+      "id": "jobright-76f0b2f0e8a6",
+      "seen_at": "2026-12-25T16:03:00.649561+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2e815ba1c613142a3b1fbc",
+      "seen_at": "2026-12-25T16:03:00.650008+00:00"
+    },
+    {
+      "id": "jobright-5a1ca78b3c21",
+      "seen_at": "2026-12-25T16:03:01.940498+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2d94e501d02c0be7f130e0",
+      "seen_at": "2026-12-25T16:03:01.940929+00:00"
     }
   ],
-  "last_run": "2026-12-25T15:33:03.255272+00:00",
-  "total_notified": 16175,
+  "last_run": "2026-12-25T16:03:03.560354+00:00",
+  "total_notified": 16177,
   "channels": {
     "pm-jobs": [
       "zapply-80b13e145bc0",
@@ -21808,7 +21824,9 @@
       "jobright-134e12427208",
       "url:https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5",
       "jobright-777e90e2621b",
-      "url:https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac"
+      "url:https://jobright.ai/jobs/info/6b2e2d212b2cc6cccfe73bac",
+      "jobright-76f0b2f0e8a6",
+      "url:https://jobright.ai/jobs/info/6b2e815ba1c613142a3b1fbc"
     ],
     "swe-ai-full-time": [
       "jobright-720a39500c63",
@@ -25407,7 +25425,9 @@
       "jobright-ffcee497c3c4",
       "url:https://jobright.ai/jobs/info/6ac14c8cd9621c5b28398f04",
       "jobright-a707e5f5725f",
-      "url:https://jobright.ai/jobs/info/6b2de09b1edfd7030e5f5098"
+      "url:https://jobright.ai/jobs/info/6b2de09b1edfd7030e5f5098",
+      "jobright-5a1ca78b3c21",
+      "url:https://jobright.ai/jobs/info/6b2d94e501d02c0be7f130e0"
     ],
     "beauty-finance": [
       "jobright-8c8ef7115d23",
