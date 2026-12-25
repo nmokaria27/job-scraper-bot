@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10609853",
-      "seen_at": "2026-11-25T00:32:59.503569+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10609853/data-scientist-discovery-recommendations",
-      "seen_at": "2026-11-25T00:32:59.504068+00:00"
-    },
-    {
       "id": "greenhouse-twitch-8953490002",
       "seen_at": "2026-11-25T01:03:02.774020+00:00"
     },
@@ -21293,7 +21285,7 @@
       "seen_at": "2026-12-25T00:33:08.879476+00:00"
     }
   ],
-  "last_run": "2026-12-25T00:33:09.563778+00:00",
+  "last_run": "2026-12-25T01:03:10.291896+00:00",
   "total_notified": 16168,
   "channels": {
     "pm-jobs": [
@@ -22135,8 +22127,6 @@
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "amazon-10609853",
-      "url:https://www.amazon.jobs/en/jobs/10609853/data-scientist-discovery-recommendations",
       "greenhouse-twitch-8953490002",
       "url:https://job-boards.greenhouse.io/twitch/jobs/8953490002",
       "jobright-9bdca445d8ec",
