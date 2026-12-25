@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-46d848a9a927",
-      "seen_at": "2026-11-25T22:03:02.641368+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0748756c5083822fdc86fd",
-      "seen_at": "2026-11-25T22:03:02.642214+00:00"
-    },
-    {
-      "id": "zapply-15b01c2e7f6d",
-      "seen_at": "2026-11-25T22:03:07.386931+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1216553",
-      "seen_at": "2026-11-25T22:03:07.388005+00:00"
-    },
-    {
-      "id": "jobright-45efa6cf52eb",
-      "seen_at": "2026-11-25T22:03:07.389043+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0746e1fbcb892eea5e1f3e",
-      "seen_at": "2026-11-25T22:03:07.390105+00:00"
-    },
-    {
-      "id": "jobright-25ec403baabb",
-      "seen_at": "2026-11-25T22:03:07.391251+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b073b3e20135524ca72b1a7",
-      "seen_at": "2026-11-25T22:03:07.392291+00:00"
-    },
-    {
-      "id": "jobright-ce111cb159b6",
-      "seen_at": "2026-11-25T22:03:07.393304+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b073a54b624dcc57de78b31",
-      "seen_at": "2026-11-25T22:03:07.394303+00:00"
-    },
-    {
-      "id": "jobright-9929a0336a01",
-      "seen_at": "2026-11-25T22:03:07.395308+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6acd5f0c002e496d4bef209a",
-      "seen_at": "2026-11-25T22:03:07.396300+00:00"
-    },
-    {
-      "id": "amazon-10614480",
-      "seen_at": "2026-11-25T22:03:07.397317+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10614480/software-development-engineer-amazon-quick",
-      "seen_at": "2026-11-25T22:03:07.398290+00:00"
-    },
-    {
-      "id": "jobright-8078ad6b839a",
-      "seen_at": "2026-11-25T22:03:07.399264+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07487420135524ca72b7b0",
-      "seen_at": "2026-11-25T22:03:07.400313+00:00"
-    },
-    {
       "id": "zapply-dcfc2bb024a8",
       "seen_at": "2026-11-25T22:32:52.446909+00:00"
     },
@@ -20729,12 +20665,10 @@
       "seen_at": "2026-12-25T22:03:09.052924+00:00"
     }
   ],
-  "last_run": "2026-12-25T22:03:09.387344+00:00",
+  "last_run": "2026-12-25T22:12:14.209825+00:00",
   "total_notified": 16188,
   "channels": {
     "pm-jobs": [
-      "jobright-46d848a9a927",
-      "url:https://jobright.ai/jobs/info/6b0748756c5083822fdc86fd",
       "workday-nvidia-JR2029995",
       "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Platform-Software-Product-Manager_JR2029995",
       "jobright-4bfb3e70b012",
@@ -21561,20 +21495,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "zapply-15b01c2e7f6d",
-      "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1216553",
-      "jobright-45efa6cf52eb",
-      "url:https://jobright.ai/jobs/info/6b0746e1fbcb892eea5e1f3e",
-      "jobright-25ec403baabb",
-      "url:https://jobright.ai/jobs/info/6b073b3e20135524ca72b1a7",
-      "jobright-ce111cb159b6",
-      "url:https://jobright.ai/jobs/info/6b073a54b624dcc57de78b31",
-      "jobright-9929a0336a01",
-      "url:https://jobright.ai/jobs/info/6acd5f0c002e496d4bef209a",
-      "amazon-10614480",
-      "url:https://www.amazon.jobs/en/jobs/10614480/software-development-engineer-amazon-quick",
-      "jobright-8078ad6b839a",
-      "url:https://jobright.ai/jobs/info/6b07487420135524ca72b7b0",
       "zapply-dcfc2bb024a8",
       "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027551",
       "jobright-bc4a59573ba8",
