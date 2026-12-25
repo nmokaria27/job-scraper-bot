@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-dcfc2bb024a8",
-      "seen_at": "2026-11-25T22:32:52.446909+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027551",
-      "seen_at": "2026-11-25T22:32:52.447238+00:00"
-    },
-    {
       "id": "jobright-bc4a59573ba8",
       "seen_at": "2026-11-25T23:03:00.313678+00:00"
     },
@@ -20665,7 +20657,7 @@
       "seen_at": "2026-12-25T22:03:09.052924+00:00"
     }
   ],
-  "last_run": "2026-12-25T22:32:54.100393+00:00",
+  "last_run": "2026-12-25T23:03:19.169655+00:00",
   "total_notified": 16188,
   "channels": {
     "pm-jobs": [
@@ -21495,8 +21487,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "zapply-dcfc2bb024a8",
-      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027551",
       "jobright-bc4a59573ba8",
       "url:https://jobright.ai/jobs/info/6af4d0ba9144106c56a21980",
       "jobright-46ca38a5a01a",
