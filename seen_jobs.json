@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-nvidia-JR2030526",
-      "seen_at": "2026-11-25T03:32:52.535345+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Product-Manager_JR2030526",
-      "seen_at": "2026-11-25T03:32:52.535801+00:00"
-    },
-    {
-      "id": "jobright-f4e1f4022236",
-      "seen_at": "2026-11-25T03:46:50.731872+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0642e90e7eacd1ea647129",
-      "seen_at": "2026-11-25T03:46:50.732246+00:00"
-    },
-    {
-      "id": "jobright-274d1dac7ac6",
-      "seen_at": "2026-11-25T03:46:50.732592+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0642e83e56157448ed479e",
-      "seen_at": "2026-11-25T03:46:50.732900+00:00"
-    },
-    {
       "id": "applyguy-667abf65-f4b3-4812-a2f6-d194e55cad46",
       "seen_at": "2026-11-25T04:33:04.744153+00:00"
     },
@@ -21149,12 +21125,10 @@
       "seen_at": "2026-12-25T03:32:58.212096+00:00"
     }
   ],
-  "last_run": "2026-12-25T03:33:00.079279+00:00",
+  "last_run": "2026-12-25T04:04:58.248682+00:00",
   "total_notified": 16170,
   "channels": {
     "pm-jobs": [
-      "workday-nvidia-JR2030526",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Product-Manager_JR2030526",
       "greenhouse-gleanwork-4757997005",
       "url:https://job-boards.greenhouse.io/gleanwork/jobs/4757997005",
       "jobright-ef70516a1009",
@@ -21987,10 +21961,6 @@
       "url:https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail"
     ],
     "swe-ai-full-time": [
-      "jobright-f4e1f4022236",
-      "url:https://jobright.ai/jobs/info/6b0642e90e7eacd1ea647129",
-      "jobright-274d1dac7ac6",
-      "url:https://jobright.ai/jobs/info/6b0642e83e56157448ed479e",
       "applyguy-667abf65-f4b3-4812-a2f6-d194e55cad46",
       "url:https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176224",
       "simplify-b4da1054-8bb0-4994-ab28-a7d8190f5116",
