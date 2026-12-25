@@ -20767,10 +20767,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af73a058242286400642e24",
       "seen_at": "2026-12-25T20:02:54.696225+00:00"
+    },
+    {
+      "id": "simplify-82c0990a-8a85-4096-ba6c-adf2671b8552",
+      "seen_at": "2026-12-25T20:32:51.762885+00:00"
+    },
+    {
+      "id": "url:https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710",
+      "seen_at": "2026-12-25T20:32:51.763191+00:00"
+    },
+    {
+      "id": "simplify-9fb6abdc-8189-45b8-bdb7-fbb4e5545afe",
+      "seen_at": "2026-12-25T20:32:51.763422+00:00"
+    },
+    {
+      "id": "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html",
+      "seen_at": "2026-12-25T20:32:51.763644+00:00"
     }
   ],
-  "last_run": "2026-12-25T20:02:55.565260+00:00",
-  "total_notified": 16184,
+  "last_run": "2026-12-25T20:32:53.119645+00:00",
+  "total_notified": 16186,
   "channels": {
     "pm-jobs": [
       "jobright-46d848a9a927",
@@ -25165,7 +25181,11 @@
       "jobright-46404d4ef76f",
       "url:https://jobright.ai/jobs/info/6af4f2bb1b2c5dcbbcd65be4",
       "jobright-3f18f2d17bd8",
-      "url:https://jobright.ai/jobs/info/6af73a058242286400642e24"
+      "url:https://jobright.ai/jobs/info/6af73a058242286400642e24",
+      "simplify-82c0990a-8a85-4096-ba6c-adf2671b8552",
+      "url:https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710",
+      "simplify-9fb6abdc-8189-45b8-bdb7-fbb4e5545afe",
+      "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
     ],
     "beauty-finance": [
       "jobright-8b96e5f22283",
