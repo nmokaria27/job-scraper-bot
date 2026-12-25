@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-bc4a59573ba8",
-      "seen_at": "2026-11-25T23:03:00.313678+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4d0ba9144106c56a21980",
-      "seen_at": "2026-11-25T23:03:00.314063+00:00"
-    },
-    {
-      "id": "jobright-46ca38a5a01a",
-      "seen_at": "2026-11-25T23:03:00.314421+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b074a6820135524ca72b96e",
-      "seen_at": "2026-11-25T23:03:00.314733+00:00"
-    },
-    {
       "id": "workday-nvidia-JR2029995",
       "seen_at": "2026-11-25T23:33:00.490467+00:00"
     },
@@ -20657,7 +20641,7 @@
       "seen_at": "2026-12-25T22:03:09.052924+00:00"
     }
   ],
-  "last_run": "2026-12-25T23:03:19.169655+00:00",
+  "last_run": "2026-12-25T23:32:52.752147+00:00",
   "total_notified": 16188,
   "channels": {
     "pm-jobs": [
@@ -21487,10 +21471,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "jobright-bc4a59573ba8",
-      "url:https://jobright.ai/jobs/info/6af4d0ba9144106c56a21980",
-      "jobright-46ca38a5a01a",
-      "url:https://jobright.ai/jobs/info/6b074a6820135524ca72b96e",
       "gradtracker-2ea7ffe174f0",
       "url:https://www.amazon.jobs/en/jobs/10614461/software-development-engineer-aws-console",
       "simplify-3b02378c-9648-415b-b534-23055904c610",
