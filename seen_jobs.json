@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-f07c3b76a871",
-      "seen_at": "2026-11-25T02:03:20.622196+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afd656eaf5227454a93cdbc",
-      "seen_at": "2026-11-25T02:03:20.622779+00:00"
-    },
-    {
-      "id": "jobright-5bf82806c104",
-      "seen_at": "2026-11-25T02:03:23.646840+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b05fcb8dbad4c4bd25034c3",
-      "seen_at": "2026-11-25T02:03:23.647298+00:00"
-    },
-    {
-      "id": "jobright-a3366c50f81f",
-      "seen_at": "2026-11-25T02:03:23.647656+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae96650a291a1db4de23cc8",
-      "seen_at": "2026-11-25T02:03:23.647980+00:00"
-    },
-    {
-      "id": "jobright-124f25eaee4d",
-      "seen_at": "2026-11-25T02:03:23.648290+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b06225c45a65b5da366ea9e",
-      "seen_at": "2026-11-25T02:03:23.648610+00:00"
-    },
-    {
       "id": "coty-1451746033",
       "seen_at": "2026-11-25T02:33:06.474448+00:00"
     },
@@ -21213,7 +21181,7 @@
       "seen_at": "2026-12-25T01:33:13.507486+00:00"
     }
   ],
-  "last_run": "2026-12-25T02:02:58.350839+00:00",
+  "last_run": "2026-12-25T02:34:21.085937+00:00",
   "total_notified": 16169,
   "channels": {
     "pm-jobs": [
@@ -22055,8 +22023,6 @@
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "jobright-f07c3b76a871",
-      "url:https://jobright.ai/jobs/info/6afd656eaf5227454a93cdbc",
       "jobright-f4e1f4022236",
       "url:https://jobright.ai/jobs/info/6b0642e90e7eacd1ea647129",
       "jobright-274d1dac7ac6",
@@ -25694,12 +25660,6 @@
       "url:https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543"
     ],
     "beauty-finance": [
-      "jobright-5bf82806c104",
-      "url:https://jobright.ai/jobs/info/6b05fcb8dbad4c4bd25034c3",
-      "jobright-a3366c50f81f",
-      "url:https://jobright.ai/jobs/info/6ae96650a291a1db4de23cc8",
-      "jobright-124f25eaee4d",
-      "url:https://jobright.ai/jobs/info/6b06225c45a65b5da366ea9e",
       "coty-1451746033",
       "url:https://careers.coty.com/job/New-York-Global-Leader%2C-Product-Performance-&-Insights-%28Color-Cosmetics-and-Nail%29-NY-10118/1451746033",
       "jobright-84c3e57e082e",
