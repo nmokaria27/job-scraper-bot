@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-503767c7-7b3e-45f6-a0e5-ea26492d249a",
-      "seen_at": "2026-11-25T13:33:06.992074+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1J7",
-      "seen_at": "2026-11-25T13:33:06.992373+00:00"
-    },
-    {
       "id": "jobright-4c616b9e23d2",
       "seen_at": "2026-11-25T14:03:58.521949+00:00"
     },
@@ -21029,7 +21021,7 @@
       "seen_at": "2026-12-25T12:03:06.000932+00:00"
     }
   ],
-  "last_run": "2026-12-25T13:32:58.333568+00:00",
+  "last_run": "2026-12-25T14:03:21.811227+00:00",
   "total_notified": 16174,
   "channels": {
     "pm-jobs": [
@@ -21865,8 +21857,6 @@
       "url:https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5"
     ],
     "swe-ai-full-time": [
-      "simplify-503767c7-7b3e-45f6-a0e5-ea26492d249a",
-      "url:https://go.vansh.nyc/1J7",
       "jobright-4c616b9e23d2",
       "url:https://jobright.ai/jobs/info/6b06d86ef29eaaf8773f3a45",
       "jobright-a1a6c1e537d2",
