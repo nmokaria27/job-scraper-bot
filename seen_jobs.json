@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-0cfaf547e29e",
-      "seen_at": "2026-11-25T18:33:23.106071+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104093",
-      "seen_at": "2026-11-25T18:33:23.106598+00:00"
-    },
-    {
-      "id": "workday-nvidia-JR2007081",
-      "seen_at": "2026-11-25T18:33:25.535988+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Tegra_JR2007081",
-      "seen_at": "2026-11-25T18:33:25.536542+00:00"
-    },
-    {
-      "id": "zapply-853d4d507379",
-      "seen_at": "2026-11-25T18:33:29.059414+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-statestreet-global-R-795220",
-      "seen_at": "2026-11-25T18:33:29.059884+00:00"
-    },
-    {
       "id": "zapply-176c08422164",
       "seen_at": "2026-11-25T19:03:11.542739+00:00"
     },
@@ -20847,14 +20823,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af4f2bb1b2c5dcbbcd65be4",
       "seen_at": "2026-12-25T18:03:08.151154+00:00"
+    },
+    {
+      "id": "jobright-cb3777f0144f",
+      "seen_at": "2026-12-25T19:03:07.101464+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea",
+      "seen_at": "2026-12-25T19:03:07.101919+00:00"
     }
   ],
-  "last_run": "2026-12-25T18:32:56.906733+00:00",
-  "total_notified": 16182,
+  "last_run": "2026-12-25T19:03:08.548623+00:00",
+  "total_notified": 16183,
   "channels": {
     "pm-jobs": [
-      "zapply-0cfaf547e29e",
-      "url:https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104093",
       "jobright-46d848a9a927",
       "url:https://jobright.ai/jobs/info/6b0748756c5083822fdc86fd",
       "workday-nvidia-JR2029995",
@@ -21678,11 +21660,11 @@
       "jobright-76f0b2f0e8a6",
       "url:https://jobright.ai/jobs/info/6b2e815ba1c613142a3b1fbc",
       "simplify-d002057b-9dd3-4606-8234-9daf9897a820",
-      "url:https://careers.ibm.com/en_US/careers/JobDetail"
+      "url:https://careers.ibm.com/en_US/careers/JobDetail",
+      "jobright-cb3777f0144f",
+      "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "workday-nvidia-JR2007081",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Tegra_JR2007081",
       "zapply-176c08422164",
       "url:https://zapply.jobs/l/d/workday-sonos-sonos-R2912",
       "jobright-6b1a1961a350",
@@ -25266,8 +25248,6 @@
       "url:https://jobright.ai/jobs/info/6af4f2bb1b2c5dcbbcd65be4"
     ],
     "beauty-finance": [
-      "zapply-853d4d507379",
-      "url:https://zapply.jobs/l/d/workday-statestreet-global-R-795220",
       "jobright-8b96e5f22283",
       "url:https://jobright.ai/jobs/info/6b0728d3b624dcc57de77e8e",
       "jobright-3bbeb2cebd2a",
