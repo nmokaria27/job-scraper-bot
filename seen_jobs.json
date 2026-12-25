@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-2565567e-75a7-4ed1-9ff8-0a0d63006997",
-      "seen_at": "2026-11-25T01:33:00.850050+00:00"
-    },
-    {
-      "id": "url:https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
-      "seen_at": "2026-11-25T01:33:00.850638+00:00"
-    },
-    {
-      "id": "applyguy-e36e2e83-f495-4b38-896f-a2d1412844b9",
-      "seen_at": "2026-11-25T01:33:00.851191+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/wurljobs/jobs/4731759006",
-      "seen_at": "2026-11-25T01:33:00.851625+00:00"
-    },
-    {
       "id": "jobright-f07c3b76a871",
       "seen_at": "2026-11-25T02:03:20.622196+00:00"
     },
@@ -21229,7 +21213,7 @@
       "seen_at": "2026-12-25T01:33:13.507486+00:00"
     }
   ],
-  "last_run": "2026-12-25T01:33:14.553618+00:00",
+  "last_run": "2026-12-25T02:02:58.350839+00:00",
   "total_notified": 16169,
   "channels": {
     "pm-jobs": [
@@ -22071,10 +22055,6 @@
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "simplify-2565567e-75a7-4ed1-9ff8-0a0d63006997",
-      "url:https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
-      "applyguy-e36e2e83-f495-4b38-896f-a2d1412844b9",
-      "url:https://job-boards.greenhouse.io/wurljobs/jobs/4731759006",
       "jobright-f07c3b76a871",
       "url:https://jobright.ai/jobs/info/6afd656eaf5227454a93cdbc",
       "jobright-f4e1f4022236",
