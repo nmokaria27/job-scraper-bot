@@ -1,70 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-778869fa50c2",
-      "seen_at": "2026-11-25T21:03:23.572751+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1216553",
-      "seen_at": "2026-11-25T21:03:23.573175+00:00"
-    },
-    {
-      "id": "greenhouse-robinhood-8355577",
-      "seen_at": "2026-11-25T21:03:23.573527+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8355577",
-      "seen_at": "2026-11-25T21:03:23.573830+00:00"
-    },
-    {
-      "id": "zapply-9a481cc1432f",
-      "seen_at": "2026-11-25T21:03:23.574112+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-xpengmotors-8962912002",
-      "seen_at": "2026-11-25T21:03:23.574391+00:00"
-    },
-    {
-      "id": "simplify-7ae6fd19-c6d8-4ba8-9c35-ccc5dd237326",
-      "seen_at": "2026-11-25T21:03:23.574676+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Jt",
-      "seen_at": "2026-11-25T21:03:23.574939+00:00"
-    },
-    {
-      "id": "jobright-08efc4b72791",
-      "seen_at": "2026-11-25T21:03:23.575198+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0735c0fbcb892eea5e15df",
-      "seen_at": "2026-11-25T21:03:23.575481+00:00"
-    },
-    {
-      "id": "applyguy-3669db57-a8c1-4e28-94db-7b1590b188f9",
-      "seen_at": "2026-11-25T21:03:23.575746+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/freedomconsulting/jobs/5308625007",
-      "seen_at": "2026-11-25T21:03:23.576034+00:00"
-    },
-    {
-      "id": "jobright-3bbeb2cebd2a",
-      "seen_at": "2026-11-25T21:03:28.530068+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07321e6c5083822fdc7a0d",
-      "seen_at": "2026-11-25T21:03:28.530416+00:00"
-    },
-    {
-      "id": "jobright-0ca152082f11",
-      "seen_at": "2026-11-25T21:03:28.530723+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07299f20135524ca72a4ad",
-      "seen_at": "2026-11-25T21:03:28.531004+00:00"
-    },
-    {
       "id": "jobright-46d848a9a927",
       "seen_at": "2026-11-25T22:03:02.641368+00:00"
     },
@@ -20785,7 +20721,7 @@
       "seen_at": "2026-12-25T21:03:03.876935+00:00"
     }
   ],
-  "last_run": "2026-12-25T21:03:05.720792+00:00",
+  "last_run": "2026-12-25T21:33:19.178114+00:00",
   "total_notified": 16187,
   "channels": {
     "pm-jobs": [
@@ -21617,18 +21553,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "zapply-778869fa50c2",
-      "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1216553",
-      "greenhouse-robinhood-8355577",
-      "url:https://boards.greenhouse.io/robinhood/jobs/8355577",
-      "zapply-9a481cc1432f",
-      "url:https://zapply.jobs/l/d/greenhouse-xpengmotors-8962912002",
-      "simplify-7ae6fd19-c6d8-4ba8-9c35-ccc5dd237326",
-      "url:https://go.vansh.nyc/1Jt",
-      "jobright-08efc4b72791",
-      "url:https://jobright.ai/jobs/info/6b0735c0fbcb892eea5e15df",
-      "applyguy-3669db57-a8c1-4e28-94db-7b1590b188f9",
-      "url:https://job-boards.greenhouse.io/freedomconsulting/jobs/5308625007",
       "zapply-15b01c2e7f6d",
       "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1216553",
       "jobright-45efa6cf52eb",
@@ -25190,10 +25114,6 @@
       "url:https://joinbytedance.com/search/7623550778255165701"
     ],
     "beauty-finance": [
-      "jobright-3bbeb2cebd2a",
-      "url:https://jobright.ai/jobs/info/6b07321e6c5083822fdc7a0d",
-      "jobright-0ca152082f11",
-      "url:https://jobright.ai/jobs/info/6b07299f20135524ca72a4ad",
       "jobright-02640d26fa3c",
       "url:https://jobright.ai/jobs/info/6ae25f836679108488c4ab42",
       "jobright-2b15d486fe64",
