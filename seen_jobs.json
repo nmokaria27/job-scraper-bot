@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ashby-baseten-cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "seen_at": "2026-11-24T23:32:55.608414+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "seen_at": "2026-11-24T23:32:55.608918+00:00"
-    },
-    {
-      "id": "ashby-baseten-a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
-      "seen_at": "2026-11-24T23:32:55.609350+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
-      "seen_at": "2026-11-24T23:32:55.609779+00:00"
-    },
-    {
-      "id": "amazon-10613551",
-      "seen_at": "2026-11-24T23:33:00.469782+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10613551/financial-analyst-marketing-finance-amazon-leo",
-      "seen_at": "2026-11-24T23:33:00.470192+00:00"
-    },
-    {
       "id": "ashby-openai-e1823ba3-a94c-410f-b064-217a1d71c866",
       "seen_at": "2026-11-25T00:03:06.736126+00:00"
     },
@@ -21341,7 +21317,7 @@
       "seen_at": "2026-12-24T22:32:49.930842+00:00"
     }
   ],
-  "last_run": "2026-12-24T23:33:00.059913+00:00",
+  "last_run": "2026-12-25T00:03:27.175932+00:00",
   "total_notified": 16167,
   "channels": {
     "pm-jobs": [
@@ -22183,10 +22159,6 @@
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df"
     ],
     "swe-ai-full-time": [
-      "ashby-baseten-cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "url:https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "ashby-baseten-a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
-      "url:https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
       "ashby-openai-e1823ba3-a94c-410f-b064-217a1d71c866",
       "url:https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
       "ashby-openai-f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
@@ -25848,8 +25820,6 @@
       "url:https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3"
     ],
     "beauty-finance": [
-      "amazon-10613551",
-      "url:https://www.amazon.jobs/en/jobs/10613551/financial-analyst-marketing-finance-amazon-leo",
       "jobright-edf854dfb0e6",
       "url:https://jobright.ai/jobs/info/6b06193271c8f4e3660eb7d8",
       "jobright-04850d9f1a36",
