@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-nvidia-JR2030549",
-      "seen_at": "2026-11-25T11:33:09.797271+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-      "seen_at": "2026-11-25T11:33:09.797842+00:00"
-    },
-    {
       "id": "applyguy-af08d929-0377-4cb2-9174-10b26287642e",
       "seen_at": "2026-11-25T12:03:15.244065+00:00"
     },
@@ -21019,10 +21011,42 @@
     {
       "id": "url:https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail",
       "seen_at": "2026-12-25T03:32:58.212096+00:00"
+    },
+    {
+      "id": "jobright-7c87ec6c0615",
+      "seen_at": "2026-12-25T12:03:04.414547+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8",
+      "seen_at": "2026-12-25T12:03:04.414936+00:00"
+    },
+    {
+      "id": "jobright-134e12427208",
+      "seen_at": "2026-12-25T12:03:04.415301+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5",
+      "seen_at": "2026-12-25T12:03:04.415603+00:00"
+    },
+    {
+      "id": "jobright-ffcee497c3c4",
+      "seen_at": "2026-12-25T12:03:05.999785+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ac14c8cd9621c5b28398f04",
+      "seen_at": "2026-12-25T12:03:06.000208+00:00"
+    },
+    {
+      "id": "jobright-a707e5f5725f",
+      "seen_at": "2026-12-25T12:03:06.000596+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2de09b1edfd7030e5f5098",
+      "seen_at": "2026-12-25T12:03:06.000932+00:00"
     }
   ],
-  "last_run": "2026-12-25T11:33:02.452040+00:00",
-  "total_notified": 16170,
+  "last_run": "2026-12-25T12:03:07.514365+00:00",
+  "total_notified": 16174,
   "channels": {
     "pm-jobs": [
       "zapply-80b13e145bc0",
@@ -21850,11 +21874,13 @@
       "jobright-ef13c5f09b20",
       "url:https://jobright.ai/jobs/info/6af4d5871b2c5dcbbcd649df",
       "simplify-39849732-de6e-4626-a82a-febc885cf4cb",
-      "url:https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail"
+      "url:https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail",
+      "jobright-7c87ec6c0615",
+      "url:https://jobright.ai/jobs/info/6af60f3a8cc703bba47af7f8",
+      "jobright-134e12427208",
+      "url:https://jobright.ai/jobs/info/6b2e4265241a73c892d42ca5"
     ],
     "swe-ai-full-time": [
-      "workday-nvidia-JR2030549",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
       "applyguy-af08d929-0377-4cb2-9174-10b26287642e",
       "url:https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Associate-Software-Engineer-Developer_JR2026527316-1",
       "applyguy-ab1ca117-d1a9-44ee-9198-6842ab8bb097",
@@ -25463,7 +25489,11 @@
       "simplify-c09a7d6a-caaa-4820-98b7-82469a8a1b19",
       "url:https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
       "zapply-5389c05a7583",
-      "url:https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543"
+      "url:https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543",
+      "jobright-ffcee497c3c4",
+      "url:https://jobright.ai/jobs/info/6ac14c8cd9621c5b28398f04",
+      "jobright-a707e5f5725f",
+      "url:https://jobright.ai/jobs/info/6b2de09b1edfd7030e5f5098"
     ],
     "beauty-finance": [
       "jobright-a4f6bb6526fd",
