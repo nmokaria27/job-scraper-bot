@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-8b7cd12c57ff",
-      "seen_at": "2026-11-26T16:03:20.597551+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b084549aa59d5ea1da50fd3",
-      "seen_at": "2026-11-26T16:03:20.598302+00:00"
-    },
-    {
-      "id": "jobright-6b4697b2ccfc",
-      "seen_at": "2026-11-26T16:03:25.417509+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b084680aa59d5ea1da5102a",
-      "seen_at": "2026-11-26T16:03:25.418182+00:00"
-    },
-    {
-      "id": "jobright-cfb4eeb6320d",
-      "seen_at": "2026-11-26T16:03:25.418761+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af347f380020ca3a8973e67",
-      "seen_at": "2026-11-26T16:03:25.419283+00:00"
-    },
-    {
-      "id": "jobright-eb0de9fe31ab",
-      "seen_at": "2026-11-26T16:03:25.419827+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aec204480cb7b32eb76e6c0",
-      "seen_at": "2026-11-26T16:03:25.420338+00:00"
-    },
-    {
       "id": "jobright-25004b3f428b",
       "seen_at": "2026-11-26T17:03:01.005337+00:00"
     },
@@ -20361,7 +20329,7 @@
       "seen_at": "2026-12-26T16:02:56.098033+00:00"
     }
   ],
-  "last_run": "2026-12-26T16:02:57.418881+00:00",
+  "last_run": "2026-12-26T16:18:56.090740+00:00",
   "total_notified": 16202,
   "channels": {
     "pm-jobs": [
@@ -21189,8 +21157,6 @@
       "url:https://jobright.ai/jobs/info/6b2fd3582b2cc6cccfe75b33"
     ],
     "swe-ai-full-time": [
-      "jobright-8b7cd12c57ff",
-      "url:https://jobright.ai/jobs/info/6b084549aa59d5ea1da50fd3",
       "jobright-25004b3f428b",
       "url:https://jobright.ai/jobs/info/6afd651222d5c881bd1c0b27",
       "jobright-252bf74fe3cb",
@@ -24668,12 +24634,6 @@
       "url:https://jobright.ai/jobs/info/6b2fcb8aa1c613142a3b377e"
     ],
     "beauty-finance": [
-      "jobright-6b4697b2ccfc",
-      "url:https://jobright.ai/jobs/info/6b084680aa59d5ea1da5102a",
-      "jobright-cfb4eeb6320d",
-      "url:https://jobright.ai/jobs/info/6af347f380020ca3a8973e67",
-      "jobright-eb0de9fe31ab",
-      "url:https://jobright.ai/jobs/info/6aec204480cb7b32eb76e6c0",
       "jobright-97778288242b",
       "url:https://jobright.ai/jobs/info/6b0847fb58da992a6cc0bf56",
       "jobright-63215bd6a0ea",
