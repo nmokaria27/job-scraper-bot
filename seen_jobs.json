@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-2c96b19cf1c4",
-      "seen_at": "2026-11-26T00:32:59.597560+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R74547",
-      "seen_at": "2026-11-26T00:32:59.597898+00:00"
-    },
-    {
-      "id": "simplify-5d0adbaf-c34b-4c5b-bcb0-cab03a0c3297",
-      "seen_at": "2026-11-26T00:32:59.598183+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002",
-      "seen_at": "2026-11-26T00:32:59.598444+00:00"
-    },
-    {
-      "id": "applyguy-f89169ea-5ad1-49cf-a578-d2df8f4519bc",
-      "seen_at": "2026-11-26T00:32:59.598691+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51",
-      "seen_at": "2026-11-26T00:32:59.598952+00:00"
-    },
-    {
-      "id": "applyguy-1a7cd59b-e91e-4aec-9e5e-08742896d5fc",
-      "seen_at": "2026-11-26T00:32:59.599215+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
-      "seen_at": "2026-11-26T00:32:59.599451+00:00"
-    },
-    {
       "id": "jobright-4bfb3e70b012",
       "seen_at": "2026-11-26T01:02:58.743073+00:00"
     },
@@ -20593,7 +20561,7 @@
       "seen_at": "2026-12-26T00:02:55.241176+00:00"
     }
   ],
-  "last_run": "2026-12-26T00:33:07.878829+00:00",
+  "last_run": "2026-12-26T01:04:43.066911+00:00",
   "total_notified": 16189,
   "channels": {
     "pm-jobs": [
@@ -21421,14 +21389,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "zapply-2c96b19cf1c4",
-      "url:https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R74547",
-      "simplify-5d0adbaf-c34b-4c5b-bcb0-cab03a0c3297",
-      "url:https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002",
-      "applyguy-f89169ea-5ad1-49cf-a578-d2df8f4519bc",
-      "url:https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51",
-      "applyguy-1a7cd59b-e91e-4aec-9e5e-08742896d5fc",
-      "url:https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
       "simplify-aa031ee1-e663-49f6-9e69-d617595a1032",
       "url:https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
       "jobright-cbdca782e90e",
