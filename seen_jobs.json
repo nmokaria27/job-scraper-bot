@@ -20311,10 +20311,42 @@
     {
       "id": "url:https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933",
       "seen_at": "2026-12-26T11:34:31.324001+00:00"
+    },
+    {
+      "id": "jobright-64236019273d",
+      "seen_at": "2026-12-26T12:03:14.519774+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af60f3580054650a5e7ba6b",
+      "seen_at": "2026-12-26T12:03:14.520241+00:00"
+    },
+    {
+      "id": "jobright-b176b5501f60",
+      "seen_at": "2026-12-26T12:03:14.520604+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2f947a4eb7c84abdda99a3",
+      "seen_at": "2026-12-26T12:03:14.520902+00:00"
+    },
+    {
+      "id": "simplify-f15f5006-682a-46aa-b0e5-95114d380ba7",
+      "seen_at": "2026-12-26T12:03:15.737029+00:00"
+    },
+    {
+      "id": "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application",
+      "seen_at": "2026-12-26T12:03:15.737585+00:00"
+    },
+    {
+      "id": "simplify-02078f49-acab-4cb2-b9b8-2bc610f4b8da",
+      "seen_at": "2026-12-26T12:03:15.737946+00:00"
+    },
+    {
+      "id": "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application",
+      "seen_at": "2026-12-26T12:03:15.738273+00:00"
     }
   ],
-  "last_run": "2026-12-26T11:34:32.509985+00:00",
-  "total_notified": 16191,
+  "last_run": "2026-12-26T12:03:16.947771+00:00",
+  "total_notified": 16195,
   "channels": {
     "pm-jobs": [
       "zapply-46c052d2e9b0",
@@ -21132,7 +21164,11 @@
       "jobright-cb3777f0144f",
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea",
       "simplify-707ed5dc-6192-4ca5-a554-0bd0ec3ee69f",
-      "url:https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933"
+      "url:https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933",
+      "jobright-64236019273d",
+      "url:https://jobright.ai/jobs/info/6af60f3580054650a5e7ba6b",
+      "jobright-b176b5501f60",
+      "url:https://jobright.ai/jobs/info/6b2f947a4eb7c84abdda99a3"
     ],
     "swe-ai-full-time": [
       "jobright-d8146e0a3a9b",
@@ -24605,7 +24641,11 @@
       "simplify-9210cf1f-6213-4b01-abb0-cb8369ea8af3",
       "url:https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail",
       "simplify-9df86238-d991-4d7f-8932-6afae295b497",
-      "url:https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700"
+      "url:https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700",
+      "simplify-f15f5006-682a-46aa-b0e5-95114d380ba7",
+      "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application",
+      "simplify-02078f49-acab-4cb2-b9b8-2bc610f4b8da",
+      "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application"
     ],
     "beauty-finance": [
       "jobright-6b4697b2ccfc",
