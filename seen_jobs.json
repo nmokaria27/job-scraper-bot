@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-discord-8942144002",
-      "seen_at": "2026-11-26T01:33:06.078989+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/discord/jobs/8942144002",
-      "seen_at": "2026-11-26T01:33:06.079506+00:00"
-    },
-    {
       "id": "zapply-d7d2f9313736",
       "seen_at": "2026-11-26T02:03:09.856832+00:00"
     },
@@ -20529,7 +20521,7 @@
       "seen_at": "2026-12-26T00:02:55.241176+00:00"
     }
   ],
-  "last_run": "2026-12-26T01:34:23.068954+00:00",
+  "last_run": "2026-12-26T02:05:08.408977+00:00",
   "total_notified": 16189,
   "channels": {
     "pm-jobs": [
@@ -21355,8 +21347,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "greenhouse-discord-8942144002",
-      "url:https://job-boards.greenhouse.io/discord/jobs/8942144002",
       "zapply-d7d2f9313736",
       "url:https://zapply.jobs/l/d/workday-generac-external-JR17422",
       "jobright-c3d82cd930b9",
