@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-d7e4850f41b2",
-      "seen_at": "2026-11-26T23:03:00.184734+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b089f610bd5d5fe945f50d2",
-      "seen_at": "2026-11-26T23:03:00.185178+00:00"
-    },
-    {
       "id": "jobright-1f13f6f4352e",
       "seen_at": "2026-11-27T00:02:57.981283+00:00"
     },
@@ -20305,7 +20297,7 @@
       "seen_at": "2026-12-26T22:03:01.274213+00:00"
     }
   ],
-  "last_run": "2026-12-26T23:02:49.990489+00:00",
+  "last_run": "2026-12-26T23:32:47.991072+00:00",
   "total_notified": 16214,
   "channels": {
     "pm-jobs": [
@@ -24620,8 +24612,6 @@
       "url:https://www.google.com/about/careers/applications/jobs/results/76908711519363782"
     ],
     "beauty-finance": [
-      "jobright-d7e4850f41b2",
-      "url:https://jobright.ai/jobs/info/6b089f610bd5d5fe945f50d2",
       "jobright-bbe35e44c06e",
       "url:https://jobright.ai/jobs/info/6b089b7f0bd5d5fe945f5032",
       "jobright-8286d9b6d884",
