@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-963bb360f585",
-      "seen_at": "2026-11-26T04:02:57.982592+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab4a84de9a8f953ef830b29",
-      "seen_at": "2026-11-26T04:02:57.983150+00:00"
-    },
-    {
-      "id": "jobright-c556f440e2b8",
-      "seen_at": "2026-11-26T04:02:59.826098+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af4c91b1b2c5dcbbcd6415e",
-      "seen_at": "2026-11-26T04:02:59.826707+00:00"
-    },
-    {
-      "id": "jobright-5e452c1fa149",
-      "seen_at": "2026-11-26T04:03:03.955994+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b079b02c9ff508d93ffa007",
-      "seen_at": "2026-11-26T04:03:03.956445+00:00"
-    },
-    {
       "id": "amazon-10614336",
       "seen_at": "2026-11-26T11:03:07.098571+00:00"
     },
@@ -20377,12 +20353,10 @@
       "seen_at": "2026-12-26T00:02:55.241176+00:00"
     }
   ],
-  "last_run": "2026-12-26T04:04:27.594744+00:00",
+  "last_run": "2026-12-26T04:34:27.300457+00:00",
   "total_notified": 16189,
   "channels": {
     "pm-jobs": [
-      "jobright-963bb360f585",
-      "url:https://jobright.ai/jobs/info/6ab4a84de9a8f953ef830b29",
       "amazon-10614336",
       "url:https://www.amazon.jobs/en/jobs/10614336/product-manager-commerce",
       "zapply-46c052d2e9b0",
@@ -21201,8 +21175,6 @@
       "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
     ],
     "swe-ai-full-time": [
-      "jobright-c556f440e2b8",
-      "url:https://jobright.ai/jobs/info/6af4c91b1b2c5dcbbcd6415e",
       "applyguy-98f1ca91-f9f6-4eb7-b077-335908258422",
       "url:https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897",
       "jobright-49b5f146af06",
@@ -24686,8 +24658,6 @@
       "url:https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail"
     ],
     "beauty-finance": [
-      "jobright-5e452c1fa149",
-      "url:https://jobright.ai/jobs/info/6b079b02c9ff508d93ffa007",
       "jobright-6b4697b2ccfc",
       "url:https://jobright.ai/jobs/info/6b084680aa59d5ea1da5102a",
       "jobright-cfb4eeb6320d",
