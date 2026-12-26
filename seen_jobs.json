@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "amazon-10614336",
-      "seen_at": "2026-11-26T11:03:07.098571+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10614336/product-manager-commerce",
-      "seen_at": "2026-11-26T11:03:07.098904+00:00"
-    },
-    {
-      "id": "applyguy-98f1ca91-f9f6-4eb7-b077-335908258422",
-      "seen_at": "2026-11-26T11:03:08.526471+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897",
-      "seen_at": "2026-11-26T11:03:08.526843+00:00"
-    },
-    {
-      "id": "jobright-49b5f146af06",
-      "seen_at": "2026-11-26T11:03:08.527111+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07cb0d94adb9811965c5c3",
-      "seen_at": "2026-11-26T11:03:08.527382+00:00"
-    },
-    {
-      "id": "jobright-a288131fba34",
-      "seen_at": "2026-11-26T11:03:08.527641+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0769776c5083822fdc96bf",
-      "seen_at": "2026-11-26T11:03:08.527888+00:00"
-    },
-    {
-      "id": "jobright-e9b2e802d18d",
-      "seen_at": "2026-11-26T11:03:08.528144+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07a5aee68b15bbbb56092e",
-      "seen_at": "2026-11-26T11:03:08.528380+00:00"
-    },
-    {
-      "id": "jobright-d9e428e4ef2f",
-      "seen_at": "2026-11-26T11:03:08.528597+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07d6920bb3d71a62319020",
-      "seen_at": "2026-11-26T11:03:08.528800+00:00"
-    },
-    {
-      "id": "jobright-69838b966a55",
-      "seen_at": "2026-11-26T11:03:08.529000+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b07d62beb234df35222461d",
-      "seen_at": "2026-11-26T11:03:08.529192+00:00"
-    },
-    {
       "id": "jobright-d8146e0a3a9b",
       "seen_at": "2026-11-26T12:03:11.969484+00:00"
     },
@@ -20359,14 +20303,20 @@
     {
       "id": "url:https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700",
       "seen_at": "2026-12-26T11:04:17.301261+00:00"
+    },
+    {
+      "id": "simplify-707ed5dc-6192-4ca5-a554-0bd0ec3ee69f",
+      "seen_at": "2026-12-26T11:34:31.323592+00:00"
+    },
+    {
+      "id": "url:https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933",
+      "seen_at": "2026-12-26T11:34:31.324001+00:00"
     }
   ],
-  "last_run": "2026-12-26T11:04:18.278582+00:00",
-  "total_notified": 16190,
+  "last_run": "2026-12-26T11:34:32.509985+00:00",
+  "total_notified": 16191,
   "channels": {
     "pm-jobs": [
-      "amazon-10614336",
-      "url:https://www.amazon.jobs/en/jobs/10614336/product-manager-commerce",
       "zapply-46c052d2e9b0",
       "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3167682",
       "jobright-b523bf9a11b1",
@@ -21180,21 +21130,11 @@
       "simplify-d002057b-9dd3-4606-8234-9daf9897a820",
       "url:https://careers.ibm.com/en_US/careers/JobDetail",
       "jobright-cb3777f0144f",
-      "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea"
+      "url:https://jobright.ai/jobs/info/6b2ea933a1c613142a3b22ea",
+      "simplify-707ed5dc-6192-4ca5-a554-0bd0ec3ee69f",
+      "url:https://careers.landisgyr.com/job/United-States-(Remote)-Product-Manager/1440735933"
     ],
     "swe-ai-full-time": [
-      "applyguy-98f1ca91-f9f6-4eb7-b077-335908258422",
-      "url:https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897",
-      "jobright-49b5f146af06",
-      "url:https://jobright.ai/jobs/info/6b07cb0d94adb9811965c5c3",
-      "jobright-a288131fba34",
-      "url:https://jobright.ai/jobs/info/6b0769776c5083822fdc96bf",
-      "jobright-e9b2e802d18d",
-      "url:https://jobright.ai/jobs/info/6b07a5aee68b15bbbb56092e",
-      "jobright-d9e428e4ef2f",
-      "url:https://jobright.ai/jobs/info/6b07d6920bb3d71a62319020",
-      "jobright-69838b966a55",
-      "url:https://jobright.ai/jobs/info/6b07d62beb234df35222461d",
       "jobright-d8146e0a3a9b",
       "url:https://jobright.ai/jobs/info/6ace40b4a0453f9ba62478b2",
       "jobright-226b78f8face",
