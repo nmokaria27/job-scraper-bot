@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-d8146e0a3a9b",
-      "seen_at": "2026-11-26T12:03:11.969484+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ace40b4a0453f9ba62478b2",
-      "seen_at": "2026-11-26T12:03:11.969929+00:00"
-    },
-    {
       "id": "jobright-226b78f8face",
       "seen_at": "2026-11-26T13:03:28.405277+00:00"
     },
@@ -20343,10 +20335,26 @@
     {
       "id": "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application",
       "seen_at": "2026-12-26T12:03:15.738273+00:00"
+    },
+    {
+      "id": "simplify-cdb52af0-30c5-484c-8232-d7438318d803",
+      "seen_at": "2026-12-26T12:32:58.730854+00:00"
+    },
+    {
+      "id": "url:https://recruitingbypaycor.com/career/JobIntroduction.action",
+      "seen_at": "2026-12-26T12:32:58.731321+00:00"
+    },
+    {
+      "id": "jobright-d8146e0a3a9b",
+      "seen_at": "2026-12-26T12:32:58.731636+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ace40b4a0453f9ba62478b2",
+      "seen_at": "2026-12-26T12:32:58.731985+00:00"
     }
   ],
-  "last_run": "2026-12-26T12:03:16.947771+00:00",
-  "total_notified": 16195,
+  "last_run": "2026-12-26T12:32:59.520237+00:00",
+  "total_notified": 16197,
   "channels": {
     "pm-jobs": [
       "zapply-46c052d2e9b0",
@@ -21171,8 +21179,6 @@
       "url:https://jobright.ai/jobs/info/6b2f947a4eb7c84abdda99a3"
     ],
     "swe-ai-full-time": [
-      "jobright-d8146e0a3a9b",
-      "url:https://jobright.ai/jobs/info/6ace40b4a0453f9ba62478b2",
       "jobright-226b78f8face",
       "url:https://jobright.ai/jobs/info/6b0817e8aa59d5ea1da50543",
       "jobright-e18415c45e5b",
@@ -24645,7 +24651,11 @@
       "simplify-f15f5006-682a-46aa-b0e5-95114d380ba7",
       "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application",
       "simplify-02078f49-acab-4cb2-b9b8-2bc610f4b8da",
-      "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application"
+      "url:https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application",
+      "simplify-cdb52af0-30c5-484c-8232-d7438318d803",
+      "url:https://recruitingbypaycor.com/career/JobIntroduction.action",
+      "jobright-d8146e0a3a9b",
+      "url:https://jobright.ai/jobs/info/6ace40b4a0453f9ba62478b2"
     ],
     "beauty-finance": [
       "jobright-6b4697b2ccfc",
