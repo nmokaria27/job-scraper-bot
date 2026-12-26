@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-46c052d2e9b0",
-      "seen_at": "2026-11-26T18:32:56.087598+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3167682",
-      "seen_at": "2026-11-26T18:32:56.088029+00:00"
-    },
-    {
       "id": "jobright-252bf74fe3cb",
       "seen_at": "2026-11-26T19:03:00.375221+00:00"
     },
@@ -20345,12 +20337,10 @@
       "seen_at": "2026-12-26T18:03:33.790496+00:00"
     }
   ],
-  "last_run": "2026-12-26T18:32:52.349225+00:00",
+  "last_run": "2026-12-26T19:02:53.795938+00:00",
   "total_notified": 16210,
   "channels": {
     "pm-jobs": [
-      "zapply-46c052d2e9b0",
-      "url:https://zapply.jobs/l/d/workday-hp-externalcareersite-3167682",
       "jobright-b523bf9a11b1",
       "url:https://jobright.ai/jobs/info/6b088fd60bd5d5fe945f4e2d",
       "zapply-2208daeb1d34",
