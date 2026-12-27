@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-29541a8f3338",
-      "seen_at": "2026-11-27T17:02:59.401873+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6afcdb792ac165125e4cd8a4",
-      "seen_at": "2026-11-27T17:02:59.402281+00:00"
-    },
-    {
       "id": "zapply-2208daeb1d34",
       "seen_at": "2026-11-27T19:28:26.498015+00:00"
     },
@@ -20153,7 +20145,7 @@
       "seen_at": "2026-12-27T15:32:58.735940+00:00"
     }
   ],
-  "last_run": "2026-12-27T17:03:01.842956+00:00",
+  "last_run": "2026-12-27T17:32:47.909798+00:00",
   "total_notified": 16219,
   "channels": {
     "pm-jobs": [
@@ -20985,8 +20977,6 @@
       "url:https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Albany-NY/Product-Owner---Wealth_R-43047-1"
     ],
     "swe-ai-full-time": [
-      "jobright-29541a8f3338",
-      "url:https://jobright.ai/jobs/info/6afcdb792ac165125e4cd8a4",
       "amazon-10615996",
       "url:https://www.amazon.jobs/en/jobs/10615996/software-development-engineer-amazon-leo-gnc-sw",
       "jobright-4aa89b0b3405",
