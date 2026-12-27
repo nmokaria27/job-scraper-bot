@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-c111295042c4",
-      "seen_at": "2026-11-27T20:02:59.029107+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b09c81962c6023db3022921",
-      "seen_at": "2026-11-27T20:02:59.029538+00:00"
-    },
-    {
-      "id": "jobright-4aa89b0b3405",
-      "seen_at": "2026-11-27T20:03:00.533097+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b09c50ddd884ad2cc58e39b",
-      "seen_at": "2026-11-27T20:03:00.533615+00:00"
-    },
-    {
       "id": "ashby-cohere-d24de9b2-35b6-456a-843e-a9e01d2facf2",
       "seen_at": "2026-11-27T21:03:07.191647+00:00"
     },
@@ -20153,12 +20137,10 @@
       "seen_at": "2026-12-27T20:02:47.743849+00:00"
     }
   ],
-  "last_run": "2026-12-27T20:02:49.035863+00:00",
+  "last_run": "2026-12-27T20:32:49.493141+00:00",
   "total_notified": 16222,
   "channels": {
     "pm-jobs": [
-      "jobright-c111295042c4",
-      "url:https://jobright.ai/jobs/info/6b09c81962c6023db3022921",
       "ashby-cohere-d24de9b2-35b6-456a-843e-a9e01d2facf2",
       "url:https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2",
       "jobright-b65e8ea4a3ac",
@@ -20985,8 +20967,6 @@
       "url:https://jobright.ai/jobs/info/6b3151fd241a73c892d465c0"
     ],
     "swe-ai-full-time": [
-      "jobright-4aa89b0b3405",
-      "url:https://jobright.ai/jobs/info/6b09c50ddd884ad2cc58e39b",
       "jobright-28c2e3e4a7e4",
       "url:https://jobright.ai/jobs/info/6b09da2fdd884ad2cc58e868",
       "amazon-10598808",
