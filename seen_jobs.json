@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-413d6cf6126b",
-      "seen_at": "2026-11-28T14:03:05.622529+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a5216648576ec69c014a596",
-      "seen_at": "2026-11-28T14:03:05.622893+00:00"
-    },
-    {
       "id": "jobright-fd48ecdcbb5f",
       "seen_at": "2026-11-28T15:02:46.846950+00:00"
     },
@@ -20157,7 +20149,7 @@
       "seen_at": "2026-12-28T12:34:08.269788+00:00"
     }
   ],
-  "last_run": "2026-12-28T14:03:13.917802+00:00",
+  "last_run": "2026-12-28T14:33:10.587518+00:00",
   "total_notified": 16238,
   "channels": {
     "pm-jobs": [
@@ -20993,8 +20985,6 @@
       "url:https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Atlanta-Georgia-US/Engineering-Product-Manager--Remote-_2033178-1"
     ],
     "swe-ai-full-time": [
-      "jobright-413d6cf6126b",
-      "url:https://jobright.ai/jobs/info/6a5216648576ec69c014a596",
       "jobright-fd48ecdcbb5f",
       "url:https://jobright.ai/jobs/info/6ad17439e2d41540d4a70d2a",
       "jobright-396f3e7361df",
