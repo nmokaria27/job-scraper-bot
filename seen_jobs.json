@@ -20155,10 +20155,26 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability",
       "seen_at": "2026-12-28T16:33:20.391058+00:00"
+    },
+    {
+      "id": "simplify-f9868592-9d71-4849-8838-060d666eea76",
+      "seen_at": "2026-12-28T17:03:34.229321+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application",
+      "seen_at": "2026-12-28T17:03:34.229644+00:00"
+    },
+    {
+      "id": "simplify-c8fa5574-d3c7-472c-9798-d65e8e15c697",
+      "seen_at": "2026-12-28T17:03:34.229912+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/2bp",
+      "seen_at": "2026-12-28T17:03:34.230161+00:00"
     }
   ],
-  "last_run": "2026-12-28T16:33:21.520399+00:00",
-  "total_notified": 16243,
+  "last_run": "2026-12-28T17:03:35.409133+00:00",
+  "total_notified": 16245,
   "channels": {
     "pm-jobs": [
       "jobright-04c2adeda9eb",
@@ -24441,7 +24457,11 @@
       "jobright-320eeaee9b10",
       "url:https://jobright.ai/jobs/info/6a50fcdc8d7d3e6cf1cbdd93",
       "amazon-10637849",
-      "url:https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability"
+      "url:https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability",
+      "simplify-f9868592-9d71-4849-8838-060d666eea76",
+      "url:https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application",
+      "simplify-c8fa5574-d3c7-472c-9798-d65e8e15c697",
+      "url:https://go.vansh.nyc/2bp"
     ],
     "beauty-finance": [
       "jobright-4cfaa4b0d883",
