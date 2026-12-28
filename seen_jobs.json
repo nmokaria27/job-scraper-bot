@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-60b7075432e1",
-      "seen_at": "2026-11-28T01:03:03.566767+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6abde2d84ac55253f5d5f16f",
-      "seen_at": "2026-11-28T01:03:03.567048+00:00"
-    },
-    {
-      "id": "applyguy-9bb12c0f-6316-4f02-845c-5ad34a9051a0",
-      "seen_at": "2026-11-28T01:03:03.567317+00:00"
-    },
-    {
-      "id": "url:https://jobs.workable.com/view/tYMFUP84Ychfr8o5RbAFJu/associate-software-engineer-(remote)-%7C-united-states-in-portland-at-hirehawk",
-      "seen_at": "2026-11-28T01:03:03.567540+00:00"
-    },
-    {
       "id": "zapply-2430d009df54",
       "seen_at": "2026-11-28T04:02:57.284476+00:00"
     },
@@ -20123,10 +20107,18 @@
     {
       "id": "simplify-559ad78d-1a15-4a24-a691-124b434752c0",
       "seen_at": "2026-12-28T01:03:17.910090+00:00"
+    },
+    {
+      "id": "zapply-c4af1052db75",
+      "seen_at": "2026-12-28T01:32:58.616670+00:00"
+    },
+    {
+      "id": "url:https://www.tesla.com/careers/search/job/290796",
+      "seen_at": "2026-12-28T01:32:58.617028+00:00"
     }
   ],
-  "last_run": "2026-12-28T01:03:18.819229+00:00",
-  "total_notified": 16227,
+  "last_run": "2026-12-28T01:32:59.881808+00:00",
+  "total_notified": 16228,
   "channels": {
     "pm-jobs": [
       "jobright-04c2adeda9eb",
@@ -20952,13 +20944,11 @@
       "zapply-792b0bc74ea9",
       "url:https://careers.qualcomm.com/careers/job/446722999609",
       "simplify-559ad78d-1a15-4a24-a691-124b434752c0",
-      "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
+      "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html",
+      "zapply-c4af1052db75",
+      "url:https://www.tesla.com/careers/search/job/290796"
     ],
     "swe-ai-full-time": [
-      "jobright-60b7075432e1",
-      "url:https://jobright.ai/jobs/info/6abde2d84ac55253f5d5f16f",
-      "applyguy-9bb12c0f-6316-4f02-845c-5ad34a9051a0",
-      "url:https://jobs.workable.com/view/tYMFUP84Ychfr8o5RbAFJu/associate-software-engineer-(remote)-%7C-united-states-in-portland-at-hirehawk",
       "zapply-2430d009df54",
       "url:https://zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547",
       "jobright-ecb13b996461",
