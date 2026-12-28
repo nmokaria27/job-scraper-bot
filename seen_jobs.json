@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-6754af499682",
-      "seen_at": "2026-11-28T18:54:49.681147+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af8203c34e2d29dcb752fff",
-      "seen_at": "2026-11-28T18:54:49.681541+00:00"
-    },
-    {
-      "id": "jobright-9a9c2818d3fa",
-      "seen_at": "2026-11-28T18:54:49.681864+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0b1361dd884ad2cc5910a4",
-      "seen_at": "2026-11-28T18:54:49.682150+00:00"
-    },
-    {
       "id": "jobright-82fc8e668b3f",
       "seen_at": "2026-11-28T23:02:46.884149+00:00"
     },
@@ -20147,10 +20131,26 @@
     {
       "id": "url:https://job-boards.greenhouse.io/verkada/jobs/5328023007",
       "seen_at": "2026-12-28T18:33:55.271343+00:00"
+    },
+    {
+      "id": "ashby-perplexity-7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+      "seen_at": "2026-12-28T19:03:26.094934+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+      "seen_at": "2026-12-28T19:03:26.095238+00:00"
+    },
+    {
+      "id": "jobright-f7c757ff96b8",
+      "seen_at": "2026-12-28T19:03:26.095517+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49",
+      "seen_at": "2026-12-28T19:03:26.095795+00:00"
     }
   ],
-  "last_run": "2026-12-28T18:33:56.649542+00:00",
-  "total_notified": 16247,
+  "last_run": "2026-12-28T19:03:27.427745+00:00",
+  "total_notified": 16249,
   "channels": {
     "pm-jobs": [
       "zapply-462e75a78a2c",
@@ -20987,10 +20987,6 @@
       "url:https://autodesk.eightfold.ai/careers/job/1443155221514"
     ],
     "swe-ai-full-time": [
-      "jobright-6754af499682",
-      "url:https://jobright.ai/jobs/info/6af8203c34e2d29dcb752fff",
-      "jobright-9a9c2818d3fa",
-      "url:https://jobright.ai/jobs/info/6b0b1361dd884ad2cc5910a4",
       "jobright-82fc8e668b3f",
       "url:https://jobright.ai/jobs/info/6ad2bb59f04335fc70ed72e3",
       "jobright-58f9ae08009c",
@@ -24437,7 +24433,11 @@
       "simplify-c8fa5574-d3c7-472c-9798-d65e8e15c697",
       "url:https://go.vansh.nyc/2bp",
       "greenhouse-verkada-5328023007",
-      "url:https://job-boards.greenhouse.io/verkada/jobs/5328023007"
+      "url:https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+      "ashby-perplexity-7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+      "url:https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+      "jobright-f7c757ff96b8",
+      "url:https://jobright.ai/jobs/info/6b32a06376ff64cd1eb50f49"
     ],
     "beauty-finance": [
       "jobright-40a018d7d676",
