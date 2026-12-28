@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-4cfaa4b0d883",
-      "seen_at": "2026-11-28T17:02:50.225863+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee06bdd20350c7a5077792",
-      "seen_at": "2026-11-28T17:02:50.226308+00:00"
-    },
-    {
       "id": "jobright-04c2adeda9eb",
       "seen_at": "2026-11-28T18:02:48.633353+00:00"
     },
@@ -20171,10 +20163,18 @@
     {
       "id": "url:https://go.vansh.nyc/2bp",
       "seen_at": "2026-12-28T17:03:34.230161+00:00"
+    },
+    {
+      "id": "jobright-1790e4661e6c",
+      "seen_at": "2026-12-28T17:33:01.238860+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2c649d7906d2159fe4ae0e",
+      "seen_at": "2026-12-28T17:33:01.239278+00:00"
     }
   ],
-  "last_run": "2026-12-28T17:03:35.409133+00:00",
-  "total_notified": 16245,
+  "last_run": "2026-12-28T17:33:01.572408+00:00",
+  "total_notified": 16246,
   "channels": {
     "pm-jobs": [
       "jobright-04c2adeda9eb",
@@ -24464,8 +24464,6 @@
       "url:https://go.vansh.nyc/2bp"
     ],
     "beauty-finance": [
-      "jobright-4cfaa4b0d883",
-      "url:https://jobright.ai/jobs/info/6aee06bdd20350c7a5077792",
       "jobright-68e81f148544",
       "url:https://jobright.ai/jobs/info/6adbbc235dc7953215a342de",
       "jobright-ccf85be414fc",
@@ -25233,7 +25231,9 @@
       "jobright-de163e6ee3a3",
       "url:https://jobright.ai/jobs/info/6b321ba42b2cc6cccfe78391",
       "jobright-e95dc0af7e5b",
-      "url:https://jobright.ai/jobs/info/6b321e7d4eb7c84abddac8b0"
+      "url:https://jobright.ai/jobs/info/6b321e7d4eb7c84abddac8b0",
+      "jobright-1790e4661e6c",
+      "url:https://jobright.ai/jobs/info/6b2c649d7906d2159fe4ae0e"
     ]
   }
 }
