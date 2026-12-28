@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-82fc8e668b3f",
-      "seen_at": "2026-11-28T23:02:46.884149+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ad2bb59f04335fc70ed72e3",
-      "seen_at": "2026-11-28T23:02:46.884519+00:00"
-    },
-    {
       "id": "zapply-462e75a78a2c",
       "seen_at": "2026-11-29T00:02:53.265810+00:00"
     },
@@ -20285,7 +20277,7 @@
       "seen_at": "2026-12-28T23:03:07.070408+00:00"
     }
   ],
-  "last_run": "2026-12-28T23:03:09.099225+00:00",
+  "last_run": "2026-12-28T23:33:08.912517+00:00",
   "total_notified": 16266,
   "channels": {
     "pm-jobs": [
@@ -21125,8 +21117,6 @@
       "url:https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Fraud-and-Disputes-Product-Owner_R-43234"
     ],
     "swe-ai-full-time": [
-      "jobright-82fc8e668b3f",
-      "url:https://jobright.ai/jobs/info/6ad2bb59f04335fc70ed72e3",
       "jobright-58f9ae08009c",
       "url:https://jobright.ai/jobs/info/6ac7e73d0e573df8adc75084",
       "jobright-51975246f7fd",
