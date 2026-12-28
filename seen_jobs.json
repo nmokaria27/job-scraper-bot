@@ -20155,10 +20155,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b31bf68253dbcd7bb0252e1",
       "seen_at": "2026-12-28T04:04:07.751061+00:00"
+    },
+    {
+      "id": "zapply-562357c16cd2",
+      "seen_at": "2026-12-28T11:04:19.593072+00:00"
+    },
+    {
+      "id": "url:https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technical-Program-Manager---CRM_R26_0000002771",
+      "seen_at": "2026-12-28T11:04:19.593366+00:00"
+    },
+    {
+      "id": "jobright-de163e6ee3a3",
+      "seen_at": "2026-12-28T11:04:22.000528+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b321ba42b2cc6cccfe78391",
+      "seen_at": "2026-12-28T11:04:22.000801+00:00"
+    },
+    {
+      "id": "jobright-e95dc0af7e5b",
+      "seen_at": "2026-12-28T11:04:22.001054+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b321e7d4eb7c84abddac8b0",
+      "seen_at": "2026-12-28T11:04:22.001278+00:00"
     }
   ],
-  "last_run": "2026-12-28T04:33:15.866731+00:00",
-  "total_notified": 16234,
+  "last_run": "2026-12-28T11:04:22.237324+00:00",
+  "total_notified": 16237,
   "channels": {
     "pm-jobs": [
       "jobright-04c2adeda9eb",
@@ -20986,7 +21010,9 @@
       "simplify-559ad78d-1a15-4a24-a691-124b434752c0",
       "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html",
       "zapply-c4af1052db75",
-      "url:https://www.tesla.com/careers/search/job/290796"
+      "url:https://www.tesla.com/careers/search/job/290796",
+      "zapply-562357c16cd2",
+      "url:https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technical-Program-Manager---CRM_R26_0000002771"
     ],
     "swe-ai-full-time": [
       "jobright-ecb13b996461",
@@ -25213,7 +25239,11 @@
       "jobright-d6a9e00b54aa",
       "url:https://jobright.ai/jobs/info/6b3171f04eb7c84abddabbe8",
       "jobright-71a48d71ba4b",
-      "url:https://jobright.ai/jobs/info/6b31bf68253dbcd7bb0252e1"
+      "url:https://jobright.ai/jobs/info/6b31bf68253dbcd7bb0252e1",
+      "jobright-de163e6ee3a3",
+      "url:https://jobright.ai/jobs/info/6b321ba42b2cc6cccfe78391",
+      "jobright-e95dc0af7e5b",
+      "url:https://jobright.ai/jobs/info/6b321e7d4eb7c84abddac8b0"
     ]
   }
 }
