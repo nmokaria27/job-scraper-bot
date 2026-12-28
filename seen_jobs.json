@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-f41572e6-04cd-4d41-9f8e-e95b73b9724b",
-      "seen_at": "2026-11-28T00:02:55.073515+00:00"
-    },
-    {
-      "id": "url:https://apply.workable.com/hirehawk/j/E300AE4F78/apply",
-      "seen_at": "2026-11-28T00:02:55.073867+00:00"
-    },
-    {
       "id": "jobright-60b7075432e1",
       "seen_at": "2026-11-28T01:03:03.566767+00:00"
     },
@@ -20129,7 +20121,7 @@
       "seen_at": "2026-12-28T00:02:54.825315+00:00"
     }
   ],
-  "last_run": "2026-12-28T00:02:55.770793+00:00",
+  "last_run": "2026-12-28T00:32:52.976179+00:00",
   "total_notified": 16226,
   "channels": {
     "pm-jobs": [
@@ -20957,8 +20949,6 @@
       "url:https://careers.qualcomm.com/careers/job/446722999609"
     ],
     "swe-ai-full-time": [
-      "simplify-f41572e6-04cd-4d41-9f8e-e95b73b9724b",
-      "url:https://apply.workable.com/hirehawk/j/E300AE4F78/apply",
       "jobright-60b7075432e1",
       "url:https://jobright.ai/jobs/info/6abde2d84ac55253f5d5f16f",
       "applyguy-9bb12c0f-6316-4f02-845c-5ad34a9051a0",
