@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-04c2adeda9eb",
-      "seen_at": "2026-11-28T18:02:48.633353+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af97c4f9501ee962015e9d6",
-      "seen_at": "2026-11-28T18:02:48.633978+00:00"
-    },
-    {
-      "id": "jobright-68e81f148544",
-      "seen_at": "2026-11-28T18:02:51.590598+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6adbbc235dc7953215a342de",
-      "seen_at": "2026-11-28T18:02:51.591221+00:00"
-    },
-    {
-      "id": "jobright-ccf85be414fc",
-      "seen_at": "2026-11-28T18:02:51.591782+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aee3116d20350c7a507a373",
-      "seen_at": "2026-11-28T18:02:51.592279+00:00"
-    },
-    {
-      "id": "jobright-57da30e551df",
-      "seen_at": "2026-11-28T18:02:51.592712+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a75577eb17cba5690359f95",
-      "seen_at": "2026-11-28T18:02:51.593123+00:00"
-    },
-    {
       "id": "jobright-6754af499682",
       "seen_at": "2026-11-28T18:54:49.681147+00:00"
     },
@@ -20171,14 +20139,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b2c649d7906d2159fe4ae0e",
       "seen_at": "2026-12-28T17:33:01.239278+00:00"
+    },
+    {
+      "id": "greenhouse-verkada-5328023007",
+      "seen_at": "2026-12-28T18:33:55.270961+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+      "seen_at": "2026-12-28T18:33:55.271343+00:00"
     }
   ],
-  "last_run": "2026-12-28T18:03:36.917831+00:00",
-  "total_notified": 16246,
+  "last_run": "2026-12-28T18:33:56.649542+00:00",
+  "total_notified": 16247,
   "channels": {
     "pm-jobs": [
-      "jobright-04c2adeda9eb",
-      "url:https://jobright.ai/jobs/info/6af97c4f9501ee962015e9d6",
       "zapply-462e75a78a2c",
       "url:https://zapply.jobs/l/d/successfactors-ametek-1415769300",
       "jobright-fe2f59db50e4",
@@ -24461,15 +24435,11 @@
       "simplify-f9868592-9d71-4849-8838-060d666eea76",
       "url:https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application",
       "simplify-c8fa5574-d3c7-472c-9798-d65e8e15c697",
-      "url:https://go.vansh.nyc/2bp"
+      "url:https://go.vansh.nyc/2bp",
+      "greenhouse-verkada-5328023007",
+      "url:https://job-boards.greenhouse.io/verkada/jobs/5328023007"
     ],
     "beauty-finance": [
-      "jobright-68e81f148544",
-      "url:https://jobright.ai/jobs/info/6adbbc235dc7953215a342de",
-      "jobright-ccf85be414fc",
-      "url:https://jobright.ai/jobs/info/6aee3116d20350c7a507a373",
-      "jobright-57da30e551df",
-      "url:https://jobright.ai/jobs/info/6a75577eb17cba5690359f95",
       "jobright-40a018d7d676",
       "url:https://jobright.ai/jobs/info/6aedea07d20350c7a50761b6",
       "jobright-75f0f9d78750",
