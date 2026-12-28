@@ -20115,10 +20115,50 @@
     {
       "id": "url:https://www.tesla.com/careers/search/job/290796",
       "seen_at": "2026-12-28T01:32:58.617028+00:00"
+    },
+    {
+      "id": "jobright-748450adb55f",
+      "seen_at": "2026-12-28T02:02:52.906521+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b31a89a241a73c892d46b26",
+      "seen_at": "2026-12-28T02:02:52.906868+00:00"
+    },
+    {
+      "id": "jobright-4068c58bab95",
+      "seen_at": "2026-12-28T02:02:52.907152+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b31a88f241a73c892d46b22",
+      "seen_at": "2026-12-28T02:02:52.907407+00:00"
+    },
+    {
+      "id": "jobright-6deca8554ebe",
+      "seen_at": "2026-12-28T02:02:52.907643+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b31a88e241a73c892d46b21",
+      "seen_at": "2026-12-28T02:02:52.907896+00:00"
+    },
+    {
+      "id": "jobright-8478b39f7e14",
+      "seen_at": "2026-12-28T02:02:52.908133+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b31a88aa1c613142a3b57f9",
+      "seen_at": "2026-12-28T02:02:52.908359+00:00"
+    },
+    {
+      "id": "jobright-770f551c549f",
+      "seen_at": "2026-12-28T02:02:52.908577+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b31a884a1c613142a3b57f1",
+      "seen_at": "2026-12-28T02:02:52.908845+00:00"
     }
   ],
-  "last_run": "2026-12-28T01:41:23.106801+00:00",
-  "total_notified": 16228,
+  "last_run": "2026-12-28T02:02:53.712580+00:00",
+  "total_notified": 16233,
   "channels": {
     "pm-jobs": [
       "jobright-04c2adeda9eb",
@@ -24391,7 +24431,17 @@
       "jobright-b0939b11e952",
       "url:https://jobright.ai/jobs/info/6a5529bd2084cd792b4768ea",
       "jobright-8f31edf70162",
-      "url:https://jobright.ai/jobs/info/6af920d65c0a9086f3614611"
+      "url:https://jobright.ai/jobs/info/6af920d65c0a9086f3614611",
+      "jobright-748450adb55f",
+      "url:https://jobright.ai/jobs/info/6b31a89a241a73c892d46b26",
+      "jobright-4068c58bab95",
+      "url:https://jobright.ai/jobs/info/6b31a88f241a73c892d46b22",
+      "jobright-6deca8554ebe",
+      "url:https://jobright.ai/jobs/info/6b31a88e241a73c892d46b21",
+      "jobright-8478b39f7e14",
+      "url:https://jobright.ai/jobs/info/6b31a88aa1c613142a3b57f9",
+      "jobright-770f551c549f",
+      "url:https://jobright.ai/jobs/info/6b31a884a1c613142a3b57f1"
     ],
     "beauty-finance": [
       "jobright-4d2f0ab5a64a",
