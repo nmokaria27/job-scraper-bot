@@ -20203,10 +20203,50 @@
     {
       "id": "url:https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application",
       "seen_at": "2026-12-28T20:33:03.765982+00:00"
+    },
+    {
+      "id": "simplify-fb646042-7362-4176-8adb-17d15c288a2d",
+      "seen_at": "2026-12-28T20:47:52.545635+00:00"
+    },
+    {
+      "id": "url:https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300",
+      "seen_at": "2026-12-28T20:47:52.546075+00:00"
+    },
+    {
+      "id": "simplify-28e7bf27-d47c-4132-b708-f015ed141d31",
+      "seen_at": "2026-12-28T20:47:52.546425+00:00"
+    },
+    {
+      "id": "url:https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500",
+      "seen_at": "2026-12-28T20:47:52.546729+00:00"
+    },
+    {
+      "id": "jobright-a146ec8b94c2",
+      "seen_at": "2026-12-28T20:47:52.547004+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b32b7d0a1c613142a3bba8c",
+      "seen_at": "2026-12-28T20:47:52.547290+00:00"
+    },
+    {
+      "id": "jobright-f1775a5c021d",
+      "seen_at": "2026-12-28T20:47:54.924383+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b32ba2d2b2cc6cccfe7de28",
+      "seen_at": "2026-12-28T20:47:54.924739+00:00"
+    },
+    {
+      "id": "jobright-ccae25fa1fcb",
+      "seen_at": "2026-12-28T20:47:54.925054+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b32b5672b2cc6cccfe7dc9d",
+      "seen_at": "2026-12-28T20:47:54.925352+00:00"
     }
   ],
-  "last_run": "2026-12-28T20:33:06.199446+00:00",
-  "total_notified": 16256,
+  "last_run": "2026-12-28T20:47:55.350068+00:00",
+  "total_notified": 16261,
   "channels": {
     "pm-jobs": [
       "zapply-462e75a78a2c",
@@ -24505,7 +24545,13 @@
       "jobright-9770c69888f5",
       "url:https://jobright.ai/jobs/info/6920669500c9ee50eaec2f2f",
       "simplify-6239fc69-2809-4147-b669-18f77755d8b9",
-      "url:https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application"
+      "url:https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application",
+      "simplify-fb646042-7362-4176-8adb-17d15c288a2d",
+      "url:https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300",
+      "simplify-28e7bf27-d47c-4132-b708-f015ed141d31",
+      "url:https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500",
+      "jobright-a146ec8b94c2",
+      "url:https://jobright.ai/jobs/info/6b32b7d0a1c613142a3bba8c"
     ],
     "beauty-finance": [
       "jobright-40a018d7d676",
@@ -25273,7 +25319,11 @@
       "jobright-1790e4661e6c",
       "url:https://jobright.ai/jobs/info/6b2c649d7906d2159fe4ae0e",
       "zapply-a206273bd5df",
-      "url:https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Document-Management-Consultant-I_R38139-1"
+      "url:https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Document-Management-Consultant-I_R38139-1",
+      "jobright-f1775a5c021d",
+      "url:https://jobright.ai/jobs/info/6b32ba2d2b2cc6cccfe7de28",
+      "jobright-ccae25fa1fcb",
+      "url:https://jobright.ai/jobs/info/6b32b5672b2cc6cccfe7dc9d"
     ]
   }
 }
