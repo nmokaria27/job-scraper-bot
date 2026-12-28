@@ -20119,10 +20119,14 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6af920d65c0a9086f3614611",
       "seen_at": "2026-12-28T00:02:54.825315+00:00"
+    },
+    {
+      "id": "simplify-559ad78d-1a15-4a24-a691-124b434752c0",
+      "seen_at": "2026-12-28T01:03:17.910090+00:00"
     }
   ],
-  "last_run": "2026-12-28T00:32:52.976179+00:00",
-  "total_notified": 16226,
+  "last_run": "2026-12-28T01:03:18.819229+00:00",
+  "total_notified": 16227,
   "channels": {
     "pm-jobs": [
       "jobright-04c2adeda9eb",
@@ -20946,7 +20950,9 @@
       "jobright-0a3507d6c217",
       "url:https://jobright.ai/jobs/info/6b3151fd241a73c892d465c0",
       "zapply-792b0bc74ea9",
-      "url:https://careers.qualcomm.com/careers/job/446722999609"
+      "url:https://careers.qualcomm.com/careers/job/446722999609",
+      "simplify-559ad78d-1a15-4a24-a691-124b434752c0",
+      "url:https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
     ],
     "swe-ai-full-time": [
       "jobright-60b7075432e1",
