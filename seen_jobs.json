@@ -20379,10 +20379,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b33a428cf95b79b8de62e50",
       "seen_at": "2026-12-29T14:03:15.199022+00:00"
+    },
+    {
+      "id": "zapply-ec7730dbc4d1",
+      "seen_at": "2026-12-29T15:03:27.942576+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+      "seen_at": "2026-12-29T15:03:27.943037+00:00"
+    },
+    {
+      "id": "jobright-47a913c35a48",
+      "seen_at": "2026-12-29T15:03:27.943346+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1ac5db1cfd1407e7fdded6",
+      "seen_at": "2026-12-29T15:03:27.943635+00:00"
+    },
+    {
+      "id": "jobright-05a46c224e93",
+      "seen_at": "2026-12-29T15:03:27.943969+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b173cf737079c74d5585a1b",
+      "seen_at": "2026-12-29T15:03:27.944263+00:00"
+    },
+    {
+      "id": "zapply-25d3701050b9",
+      "seen_at": "2026-12-29T15:03:27.944594+00:00"
+    },
+    {
+      "id": "url:https://www.tesla.com/careers/search/job/289873",
+      "seen_at": "2026-12-29T15:03:27.944908+00:00"
+    },
+    {
+      "id": "jobright-e769d5edea25",
+      "seen_at": "2026-12-29T15:03:30.067627+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33bbfc8a2fac6e2201ae93",
+      "seen_at": "2026-12-29T15:03:30.068067+00:00"
     }
   ],
-  "last_run": "2026-12-29T14:33:11.086074+00:00",
-  "total_notified": 16287,
+  "last_run": "2026-12-29T15:03:30.278070+00:00",
+  "total_notified": 16292,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -24723,7 +24763,15 @@
       "jobright-28b8b33e348c",
       "url:https://jobright.ai/jobs/info/6afc259d1e98d304ea7ef47e",
       "jobright-a52c21a83f7c",
-      "url:https://jobright.ai/jobs/info/6b33a428cf95b79b8de62e50"
+      "url:https://jobright.ai/jobs/info/6b33a428cf95b79b8de62e50",
+      "zapply-ec7730dbc4d1",
+      "url:https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+      "jobright-47a913c35a48",
+      "url:https://jobright.ai/jobs/info/6b1ac5db1cfd1407e7fdded6",
+      "jobright-05a46c224e93",
+      "url:https://jobright.ai/jobs/info/6b173cf737079c74d5585a1b",
+      "zapply-25d3701050b9",
+      "url:https://www.tesla.com/careers/search/job/289873"
     ],
     "beauty-finance": [
       "jobright-eccbf56b4140",
@@ -25493,7 +25541,9 @@
       "jobright-ccae25fa1fcb",
       "url:https://jobright.ai/jobs/info/6b32b5672b2cc6cccfe7dc9d",
       "jobright-5e4b5a32f91c",
-      "url:https://jobright.ai/jobs/info/6b1707bdb9f85466568f25e2"
+      "url:https://jobright.ai/jobs/info/6b1707bdb9f85466568f25e2",
+      "jobright-e769d5edea25",
+      "url:https://jobright.ai/jobs/info/6b33bbfc8a2fac6e2201ae93"
     ]
   }
 }
