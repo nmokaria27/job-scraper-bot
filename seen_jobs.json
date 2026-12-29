@@ -20443,10 +20443,50 @@
     {
       "id": "url:https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8",
       "seen_at": "2026-12-29T17:33:15.440945+00:00"
+    },
+    {
+      "id": "zapply-cb93fe063efa",
+      "seen_at": "2026-12-29T17:57:04.443359+00:00"
+    },
+    {
+      "id": "url:https://careers.cisco.com/global/en/job/CISCISGLOBAL2029023EXTERNALENGLOBAL/SDK-Software-Engineer",
+      "seen_at": "2026-12-29T17:57:04.443973+00:00"
+    },
+    {
+      "id": "jobright-5ab9d57ea22d",
+      "seen_at": "2026-12-29T17:57:04.444436+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a51d03abf63b66c7997d339",
+      "seen_at": "2026-12-29T17:57:04.444917+00:00"
+    },
+    {
+      "id": "jobright-b25d2b2736e7",
+      "seen_at": "2026-12-29T17:57:04.445357+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b12f0ba8871bada0e27db37",
+      "seen_at": "2026-12-29T17:57:04.445764+00:00"
+    },
+    {
+      "id": "jobright-6f201bd0e271",
+      "seen_at": "2026-12-29T17:57:04.446151+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b2dcd54236dc79e96def883",
+      "seen_at": "2026-12-29T17:57:04.446530+00:00"
+    },
+    {
+      "id": "applyguy-e7a17e2e-c9ff-4e16-91f6-9851cd8c9e6d",
+      "seen_at": "2026-12-29T17:57:04.446927+00:00"
+    },
+    {
+      "id": "url:https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796",
+      "seen_at": "2026-12-29T17:57:04.447291+00:00"
     }
   ],
-  "last_run": "2026-12-29T17:33:17.769991+00:00",
-  "total_notified": 16304,
+  "last_run": "2026-12-29T17:57:07.314981+00:00",
+  "total_notified": 16309,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -24797,7 +24837,17 @@
       "jobright-e1d13774cdc7",
       "url:https://jobright.ai/jobs/info/6b33c765266ae79a6dd809c4",
       "ashby-baseten-7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8",
-      "url:https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8"
+      "url:https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8",
+      "zapply-cb93fe063efa",
+      "url:https://careers.cisco.com/global/en/job/CISCISGLOBAL2029023EXTERNALENGLOBAL/SDK-Software-Engineer",
+      "jobright-5ab9d57ea22d",
+      "url:https://jobright.ai/jobs/info/6a51d03abf63b66c7997d339",
+      "jobright-b25d2b2736e7",
+      "url:https://jobright.ai/jobs/info/6b12f0ba8871bada0e27db37",
+      "jobright-6f201bd0e271",
+      "url:https://jobright.ai/jobs/info/6b2dcd54236dc79e96def883",
+      "applyguy-e7a17e2e-c9ff-4e16-91f6-9851cd8c9e6d",
+      "url:https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796"
     ],
     "beauty-finance": [
       "jobright-b88772bb66da",
