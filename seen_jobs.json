@@ -20347,10 +20347,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b",
       "seen_at": "2026-12-29T02:03:32.699745+00:00"
+    },
+    {
+      "id": "simplify-99edb73f-92dc-4fdc-9d08-aa1c03d4a50b",
+      "seen_at": "2026-12-29T02:33:21.468955+00:00"
+    },
+    {
+      "id": "url:https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad",
+      "seen_at": "2026-12-29T02:33:21.469419+00:00"
+    },
+    {
+      "id": "simplify-a6494f89-b792-4e21-a940-91bcdf3e72e4",
+      "seen_at": "2026-12-29T02:33:21.469777+00:00"
+    },
+    {
+      "id": "url:https://bitdeer.breezy.hr/p/ed6314823d0c/apply",
+      "seen_at": "2026-12-29T02:33:21.470139+00:00"
     }
   ],
-  "last_run": "2026-12-29T02:03:36.925286+00:00",
-  "total_notified": 16276,
+  "last_run": "2026-12-29T02:33:23.467073+00:00",
+  "total_notified": 16278,
   "channels": {
     "pm-jobs": [
       "jobright-fe2f59db50e4",
@@ -24681,7 +24697,11 @@
       "jobright-384c1e35cf64",
       "url:https://jobright.ai/jobs/info/6b32cf35253dbcd7bb02bb51",
       "jobright-d8e8d0db1762",
-      "url:https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b"
+      "url:https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b",
+      "simplify-99edb73f-92dc-4fdc-9d08-aa1c03d4a50b",
+      "url:https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad",
+      "simplify-a6494f89-b792-4e21-a940-91bcdf3e72e4",
+      "url:https://bitdeer.breezy.hr/p/ed6314823d0c/apply"
     ],
     "beauty-finance": [
       "jobright-40a018d7d676",
