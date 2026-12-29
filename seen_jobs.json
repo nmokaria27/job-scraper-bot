@@ -20275,10 +20275,50 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b32ce5e2b2cc6cccfe7e535",
       "seen_at": "2026-12-28T23:03:07.070408+00:00"
+    },
+    {
+      "id": "zapply-c34660f812eb",
+      "seen_at": "2026-12-29T00:03:23.312627+00:00"
+    },
+    {
+      "id": "url:https://jobs.smartrecruiters.com/INFICON2/744000169180001",
+      "seen_at": "2026-12-29T00:03:23.312984+00:00"
+    },
+    {
+      "id": "workday-nvidia-JR2032388",
+      "seen_at": "2026-12-29T00:03:24.969570+00:00"
+    },
+    {
+      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388",
+      "seen_at": "2026-12-29T00:03:24.969975+00:00"
+    },
+    {
+      "id": "simplify-a65f6baf-17a2-4352-b9da-cc9071534345",
+      "seen_at": "2026-12-29T00:03:24.970322+00:00"
+    },
+    {
+      "id": "url:https://careers.united.com/us/en/job/WHQ00027118",
+      "seen_at": "2026-12-29T00:03:24.970681+00:00"
+    },
+    {
+      "id": "gradtracker-e8dfde9d9f1f",
+      "seen_at": "2026-12-29T00:03:24.971019+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international",
+      "seen_at": "2026-12-29T00:03:24.971356+00:00"
+    },
+    {
+      "id": "gradtracker-45c724637112",
+      "seen_at": "2026-12-29T00:03:24.971689+00:00"
+    },
+    {
+      "id": "url:https://paypal.eightfold.ai/careers/job/274924220910",
+      "seen_at": "2026-12-29T00:03:24.972005+00:00"
     }
   ],
-  "last_run": "2026-12-28T23:33:08.912517+00:00",
-  "total_notified": 16266,
+  "last_run": "2026-12-29T00:03:29.177059+00:00",
+  "total_notified": 16271,
   "channels": {
     "pm-jobs": [
       "zapply-462e75a78a2c",
@@ -21114,7 +21154,9 @@
       "zapply-815884c8fca4",
       "url:https://autodesk.eightfold.ai/careers/job/1443155221514",
       "zapply-71ef2e409e09",
-      "url:https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Fraud-and-Disputes-Product-Owner_R-43234"
+      "url:https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Fraud-and-Disputes-Product-Owner_R-43234",
+      "zapply-c34660f812eb",
+      "url:https://jobs.smartrecruiters.com/INFICON2/744000169180001"
     ],
     "swe-ai-full-time": [
       "jobright-58f9ae08009c",
@@ -24591,7 +24633,15 @@
       "jobright-be1438041e7b",
       "url:https://jobright.ai/jobs/info/6b32d6654eb7c84abddb2d6b",
       "jobright-e5d9661b0412",
-      "url:https://jobright.ai/jobs/info/6b32ce5e2b2cc6cccfe7e535"
+      "url:https://jobright.ai/jobs/info/6b32ce5e2b2cc6cccfe7e535",
+      "workday-nvidia-JR2032388",
+      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388",
+      "simplify-a65f6baf-17a2-4352-b9da-cc9071534345",
+      "url:https://careers.united.com/us/en/job/WHQ00027118",
+      "gradtracker-e8dfde9d9f1f",
+      "url:https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international",
+      "gradtracker-45c724637112",
+      "url:https://paypal.eightfold.ai/careers/job/274924220910"
     ],
     "beauty-finance": [
       "jobright-40a018d7d676",
