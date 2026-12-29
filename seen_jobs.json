@@ -20403,10 +20403,66 @@
     {
       "id": "url:https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/VP1--Software-Engineering-0076_R450181",
       "seen_at": "2026-12-29T16:33:19.009036+00:00"
+    },
+    {
+      "id": "jobright-a47715fa344b",
+      "seen_at": "2026-12-29T17:03:13.368524+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33c7c68a2fac6e2201b22c",
+      "seen_at": "2026-12-29T17:03:13.369157+00:00"
+    },
+    {
+      "id": "simplify-4df9725a-ec43-49ab-8c3c-6f32fb995c9c",
+      "seen_at": "2026-12-29T17:03:15.074351+00:00"
+    },
+    {
+      "id": "url:https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983",
+      "seen_at": "2026-12-29T17:03:15.074999+00:00"
+    },
+    {
+      "id": "jobright-e1d13774cdc7",
+      "seen_at": "2026-12-29T17:03:15.075565+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33c765266ae79a6dd809c4",
+      "seen_at": "2026-12-29T17:03:15.076093+00:00"
+    },
+    {
+      "id": "jobright-cf1aa982fbb2",
+      "seen_at": "2026-12-29T17:03:21.866143+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33cadc8a2fac6e2201b2a7",
+      "seen_at": "2026-12-29T17:03:21.866746+00:00"
+    },
+    {
+      "id": "jobright-97bb24138051",
+      "seen_at": "2026-12-29T17:03:21.867281+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33cae77705faf5cbe8b2c3",
+      "seen_at": "2026-12-29T17:03:21.867774+00:00"
+    },
+    {
+      "id": "jobright-739190fe1215",
+      "seen_at": "2026-12-29T17:03:21.868225+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33c683266ae79a6dd80980",
+      "seen_at": "2026-12-29T17:03:21.868651+00:00"
+    },
+    {
+      "id": "jobright-f730d753f25a",
+      "seen_at": "2026-12-29T17:03:21.869035+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33cdbdcf95b79b8de636ba",
+      "seen_at": "2026-12-29T17:03:21.869415+00:00"
     }
   ],
-  "last_run": "2026-12-29T16:33:21.407499+00:00",
-  "total_notified": 16296,
+  "last_run": "2026-12-29T17:03:21.999644+00:00",
+  "total_notified": 16303,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -21246,7 +21302,9 @@
       "jobright-2eac43457b89",
       "url:https://jobright.ai/jobs/info/6b11ad0fffcc4a68edc5134d",
       "zapply-bbdd49197160",
-      "url:https://www.google.com/about/careers/applications/jobs/results/96576623129567942"
+      "url:https://www.google.com/about/careers/applications/jobs/results/96576623129567942",
+      "jobright-a47715fa344b",
+      "url:https://jobright.ai/jobs/info/6b33c7c68a2fac6e2201b22c"
     ],
     "swe-ai-full-time": [
       "jobright-b2cf71e43ec4",
@@ -24753,7 +24811,11 @@
       "jobright-ad3f6ec52cab",
       "url:https://jobright.ai/jobs/info/6b33bcd48a2fac6e2201aec2",
       "zapply-741ca5af3a2b",
-      "url:https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/VP1--Software-Engineering-0076_R450181"
+      "url:https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/VP1--Software-Engineering-0076_R450181",
+      "simplify-4df9725a-ec43-49ab-8c3c-6f32fb995c9c",
+      "url:https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983",
+      "jobright-e1d13774cdc7",
+      "url:https://jobright.ai/jobs/info/6b33c765266ae79a6dd809c4"
     ],
     "beauty-finance": [
       "jobright-e586929811fc",
@@ -25523,7 +25585,15 @@
       "jobright-5e4b5a32f91c",
       "url:https://jobright.ai/jobs/info/6b1707bdb9f85466568f25e2",
       "jobright-e769d5edea25",
-      "url:https://jobright.ai/jobs/info/6b33bbfc8a2fac6e2201ae93"
+      "url:https://jobright.ai/jobs/info/6b33bbfc8a2fac6e2201ae93",
+      "jobright-cf1aa982fbb2",
+      "url:https://jobright.ai/jobs/info/6b33cadc8a2fac6e2201b2a7",
+      "jobright-97bb24138051",
+      "url:https://jobright.ai/jobs/info/6b33cae77705faf5cbe8b2c3",
+      "jobright-739190fe1215",
+      "url:https://jobright.ai/jobs/info/6b33c683266ae79a6dd80980",
+      "jobright-f730d753f25a",
+      "url:https://jobright.ai/jobs/info/6b33cdbdcf95b79b8de636ba"
     ]
   }
 }
