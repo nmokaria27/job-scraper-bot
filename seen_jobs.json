@@ -20395,10 +20395,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6abd4412064da25272dfc913",
       "seen_at": "2026-12-29T11:03:17.011748+00:00"
+    },
+    {
+      "id": "jobright-c94ed032dc77",
+      "seen_at": "2026-12-29T12:03:31.341170+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b338e6d7705faf5cbe8a9e1",
+      "seen_at": "2026-12-29T12:03:31.341520+00:00"
+    },
+    {
+      "id": "jobright-5e4b5a32f91c",
+      "seen_at": "2026-12-29T12:03:33.426191+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1707bdb9f85466568f25e2",
+      "seen_at": "2026-12-29T12:03:33.426515+00:00"
     }
   ],
-  "last_run": "2026-12-29T11:32:55.753196+00:00",
-  "total_notified": 16283,
+  "last_run": "2026-12-29T12:03:33.695404+00:00",
+  "total_notified": 16285,
   "channels": {
     "pm-jobs": [
       "jobright-fe2f59db50e4",
@@ -24741,7 +24757,9 @@
       "amazon-10638334",
       "url:https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
       "jobright-037c3c21e84a",
-      "url:https://jobright.ai/jobs/info/6abd4412064da25272dfc913"
+      "url:https://jobright.ai/jobs/info/6abd4412064da25272dfc913",
+      "jobright-c94ed032dc77",
+      "url:https://jobright.ai/jobs/info/6b338e6d7705faf5cbe8a9e1"
     ],
     "beauty-finance": [
       "jobright-40a018d7d676",
@@ -25513,7 +25531,9 @@
       "jobright-f1775a5c021d",
       "url:https://jobright.ai/jobs/info/6b32ba2d2b2cc6cccfe7de28",
       "jobright-ccae25fa1fcb",
-      "url:https://jobright.ai/jobs/info/6b32b5672b2cc6cccfe7dc9d"
+      "url:https://jobright.ai/jobs/info/6b32b5672b2cc6cccfe7dc9d",
+      "jobright-5e4b5a32f91c",
+      "url:https://jobright.ai/jobs/info/6b1707bdb9f85466568f25e2"
     ]
   }
 }
