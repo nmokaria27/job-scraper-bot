@@ -20555,10 +20555,50 @@
     {
       "id": "url:https://jobs.smartrecruiters.com/BoschGroup/744000169288339",
       "seen_at": "2026-12-29T22:34:05.604039+00:00"
+    },
+    {
+      "id": "zapply-0e683cfed2ec",
+      "seen_at": "2026-12-29T23:04:33.145390+00:00"
+    },
+    {
+      "id": "url:https://job-boards.greenhouse.io/zone5technologies/jobs/5520779008",
+      "seen_at": "2026-12-29T23:04:33.145822+00:00"
+    },
+    {
+      "id": "jobright-71e5f06addf3",
+      "seen_at": "2026-12-29T23:04:33.146151+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b3427facf95b79b8de65731",
+      "seen_at": "2026-12-29T23:04:33.146438+00:00"
+    },
+    {
+      "id": "amazon-10638945",
+      "seen_at": "2026-12-29T23:04:33.146729+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10638945/drone-sw-technical-program-manager-do-178c-prime-air-drone-guidance-navigation-and-controls",
+      "seen_at": "2026-12-29T23:04:33.147031+00:00"
+    },
+    {
+      "id": "jobright-05aa86843202",
+      "seen_at": "2026-12-29T23:04:34.658820+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a805c0a927c79391ad103ac",
+      "seen_at": "2026-12-29T23:04:34.659357+00:00"
+    },
+    {
+      "id": "amazon-10638944",
+      "seen_at": "2026-12-29T23:04:34.659703+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10638944/drone-controls-research-scientist-prime-air-drone-guidance-navigation-and-controls",
+      "seen_at": "2026-12-29T23:04:34.660034+00:00"
     }
   ],
-  "last_run": "2026-12-29T22:34:08.788312+00:00",
-  "total_notified": 16322,
+  "last_run": "2026-12-29T23:04:36.455726+00:00",
+  "total_notified": 16327,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -21404,7 +21444,13 @@
       "zapply-a4562252c6cd",
       "url:https://www.google.com/about/careers/applications/jobs/results/135886569004245702",
       "zapply-f66a9f431032",
-      "url:https://jobs.smartrecruiters.com/BoschGroup/744000169288339"
+      "url:https://jobs.smartrecruiters.com/BoschGroup/744000169288339",
+      "zapply-0e683cfed2ec",
+      "url:https://job-boards.greenhouse.io/zone5technologies/jobs/5520779008",
+      "jobright-71e5f06addf3",
+      "url:https://jobright.ai/jobs/info/6b3427facf95b79b8de65731",
+      "amazon-10638945",
+      "url:https://www.amazon.jobs/en/jobs/10638945/drone-sw-technical-program-manager-do-178c-prime-air-drone-guidance-navigation-and-controls"
     ],
     "swe-ai-full-time": [
       "jobright-0771caed2644",
@@ -24937,7 +24983,11 @@
       "jobright-b66f82e4ff52",
       "url:https://jobright.ai/jobs/info/6b3419c78c97ce6de297824f",
       "amazon-10638298",
-      "url:https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna"
+      "url:https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna",
+      "jobright-05aa86843202",
+      "url:https://jobright.ai/jobs/info/6a805c0a927c79391ad103ac",
+      "amazon-10638944",
+      "url:https://www.amazon.jobs/en/jobs/10638944/drone-controls-research-scientist-prime-air-drone-guidance-navigation-and-controls"
     ],
     "beauty-finance": [
       "jobright-39d568809737",
