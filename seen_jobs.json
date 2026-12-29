@@ -20371,10 +20371,42 @@
     {
       "id": "url:https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896",
       "seen_at": "2026-12-29T03:03:56.852302+00:00"
+    },
+    {
+      "id": "zapply-bbdd49197160",
+      "seen_at": "2026-12-29T11:03:15.291399+00:00"
+    },
+    {
+      "id": "url:https://www.google.com/about/careers/applications/jobs/results/96576623129567942",
+      "seen_at": "2026-12-29T11:03:15.291792+00:00"
+    },
+    {
+      "id": "ashby-perplexity-941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+      "seen_at": "2026-12-29T11:03:17.009864+00:00"
+    },
+    {
+      "id": "url:https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+      "seen_at": "2026-12-29T11:03:17.010323+00:00"
+    },
+    {
+      "id": "amazon-10638334",
+      "seen_at": "2026-12-29T11:03:17.010726+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+      "seen_at": "2026-12-29T11:03:17.011067+00:00"
+    },
+    {
+      "id": "jobright-037c3c21e84a",
+      "seen_at": "2026-12-29T11:03:17.011416+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6abd4412064da25272dfc913",
+      "seen_at": "2026-12-29T11:03:17.011748+00:00"
     }
   ],
-  "last_run": "2026-12-29T04:33:37.925323+00:00",
-  "total_notified": 16279,
+  "last_run": "2026-12-29T11:03:19.207692+00:00",
+  "total_notified": 16283,
   "channels": {
     "pm-jobs": [
       "jobright-fe2f59db50e4",
@@ -21214,7 +21246,9 @@
       "jobright-fcf234da8843",
       "url:https://jobright.ai/jobs/info/6b32edcf241a73c892d4de92",
       "jobright-2eac43457b89",
-      "url:https://jobright.ai/jobs/info/6b11ad0fffcc4a68edc5134d"
+      "url:https://jobright.ai/jobs/info/6b11ad0fffcc4a68edc5134d",
+      "zapply-bbdd49197160",
+      "url:https://www.google.com/about/careers/applications/jobs/results/96576623129567942"
     ],
     "swe-ai-full-time": [
       "jobright-58f9ae08009c",
@@ -24711,7 +24745,13 @@
       "simplify-a6494f89-b792-4e21-a940-91bcdf3e72e4",
       "url:https://bitdeer.breezy.hr/p/ed6314823d0c/apply",
       "zapply-40ea97ce124f",
-      "url:https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896"
+      "url:https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896",
+      "ashby-perplexity-941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+      "url:https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+      "amazon-10638334",
+      "url:https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+      "jobright-037c3c21e84a",
+      "url:https://jobright.ai/jobs/info/6abd4412064da25272dfc913"
     ],
     "beauty-finance": [
       "jobright-40a018d7d676",
