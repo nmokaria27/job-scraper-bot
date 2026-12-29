@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-b88772bb66da",
-      "seen_at": "2026-11-29T18:42:03.474245+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6af85f0334e2d29dcb7547d9",
-      "seen_at": "2026-11-29T18:42:03.474601+00:00"
-    },
-    {
       "id": "jobright-72770e7173b8",
       "seen_at": "2026-11-29T20:03:01.897114+00:00"
     },
@@ -20483,10 +20475,42 @@
     {
       "id": "url:https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796",
       "seen_at": "2026-12-29T17:57:04.447291+00:00"
+    },
+    {
+      "id": "jobright-6a5e20aa3076",
+      "seen_at": "2026-12-29T19:03:26.070632+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4",
+      "seen_at": "2026-12-29T19:03:26.071151+00:00"
+    },
+    {
+      "id": "jobright-22a6ce34fd80",
+      "seen_at": "2026-12-29T19:03:26.071480+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b33c0de266ae79a6dd807d9",
+      "seen_at": "2026-12-29T19:03:26.071813+00:00"
+    },
+    {
+      "id": "jobright-2244f7f31609",
+      "seen_at": "2026-12-29T19:03:26.072150+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a93cbf73603630099199105",
+      "seen_at": "2026-12-29T19:03:26.072463+00:00"
+    },
+    {
+      "id": "jobright-2920714c9ede",
+      "seen_at": "2026-12-29T19:03:26.072815+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303",
+      "seen_at": "2026-12-29T19:03:26.073120+00:00"
     }
   ],
-  "last_run": "2026-12-29T18:33:01.790818+00:00",
-  "total_notified": 16309,
+  "last_run": "2026-12-29T19:03:34.144410+00:00",
+  "total_notified": 16313,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -24847,11 +24871,17 @@
       "jobright-6f201bd0e271",
       "url:https://jobright.ai/jobs/info/6b2dcd54236dc79e96def883",
       "applyguy-e7a17e2e-c9ff-4e16-91f6-9851cd8c9e6d",
-      "url:https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796"
+      "url:https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796",
+      "jobright-6a5e20aa3076",
+      "url:https://jobright.ai/jobs/info/6afb5dfb317abe715a263cb4",
+      "jobright-22a6ce34fd80",
+      "url:https://jobright.ai/jobs/info/6b33c0de266ae79a6dd807d9",
+      "jobright-2244f7f31609",
+      "url:https://jobright.ai/jobs/info/6a93cbf73603630099199105",
+      "jobright-2920714c9ede",
+      "url:https://jobright.ai/jobs/info/6af11edb9f8e479a8bd02303"
     ],
     "beauty-finance": [
-      "jobright-b88772bb66da",
-      "url:https://jobright.ai/jobs/info/6af85f0334e2d29dcb7547d9",
       "jobright-39d568809737",
       "url:https://jobright.ai/jobs/info/6b0d112e621caf01dbd9af9e",
       "jobright-776a96d126e9",
