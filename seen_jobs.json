@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-e290db96ed6e",
-      "seen_at": "2026-11-30T22:33:14.833415+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-visa-visa-REF088764W",
-      "seen_at": "2026-11-30T22:33:14.833832+00:00"
-    },
-    {
-      "id": "zapply-681fe4534d12",
-      "seen_at": "2026-11-30T22:33:14.834162+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-broadcom-external-career-R027973",
-      "seen_at": "2026-11-30T22:33:14.834447+00:00"
-    },
-    {
       "id": "jobright-2bfbebf63945",
       "seen_at": "2026-11-30T23:03:26.369833+00:00"
     },
@@ -20451,16 +20435,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63",
       "seen_at": "2026-12-30T22:33:09.602534+00:00"
+    },
+    {
+      "id": "jobright-b5215ebb990d",
+      "seen_at": "2026-12-30T23:03:06.699608+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afdfab18cffea7c97c8ef9c",
+      "seen_at": "2026-12-30T23:03:06.700369+00:00"
+    },
+    {
+      "id": "jobright-bd3c9b539a92",
+      "seen_at": "2026-12-30T23:03:10.315530+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b356d1a54de026ba79fbc23",
+      "seen_at": "2026-12-30T23:03:10.315962+00:00"
+    },
+    {
+      "id": "jobright-7f0e6c7a4c52",
+      "seen_at": "2026-12-30T23:03:10.316339+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b356d7edc2f7ffbf87d56e4",
+      "seen_at": "2026-12-30T23:03:10.316696+00:00"
     }
   ],
-  "last_run": "2026-12-30T22:33:11.303871+00:00",
-  "total_notified": 16389,
+  "last_run": "2026-12-30T23:03:10.476955+00:00",
+  "total_notified": 16392,
   "channels": {
     "pm-jobs": [
-      "zapply-e290db96ed6e",
-      "url:https://zapply.jobs/l/d/workday-visa-visa-REF088764W",
-      "zapply-681fe4534d12",
-      "url:https://zapply.jobs/l/d/workday-broadcom-external-career-R027973",
       "zapply-5ee9f2dbd251",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030901",
       "zapply-a44da3d1206e",
@@ -24801,7 +24805,9 @@
       "jobright-2356b49c0bac",
       "url:https://jobright.ai/jobs/info/6b356ad0dc2f7ffbf87d55bb",
       "jobright-1f0514958e06",
-      "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63"
+      "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63",
+      "jobright-b5215ebb990d",
+      "url:https://jobright.ai/jobs/info/6afdfab18cffea7c97c8ef9c"
     ],
     "beauty-finance": [
       "jobright-7462b2deb263",
@@ -25581,7 +25587,11 @@
       "jobright-6aa11a84c7fa",
       "url:https://jobright.ai/jobs/info/6b355c76dc2f7ffbf87d5137",
       "jobright-fc246813d8db",
-      "url:https://jobright.ai/jobs/info/6b356911d57a28677af87f01"
+      "url:https://jobright.ai/jobs/info/6b356911d57a28677af87f01",
+      "jobright-bd3c9b539a92",
+      "url:https://jobright.ai/jobs/info/6b356d1a54de026ba79fbc23",
+      "jobright-7f0e6c7a4c52",
+      "url:https://jobright.ai/jobs/info/6b356d7edc2f7ffbf87d56e4"
     ]
   }
 }
