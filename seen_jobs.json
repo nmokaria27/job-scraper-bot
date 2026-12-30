@@ -1,62 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gradtracker-773934fcd0bd",
-      "seen_at": "2026-11-30T22:03:09.571798+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science",
-      "seen_at": "2026-11-30T22:03:09.572297+00:00"
-    },
-    {
-      "id": "jobright-99c9422a288e",
-      "seen_at": "2026-11-30T22:03:09.572646+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0dde7cf91499900ee5a461",
-      "seen_at": "2026-11-30T22:03:09.572992+00:00"
-    },
-    {
-      "id": "jobright-529320b37bdf",
-      "seen_at": "2026-11-30T22:03:11.152477+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0de0e9c5b0bc482623f896",
-      "seen_at": "2026-11-30T22:03:11.152992+00:00"
-    },
-    {
-      "id": "jobright-1f0514958e06",
-      "seen_at": "2026-11-30T22:03:11.153463+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63",
-      "seen_at": "2026-11-30T22:03:11.153853+00:00"
-    },
-    {
-      "id": "gradtracker-c5858893593a",
-      "seen_at": "2026-11-30T22:03:11.154975+00:00"
-    },
-    {
-      "id": "url:https://paypal.eightfold.ai/careers/job/274923508918",
-      "seen_at": "2026-11-30T22:03:11.155328+00:00"
-    },
-    {
-      "id": "jobright-92408d4fc80d",
-      "seen_at": "2026-11-30T22:03:11.155669+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0dd3e94ecd54c2a7ecb2a3",
-      "seen_at": "2026-11-30T22:03:11.156010+00:00"
-    },
-    {
-      "id": "jobright-2cd5fcf20e38",
-      "seen_at": "2026-11-30T22:03:23.505118+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0dd88b621caf01dbd9ef98",
-      "seen_at": "2026-11-30T22:03:23.505572+00:00"
-    },
-    {
       "id": "zapply-e290db96ed6e",
       "seen_at": "2026-11-30T22:33:14.833415+00:00"
     },
@@ -20499,16 +20443,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b356911d57a28677af87f01",
       "seen_at": "2026-12-30T22:03:09.213769+00:00"
+    },
+    {
+      "id": "jobright-1f0514958e06",
+      "seen_at": "2026-12-30T22:33:09.602060+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63",
+      "seen_at": "2026-12-30T22:33:09.602534+00:00"
     }
   ],
-  "last_run": "2026-12-30T22:03:09.360949+00:00",
-  "total_notified": 16388,
+  "last_run": "2026-12-30T22:33:11.303871+00:00",
+  "total_notified": 16389,
   "channels": {
     "pm-jobs": [
-      "gradtracker-773934fcd0bd",
-      "url:https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science",
-      "jobright-99c9422a288e",
-      "url:https://jobright.ai/jobs/info/6b0dde7cf91499900ee5a461",
       "zapply-e290db96ed6e",
       "url:https://zapply.jobs/l/d/workday-visa-visa-REF088764W",
       "zapply-681fe4534d12",
@@ -21325,16 +21273,6 @@
       "url:https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Fort-Worth-TX-USA-100-Throckmorton-St/Product-Manager_261337WD"
     ],
     "swe-ai-full-time": [
-      "jobright-529320b37bdf",
-      "url:https://jobright.ai/jobs/info/6b0de0e9c5b0bc482623f896",
-      "jobright-1f0514958e06",
-      "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63",
-      "gradtracker-773934fcd0bd",
-      "url:https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science",
-      "gradtracker-c5858893593a",
-      "url:https://paypal.eightfold.ai/careers/job/274923508918",
-      "jobright-92408d4fc80d",
-      "url:https://jobright.ai/jobs/info/6b0dd3e94ecd54c2a7ecb2a3",
       "jobright-2bfbebf63945",
       "url:https://jobright.ai/jobs/info/6b0de5ff621caf01dbd9faf8",
       "jobright-e6fa432a3829",
@@ -24861,11 +24799,11 @@
       "simplify-66c3d1f6-6f0e-4cc7-8fac-6bbe8c6e8b8a",
       "url:https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2",
       "jobright-2356b49c0bac",
-      "url:https://jobright.ai/jobs/info/6b356ad0dc2f7ffbf87d55bb"
+      "url:https://jobright.ai/jobs/info/6b356ad0dc2f7ffbf87d55bb",
+      "jobright-1f0514958e06",
+      "url:https://jobright.ai/jobs/info/6a50cba15165966a1161bc63"
     ],
     "beauty-finance": [
-      "jobright-2cd5fcf20e38",
-      "url:https://jobright.ai/jobs/info/6b0dd88b621caf01dbd9ef98",
       "jobright-7462b2deb263",
       "url:https://jobright.ai/jobs/info/6b0de415c5b0bc482623fb5a",
       "jobright-36ba0734c32f",
