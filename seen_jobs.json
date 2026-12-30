@@ -20627,10 +20627,26 @@
     {
       "id": "url:https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800",
       "seen_at": "2026-12-30T00:34:09.132050+00:00"
+    },
+    {
+      "id": "greenhouse-lyft-9003112002",
+      "seen_at": "2026-12-30T01:04:11.206753+00:00"
+    },
+    {
+      "id": "url:https://app.careerpuck.com/job-board/lyft/job/9003112002",
+      "seen_at": "2026-12-30T01:04:11.207296+00:00"
+    },
+    {
+      "id": "greenhouse-lyft-9003104002",
+      "seen_at": "2026-12-30T01:04:11.207711+00:00"
+    },
+    {
+      "id": "url:https://app.careerpuck.com/job-board/lyft/job/9003104002",
+      "seen_at": "2026-12-30T01:04:11.208099+00:00"
     }
   ],
-  "last_run": "2026-12-30T00:34:10.491399+00:00",
-  "total_notified": 16332,
+  "last_run": "2026-12-30T01:04:13.047052+00:00",
+  "total_notified": 16334,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -25027,7 +25043,11 @@
       "ashby-fireworks-fc3db1f2-3b04-4892-99c7-edb3a1dc1801",
       "url:https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801",
       "simplify-de42d279-b3e2-46ae-a6a7-dd89840f4eba",
-      "url:https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800"
+      "url:https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800",
+      "greenhouse-lyft-9003112002",
+      "url:https://app.careerpuck.com/job-board/lyft/job/9003112002",
+      "greenhouse-lyft-9003104002",
+      "url:https://app.careerpuck.com/job-board/lyft/job/9003104002"
     ],
     "beauty-finance": [
       "jobright-39d568809737",
