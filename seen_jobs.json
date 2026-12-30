@@ -20699,10 +20699,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6afd0fcf56aa9772e7d5656a",
       "seen_at": "2026-12-30T17:40:29.106392+00:00"
+    },
+    {
+      "id": "amazon-10639303",
+      "seen_at": "2026-12-30T18:03:17.551036+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna",
+      "seen_at": "2026-12-30T18:03:17.551540+00:00"
+    },
+    {
+      "id": "jobright-a10f77c21f8b",
+      "seen_at": "2026-12-30T18:03:21.136446+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b352c5123c9935090aeb41b",
+      "seen_at": "2026-12-30T18:03:21.136877+00:00"
+    },
+    {
+      "id": "jobright-c7e48930f4e2",
+      "seen_at": "2026-12-30T18:03:21.137265+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b186728a54f2b9c74e670b1",
+      "seen_at": "2026-12-30T18:03:21.137597+00:00"
     }
   ],
-  "last_run": "2026-12-30T17:40:30.941780+00:00",
-  "total_notified": 16374,
+  "last_run": "2026-12-30T18:03:21.468994+00:00",
+  "total_notified": 16377,
   "channels": {
     "pm-jobs": [
       "zapply-43d073e69b67",
@@ -25111,7 +25135,9 @@
       "jobright-3748feb8d155",
       "url:https://jobright.ai/jobs/info/6afb8681c5917ce34b5dbe09",
       "jobright-a764a7d694be",
-      "url:https://jobright.ai/jobs/info/6afd0fcf56aa9772e7d5656a"
+      "url:https://jobright.ai/jobs/info/6afd0fcf56aa9772e7d5656a",
+      "amazon-10639303",
+      "url:https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna"
     ],
     "beauty-finance": [
       "jobright-776a96d126e9",
@@ -25893,7 +25919,11 @@
       "jobright-ec2ddf0257ee",
       "url:https://jobright.ai/jobs/info/6b34e0422509c7c268dd6e93",
       "jobright-a94ec0f411c1",
-      "url:https://jobright.ai/jobs/info/6b3517be4c09c305ccd910c4"
+      "url:https://jobright.ai/jobs/info/6b3517be4c09c305ccd910c4",
+      "jobright-a10f77c21f8b",
+      "url:https://jobright.ai/jobs/info/6b352c5123c9935090aeb41b",
+      "jobright-c7e48930f4e2",
+      "url:https://jobright.ai/jobs/info/6b186728a54f2b9c74e670b1"
     ]
   }
 }
