@@ -1,110 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-adobe-R173650",
-      "seen_at": "2026-11-30T11:03:10.108706+00:00"
-    },
-    {
-      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Product-Manager--Channel-Partners_R173650-1",
-      "seen_at": "2026-11-30T11:03:10.109000+00:00"
-    },
-    {
-      "id": "zapply-259991e63374",
-      "seen_at": "2026-11-30T11:03:11.940922+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-swa-external-R-2026-74943",
-      "seen_at": "2026-11-30T11:03:11.941283+00:00"
-    },
-    {
-      "id": "ashby-perplexity-ec527647-fa98-4a40-bd7b-531daceab188",
-      "seen_at": "2026-11-30T11:03:11.941577+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188",
-      "seen_at": "2026-11-30T11:03:11.941839+00:00"
-    },
-    {
-      "id": "ashby-perplexity-db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-      "seen_at": "2026-11-30T11:03:11.942083+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-      "seen_at": "2026-11-30T11:03:11.942335+00:00"
-    },
-    {
-      "id": "ashby-perplexity-27fd5ab3-472e-42c8-b7b0-2526d42507a5",
-      "seen_at": "2026-11-30T11:03:11.942568+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5",
-      "seen_at": "2026-11-30T11:03:11.942790+00:00"
-    },
-    {
-      "id": "ashby-perplexity-a095d600-f2a8-456b-bfc5-a6767be0a90b",
-      "seen_at": "2026-11-30T11:03:11.943014+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
-      "seen_at": "2026-11-30T11:03:11.943253+00:00"
-    },
-    {
-      "id": "simplify-e6cacc81-542e-4bda-8cb8-94e57cda058b",
-      "seen_at": "2026-11-30T11:03:11.943479+00:00"
-    },
-    {
-      "id": "url:https://globalcareers-msci.icims.com/jobs/6079/job",
-      "seen_at": "2026-11-30T11:03:11.943700+00:00"
-    },
-    {
-      "id": "simplify-5a82b32e-ad48-4cee-9768-d32b98646db0",
-      "seen_at": "2026-11-30T11:03:11.943946+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application",
-      "seen_at": "2026-11-30T11:03:11.944198+00:00"
-    },
-    {
-      "id": "simplify-2e69bd9b-3758-468c-a759-ed1a47b34e66",
-      "seen_at": "2026-11-30T11:03:11.944434+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Md",
-      "seen_at": "2026-11-30T11:03:11.944658+00:00"
-    },
-    {
-      "id": "amazon-10610531",
-      "seen_at": "2026-11-30T11:03:11.944914+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
-      "seen_at": "2026-11-30T11:03:11.945139+00:00"
-    },
-    {
-      "id": "jobright-2d66f43f5072",
-      "seen_at": "2026-11-30T11:03:11.945386+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0d083f73801517ffcc3b03",
-      "seen_at": "2026-11-30T11:03:11.945608+00:00"
-    },
-    {
-      "id": "jobright-10ecac76b8a2",
-      "seen_at": "2026-11-30T11:03:11.945834+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0d123d4ecd54c2a7ec7524",
-      "seen_at": "2026-11-30T11:03:11.946053+00:00"
-    },
-    {
-      "id": "jobright-39d568809737",
-      "seen_at": "2026-11-30T11:03:13.808480+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0d112e621caf01dbd9af9e",
-      "seen_at": "2026-11-30T11:03:13.808763+00:00"
-    },
-    {
       "id": "jobright-22a1d4b6922a",
       "seen_at": "2026-11-30T14:03:25.770727+00:00"
     },
@@ -20685,12 +20581,10 @@
       "seen_at": "2026-12-30T11:03:19.237785+00:00"
     }
   ],
-  "last_run": "2026-12-30T11:03:21.152296+00:00",
+  "last_run": "2026-12-30T11:33:02.523761+00:00",
   "total_notified": 16343,
   "channels": {
     "pm-jobs": [
-      "workday-adobe-R173650",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Product-Manager--Channel-Partners_R173650-1",
       "zapply-368ec6b14fd5",
       "url:https://zapply.jobs/l/d/workday-abb-external-career-page-JR00053764",
       "zapply-9f77ee01b17a",
@@ -21539,28 +21433,6 @@
       "url:https://www.amazon.jobs/en/jobs/10638945/drone-sw-technical-program-manager-do-178c-prime-air-drone-guidance-navigation-and-controls"
     ],
     "swe-ai-full-time": [
-      "zapply-259991e63374",
-      "url:https://zapply.jobs/l/d/workday-swa-external-R-2026-74943",
-      "ashby-perplexity-ec527647-fa98-4a40-bd7b-531daceab188",
-      "url:https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188",
-      "ashby-perplexity-db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-      "url:https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-      "ashby-perplexity-27fd5ab3-472e-42c8-b7b0-2526d42507a5",
-      "url:https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5",
-      "ashby-perplexity-a095d600-f2a8-456b-bfc5-a6767be0a90b",
-      "url:https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
-      "simplify-e6cacc81-542e-4bda-8cb8-94e57cda058b",
-      "url:https://globalcareers-msci.icims.com/jobs/6079/job",
-      "simplify-5a82b32e-ad48-4cee-9768-d32b98646db0",
-      "url:https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application",
-      "simplify-2e69bd9b-3758-468c-a759-ed1a47b34e66",
-      "url:https://go.vansh.nyc/1Md",
-      "amazon-10610531",
-      "url:https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
-      "jobright-2d66f43f5072",
-      "url:https://jobright.ai/jobs/info/6b0d083f73801517ffcc3b03",
-      "jobright-10ecac76b8a2",
-      "url:https://jobright.ai/jobs/info/6b0d123d4ecd54c2a7ec7524",
       "jobright-22a1d4b6922a",
       "url:https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c",
       "zapply-b4845a48f552",
@@ -25096,8 +24968,6 @@
       "url:https://jobright.ai/jobs/info/6b34606d266ae79a6dd83940"
     ],
     "beauty-finance": [
-      "jobright-39d568809737",
-      "url:https://jobright.ai/jobs/info/6b0d112e621caf01dbd9af9e",
       "jobright-776a96d126e9",
       "url:https://jobright.ai/jobs/info/6a99bafd8a8b765bc55f5153",
       "jobright-e59f97fbfad6",
