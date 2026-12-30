@@ -20627,10 +20627,34 @@
     {
       "id": "url:https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451",
       "seen_at": "2026-12-30T01:33:07.998009+00:00"
+    },
+    {
+      "id": "jobright-4cc43e8c6f3c",
+      "seen_at": "2026-12-30T03:03:31.384690+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b345c148c97ce6de2979487",
+      "seen_at": "2026-12-30T03:03:31.385237+00:00"
+    },
+    {
+      "id": "jobright-9004dd15d893",
+      "seen_at": "2026-12-30T03:03:31.385672+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afca47794232f5ac42d05a3",
+      "seen_at": "2026-12-30T03:03:31.386048+00:00"
+    },
+    {
+      "id": "jobright-f0b7362016d3",
+      "seen_at": "2026-12-30T03:03:34.249338+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b345e25cf95b79b8de66524",
+      "seen_at": "2026-12-30T03:03:34.249796+00:00"
     }
   ],
-  "last_run": "2026-12-30T02:33:54.805182+00:00",
-  "total_notified": 16335,
+  "last_run": "2026-12-30T03:03:34.728428+00:00",
+  "total_notified": 16338,
   "channels": {
     "pm-jobs": [
       "jobright-b429637627cd",
@@ -25027,7 +25051,11 @@
       "greenhouse-lyft-9003104002",
       "url:https://app.careerpuck.com/job-board/lyft/job/9003104002",
       "zapply-2d2c2baca33d",
-      "url:https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451"
+      "url:https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451",
+      "jobright-4cc43e8c6f3c",
+      "url:https://jobright.ai/jobs/info/6b345c148c97ce6de2979487",
+      "jobright-9004dd15d893",
+      "url:https://jobright.ai/jobs/info/6afca47794232f5ac42d05a3"
     ],
     "beauty-finance": [
       "jobright-39d568809737",
@@ -25803,7 +25831,9 @@
       "jobright-f730d753f25a",
       "url:https://jobright.ai/jobs/info/6b33cdbdcf95b79b8de636ba",
       "jobright-78c4bd373dc5",
-      "url:https://jobright.ai/jobs/info/6b33cdbd8c97ce6de2976670"
+      "url:https://jobright.ai/jobs/info/6b33cdbd8c97ce6de2976670",
+      "jobright-f0b7362016d3",
+      "url:https://jobright.ai/jobs/info/6b345e25cf95b79b8de66524"
     ]
   }
 }
