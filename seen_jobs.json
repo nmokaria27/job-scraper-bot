@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-d17e038abb79",
-      "seen_at": "2026-11-30T15:33:12.944849+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-flir-flircareers-REQ37976",
-      "seen_at": "2026-11-30T15:33:12.945211+00:00"
-    },
-    {
-      "id": "zapply-b4845a48f552",
-      "seen_at": "2026-11-30T15:33:14.092197+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/greenhouse-janestreet-8964330002",
-      "seen_at": "2026-11-30T15:33:14.092569+00:00"
-    },
-    {
-      "id": "greenhouse-janestreet-8964330002",
-      "seen_at": "2026-11-30T15:33:14.092824+00:00"
-    },
-    {
-      "id": "url:https://www.janestreet.com/join-jane-street/apply/8964330002",
-      "seen_at": "2026-11-30T15:33:14.093062+00:00"
-    },
-    {
       "id": "jobright-affc2b55631f",
       "seen_at": "2026-11-30T16:03:26.956261+00:00"
     },
@@ -20627,14 +20603,52 @@
     {
       "id": "url:https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies",
       "seen_at": "2026-12-30T15:03:26.777630+00:00"
+    },
+    {
+      "id": "simplify-9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+      "seen_at": "2026-12-30T16:04:04.561550+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+      "seen_at": "2026-12-30T16:04:04.561911+00:00"
+    },
+    {
+      "id": "simplify-49c90d69-2644-4296-82a1-3983564973b7",
+      "seen_at": "2026-12-30T16:04:04.562196+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+      "seen_at": "2026-12-30T16:04:04.562460+00:00"
+    },
+    {
+      "id": "simplify-27871362-11f9-4c55-9985-92178f11b1a3",
+      "seen_at": "2026-12-30T16:04:04.562696+00:00"
+    },
+    {
+      "id": "url:https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+      "seen_at": "2026-12-30T16:04:04.562919+00:00"
+    },
+    {
+      "id": "jobright-7e006c63c58b",
+      "seen_at": "2026-12-30T16:04:04.563135+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afb687a317abe715a26455f",
+      "seen_at": "2026-12-30T16:04:04.563391+00:00"
+    },
+    {
+      "id": "jobright-1ca6bfb4f81b",
+      "seen_at": "2026-12-30T16:04:04.563633+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afce2f2d163750294927e49",
+      "seen_at": "2026-12-30T16:04:04.563876+00:00"
     }
   ],
-  "last_run": "2026-12-30T15:33:33.286790+00:00",
-  "total_notified": 16354,
+  "last_run": "2026-12-30T16:04:06.323677+00:00",
+  "total_notified": 16359,
   "channels": {
     "pm-jobs": [
-      "zapply-d17e038abb79",
-      "url:https://zapply.jobs/l/d/workday-flir-flircareers-REQ37976",
       "jobright-affc2b55631f",
       "url:https://jobright.ai/jobs/info/6af85f6c42ae65e2c8f3c781",
       "zapply-3e55af178096",
@@ -21475,10 +21489,6 @@
       "url:https://jobright.ai/jobs/info/6b34ebae2509c7c268dd7023"
     ],
     "swe-ai-full-time": [
-      "zapply-b4845a48f552",
-      "url:https://zapply.jobs/l/d/greenhouse-janestreet-8964330002",
-      "greenhouse-janestreet-8964330002",
-      "url:https://www.janestreet.com/join-jane-street/apply/8964330002",
       "jobright-741cf111a1cd",
       "url:https://jobright.ai/jobs/info/6b0d8a3139539c788e6d9a81",
       "jobright-69ef7e6ecbb5",
@@ -25023,7 +25033,17 @@
       "jobright-22a1d4b6922a",
       "url:https://jobright.ai/jobs/info/6a62a7cac28982326de97e9c",
       "amazon-10639211",
-      "url:https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies"
+      "url:https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies",
+      "simplify-9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+      "url:https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+      "simplify-49c90d69-2644-4296-82a1-3983564973b7",
+      "url:https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+      "simplify-27871362-11f9-4c55-9985-92178f11b1a3",
+      "url:https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+      "jobright-7e006c63c58b",
+      "url:https://jobright.ai/jobs/info/6afb687a317abe715a26455f",
+      "jobright-1ca6bfb4f81b",
+      "url:https://jobright.ai/jobs/info/6afce2f2d163750294927e49"
     ],
     "beauty-finance": [
       "jobright-776a96d126e9",
