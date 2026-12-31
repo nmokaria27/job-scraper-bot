@@ -1,54 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-a44da3d1206e",
-      "seen_at": "2026-12-01T02:03:19.254045+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1218602",
-      "seen_at": "2026-12-01T02:03:19.254496+00:00"
-    },
-    {
-      "id": "zapply-53d22e337fa3",
-      "seen_at": "2026-12-01T02:03:19.254867+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218602",
-      "seen_at": "2026-12-01T02:03:19.255224+00:00"
-    },
-    {
-      "id": "ashby-plaid-a4957047-cdb0-4cfc-86f4-635c8bfcf764",
-      "seen_at": "2026-12-01T02:03:21.177734+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764",
-      "seen_at": "2026-12-01T02:03:21.178228+00:00"
-    },
-    {
-      "id": "zapply-31cf41c6141e",
-      "seen_at": "2026-12-01T02:03:21.178611+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030928",
-      "seen_at": "2026-12-01T02:03:21.178958+00:00"
-    },
-    {
-      "id": "jobright-f9afcc9884fa",
-      "seen_at": "2026-12-01T02:03:21.179316+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0e0a5639539c788e6de78c",
-      "seen_at": "2026-12-01T02:03:21.179631+00:00"
-    },
-    {
-      "id": "jobright-f38e929311bc",
-      "seen_at": "2026-12-01T02:03:21.179942+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab65940c6fe0dec811a49bb",
-      "seen_at": "2026-12-01T02:03:21.180283+00:00"
-    },
-    {
       "id": "zapply-08875dee34e1",
       "seen_at": "2026-12-01T02:32:53.143216+00:00"
     },
@@ -20325,14 +20277,10 @@
       "seen_at": "2026-12-31T02:03:20.581964+00:00"
     }
   ],
-  "last_run": "2026-12-31T02:03:22.104391+00:00",
+  "last_run": "2026-12-31T02:32:51.607971+00:00",
   "total_notified": 16395,
   "channels": {
     "pm-jobs": [
-      "zapply-a44da3d1206e",
-      "url:https://zapply.jobs/l/d/workday-hpe-acjobsite-1218602",
-      "zapply-53d22e337fa3",
-      "url:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218602",
       "zapply-08875dee34e1",
       "url:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030032",
       "zapply-e4bf351cf0ab",
@@ -21139,14 +21087,6 @@
       "url:https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Fort-Worth-TX-USA-100-Throckmorton-St/Product-Manager_261337WD"
     ],
     "swe-ai-full-time": [
-      "ashby-plaid-a4957047-cdb0-4cfc-86f4-635c8bfcf764",
-      "url:https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764",
-      "zapply-31cf41c6141e",
-      "url:https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030928",
-      "jobright-f9afcc9884fa",
-      "url:https://jobright.ai/jobs/info/6b0e0a5639539c788e6de78c",
-      "jobright-f38e929311bc",
-      "url:https://jobright.ai/jobs/info/6ab65940c6fe0dec811a49bb",
       "amazon-10617407",
       "url:https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
       "simplify-ef97a765-1fbc-480b-ba36-77cd4ce26007",
