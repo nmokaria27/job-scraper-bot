@@ -20147,10 +20147,42 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1b887062673928271be5fc",
       "seen_at": "2026-12-31T12:03:47.653864+00:00"
+    },
+    {
+      "id": "jobright-3cba1fa6e7ed",
+      "seen_at": "2026-12-31T13:03:22.907874+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a1df1251d77672327dd14",
+      "seen_at": "2026-12-31T13:03:22.908233+00:00"
+    },
+    {
+      "id": "jobright-79d4c023ee0f",
+      "seen_at": "2026-12-31T13:03:24.467843+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6afd656eaf5227454a93cdbc",
+      "seen_at": "2026-12-31T13:03:24.468252+00:00"
+    },
+    {
+      "id": "jobright-1c98e1f32907",
+      "seen_at": "2026-12-31T13:03:24.468648+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1a22bdcb7d2a9b3f64dca3",
+      "seen_at": "2026-12-31T13:03:24.469000+00:00"
+    },
+    {
+      "id": "jobright-4067dd5f4e64",
+      "seen_at": "2026-12-31T13:03:27.975052+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a9794d6931cbe61b8ef84ff",
+      "seen_at": "2026-12-31T13:03:27.975449+00:00"
     }
   ],
-  "last_run": "2026-12-31T12:33:27.680232+00:00",
-  "total_notified": 16404,
+  "last_run": "2026-12-31T13:03:28.286932+00:00",
+  "total_notified": 16408,
   "channels": {
     "pm-jobs": [
       "zapply-26abe3f80aca",
@@ -20950,7 +20982,9 @@
       "jobright-7c4c71bd74df",
       "url:https://jobright.ai/jobs/info/6a8cb49c25fc4e7ae3dba0f9",
       "zapply-b368859073eb",
-      "url:https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Fort-Worth-TX-USA-100-Throckmorton-St/Product-Manager_261337WD"
+      "url:https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Fort-Worth-TX-USA-100-Throckmorton-St/Product-Manager_261337WD",
+      "jobright-3cba1fa6e7ed",
+      "url:https://jobright.ai/jobs/info/6b1a1df1251d77672327dd14"
     ],
     "swe-ai-full-time": [
       "jobright-7174fae3fad4",
@@ -24427,7 +24461,11 @@
       "jobright-f612a8a388ce",
       "url:https://jobright.ai/jobs/info/6b1b49b333da2cbc90ec7172",
       "jobright-2b548b06cb2e",
-      "url:https://jobright.ai/jobs/info/6b3624a64d43cd23618cd5cf"
+      "url:https://jobright.ai/jobs/info/6b3624a64d43cd23618cd5cf",
+      "jobright-79d4c023ee0f",
+      "url:https://jobright.ai/jobs/info/6afd656eaf5227454a93cdbc",
+      "jobright-1c98e1f32907",
+      "url:https://jobright.ai/jobs/info/6b1a22bdcb7d2a9b3f64dca3"
     ],
     "beauty-finance": [
       "jobright-a578cb3a9e86",
@@ -25201,7 +25239,9 @@
       "jobright-85c3f2f50bc2",
       "url:https://jobright.ai/jobs/info/6b1b2d4e8bc4b81ca059fb05",
       "jobright-dbd024b2f154",
-      "url:https://jobright.ai/jobs/info/6b1b887062673928271be5fc"
+      "url:https://jobright.ai/jobs/info/6b1b887062673928271be5fc",
+      "jobright-4067dd5f4e64",
+      "url:https://jobright.ai/jobs/info/6a9794d6931cbe61b8ef84ff"
     ]
   }
 }
