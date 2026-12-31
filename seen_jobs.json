@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-imc-5039502101",
-      "seen_at": "2026-12-01T22:03:21.666542+00:00"
-    },
-    {
-      "id": "url:https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
-      "seen_at": "2026-12-01T22:03:21.666875+00:00"
-    },
-    {
-      "id": "ashby-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
-      "seen_at": "2026-12-01T22:03:21.667197+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
-      "seen_at": "2026-12-01T22:03:21.667460+00:00"
-    },
-    {
-      "id": "jobright-353a00361360",
-      "seen_at": "2026-12-01T22:03:21.667706+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f234df9455b0083abeb09",
-      "seen_at": "2026-12-01T22:03:21.667963+00:00"
-    },
-    {
-      "id": "jobright-d3255a97ac51",
-      "seen_at": "2026-12-01T22:03:21.668205+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b090e814a2300cd85fbd151",
-      "seen_at": "2026-12-01T22:03:21.668436+00:00"
-    },
-    {
-      "id": "jobright-58f3e7d57306",
-      "seen_at": "2026-12-01T22:03:25.269983+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f273431395938f8c3e110",
-      "seen_at": "2026-12-01T22:03:25.270276+00:00"
-    },
-    {
       "id": "zapply-e2b6d1a67151",
       "seen_at": "2026-12-01T22:33:09.976164+00:00"
     },
@@ -19787,10 +19747,34 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b36bd096887318a209d12fc",
       "seen_at": "2026-12-31T22:03:01.492023+00:00"
+    },
+    {
+      "id": "greenhouse-akunacapital-8521673",
+      "seen_at": "2026-12-31T22:32:49.382975+00:00"
+    },
+    {
+      "id": "url:https://www.akunacapital.com/careers/job/8521673",
+      "seen_at": "2026-12-31T22:32:49.383401+00:00"
+    },
+    {
+      "id": "greenhouse-akunacapital-8521669",
+      "seen_at": "2026-12-31T22:32:49.383775+00:00"
+    },
+    {
+      "id": "url:https://www.akunacapital.com/careers/job/8521669",
+      "seen_at": "2026-12-31T22:32:49.384134+00:00"
+    },
+    {
+      "id": "greenhouse-akunacapital-8521561",
+      "seen_at": "2026-12-31T22:32:49.384495+00:00"
+    },
+    {
+      "id": "url:https://www.akunacapital.com/careers/job/8521561",
+      "seen_at": "2026-12-31T22:32:49.384824+00:00"
     }
   ],
-  "last_run": "2026-12-31T22:03:04.291806+00:00",
-  "total_notified": 16442,
+  "last_run": "2026-12-31T22:32:52.167257+00:00",
+  "total_notified": 16445,
   "channels": {
     "pm-jobs": [
       "greenhouse-anthropic-5497327008",
@@ -20584,14 +20568,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "greenhouse-imc-5039502101",
-      "url:https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
-      "ashby-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
-      "url:https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
-      "jobright-353a00361360",
-      "url:https://jobright.ai/jobs/info/6b0f234df9455b0083abeb09",
-      "jobright-d3255a97ac51",
-      "url:https://jobright.ai/jobs/info/6b090e814a2300cd85fbd151",
       "zapply-e2b6d1a67151",
       "url:https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4968708",
       "greenhouse-waymo-8435392",
@@ -24004,11 +23980,15 @@
       "jobright-e3bf27ae75ed",
       "url:https://jobright.ai/jobs/info/6ad6946d54bbabbab06f9c18",
       "jobright-f413ee49830e",
-      "url:https://jobright.ai/jobs/info/6b36bd096887318a209d12fc"
+      "url:https://jobright.ai/jobs/info/6b36bd096887318a209d12fc",
+      "greenhouse-akunacapital-8521673",
+      "url:https://www.akunacapital.com/careers/job/8521673",
+      "greenhouse-akunacapital-8521669",
+      "url:https://www.akunacapital.com/careers/job/8521669",
+      "greenhouse-akunacapital-8521561",
+      "url:https://www.akunacapital.com/careers/job/8521561"
     ],
     "beauty-finance": [
-      "jobright-58f3e7d57306",
-      "url:https://jobright.ai/jobs/info/6b0f273431395938f8c3e110",
       "jobright-b835d6ba2ec3",
       "url:https://jobright.ai/jobs/info/6b0f3961f9455b0083ac0220",
       "jobright-90bee8a2faad",
