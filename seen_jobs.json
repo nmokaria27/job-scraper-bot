@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-salesforce-JR355528",
-      "seen_at": "2026-12-01T17:03:25.856021+00:00"
-    },
-    {
-      "id": "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
-      "seen_at": "2026-12-01T17:03:25.856303+00:00"
-    },
-    {
-      "id": "jobright-54450c9a1f04",
-      "seen_at": "2026-12-01T17:03:28.539178+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b",
-      "seen_at": "2026-12-01T17:03:28.539414+00:00"
-    },
-    {
       "id": "zapply-217e581a0eb4",
       "seen_at": "2026-12-01T17:33:36.602966+00:00"
     },
@@ -20149,7 +20133,7 @@
       "seen_at": "2026-12-31T17:03:16.012468+00:00"
     }
   ],
-  "last_run": "2026-12-31T17:03:18.691373+00:00",
+  "last_run": "2026-12-31T17:33:05.076037+00:00",
   "total_notified": 16423,
   "channels": {
     "pm-jobs": [
@@ -20951,8 +20935,6 @@
       "url:https://jobright.ai/jobs/info/6b1a1df1251d77672327dd14"
     ],
     "swe-ai-full-time": [
-      "workday-salesforce-JR355528",
-      "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
       "zapply-217e581a0eb4",
       "url:https://zapply.jobs/l/d/workday-visa-visa-REF090648W",
       "amazon-10617882",
@@ -24426,8 +24408,6 @@
       "url:https://jobright.ai/jobs/info/6ac3c4a98ff3fb9b3bc82078"
     ],
     "beauty-finance": [
-      "jobright-54450c9a1f04",
-      "url:https://jobright.ai/jobs/info/6b0ee0339494bbeafd9ae16b",
       "jobright-83ea4a9e9b8e",
       "url:https://jobright.ai/jobs/info/6b0ef1de9494bbeafd9aec8b",
       "jobright-1d732a57d5a7",
