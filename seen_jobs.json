@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-67ee0d722cfb",
-      "seen_at": "2026-12-01T11:33:12.396622+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-85119879471866566",
-      "seen_at": "2026-12-01T11:33:12.397046+00:00"
-    },
-    {
       "id": "jobright-9bdb981868f1",
       "seen_at": "2026-12-01T12:03:24.705128+00:00"
     },
@@ -20147,14 +20139,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1b2d4e8bc4b81ca059fb05",
       "seen_at": "2026-12-31T11:03:19.102363+00:00"
+    },
+    {
+      "id": "jobright-f612a8a388ce",
+      "seen_at": "2026-12-31T12:03:38.594156+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b49b333da2cbc90ec7172",
+      "seen_at": "2026-12-31T12:03:38.594746+00:00"
+    },
+    {
+      "id": "jobright-2b548b06cb2e",
+      "seen_at": "2026-12-31T12:03:38.595164+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b3624a64d43cd23618cd5cf",
+      "seen_at": "2026-12-31T12:03:38.595648+00:00"
+    },
+    {
+      "id": "jobright-dbd024b2f154",
+      "seen_at": "2026-12-31T12:03:47.653300+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b887062673928271be5fc",
+      "seen_at": "2026-12-31T12:03:47.653864+00:00"
     }
   ],
-  "last_run": "2026-12-31T11:33:26.875324+00:00",
-  "total_notified": 16401,
+  "last_run": "2026-12-31T12:03:47.822722+00:00",
+  "total_notified": 16404,
   "channels": {
     "pm-jobs": [
-      "zapply-67ee0d722cfb",
-      "url:https://zapply.jobs/l/d/google-85119879471866566",
       "zapply-26abe3f80aca",
       "url:https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-558765",
       "zapply-b5f958f09202",
@@ -24429,7 +24443,11 @@
       "jobright-67198c4a11df",
       "url:https://jobright.ai/jobs/info/6b35e1b8d57a28677af897bb",
       "jobright-986590d30447",
-      "url:https://jobright.ai/jobs/info/6afa51dd48f3528e5a730df3"
+      "url:https://jobright.ai/jobs/info/6afa51dd48f3528e5a730df3",
+      "jobright-f612a8a388ce",
+      "url:https://jobright.ai/jobs/info/6b1b49b333da2cbc90ec7172",
+      "jobright-2b548b06cb2e",
+      "url:https://jobright.ai/jobs/info/6b3624a64d43cd23618cd5cf"
     ],
     "beauty-finance": [
       "jobright-a578cb3a9e86",
@@ -25201,7 +25219,9 @@
       "jobright-00bb61404f5a",
       "url:https://jobright.ai/jobs/info/6b3586b654de026ba79fc481",
       "jobright-85c3f2f50bc2",
-      "url:https://jobright.ai/jobs/info/6b1b2d4e8bc4b81ca059fb05"
+      "url:https://jobright.ai/jobs/info/6b1b2d4e8bc4b81ca059fb05",
+      "jobright-dbd024b2f154",
+      "url:https://jobright.ai/jobs/info/6b1b887062673928271be5fc"
     ]
   }
 }
