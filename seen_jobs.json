@@ -1,94 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-e4bf351cf0ab",
-      "seen_at": "2026-12-01T11:03:09.407988+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/google-114463645793952454",
-      "seen_at": "2026-12-01T11:03:09.408381+00:00"
-    },
-    {
-      "id": "simplify-41ef9a42-381a-4d02-b729-22922056319c",
-      "seen_at": "2026-12-01T11:03:11.261675+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Nq",
-      "seen_at": "2026-12-01T11:03:11.262150+00:00"
-    },
-    {
-      "id": "simplify-2a4fc5cd-3165-402d-a00e-640f1d8031f4",
-      "seen_at": "2026-12-01T11:03:11.262621+00:00"
-    },
-    {
-      "id": "url:https://lifeattiktok.com/search/7714180602812221701",
-      "seen_at": "2026-12-01T11:03:11.262991+00:00"
-    },
-    {
-      "id": "amazon-10617490",
-      "seen_at": "2026-12-01T11:03:11.263362+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10617490/software-development-engineer-cornerstone-bidder",
-      "seen_at": "2026-12-01T11:03:11.263732+00:00"
-    },
-    {
-      "id": "jobright-4c0a8911360e",
-      "seen_at": "2026-12-01T11:03:11.264088+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0e6ab9fdad843b97fdce57",
-      "seen_at": "2026-12-01T11:03:11.264451+00:00"
-    },
-    {
-      "id": "jobright-538848b15d76",
-      "seen_at": "2026-12-01T11:03:11.264808+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
-      "seen_at": "2026-12-01T11:03:11.265159+00:00"
-    },
-    {
-      "id": "jobright-3caf41484297",
-      "seen_at": "2026-12-01T11:03:11.265555+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6aa9309ceff87f571fc9881d",
-      "seen_at": "2026-12-01T11:03:11.265917+00:00"
-    },
-    {
-      "id": "jobright-354cdf832999",
-      "seen_at": "2026-12-01T11:03:11.266275+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ada9355e4b94611ab85e178",
-      "seen_at": "2026-12-01T11:03:11.266652+00:00"
-    },
-    {
-      "id": "gradtracker-bfb5cbc4d175",
-      "seen_at": "2026-12-01T11:03:11.267023+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10608835/software-development-engineer-leo-commerce",
-      "seen_at": "2026-12-01T11:03:11.267373+00:00"
-    },
-    {
-      "id": "zapply-ddb863d94f56",
-      "seen_at": "2026-12-01T11:03:11.267735+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/bytedance-7714218114375764277",
-      "seen_at": "2026-12-01T11:03:11.268079+00:00"
-    },
-    {
-      "id": "workday-heinz-R-108945",
-      "seen_at": "2026-12-01T11:03:14.432167+00:00"
-    },
-    {
-      "id": "url:https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Chicago-IL/Financial-Analyst--CAPEX_R-108945",
-      "seen_at": "2026-12-01T11:03:14.432663+00:00"
-    },
-    {
       "id": "zapply-67ee0d722cfb",
       "seen_at": "2026-12-01T11:33:12.396622+00:00"
     },
@@ -20237,12 +20149,10 @@
       "seen_at": "2026-12-31T11:03:19.102363+00:00"
     }
   ],
-  "last_run": "2026-12-31T11:03:19.320878+00:00",
+  "last_run": "2026-12-31T11:33:26.875324+00:00",
   "total_notified": 16401,
   "channels": {
     "pm-jobs": [
-      "zapply-e4bf351cf0ab",
-      "url:https://zapply.jobs/l/d/google-114463645793952454",
       "zapply-67ee0d722cfb",
       "url:https://zapply.jobs/l/d/google-85119879471866566",
       "zapply-26abe3f80aca",
@@ -21045,24 +20955,6 @@
       "url:https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Fort-Worth-TX-USA-100-Throckmorton-St/Product-Manager_261337WD"
     ],
     "swe-ai-full-time": [
-      "simplify-41ef9a42-381a-4d02-b729-22922056319c",
-      "url:https://go.vansh.nyc/1Nq",
-      "simplify-2a4fc5cd-3165-402d-a00e-640f1d8031f4",
-      "url:https://lifeattiktok.com/search/7714180602812221701",
-      "amazon-10617490",
-      "url:https://www.amazon.jobs/en/jobs/10617490/software-development-engineer-cornerstone-bidder",
-      "jobright-4c0a8911360e",
-      "url:https://jobright.ai/jobs/info/6b0e6ab9fdad843b97fdce57",
-      "jobright-538848b15d76",
-      "url:https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
-      "jobright-3caf41484297",
-      "url:https://jobright.ai/jobs/info/6aa9309ceff87f571fc9881d",
-      "jobright-354cdf832999",
-      "url:https://jobright.ai/jobs/info/6ada9355e4b94611ab85e178",
-      "gradtracker-bfb5cbc4d175",
-      "url:https://www.amazon.jobs/en/jobs/10608835/software-development-engineer-leo-commerce",
-      "zapply-ddb863d94f56",
-      "url:https://zapply.jobs/l/d/bytedance-7714218114375764277",
       "jobright-9bdb981868f1",
       "url:https://jobright.ai/jobs/info/6ab56a72d85922de20ce0eba",
       "jobright-763285367f76",
@@ -24540,8 +24432,6 @@
       "url:https://jobright.ai/jobs/info/6afa51dd48f3528e5a730df3"
     ],
     "beauty-finance": [
-      "workday-heinz-R-108945",
-      "url:https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Chicago-IL/Financial-Analyst--CAPEX_R-108945",
       "jobright-a578cb3a9e86",
       "url:https://jobright.ai/jobs/info/6a626314f805ef6ff4232945",
       "jobright-1664fd2d7be3",
