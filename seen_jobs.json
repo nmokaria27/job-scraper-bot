@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-ef388142b4a1",
-      "seen_at": "2026-12-01T16:33:22.591591+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-santander-santandercareers-Req1638569",
-      "seen_at": "2026-12-01T16:33:22.591930+00:00"
-    },
-    {
-      "id": "simplify-a882788f-e959-49ab-960a-bcc496421c91",
-      "seen_at": "2026-12-01T16:33:22.592221+00:00"
-    },
-    {
-      "id": "url:https://gruve.ai/careers",
-      "seen_at": "2026-12-01T16:33:22.592485+00:00"
-    },
-    {
-      "id": "simplify-58fe9b04-84ea-4175-980a-3375ca67c454",
-      "seen_at": "2026-12-01T16:33:22.592740+00:00"
-    },
-    {
-      "id": "url:https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262",
-      "seen_at": "2026-12-01T16:33:22.592975+00:00"
-    },
-    {
-      "id": "simplify-1bf9b594-7fb8-4d6c-8201-b81f412c08e0",
-      "seen_at": "2026-12-01T16:33:22.593208+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application",
-      "seen_at": "2026-12-01T16:33:22.593432+00:00"
-    },
-    {
-      "id": "simplify-b370f508-a401-4ddd-ad34-c60b6bbdd46d",
-      "seen_at": "2026-12-01T16:33:22.593675+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1ND",
-      "seen_at": "2026-12-01T16:33:22.593930+00:00"
-    },
-    {
       "id": "workday-salesforce-JR355528",
       "seen_at": "2026-12-01T17:03:25.856021+00:00"
     },
@@ -20171,10 +20131,26 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500",
       "seen_at": "2026-12-31T16:03:09.189761+00:00"
+    },
+    {
+      "id": "simplify-95b54e99-9c11-4927-b65f-6b45e61e43c2",
+      "seen_at": "2026-12-31T17:03:16.011198+00:00"
+    },
+    {
+      "id": "url:https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
+      "seen_at": "2026-12-31T17:03:16.011677+00:00"
+    },
+    {
+      "id": "jobright-50a26f3d55be",
+      "seen_at": "2026-12-31T17:03:16.012107+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ac3c4a98ff3fb9b3bc82078",
+      "seen_at": "2026-12-31T17:03:16.012468+00:00"
     }
   ],
-  "last_run": "2026-12-31T16:33:23.485158+00:00",
-  "total_notified": 16421,
+  "last_run": "2026-12-31T17:03:18.691373+00:00",
+  "total_notified": 16423,
   "channels": {
     "pm-jobs": [
       "zapply-5bbae41dd975",
@@ -20975,16 +20951,6 @@
       "url:https://jobright.ai/jobs/info/6b1a1df1251d77672327dd14"
     ],
     "swe-ai-full-time": [
-      "zapply-ef388142b4a1",
-      "url:https://zapply.jobs/l/d/workday-santander-santandercareers-Req1638569",
-      "simplify-a882788f-e959-49ab-960a-bcc496421c91",
-      "url:https://gruve.ai/careers",
-      "simplify-58fe9b04-84ea-4175-980a-3375ca67c454",
-      "url:https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262",
-      "simplify-1bf9b594-7fb8-4d6c-8201-b81f412c08e0",
-      "url:https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application",
-      "simplify-b370f508-a401-4ddd-ad34-c60b6bbdd46d",
-      "url:https://go.vansh.nyc/1ND",
       "workday-salesforce-JR355528",
       "url:https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
       "zapply-217e581a0eb4",
@@ -24453,7 +24419,11 @@
       "jobright-ead3d5e54776",
       "url:https://jobright.ai/jobs/info/6a9a44f590a313642c654e87",
       "jobright-6df68434a438",
-      "url:https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500"
+      "url:https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500",
+      "simplify-95b54e99-9c11-4927-b65f-6b45e61e43c2",
+      "url:https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
+      "jobright-50a26f3d55be",
+      "url:https://jobright.ai/jobs/info/6ac3c4a98ff3fb9b3bc82078"
     ],
     "beauty-finance": [
       "jobright-54450c9a1f04",
