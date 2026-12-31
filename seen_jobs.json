@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "greenhouse-toast-8396511",
-      "seen_at": "2026-12-01T20:33:11.618031+00:00"
-    },
-    {
-      "id": "url:https://careers.toasttab.com/jobs",
-      "seen_at": "2026-12-01T20:33:11.618354+00:00"
-    },
-    {
-      "id": "applyguy-918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
-      "seen_at": "2026-12-01T20:33:11.618592+00:00"
-    },
-    {
-      "id": "url:https://ast-science.com/company/careers",
-      "seen_at": "2026-12-01T20:33:11.618809+00:00"
-    },
-    {
       "id": "zapply-9e38b97ce5ff",
       "seen_at": "2026-12-01T21:03:29.998556+00:00"
     },
@@ -19859,10 +19843,34 @@
     {
       "id": "url:https://careers.oracle.com/jobs",
       "seen_at": "2026-12-31T20:34:59.929285+00:00"
+    },
+    {
+      "id": "greenhouse-dropbox-8522670",
+      "seen_at": "2026-12-31T21:03:02.741094+00:00"
+    },
+    {
+      "id": "url:https://jobs.dropbox.com/listing/8522670",
+      "seen_at": "2026-12-31T21:03:02.741404+00:00"
+    },
+    {
+      "id": "jobright-00bd5ed28b5a",
+      "seen_at": "2026-12-31T21:03:02.741630+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b36a3482b2a00ec06fcd33d",
+      "seen_at": "2026-12-31T21:03:02.741840+00:00"
+    },
+    {
+      "id": "jobright-e00a5a066c28",
+      "seen_at": "2026-12-31T21:03:06.141059+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ada472f950ef68d51855d27",
+      "seen_at": "2026-12-31T21:03:06.141319+00:00"
     }
   ],
-  "last_run": "2026-12-31T20:35:03.023534+00:00",
-  "total_notified": 16437,
+  "last_run": "2026-12-31T21:03:06.549515+00:00",
+  "total_notified": 16440,
   "channels": {
     "pm-jobs": [
       "zapply-9e38b97ce5ff",
@@ -20424,7 +20432,6 @@
       "jobright-3e6dd235c8cf",
       "url:https://jobright.ai/jobs/info/6b25486a6b78cb6383703d95",
       "greenhouse-toast-8494905",
-      "url:https://careers.toasttab.com/jobs",
       "zapply-2f094f2e7c07",
       "url:https://bostonscientific.eightfold.ai/careers/job/563602814145923",
       "zapply-a35b4830fbf1",
@@ -20659,10 +20666,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "greenhouse-toast-8396511",
-      "url:https://careers.toasttab.com/jobs",
-      "applyguy-918e27ca-c8d7-47f8-ac8f-d12ae8ade3d5",
-      "url:https://ast-science.com/company/careers",
       "zapply-27bb8cd476c4",
       "url:https://zapply.jobs/l/d/greenhouse-toast-8396511",
       "zapply-5c3facb383fc",
@@ -24093,7 +24096,11 @@
       "jobright-7a676105eac5",
       "url:https://jobright.ai/jobs/info/6b24a454e1324869aea00f09",
       "gradtracker-d474b56b369a",
-      "url:https://careers.oracle.com/jobs"
+      "url:https://careers.oracle.com/jobs",
+      "greenhouse-dropbox-8522670",
+      "url:https://jobs.dropbox.com/listing/8522670",
+      "jobright-00bd5ed28b5a",
+      "url:https://jobright.ai/jobs/info/6b36a3482b2a00ec06fcd33d"
     ],
     "beauty-finance": [
       "zapply-c943978bcb02",
@@ -24841,7 +24848,9 @@
       "jobright-916b8d63d04f",
       "url:https://jobright.ai/jobs/info/6a978c6b455eaf6a08c1cf11",
       "jobright-3d3b25150728",
-      "url:https://jobright.ai/jobs/info/6afdff6ef170d82b3967051f"
+      "url:https://jobright.ai/jobs/info/6afdff6ef170d82b3967051f",
+      "jobright-e00a5a066c28",
+      "url:https://jobright.ai/jobs/info/6ada472f950ef68d51855d27"
     ]
   }
 }
