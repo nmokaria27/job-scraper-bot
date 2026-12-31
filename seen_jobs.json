@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-9bdb981868f1",
-      "seen_at": "2026-12-01T12:03:24.705128+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ab56a72d85922de20ce0eba",
-      "seen_at": "2026-12-01T12:03:24.705576+00:00"
-    },
-    {
-      "id": "jobright-763285367f76",
-      "seen_at": "2026-12-01T12:03:24.705988+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
-      "seen_at": "2026-12-01T12:03:24.706332+00:00"
-    },
-    {
       "id": "jobright-a578cb3a9e86",
       "seen_at": "2026-12-01T13:03:27.368358+00:00"
     },
@@ -20165,7 +20149,7 @@
       "seen_at": "2026-12-31T12:03:47.653864+00:00"
     }
   ],
-  "last_run": "2026-12-31T12:03:47.822722+00:00",
+  "last_run": "2026-12-31T12:33:27.680232+00:00",
   "total_notified": 16404,
   "channels": {
     "pm-jobs": [
@@ -20969,10 +20953,6 @@
       "url:https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Fort-Worth-TX-USA-100-Throckmorton-St/Product-Manager_261337WD"
     ],
     "swe-ai-full-time": [
-      "jobright-9bdb981868f1",
-      "url:https://jobright.ai/jobs/info/6ab56a72d85922de20ce0eba",
-      "jobright-763285367f76",
-      "url:https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
       "jobright-7174fae3fad4",
       "url:https://jobright.ai/jobs/info/6b0e154bf91499900ee5c12c",
       "jobright-7d90b0725018",
