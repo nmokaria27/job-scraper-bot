@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-35032151adbd",
-      "seen_at": "2026-12-02T13:51:15.313856+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b1011f86aaa284d4e1fe757",
-      "seen_at": "2026-12-02T13:51:15.314220+00:00"
-    },
-    {
-      "id": "jobright-4b94233c9704",
-      "seen_at": "2026-12-02T13:51:15.314556+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a6ffdc5cd3bac13d3709520",
-      "seen_at": "2026-12-02T13:51:15.314834+00:00"
-    },
-    {
-      "id": "jobright-e9a67379902c",
-      "seen_at": "2026-12-02T13:51:15.315108+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a5e8be9270e3033b045eae8",
-      "seen_at": "2026-12-02T13:51:15.315362+00:00"
-    },
-    {
-      "id": "jobright-dcc8749e3624",
-      "seen_at": "2026-12-02T13:51:31.315535+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f3597e67c242f7793f9bb",
-      "seen_at": "2026-12-02T13:51:31.315848+00:00"
-    },
-    {
       "id": "applyguy-4600597b-ee57-4da6-b281-459b934f0f75",
       "seen_at": "2026-12-02T14:34:05.694081+00:00"
     },
@@ -19505,7 +19473,7 @@
       "seen_at": "2027-01-01T13:03:20.890691+00:00"
     }
   ],
-  "last_run": "2027-01-01T13:32:47.495550+00:00",
+  "last_run": "2027-01-01T14:03:12.081176+00:00",
   "total_notified": 16458,
   "channels": {
     "pm-jobs": [
@@ -20290,12 +20258,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "jobright-35032151adbd",
-      "url:https://jobright.ai/jobs/info/6b1011f86aaa284d4e1fe757",
-      "jobright-4b94233c9704",
-      "url:https://jobright.ai/jobs/info/6a6ffdc5cd3bac13d3709520",
-      "jobright-e9a67379902c",
-      "url:https://jobright.ai/jobs/info/6a5e8be9270e3033b045eae8",
       "applyguy-4600597b-ee57-4da6-b281-459b934f0f75",
       "url:https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
       "applyguy-8d559019-e732-4d5f-af02-a3f70a0f7f27",
@@ -23666,8 +23628,6 @@
       "url:https://jobright.ai/jobs/info/6aff8e6add029d798066d774"
     ],
     "beauty-finance": [
-      "jobright-dcc8749e3624",
-      "url:https://jobright.ai/jobs/info/6b0f3597e67c242f7793f9bb",
       "jobright-e8647c1a145d",
       "url:https://jobright.ai/jobs/info/6af325e510c7aed7786175ed",
       "jobright-fe2ccc19feee",
