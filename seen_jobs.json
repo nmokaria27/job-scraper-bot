@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-94513058-0cac-4b4a-8822-8401fc8fb519",
-      "seen_at": "2026-12-02T04:33:20.905078+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1OP",
-      "seen_at": "2026-12-02T04:33:20.905390+00:00"
-    },
-    {
       "id": "simplify-f84d4e14-04b7-442a-b4be-f95cca38027a",
       "seen_at": "2026-12-02T11:03:20.587460+00:00"
     },
@@ -19535,10 +19527,34 @@
     {
       "id": "url:https://go.vansh.nyc/2dX",
       "seen_at": "2027-01-01T01:03:13.768580+00:00"
+    },
+    {
+      "id": "jobright-b9589a3c59fd",
+      "seen_at": "2027-01-01T11:02:59.516218+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a427c4d6a9c2774b3fa628c",
+      "seen_at": "2027-01-01T11:02:59.516663+00:00"
+    },
+    {
+      "id": "jobright-05f0833a1bee",
+      "seen_at": "2027-01-01T11:02:59.516910+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b373f404d43cd23618d063e",
+      "seen_at": "2027-01-01T11:02:59.517130+00:00"
+    },
+    {
+      "id": "jobright-aa004ee6a6ab",
+      "seen_at": "2027-01-01T11:03:02.030384+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b373a26dc2f7ffbf87da308",
+      "seen_at": "2027-01-01T11:03:02.030729+00:00"
     }
   ],
-  "last_run": "2027-01-01T04:34:05.726467+00:00",
-  "total_notified": 16450,
+  "last_run": "2027-01-01T11:03:02.534922+00:00",
+  "total_notified": 16453,
   "channels": {
     "pm-jobs": [
       "zapply-02b503becb1f",
@@ -20322,8 +20338,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "simplify-94513058-0cac-4b4a-8822-8401fc8fb519",
-      "url:https://go.vansh.nyc/1OP",
       "simplify-f84d4e14-04b7-442a-b4be-f95cca38027a",
       "url:https://go.vansh.nyc/1P8",
       "gradtracker-a47fc84c6fe1",
@@ -23701,7 +23715,11 @@
       "simplify-3db7fec6-aa39-4fcf-89f6-f9784349a457",
       "url:https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail",
       "simplify-45ced95d-b0c2-4fa2-b158-f0e7c4a08f00",
-      "url:https://go.vansh.nyc/2dX"
+      "url:https://go.vansh.nyc/2dX",
+      "jobright-b9589a3c59fd",
+      "url:https://jobright.ai/jobs/info/6a427c4d6a9c2774b3fa628c",
+      "jobright-05f0833a1bee",
+      "url:https://jobright.ai/jobs/info/6b373f404d43cd23618d063e"
     ],
     "beauty-finance": [
       "jobright-386fcbc30457",
@@ -24435,7 +24453,9 @@
       "jobright-e00a5a066c28",
       "url:https://jobright.ai/jobs/info/6ada472f950ef68d51855d27",
       "jobright-75a1cd8b8b3a",
-      "url:https://jobright.ai/jobs/info/6b36cb054d43cd23618cf693"
+      "url:https://jobright.ai/jobs/info/6b36cb054d43cd23618cf693",
+      "jobright-aa004ee6a6ab",
+      "url:https://jobright.ai/jobs/info/6b373a26dc2f7ffbf87da308"
     ]
   }
 }
