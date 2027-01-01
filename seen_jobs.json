@@ -1,46 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-180ce862c2dd",
-      "seen_at": "2026-12-02T00:04:10.921507+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813348",
-      "seen_at": "2026-12-02T00:04:10.921818+00:00"
-    },
-    {
-      "id": "jobright-9496c2ea299e",
-      "seen_at": "2026-12-02T00:04:10.922053+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f4900f9455b0083ac0ab5",
-      "seen_at": "2026-12-02T00:04:10.922263+00:00"
-    },
-    {
-      "id": "simplify-91c85700-d32f-476e-bb3d-74696fed77d2",
-      "seen_at": "2026-12-02T00:04:12.453720+00:00"
-    },
-    {
-      "id": "url:https://go.vansh.nyc/1Op",
-      "seen_at": "2026-12-02T00:04:12.454019+00:00"
-    },
-    {
-      "id": "jobright-a782f47ba03f",
-      "seen_at": "2026-12-02T00:04:12.454261+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f4d3d1878ab7c82034b2e",
-      "seen_at": "2026-12-02T00:04:12.454487+00:00"
-    },
-    {
-      "id": "amazon-10618478",
-      "seen_at": "2026-12-02T00:04:12.454712+00:00"
-    },
-    {
-      "id": "url:https://www.amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
-      "seen_at": "2026-12-02T00:04:12.454908+00:00"
-    },
-    {
       "id": "applyguy-16198577-79af-4cb8-a935-1ccb1fb50011",
       "seen_at": "2026-12-02T00:33:09.115735+00:00"
     },
@@ -19687,16 +19647,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b36cb054d43cd23618cf693",
       "seen_at": "2026-12-31T23:03:28.631758+00:00"
+    },
+    {
+      "id": "simplify-63aeb6b8-ac78-405d-bcee-883c0951cf71",
+      "seen_at": "2027-01-01T00:33:25.611580+00:00"
+    },
+    {
+      "id": "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+      "seen_at": "2027-01-01T00:33:25.611899+00:00"
     }
   ],
-  "last_run": "2027-01-01T00:03:04.478448+00:00",
-  "total_notified": 16447,
+  "last_run": "2027-01-01T00:33:27.492608+00:00",
+  "total_notified": 16448,
   "channels": {
     "pm-jobs": [
-      "zapply-180ce862c2dd",
-      "url:https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813348",
-      "jobright-9496c2ea299e",
-      "url:https://jobright.ai/jobs/info/6b0f4900f9455b0083ac0ab5",
       "zapply-8ef64a1af24d",
       "url:https://zapply.jobs/l/d/ashby-method-ed3d62a4-5f47-4a66-a4c7-ccc7cef759a9",
       "zapply-02b503becb1f",
@@ -20480,12 +20444,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "simplify-91c85700-d32f-476e-bb3d-74696fed77d2",
-      "url:https://go.vansh.nyc/1Op",
-      "jobright-a782f47ba03f",
-      "url:https://jobright.ai/jobs/info/6b0f4d3d1878ab7c82034b2e",
-      "amazon-10618478",
-      "url:https://www.amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
       "applyguy-16198577-79af-4cb8-a935-1ccb1fb50011",
       "url:https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
       "simplify-cff3ff4e-4715-480b-b754-520ffd3968d5",
@@ -23887,7 +23845,9 @@
       "greenhouse-akunacapital-8521561",
       "url:https://www.akunacapital.com/careers/job/8521561",
       "jobright-281f5e8eb898",
-      "url:https://jobright.ai/jobs/info/6b36c71edc2f7ffbf87d92c5"
+      "url:https://jobright.ai/jobs/info/6b36c71edc2f7ffbf87d92c5",
+      "simplify-63aeb6b8-ac78-405d-bcee-883c0951cf71",
+      "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587"
     ],
     "beauty-finance": [
       "jobright-9103c06ef14b",
