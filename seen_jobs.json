@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-02b503becb1f",
-      "seen_at": "2026-12-02T15:33:05.256674+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71078",
-      "seen_at": "2026-12-02T15:33:05.257016+00:00"
-    },
-    {
-      "id": "zapply-27097a34c76e",
-      "seen_at": "2026-12-02T15:33:05.257295+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71076",
-      "seen_at": "2026-12-02T15:33:05.257552+00:00"
-    },
-    {
-      "id": "applyguy-8d559019-e732-4d5f-af02-a3f70a0f7f27",
-      "seen_at": "2026-12-02T15:33:07.014399+00:00"
-    },
-    {
-      "id": "url:https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion",
-      "seen_at": "2026-12-02T15:33:07.014816+00:00"
-    },
-    {
       "id": "zapply-553ce6e53f6c",
       "seen_at": "2026-12-02T16:03:32.497294+00:00"
     },
@@ -19463,16 +19439,36 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6aff8e6add029d798066d774",
       "seen_at": "2027-01-01T13:03:20.890691+00:00"
+    },
+    {
+      "id": "jobright-79c935275c07",
+      "seen_at": "2027-01-01T16:03:15.965002+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6ae15cd1de23f466ec8be7e5",
+      "seen_at": "2027-01-01T16:03:15.965404+00:00"
+    },
+    {
+      "id": "jobright-d7caed19ecba",
+      "seen_at": "2027-01-01T16:03:15.965646+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b00aabfd1fe3bc162e3db6b",
+      "seen_at": "2027-01-01T16:03:15.965860+00:00"
+    },
+    {
+      "id": "jobright-658e5192533d",
+      "seen_at": "2027-01-01T16:03:17.995249+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a6e2f7e41b41d325296b0e5",
+      "seen_at": "2027-01-01T16:03:17.995534+00:00"
     }
   ],
-  "last_run": "2027-01-01T15:33:00.405109+00:00",
-  "total_notified": 16458,
+  "last_run": "2027-01-01T16:03:18.205817+00:00",
+  "total_notified": 16461,
   "channels": {
     "pm-jobs": [
-      "zapply-02b503becb1f",
-      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71078",
-      "zapply-27097a34c76e",
-      "url:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71076",
       "zapply-553ce6e53f6c",
       "url:https://zapply.jobs/l/d/google-132375755362312902",
       "zapply-2921b696b47b",
@@ -20250,8 +20246,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "applyguy-8d559019-e732-4d5f-af02-a3f70a0f7f27",
-      "url:https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion",
       "simplify-55c81698-7c96-4416-a407-d50dd5bc93fb",
       "url:https://careers-cotiviti.icims.com/jobs/20757/job",
       "jobright-1983ee98a8b9",
@@ -23615,7 +23609,11 @@
       "jobright-a3020721078b",
       "url:https://jobright.ai/jobs/info/6b3781d6d5e448a481eba82b",
       "jobright-462fd501cbe3",
-      "url:https://jobright.ai/jobs/info/6aff8e6add029d798066d774"
+      "url:https://jobright.ai/jobs/info/6aff8e6add029d798066d774",
+      "jobright-79c935275c07",
+      "url:https://jobright.ai/jobs/info/6ae15cd1de23f466ec8be7e5",
+      "jobright-d7caed19ecba",
+      "url:https://jobright.ai/jobs/info/6b00aabfd1fe3bc162e3db6b"
     ],
     "beauty-finance": [
       "jobright-e8647c1a145d",
@@ -24345,7 +24343,9 @@
       "jobright-75a1cd8b8b3a",
       "url:https://jobright.ai/jobs/info/6b36cb054d43cd23618cf693",
       "jobright-aa004ee6a6ab",
-      "url:https://jobright.ai/jobs/info/6b373a26dc2f7ffbf87da308"
+      "url:https://jobright.ai/jobs/info/6b373a26dc2f7ffbf87da308",
+      "jobright-658e5192533d",
+      "url:https://jobright.ai/jobs/info/6a6e2f7e41b41d325296b0e5"
     ]
   }
 }
