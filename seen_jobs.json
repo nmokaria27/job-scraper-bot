@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-4c7913ef-eae2-41a0-99be-27f42e791a56",
-      "seen_at": "2026-12-02T03:33:11.344891+00:00"
-    },
-    {
-      "id": "url:https://jobs.bytedance.com/en/position/7714132455716948277/detail",
-      "seen_at": "2026-12-02T03:33:11.345278+00:00"
-    },
-    {
       "id": "simplify-ecdb2abc-72be-4afd-ad58-cf5d9596cf5c",
       "seen_at": "2026-12-02T04:03:26.010784+00:00"
     },
@@ -19577,7 +19569,7 @@
       "seen_at": "2027-01-01T01:03:13.768580+00:00"
     }
   ],
-  "last_run": "2027-01-01T03:32:51.226228+00:00",
+  "last_run": "2027-01-01T04:03:01.235692+00:00",
   "total_notified": 16450,
   "channels": {
     "pm-jobs": [
@@ -20362,8 +20354,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "simplify-4c7913ef-eae2-41a0-99be-27f42e791a56",
-      "url:https://jobs.bytedance.com/en/position/7714132455716948277/detail",
       "simplify-ecdb2abc-72be-4afd-ad58-cf5d9596cf5c",
       "url:https://qualcomm.eightfold.ai/careers/job/446722449905",
       "jobright-846296103cb9",
