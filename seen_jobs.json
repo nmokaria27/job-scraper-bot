@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-7215ad71f771",
-      "seen_at": "2026-12-02T17:34:33.011160+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26111116",
-      "seen_at": "2026-12-02T17:34:33.011597+00:00"
-    },
-    {
-      "id": "hn-50729452",
-      "seen_at": "2026-12-02T17:34:34.440651+00:00"
-    },
-    {
-      "id": "url:https://news.ycombinator.com/item",
-      "seen_at": "2026-12-02T17:34:34.441086+00:00"
-    },
-    {
       "id": "ashby-openai-e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
       "seen_at": "2026-12-02T18:03:22.875621+00:00"
     },
@@ -19407,14 +19391,28 @@
     {
       "id": "url:https://foxconnassemblyllc.applytojob.com/apply/ZNTL2DzCpx/Full-Stack-Web-Developer",
       "seen_at": "2027-01-01T17:03:16.060044+00:00"
+    },
+    {
+      "id": "jobright-27e35b4a4682",
+      "seen_at": "2027-01-01T18:03:20.186271+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6a72950702d93145bf895467",
+      "seen_at": "2027-01-01T18:03:20.186663+00:00"
+    },
+    {
+      "id": "jobright-edebb26a8f9f",
+      "seen_at": "2027-01-01T18:03:22.985727+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b1b5f0162673928271bdb57",
+      "seen_at": "2027-01-01T18:03:22.986013+00:00"
     }
   ],
-  "last_run": "2027-01-01T17:32:57.735813+00:00",
-  "total_notified": 16462,
+  "last_run": "2027-01-01T18:03:23.409805+00:00",
+  "total_notified": 16464,
   "channels": {
     "pm-jobs": [
-      "zapply-7215ad71f771",
-      "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26111116",
       "zapply-4b79e4a7f891",
       "url:https://zapply.jobs/l/d/workday-ncr-ext-us-R0158846",
       "ashby-openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4",
@@ -20184,8 +20182,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "hn-50729452",
-      "url:https://news.ycombinator.com/item",
       "ashby-openai-e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
       "url:https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
       "jobright-977182ecc82b",
@@ -23547,7 +23543,9 @@
       "jobright-d7caed19ecba",
       "url:https://jobright.ai/jobs/info/6b00aabfd1fe3bc162e3db6b",
       "zapply-5c3d1d9cd855",
-      "url:https://foxconnassemblyllc.applytojob.com/apply/ZNTL2DzCpx/Full-Stack-Web-Developer"
+      "url:https://foxconnassemblyllc.applytojob.com/apply/ZNTL2DzCpx/Full-Stack-Web-Developer",
+      "jobright-27e35b4a4682",
+      "url:https://jobright.ai/jobs/info/6a72950702d93145bf895467"
     ],
     "beauty-finance": [
       "jobright-4092b169a77e",
@@ -24275,7 +24273,9 @@
       "jobright-aa004ee6a6ab",
       "url:https://jobright.ai/jobs/info/6b373a26dc2f7ffbf87da308",
       "jobright-658e5192533d",
-      "url:https://jobright.ai/jobs/info/6a6e2f7e41b41d325296b0e5"
+      "url:https://jobright.ai/jobs/info/6a6e2f7e41b41d325296b0e5",
+      "jobright-edebb26a8f9f",
+      "url:https://jobright.ai/jobs/info/6b1b5f0162673928271bdb57"
     ]
   }
 }
