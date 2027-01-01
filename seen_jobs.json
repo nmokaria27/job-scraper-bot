@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "simplify-ecdb2abc-72be-4afd-ad58-cf5d9596cf5c",
-      "seen_at": "2026-12-02T04:03:26.010784+00:00"
-    },
-    {
-      "id": "url:https://qualcomm.eightfold.ai/careers/job/446722449905",
-      "seen_at": "2026-12-02T04:03:26.011118+00:00"
-    },
-    {
-      "id": "jobright-846296103cb9",
-      "seen_at": "2026-12-02T04:03:26.011426+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f7eb830338aab090abb59",
-      "seen_at": "2026-12-02T04:03:26.011719+00:00"
-    },
-    {
-      "id": "jobright-68317651ec84",
-      "seen_at": "2026-12-02T04:03:26.011985+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f783f4b9d4901f11d4a4d",
-      "seen_at": "2026-12-02T04:03:26.012232+00:00"
-    },
-    {
-      "id": "jobright-6f0605a54c22",
-      "seen_at": "2026-12-02T04:03:31.185160+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b0f35e6f9455b0083abfedd",
-      "seen_at": "2026-12-02T04:03:31.185462+00:00"
-    },
-    {
       "id": "simplify-94513058-0cac-4b4a-8822-8401fc8fb519",
       "seen_at": "2026-12-02T04:33:20.905078+00:00"
     },
@@ -19569,7 +19537,7 @@
       "seen_at": "2027-01-01T01:03:13.768580+00:00"
     }
   ],
-  "last_run": "2027-01-01T04:03:01.235692+00:00",
+  "last_run": "2027-01-01T04:34:05.726467+00:00",
   "total_notified": 16450,
   "channels": {
     "pm-jobs": [
@@ -20354,12 +20322,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "simplify-ecdb2abc-72be-4afd-ad58-cf5d9596cf5c",
-      "url:https://qualcomm.eightfold.ai/careers/job/446722449905",
-      "jobright-846296103cb9",
-      "url:https://jobright.ai/jobs/info/6b0f7eb830338aab090abb59",
-      "jobright-68317651ec84",
-      "url:https://jobright.ai/jobs/info/6b0f783f4b9d4901f11d4a4d",
       "simplify-94513058-0cac-4b4a-8822-8401fc8fb519",
       "url:https://go.vansh.nyc/1OP",
       "simplify-f84d4e14-04b7-442a-b4be-f95cca38027a",
@@ -23742,8 +23704,6 @@
       "url:https://go.vansh.nyc/2dX"
     ],
     "beauty-finance": [
-      "jobright-6f0605a54c22",
-      "url:https://jobright.ai/jobs/info/6b0f35e6f9455b0083abfedd",
       "jobright-386fcbc30457",
       "url:https://jobright.ai/jobs/info/6b0fb3784b9d4901f11d6120",
       "jobright-3f304bbaf429",
