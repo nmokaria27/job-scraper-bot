@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-16198577-79af-4cb8-a935-1ccb1fb50011",
-      "seen_at": "2026-12-02T00:33:09.115735+00:00"
-    },
-    {
-      "id": "url:https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
-      "seen_at": "2026-12-02T00:33:09.116064+00:00"
-    },
-    {
       "id": "simplify-cff3ff4e-4715-480b-b754-520ffd3968d5",
       "seen_at": "2026-12-02T01:04:03.456018+00:00"
     },
@@ -19655,10 +19647,26 @@
     {
       "id": "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
       "seen_at": "2027-01-01T00:33:25.611899+00:00"
+    },
+    {
+      "id": "simplify-3db7fec6-aa39-4fcf-89f6-f9784349a457",
+      "seen_at": "2027-01-01T01:03:13.767947+00:00"
+    },
+    {
+      "id": "url:https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail",
+      "seen_at": "2027-01-01T01:03:13.768194+00:00"
+    },
+    {
+      "id": "simplify-45ced95d-b0c2-4fa2-b158-f0e7c4a08f00",
+      "seen_at": "2027-01-01T01:03:13.768368+00:00"
+    },
+    {
+      "id": "url:https://go.vansh.nyc/2dX",
+      "seen_at": "2027-01-01T01:03:13.768580+00:00"
     }
   ],
-  "last_run": "2027-01-01T00:33:27.492608+00:00",
-  "total_notified": 16448,
+  "last_run": "2027-01-01T01:03:15.180633+00:00",
+  "total_notified": 16450,
   "channels": {
     "pm-jobs": [
       "zapply-8ef64a1af24d",
@@ -20444,8 +20452,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "applyguy-16198577-79af-4cb8-a935-1ccb1fb50011",
-      "url:https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
       "simplify-cff3ff4e-4715-480b-b754-520ffd3968d5",
       "url:https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
       "simplify-c5e70d7d-27e5-4a31-8461-7071143a1fad",
@@ -23847,7 +23853,11 @@
       "jobright-281f5e8eb898",
       "url:https://jobright.ai/jobs/info/6b36c71edc2f7ffbf87d92c5",
       "simplify-63aeb6b8-ac78-405d-bcee-883c0951cf71",
-      "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587"
+      "url:https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+      "simplify-3db7fec6-aa39-4fcf-89f6-f9784349a457",
+      "url:https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail",
+      "simplify-45ced95d-b0c2-4fa2-b158-f0e7c4a08f00",
+      "url:https://go.vansh.nyc/2dX"
     ],
     "beauty-finance": [
       "jobright-9103c06ef14b",
