@@ -1,38 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zapply-e1abb442b720",
-      "seen_at": "2026-12-02T19:33:09.725010+00:00"
-    },
-    {
-      "id": "url:https://zapply.jobs/l/d/ashby-openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-      "seen_at": "2026-12-02T19:33:09.725448+00:00"
-    },
-    {
-      "id": "greenhouse-robinhood-8406591",
-      "seen_at": "2026-12-02T19:33:11.555739+00:00"
-    },
-    {
-      "id": "url:https://boards.greenhouse.io/robinhood/jobs/8406591",
-      "seen_at": "2026-12-02T19:33:11.556168+00:00"
-    },
-    {
-      "id": "workday-adobe-R171719",
-      "seen_at": "2026-12-02T19:33:11.556518+00:00"
-    },
-    {
-      "id": "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171719",
-      "seen_at": "2026-12-02T19:33:11.556853+00:00"
-    },
-    {
-      "id": "jobright-befa6a12efbe",
-      "seen_at": "2026-12-02T19:33:11.557171+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6ae8c716fb2cd420ace68a03",
-      "seen_at": "2026-12-02T19:33:11.557507+00:00"
-    },
-    {
       "id": "zapply-66e4059fed50",
       "seen_at": "2026-12-02T20:03:35.744552+00:00"
     },
@@ -19255,14 +19223,20 @@
     {
       "id": "url:https://jobright.ai/jobs/info/6b1b5f0162673928271bdb57",
       "seen_at": "2027-01-01T18:03:22.986013+00:00"
+    },
+    {
+      "id": "amazon-10635424",
+      "seen_at": "2027-01-01T20:03:14.984377+00:00"
+    },
+    {
+      "id": "url:https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering",
+      "seen_at": "2027-01-01T20:03:14.984710+00:00"
     }
   ],
-  "last_run": "2027-01-01T19:33:01.710564+00:00",
-  "total_notified": 16464,
+  "last_run": "2027-01-01T20:03:16.814971+00:00",
+  "total_notified": 16465,
   "channels": {
     "pm-jobs": [
-      "zapply-e1abb442b720",
-      "url:https://zapply.jobs/l/d/ashby-openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4",
       "zapply-66e4059fed50",
       "url:https://zapply.jobs/l/d/workday-capitalone-capital-one-R247093",
       "workday-capitalone-R247093",
@@ -20024,12 +19998,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "greenhouse-robinhood-8406591",
-      "url:https://boards.greenhouse.io/robinhood/jobs/8406591",
-      "workday-adobe-R171719",
-      "url:https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171719",
-      "jobright-befa6a12efbe",
-      "url:https://jobright.ai/jobs/info/6ae8c716fb2cd420ace68a03",
       "greenhouse-reddit-8433778",
       "url:https://job-boards.greenhouse.io/reddit/jobs/8433778",
       "jobright-0489e58df13b",
@@ -23361,7 +23329,9 @@
       "zapply-5c3d1d9cd855",
       "url:https://foxconnassemblyllc.applytojob.com/apply/ZNTL2DzCpx/Full-Stack-Web-Developer",
       "jobright-27e35b4a4682",
-      "url:https://jobright.ai/jobs/info/6a72950702d93145bf895467"
+      "url:https://jobright.ai/jobs/info/6a72950702d93145bf895467",
+      "amazon-10635424",
+      "url:https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering"
     ],
     "beauty-finance": [
       "jobright-4e6009c4cb2e",
