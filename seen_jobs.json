@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-bf166a2c5d3e",
-      "seen_at": "2026-12-02T17:05:04.553902+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b103ce49889c8801051751e",
-      "seen_at": "2026-12-02T17:05:04.554171+00:00"
-    },
-    {
-      "id": "jobright-fe2ccc19feee",
-      "seen_at": "2026-12-02T17:05:11.453412+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a69b4508693c23e7fb7713f",
-      "seen_at": "2026-12-02T17:05:11.453691+00:00"
-    },
-    {
       "id": "zapply-7215ad71f771",
       "seen_at": "2026-12-02T17:34:33.011160+00:00"
     },
@@ -19425,12 +19409,10 @@
       "seen_at": "2027-01-01T17:03:16.060044+00:00"
     }
   ],
-  "last_run": "2027-01-01T17:03:17.752776+00:00",
+  "last_run": "2027-01-01T17:32:57.735813+00:00",
   "total_notified": 16462,
   "channels": {
     "pm-jobs": [
-      "jobright-bf166a2c5d3e",
-      "url:https://jobright.ai/jobs/info/6b103ce49889c8801051751e",
       "zapply-7215ad71f771",
       "url:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26111116",
       "zapply-4b79e4a7f891",
@@ -23568,8 +23550,6 @@
       "url:https://foxconnassemblyllc.applytojob.com/apply/ZNTL2DzCpx/Full-Stack-Web-Developer"
     ],
     "beauty-finance": [
-      "jobright-fe2ccc19feee",
-      "url:https://jobright.ai/jobs/info/6a69b4508693c23e7fb7713f",
       "jobright-4092b169a77e",
       "url:https://jobright.ai/jobs/info/6b1042234594df9bdec1b57d",
       "jobright-32518bf36330",
