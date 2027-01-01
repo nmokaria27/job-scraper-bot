@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "applyguy-4600597b-ee57-4da6-b281-459b934f0f75",
-      "seen_at": "2026-12-02T14:34:05.694081+00:00"
-    },
-    {
-      "id": "url:https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
-      "seen_at": "2026-12-02T14:34:05.694452+00:00"
-    },
-    {
       "id": "zapply-02b503becb1f",
       "seen_at": "2026-12-02T15:33:05.256674+00:00"
     },
@@ -19473,7 +19465,7 @@
       "seen_at": "2027-01-01T13:03:20.890691+00:00"
     }
   ],
-  "last_run": "2027-01-01T14:33:41.214602+00:00",
+  "last_run": "2027-01-01T15:03:31.022924+00:00",
   "total_notified": 16458,
   "channels": {
     "pm-jobs": [
@@ -20258,8 +20250,6 @@
       "url:https://jobright.ai/jobs/info/6b0f12027e6652edfa94e63f"
     ],
     "swe-ai-full-time": [
-      "applyguy-4600597b-ee57-4da6-b281-459b934f0f75",
-      "url:https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
       "applyguy-8d559019-e732-4d5f-af02-a3f70a0f7f27",
       "url:https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion",
       "simplify-55c81698-7c96-4416-a407-d50dd5bc93fb",
