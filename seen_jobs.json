@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jobright-9c3ad84173dd",
-      "seen_at": "2026-12-03T04:03:02.499776+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6a5ee720f29acc1a11749d72",
-      "seen_at": "2026-12-03T04:03:02.500136+00:00"
-    },
-    {
-      "id": "jobright-1a27aa6001e6",
-      "seen_at": "2026-12-03T04:03:06.703818+00:00"
-    },
-    {
-      "id": "url:https://jobright.ai/jobs/info/6b10d33f3cc7346fb0b2a1dd",
-      "seen_at": "2026-12-03T04:03:06.704115+00:00"
-    },
-    {
       "id": "workday-nvidia-JR2019227",
       "seen_at": "2026-12-03T04:33:10.677011+00:00"
     },
@@ -18601,7 +18585,7 @@
       "seen_at": "2027-01-02T03:34:41.454154+00:00"
     }
   ],
-  "last_run": "2027-01-02T04:04:08.060189+00:00",
+  "last_run": "2027-01-02T04:34:18.470171+00:00",
   "total_notified": 16478,
   "channels": {
     "pm-jobs": [
@@ -19364,8 +19348,6 @@
       "url:https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c"
     ],
     "swe-ai-full-time": [
-      "jobright-9c3ad84173dd",
-      "url:https://jobright.ai/jobs/info/6a5ee720f29acc1a11749d72",
       "zapply-355034ef49a3",
       "url:https://zapply.jobs/l/d/workday-swa-external-R-2026-74994",
       "ashby-openai-445b8437-ce19-4344-8cd8-fafab39dda80",
@@ -22570,8 +22552,6 @@
       "url:https://jobright.ai/jobs/info/6b0da021c5b0bc482623cec6"
     ],
     "beauty-finance": [
-      "jobright-1a27aa6001e6",
-      "url:https://jobright.ai/jobs/info/6b10d33f3cc7346fb0b2a1dd",
       "jobright-694ac9563fe1",
       "url:https://jobright.ai/jobs/info/6b10f87221c4a2a667e95288",
       "jobright-cc2c07b46c33",
