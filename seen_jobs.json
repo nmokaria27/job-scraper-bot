@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "workday-nvidia-JR2019227",
-      "seen_at": "2026-12-03T04:33:10.677011+00:00"
-    },
-    {
-      "id": "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager--AI-Platform-Kernels-and-Communication-Libraries_JR2019227",
-      "seen_at": "2026-12-03T04:33:10.677278+00:00"
-    },
-    {
       "id": "zapply-518a99428a26",
       "seen_at": "2026-12-03T11:03:36.127876+00:00"
     },
@@ -18583,14 +18575,20 @@
     {
       "id": "url:https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c",
       "seen_at": "2027-01-02T03:34:41.454154+00:00"
+    },
+    {
+      "id": "jobright-2a894469f436",
+      "seen_at": "2027-01-02T11:04:11.729335+00:00"
+    },
+    {
+      "id": "url:https://jobright.ai/jobs/info/6b258548b389ac6326ac1928",
+      "seen_at": "2027-01-02T11:04:11.729684+00:00"
     }
   ],
-  "last_run": "2027-01-02T04:34:18.470171+00:00",
-  "total_notified": 16478,
+  "last_run": "2027-01-02T11:04:13.789195+00:00",
+  "total_notified": 16479,
   "channels": {
     "pm-jobs": [
-      "workday-nvidia-JR2019227",
-      "url:https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager--AI-Platform-Kernels-and-Communication-Libraries_JR2019227",
       "zapply-518a99428a26",
       "url:https://zapply.jobs/l/d/google-128027874069226182",
       "jobright-13d860532946",
@@ -19345,7 +19343,9 @@
       "jobright-10662e966760",
       "url:https://jobright.ai/jobs/info/6b3846834d43cd23618d30a9",
       "zapply-cecd7435c76b",
-      "url:https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c"
+      "url:https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c",
+      "jobright-2a894469f436",
+      "url:https://jobright.ai/jobs/info/6b258548b389ac6326ac1928"
     ],
     "swe-ai-full-time": [
       "zapply-355034ef49a3",
